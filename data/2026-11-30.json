@@ -1,0 +1,602 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Shanghai",
+  "count": 3,
+  "items": [
+    {
+      "id": "57adb88ea533634b",
+      "url": "https://x.com/MahuaMoitra/status/2127104459545452652",
+      "title_en": "Hello @KirenRijiju you as Parliamentary Affairs Minister said 20 MPs joined NCPI &amp; invited them to All Party Mtng. Now one of those MPs is writing to us claiming she is Chief Whip of AITC! Are you lying or is she? https://t.co/X3Ur4ItzMl",
+      "title_zh": "马胡阿·莫伊特拉质问议会事务部长：到底谁在撒谎？",
+      "summary_en": "Hello @KirenRijiju you as Parliamentary Affairs Minister said  20 MPs joined NCPI &amp; invited them to All Party Mtng. Now one of those MPs is writing to us claiming she is Chief Whip of AITC! Are you lying or is she? https://t.co/X3Ur4ItzMl",
+      "summary_zh": "草根国大党（TMC）议员马胡阿·莫伊特拉发帖@议会事务部长基伦·里吉朱：部长曾说20名议员加入了NCPI并邀请他们参加全党会议，如今其中一名议员却给TMC写信，自称是TMC的首席党鞭。她质问：“是你在撒谎，还是她在撒谎？”并附上信件截图。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/photo-1.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T02:16:37+08:00",
+      "fetched_at": "2026-11-30T06:31:48+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127104459545452652",
+        "lang": "en",
+        "text": "Hello @KirenRijiju you as Parliamentary Affairs Minister said  20 MPs joined NCPI &amp; invited them to All Party Mtng. Now one of those MPs is writing to us claiming she is Chief Whip of AITC! Are you lying or is she? https://t.co/X3Ur4ItzMl",
+        "author": {
+          "name": "Mahua Moitra",
+          "username": "MahuaMoitra",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1559378267953451008/rmFqFFjE_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatar.jpg"
+        },
+        "created_at": "2026-11-29T18:16:37.000Z",
+        "public_metrics": {
+          "reply_count": 6,
+          "repost_count": 608,
+          "like_count": 3006,
+          "quote_count": 36,
+          "bookmark_count": 84,
+          "impression_count": 91218
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/photo-1.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/photo-2.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/MahuaMoitra/status/2127104459545452652",
+        "ytdlp_command": "yt-dlp https://x.com/MahuaMoitra/status/2127104459545452652",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127105920060801149",
+            "author": {
+              "name": "Sanchit Agarwal",
+              "username": "sanchit_awal",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1057302964254064641/Kq6R1UyZ_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatars/sanchit_awal.jpg"
+            },
+            "text": "@MahuaMoitra @KirenRijiju They create so much shit that it becomes difficult for even them to keep a track.",
+            "created_at": "2026-11-29T18:22:25.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 62,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 5388
+            },
+            "in_reply_to_id": "2127104459545452652"
+          },
+          {
+            "id": "2127117852151030097",
+            "author": {
+              "name": "Shahjahan",
+              "username": "Shahjahan_Ahmd",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2114820043238481920/6Lt33c-O_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatars/Shahjahan_Ahmd.jpg"
+            },
+            "text": "Rijiju's July letter proves the BJP's horse-trading. They bought 20 TMC MPs, made Kakoli the 'nominated Chief Whip' of NCPI, and now she is issuing whips as TMC to pass the Delimitation Bill. This is not democracy—it's a criminal enterprise!\n\n@MahuaMoitra @KirenRijiju @MamataOfficial @AITCInc @RahulGandhi @INCIndia @loksabhaspeaker",
+            "created_at": "2026-11-29T19:09:50.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 2,
+              "like_count": 25,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 3537
+            },
+            "in_reply_to_id": "2127104459545452652"
+          },
+          {
+            "id": "2127105862473015327",
+            "author": {
+              "name": "RahulDasOfficial",
+              "username": "R75official",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1990633034748665856/IvmmFlGu_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatars/R75official.jpg"
+            },
+            "text": "@MahuaMoitra @KirenRijiju Hilarious 🤣",
+            "created_at": "2026-11-29T18:22:11.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 17,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 3477
+            },
+            "in_reply_to_id": "2127104459545452652"
+          },
+          {
+            "id": "2127113342955499724",
+            "author": {
+              "name": "Super Polite",
+              "username": "polite_super",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1668501639513141248/DW-3-Ifi_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatars/polite_super.jpg"
+            },
+            "text": "@MahuaMoitra @KirenRijiju RIP democracy.",
+            "created_at": "2026-11-29T18:51:55.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 7,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2589
+            },
+            "in_reply_to_id": "2127104459545452652"
+          },
+          {
+            "id": "2127153064683450844",
+            "author": {
+              "name": "Saeem",
+              "username": "RangerKraken",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1533496071841890305/ACYfvzRz_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatars/RangerKraken.jpg"
+            },
+            "text": "@MahuaMoitra @KirenRijiju Political scene in India is becoming like this.. 👇\n#RIP #Democracy https://t.co/FBHhVrUBjE",
+            "created_at": "2026-11-29T21:29:45.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 391
+            },
+            "in_reply_to_id": "2127104459545452652"
+          },
+          {
+            "id": "2127163694820077881",
+            "author": {
+              "name": "Jaydex",
+              "username": "jbboro3",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1414180521752502281/iWSQxEv2_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatars/jbboro3.jpg"
+            },
+            "text": "@MahuaMoitra @KirenRijiju This rijiju guy himself was a congress leader, and absolute fraud and scum of a person",
+            "created_at": "2026-11-29T22:12:00.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 38
+            },
+            "in_reply_to_id": "2127104459545452652"
+          },
+          {
+            "id": "2127108046933626958",
+            "author": {
+              "name": "Santadeep Dey",
+              "username": "SantadeepDey",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2123168321763971072/pI3cgdzv_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127104459545452652/avatars/SantadeepDey.jpg"
+            },
+            "text": "@sanchit_awal @MahuaMoitra @KirenRijiju 🤣🤣🤣",
+            "created_at": "2026-11-29T18:30:52.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 84
+            },
+            "in_reply_to_id": "2127105920060801149"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "7673eb6da4eb3b9c69db81772018bb50908c192e",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "57adb88ea533634b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "9bb4064ff8d5376b",
+      "url": "https://x.com/KirenRijiju/status/2127098847658909853",
+      "title_en": "Look carefully at the rates of extreme poverty in India year wise and tenure. https://t.co/v61YOCvnG7",
+      "title_zh": "联邦部长里吉朱晒图：按年份和执政期看印度极端贫困率",
+      "summary_en": "Look carefully at the rates of extreme poverty in India year wise and tenure. https://t.co/v61YOCvnG7",
+      "summary_zh": "印度议会事务部长基伦·里吉朱发视频，让大家“仔细看”印度各年份、各届政府任期内的极端贫困率变化。评论区有人质疑贫困线定义和通胀因素，也有人指出下降从2005-2006年就开始了。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T01:54:19+08:00",
+      "fetched_at": "2026-11-30T06:31:55+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127098847658909853",
+        "lang": "en",
+        "text": "Look carefully at the rates of extreme poverty in India year wise and tenure. https://t.co/v61YOCvnG7",
+        "author": {
+          "name": "Kiren Rijiju",
+          "username": "KirenRijiju",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2056664364896464896/CZrHo-NW_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/avatar.jpg"
+        },
+        "created_at": "2026-11-29T17:54:19.000Z",
+        "public_metrics": {
+          "reply_count": 24,
+          "repost_count": 117,
+          "like_count": 522,
+          "quote_count": 5,
+          "bookmark_count": 40,
+          "impression_count": 21755
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127098802494660608/vid/avc1/1080x1364/-n49ATyiUd_atVXf.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:31:55+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/KirenRijiju/status/2127098847658909853",
+        "ytdlp_command": "yt-dlp https://x.com/KirenRijiju/status/2127098847658909853",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127118291298914699",
+            "author": {
+              "name": "Dr. Doom V. Viktor",
+              "username": "KoshurFuhrer",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2123830788601053184/CMMZ-JZF_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/avatars/KoshurFuhrer.jpg"
+            },
+            "text": "@KirenRijiju I looked at it carefully. In the definition of Govt of India, Antodaya (AAY) card holders are considered living in extreme poverty and according to govt if im not wrong, GoI runs a free food program which covers a population of 800 million that is approx 55% of the population",
+            "created_at": "2026-11-29T19:11:35.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 301
+            },
+            "in_reply_to_id": "2127098847658909853"
+          },
+          {
+            "id": "2127118177075397058",
+            "author": {
+              "name": "Suyash Srivastava",
+              "username": "suyash20796",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1691382686231744512/Lpjz9kY2_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/avatars/suyash20796.jpg"
+            },
+            "text": "@KirenRijiju Commendable Job. \nBut, it started to decline from 2005-2006 itself.",
+            "created_at": "2026-11-29T19:11:08.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 266
+            },
+            "in_reply_to_id": "2127098847658909853"
+          },
+          {
+            "id": "2127165886213800148",
+            "author": {
+              "name": "Shubham Agarwal",
+              "username": "Shubham_trader_",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1963749724470804480/CZCtpMYJ_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/avatars/Shubham_trader_.jpg"
+            },
+            "text": "@KirenRijiju 3 dollars of 1990 and 3 dollars of 2024 are not same due to inflation.\nThe bar should be 10 dollars of 2024 to get the real picture.",
+            "created_at": "2026-11-29T22:20:42.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127098847658909853"
+          },
+          {
+            "id": "2127157251802857513",
+            "author": {
+              "name": "Suraj Sahoo",
+              "username": "The_Suraj_Sahoo",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1888774671861997568/KwilABa5_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/avatars/The_Suraj_Sahoo.jpg"
+            },
+            "text": "@KirenRijiju It all depends on how we define poverty and its measuring parameters",
+            "created_at": "2026-11-29T21:46:24.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 31
+            },
+            "in_reply_to_id": "2127098847658909853"
+          },
+          {
+            "id": "2127140979899842984",
+            "author": {
+              "name": "Sonia Maino",
+              "username": "AatishAtul",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1772140627238506496/_Qxe212Q_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/avatars/AatishAtul.jpg"
+            },
+            "text": "@KirenRijiju Good job BJP",
+            "created_at": "2026-11-29T20:41:44.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 41
+            },
+            "in_reply_to_id": "2127098847658909853"
+          },
+          {
+            "id": "2127165297463611803",
+            "author": {
+              "name": "Sumeetv",
+              "username": "Sumeetv5twd",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2072407244399149057/x4z3_Epp_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/avatars/Sumeetv5twd.jpg"
+            },
+            "text": "@KoshurFuhrer @KirenRijiju Wait for some years, i want it asap tbh, many are free loaders they get ration for free and sell it to watch man guard for few rs, and my relatives are one of them, a sir kinda thing will reduce it a lot, plus penalise the centers too",
+            "created_at": "2026-11-29T22:18:22.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127118291298914699"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "4d0b249b79a593a96399b1e7a0e4591df95905c4",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "9bb4064ff8d5376b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f3d2a9b32fde00eb",
+      "url": "https://x.com/ysjagan/status/2127084053111373916",
+      "title_en": "The second phase of Panchayat polls became a statewide assault on democracy. TDP leaders escalated rigging, intimidation and violence, while the police openly backed them and targeted the YSRCP sympathisers. Grave incidents unfolded across the State. These are among the most shocking: Vempalli: TDP ",
+      "title_zh": "前首席部长贾甘：安得拉邦村级选举第二阶段沦为“对民主的全邦攻击”",
+      "summary_en": "The second phase of Panchayat polls became a statewide assault on democracy. TDP leaders escalated rigging, intimidation and violence, while the police openly backed them and targeted the YSRCP sympathisers. Grave incidents unfolded across the State. These are among the most shocking:\n\nVempalli: TDP groups surrounded polling booths with sticks, stones and rods, attacked YSRCP agents and injured agents. Agents were driven out, a booth was locked, and rigging continued. Voters were intimidated at Boys High School, Sriram Nagar and Chintalamadugupalli, while police sent local voters away and supported all this. \n\nAcross Kadapa district: YSRCP agents were attacked or expelled in Veerapunayunipalle, Boosireddypalle, Alidena, Payasampalle and Kummarapalle. CCTV cameras were smashed at Gaddamvaripalle, booths were captured in Koilkuntla and Annavaram, and ballot papers were taken out of a polling station in Ullagallu, while police backed the thugs. \n\nAcross the State: In Singanamala's Ullikallu, YSRCP leaders were beaten with sticks for questioning bogus voting. The YSRCP-backed candidate and leaders were seriously injured in an attack in Guntakal. At Darsi and Addanki, agents were blocked or arrested. In Addanki's Ballikurava mandal, police stopped YSRCP agents at Mukteswaram, arrested them and took them to the station. Dalit voters were stopped from voting in Chintalapudi, while ballot-box ink was poured at Nagambotlapalem. At Gandhipuram, bogus voters fled when Chevireddy demanded ID cards. Journalists were attacked at Santakavitti, and police lathi-charged protesters at Jarravaripalle. Such is the abuse of power! \n\nLeaders and agents targeted: Y.S. Avinash Reddy, Satish Reddy, Shailajanath, Katasani Ramireddy and Obul Reddy were placed under house arrest or stopped. Former MLA Kaile Anil Kumar was arrested for questioning bogus votes. Naren Reddy was blocked from going to vote, while Ravindranath Reddy protested the restrictions. Such is the plight of democracy! \n\nVoters and journalists attacked: Police lathi-charged women and YSRCP workers at Jarravaripalle. In Chandragiri, police lathi-charged YSRCP leaders during the Panchayat elections and arrested former ZPTC member Bhanu Kumar. Journalists' phones were seized and footage deleted in Vempalli and Pamarru. Reporters were attacked at Petnikota; Sakshi TV's Satish and HMTV's Sridhar were injured at Kondagudem. Sakshi journalist Ashok was pushed and stopped from reporting, heckling democracy! \n\nAcross the State, voters were threatened and turned away, agents were attacked or forced out, booths were captured, ballot papers interfered with, and journalists obstructed. YSRCP leaders were detained, while police used force against those who challenged the rigging and allowed TDP groups to operate freely. This is nothing but murder of democracy! \n\nChandrababu Naidu must answer for these grave abuses. Violence and police high-handedness cannot manufacture the people's verdict. The people will reject this rigged exercise, and @ncbn garu will soon face their anger.\n\n#CBNJungleRaj",
+      "summary_zh": "YSRCP领袖、安得拉邦前首席部长贾甘·莫汉·雷迪发视频长文，指控第二阶段村级（Panchayat）选举中执政的TDP成员拿棍棒石块围堵投票站、殴打YSRCP代理人、砸毁监控、占领投票站、拿走选票，并称警方公开偏袒。评论区则有人反讽他在划界法案上支持BJP。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T00:55:32+08:00",
+      "fetched_at": "2026-11-30T06:32:02+08:00",
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127084053111373916",
+        "lang": "en",
+        "text": "The second phase of Panchayat polls became a statewide assault on democracy. TDP leaders escalated rigging, intimidation and violence, while the police openly backed them and targeted the YSRCP sympathisers. Grave incidents unfolded across the State. These are among the most shocking:\n\nVempalli: TDP groups surrounded polling booths with sticks, stones and rods, attacked YSRCP agents and injured agents. Agents were driven out, a booth was locked, and rigging continued. Voters were intimidated at Boys High School, Sriram Nagar and Chintalamadugupalli, while police sent local voters away and supported all this. \n\nAcross Kadapa district: YSRCP agents were attacked or expelled in Veerapunayunipalle, Boosireddypalle, Alidena, Payasampalle and Kummarapalle. CCTV cameras were smashed at Gaddamvaripalle, booths were captured in Koilkuntla and Annavaram, and ballot papers were taken out of a polling station in Ullagallu, while police backed the thugs. \n\nAcross the State: In Singanamala's Ullikallu, YSRCP leaders were beaten with sticks for questioning bogus voting. The YSRCP-backed candidate and leaders were seriously injured in an attack in Guntakal. At Darsi and Addanki, agents were blocked or arrested. In Addanki's Ballikurava mandal, police stopped YSRCP agents at Mukteswaram, arrested them and took them to the station. Dalit voters were stopped from voting in Chintalapudi, while ballot-box ink was poured at Nagambotlapalem. At Gandhipuram, bogus voters fled when Chevireddy demanded ID cards. Journalists were attacked at Santakavitti, and police lathi-charged protesters at Jarravaripalle. Such is the abuse of power! \n\nLeaders and agents targeted: Y.S. Avinash Reddy, Satish Reddy, Shailajanath, Katasani Ramireddy and Obul Reddy were placed under house arrest or stopped. Former MLA Kaile Anil Kumar was arrested for questioning bogus votes. Naren Reddy was blocked from going to vote, while Ravindranath Reddy protested the restrictions. Such is the plight of democracy! \n\nVoters and journalists attacked: Police lathi-charged women and YSRCP workers at Jarravaripalle. In Chandragiri, police lathi-charged YSRCP leaders during the Panchayat elections and arrested former ZPTC member Bhanu Kumar. Journalists' phones were seized and footage deleted in Vempalli and Pamarru. Reporters were attacked at Petnikota; Sakshi TV's Satish and HMTV's Sridhar were injured at Kondagudem. Sakshi journalist Ashok was pushed and stopped from reporting, heckling democracy! \n\nAcross the State, voters were threatened and turned away, agents were attacked or forced out, booths were captured, ballot papers interfered with, and journalists obstructed. YSRCP leaders were detained, while police used force against those who challenged the rigging and allowed TDP groups to operate freely. This is nothing but murder of democracy! \n\nChandrababu Naidu must answer for these grave abuses. Violence and police high-handedness cannot manufacture the people's verdict. The people will reject this rigged exercise, and @ncbn garu will soon face their anger.\n\n#CBNJungleRaj",
+        "author": {
+          "name": "YS Jagan Mohan Reddy",
+          "username": "ysjagan",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1613166539775299591/jGFXbzd__normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/avatar.jpg"
+        },
+        "created_at": "2026-11-29T16:55:32.000Z",
+        "public_metrics": {
+          "reply_count": 44,
+          "repost_count": 462,
+          "like_count": 1346,
+          "quote_count": 11,
+          "bookmark_count": 16,
+          "impression_count": 33629
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127083703386222592/vid/avc1/1920x1080/KoQBWWVjjSrPEWJO.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:32:02+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/ysjagan/status/2127084053111373916",
+        "ytdlp_command": "yt-dlp https://x.com/ysjagan/status/2127084053111373916",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127105294362956282",
+            "author": {
+              "name": "Devesh Singh",
+              "username": "deve55844",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127110480795983872/91-zjf6V_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/avatars/deve55844.jpg"
+            },
+            "text": "@ysjagan One thief is complaining about another thief , support bjp this is your gift",
+            "created_at": "2026-11-29T18:19:56.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 7,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 139
+            },
+            "in_reply_to_id": "2127084053111373916"
+          },
+          {
+            "id": "2127126749289087090",
+            "author": {
+              "name": "!Mr@nnn",
+              "username": "imran202304",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1847529406807322624/ng2-s2IB_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/avatars/imran202304.jpg"
+            },
+            "text": "@ysjagan chi musuko ra shame less fellow, supporting BJP and talking about democracy?",
+            "created_at": "2026-11-29T19:45:11.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 24
+            },
+            "in_reply_to_id": "2127084053111373916"
+          },
+          {
+            "id": "2127116190879473992",
+            "author": {
+              "name": "Amith K",
+              "username": "kiwi363",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1250348832673550339/CTvE3z6b_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/avatars/kiwi363.jpg"
+            },
+            "text": "@ysjagan He is currently supporting the BJP regarding the constituency delimitation bill he will be completely wiped out in the 2029 Lok Sabha elections. https://t.co/dYAh4iJSVK",
+            "created_at": "2026-11-29T19:03:14.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 57
+            },
+            "in_reply_to_id": "2127084053111373916"
+          },
+          {
+            "id": "2127155092801642543",
+            "author": {
+              "name": "Sagnik Kundu",
+              "username": "zenithhhh89",
+              "verified": false,
+              "avatar_source_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/avatars/zenithhhh89.jpg"
+            },
+            "text": "@ysjagan Coward then ask your mp to oppose the bill\nYou still got timr",
+            "created_at": "2026-11-29T21:37:49.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127084053111373916"
+          },
+          {
+            "id": "2127145298334237047",
+            "author": {
+              "name": "Prabhas",
+              "username": "Prabhas_culer10",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2122791657540313088/Qm-zMtw0_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/avatars/Prabhas_culer10.jpg"
+            },
+            "text": "@ysjagan Oppos delimitation..show some balls to central govt..!!",
+            "created_at": "2026-11-29T20:58:54.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 5
+            },
+            "in_reply_to_id": "2127084053111373916"
+          },
+          {
+            "id": "2127107149730050141",
+            "author": {
+              "name": "Yeswanth (యశ్వంత్)",
+              "username": "yeswanth86",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2064412514365095936/W4j_ZpUy_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/avatars/yeswanth86.jpg"
+            },
+            "text": "@deve55844 @ysjagan YSRCP is a regional party. There is no question of supporting either national parties or any other political parties.",
+            "created_at": "2026-11-29T18:27:18.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 12
+            },
+            "in_reply_to_id": "2127105294362956282"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "b89659edf7120a0de1a6ba3f96fa7f819cd5d19d",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "f3d2a9b32fde00eb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,8 +1,838 @@
 {
   "date": "2026-11-29",
   "timezone": "Asia/Shanghai",
-  "count": 12,
+  "count": 19,
   "items": [
+    {
+      "id": "356e689e434d39cf",
+      "url": "https://x.com/BJP4India/status/2127062533404262436",
+      "title_en": "बर्फ से ढकी वादियों के बीच रफ्तार भरती वंदे भारत! 🚅 आधुनिक इंजीनियरिंग और प्रकृति की बेमिसाल खूबसूरती का यह संगम, आपके एक वोट की ताकत और बदलते भारत की नई तस्वीर है। 🇮🇳",
+      "title_zh": "BJP晒视频：雪山间飞驰的“巴拉特之星”高铁",
+      "summary_en": "बर्फ से ढकी वादियों के बीच रफ्तार भरती वंदे भारत! 🚅\n\nआधुनिक इंजीनियरिंग और प्रकृति की बेमिसाल खूबसूरती का यह संगम, आपके एक वोट की ताकत और बदलते भारत की नई तस्वीर है। 🇮🇳",
+      "summary_zh": "印度执政党BJP发布视频，展示“巴拉特之星”（Vande Bharat）列车在白雪覆盖的山谷中飞驰，称这是现代工程与自然美景的结合，是“你一票的力量”和“变化中印度的新图景”。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-29T23:30:01+08:00",
+      "fetched_at": "2026-11-30T06:31:52+08:00",
+      "tags": [
+        "交通火车",
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127062533404262436",
+        "lang": "hi",
+        "text": "बर्फ से ढकी वादियों के बीच रफ्तार भरती वंदे भारत! 🚅\n\nआधुनिक इंजीनियरिंग और प्रकृति की बेमिसाल खूबसूरती का यह संगम, आपके एक वोट की ताकत और बदलते भारत की नई तस्वीर है। 🇮🇳",
+        "author": {
+          "name": "BJP",
+          "username": "BJP4India",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2053703215859077120/IH9nn6qD_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/avatar.jpg"
+        },
+        "created_at": "2026-11-29T15:30:01.000Z",
+        "public_metrics": {
+          "reply_count": 8,
+          "repost_count": 211,
+          "like_count": 870,
+          "quote_count": 4,
+          "bookmark_count": 18,
+          "impression_count": 23189
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127052994592354304/vid/avc1/720x1280/KgLdrHi8Udvh1X17.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:31:52+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/BJP4India/status/2127062533404262436",
+        "ytdlp_command": "yt-dlp https://x.com/BJP4India/status/2127062533404262436",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127077541114740972",
+            "author": {
+              "name": "Dhruv Agarwal",
+              "username": "TheRealDhruv101",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2120121823522377728/HGRjP6pM_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/avatars/TheRealDhruv101.jpg"
+            },
+            "text": "@BJP4India 🙏🏻",
+            "created_at": "2026-11-29T16:29:39.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127062533404262436"
+          },
+          {
+            "id": "2127095201147830599",
+            "author": {
+              "name": "Abhishek",
+              "username": "ABHISHEK251225",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127093928805666816/rjptQPgU_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/avatars/ABHISHEK251225.jpg"
+            },
+            "text": "@BJP4India UGC ROLL BACK GC is very angry 😡😡😡😡",
+            "created_at": "2026-11-29T17:39:50.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127062533404262436"
+          },
+          {
+            "id": "2127083449077113248",
+            "author": {
+              "name": "VINAY",
+              "username": "vinaymishra1961",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/974333888070692871/phcWP06m_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/avatars/vinaymishra1961.jpg"
+            },
+            "text": "@BJP4India Great 👍🏻",
+            "created_at": "2026-11-29T16:53:08.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 33
+            },
+            "in_reply_to_id": "2127062533404262436"
+          },
+          {
+            "id": "2127081642510717090",
+            "author": {
+              "name": "The_Abinash",
+              "username": "AbinashSpeaks",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1562118761133383680/ELdToUhJ_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/avatars/AbinashSpeaks.jpg"
+            },
+            "text": "@BJP4India @AshwiniVaishnaw Are passengers second-class citizens? Train 68422 (Puri-Angul) is delayed for hours to prioritise goods trains. Over 70% of passengers head to Talcher. Forget an express train for now. At least run the existing train on time. Our time matters too!",
+            "created_at": "2026-11-29T16:45:57.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127062533404262436"
+          },
+          {
+            "id": "2127078506953871534",
+            "author": {
+              "name": "Roast_Rider",
+              "username": "SavageInSuits",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2051926591094321152/sB0cAeiU_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127062533404262436/avatars/SavageInSuits.jpg"
+            },
+            "text": "@BJP4India बताता चलूँ की भाईलोग  2047 के विक्षिप्त विश्वलोडु का competition China से है, LAC पर अपना टंटा भी लगा रहता है और जिस स्तर पर हमरा विनिर्माण क्षेत्र है,  और जैसे हम मेरिट बेस्ड सिस्टम को hate करते हैं, आने वाले समय में हम गर्त में ही जायेंगे |\nEg: South Africa देख लीजिए आज का | https://t.co/B2ejwGvo15",
+            "created_at": "2026-11-29T16:33:29.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 43
+            },
+            "in_reply_to_id": "2127062533404262436"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "46ca72a30c7a805f99f94418bb3aa93f6adfdb1c",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "356e689e434d39cf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d6e70746673eb450",
+      "url": "https://x.com/JM_Scindia/status/2127058757289185559",
+      "title_en": "नाराज़ फूफाओं को भूपेन दा के गीत बार-बार सुनाने चाहिए… https://t.co/NkPVcYnYrl",
+      "title_zh": "莫迪：该让“生闷气的姑父们”反复听布彭·哈扎里卡的歌",
+      "summary_en": "नाराज़ फूफाओं को भूपेन दा के गीत बार-बार सुनाने चाहिए… https://t.co/NkPVcYnYrl",
+      "summary_zh": "印度联邦部长斯琴迪亚转发莫迪讲话视频，标题为“生闷气的姑父们应该反复听布彭大哥（布彭·哈扎里卡）的歌”。“生气的姑父”是印度网络梗，指婚礼上总挑刺、闹别扭的长辈。同日BJP和多位部长也在发布莫迪出席布彭·哈扎里卡百年诞辰闭幕式的内容。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127058757289185559/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-29T23:15:01+08:00",
+      "fetched_at": "2026-11-30T06:31:58+08:00",
+      "tags": [
+        "军事政治",
+        "奇人奇事"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127058757289185559",
+        "lang": "hi",
+        "text": "नाराज़ फूफाओं को भूपेन दा के गीत बार-बार सुनाने चाहिए… https://t.co/NkPVcYnYrl",
+        "author": {
+          "name": "Jyotiraditya M. Scindia",
+          "username": "JM_Scindia",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2054466881038499840/f-NJycM9_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127058757289185559/avatar.jpg"
+        },
+        "created_at": "2026-11-29T15:15:01.000Z",
+        "public_metrics": {
+          "reply_count": 39,
+          "repost_count": 160,
+          "like_count": 1402,
+          "quote_count": 5,
+          "bookmark_count": 22,
+          "impression_count": 33298
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127058757289185559/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127058721096470528/vid/avc1/1280x716/_VTOp-qPCVN84WxF.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:31:58+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/JM_Scindia/status/2127058757289185559",
+        "ytdlp_command": "yt-dlp https://x.com/JM_Scindia/status/2127058757289185559",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127058757289185559/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127083530052333621",
+            "author": {
+              "name": "💝 DURGA 💝",
+              "username": "Am_here_DURGA",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1968722565842747395/5Ij_YfcF_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127058757289185559/avatars/Am_here_DURGA.jpg"
+            },
+            "text": "@JM_Scindia @PMOIndia अपने गली में सभी शेर बन कर घुमाते हैं। लेकिन जब विदेश में अंतरराष्ट्रीय पत्रकारों का सामना करना पड़े तो चेहरे की हवाइयां उड़ जातीं हैं। https://t.co/hJQa765E8c",
+            "created_at": "2026-11-29T16:53:27.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 6,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 55
+            },
+            "in_reply_to_id": "2127058757289185559"
+          },
+          {
+            "id": "2127157388671435109",
+            "author": {
+              "name": "SIDI MOHAMED OULD NAHAH",
+              "username": "SIDIMOHAMEompp",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127101254694326272/71g7eVxx_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127058757289185559/avatars/SIDIMOHAMEompp.jpg"
+            },
+            "text": "@JM_Scindia @PMOIndia YES I LOVE PM NADRANA MODI I LOVE INDIA THANKS FOR YOU WRITE BY I AM MAURITANIAN SIDI MOHAMED OULD NAHAH",
+            "created_at": "2026-11-29T21:46:56.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127058757289185559"
+          },
+          {
+            "id": "2127150059448046058",
+            "author": {
+              "name": "Dr YK SHARMA",
+              "username": "DrYKSHARMA3",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1390055929341612032/Mp58hTxU_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127058757289185559/avatars/DrYKSHARMA3.jpg"
+            },
+            "text": "@JM_Scindia @PMOIndia You bootlicker of British",
+            "created_at": "2026-11-29T21:17:49.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127058757289185559"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "4a863bbfce3682088cc8ef85fb686c3cb24b4471",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "d6e70746673eb450",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "543c7bf3b5d66867",
+      "url": "https://x.com/BJP4India/status/2127054995237539907",
+      "title_en": "𝟔𝟔 𝐦𝐨𝐫𝐞 𝐌𝐏𝐬. 𝟓 𝐬𝐨𝐮𝐭𝐡𝐞𝐫𝐧 𝐬𝐭𝐚𝐭𝐞𝐬. 𝐀 𝐬𝐭𝐫𝐨𝐧𝐠𝐞𝐫 𝐯𝐨𝐢𝐜𝐞 𝐢𝐧 𝐏𝐚𝐫𝐥𝐢𝐚𝐦𝐞𝐧𝐭! From 129 to a projected 195 Lok Sabha seats, the proposed expansion under the #DelimitationBill aims to strengthen representation while keeping the South's share broadly unchanged. More seats. Same proportion. Stronger representation. #",
+      "title_zh": "BJP回应划界法案：南方五邦人民院席位从129增至195",
+      "summary_en": "𝟔𝟔 𝐦𝐨𝐫𝐞 𝐌𝐏𝐬. 𝟓 𝐬𝐨𝐮𝐭𝐡𝐞𝐫𝐧 𝐬𝐭𝐚𝐭𝐞𝐬. 𝐀 𝐬𝐭𝐫𝐨𝐧𝐠𝐞𝐫 𝐯𝐨𝐢𝐜𝐞 𝐢𝐧 𝐏𝐚𝐫𝐥𝐢𝐚𝐦𝐞𝐧𝐭! \n\nFrom 129 to a projected 195 Lok Sabha seats, the proposed expansion under the #DelimitationBill aims to strengthen representation while keeping the South's share broadly unchanged.\n\nMore seats. Same proportion. Stronger representation.\n \n#WomenReservation",
+      "summary_zh": "印度执政党BJP发图称，按《划界法案》的扩容方案，南方五个邦的人民院席位预计从129席增加到195席（多66席），南方所占比例大体不变，“席位更多、比例不变、代表更强”，并带上妇女保留席位话题。评论区不少人质疑扩容和比例问题。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/photo-1.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-29T23:00:04+08:00",
+      "fetched_at": "2026-11-30T06:31:45+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127054995237539907",
+        "lang": "en",
+        "text": "𝟔𝟔 𝐦𝐨𝐫𝐞 𝐌𝐏𝐬. 𝟓 𝐬𝐨𝐮𝐭𝐡𝐞𝐫𝐧 𝐬𝐭𝐚𝐭𝐞𝐬. 𝐀 𝐬𝐭𝐫𝐨𝐧𝐠𝐞𝐫 𝐯𝐨𝐢𝐜𝐞 𝐢𝐧 𝐏𝐚𝐫𝐥𝐢𝐚𝐦𝐞𝐧𝐭! \n\nFrom 129 to a projected 195 Lok Sabha seats, the proposed expansion under the #DelimitationBill aims to strengthen representation while keeping the South's share broadly unchanged.\n\nMore seats. Same proportion. Stronger representation.\n \n#WomenReservation",
+        "author": {
+          "name": "BJP",
+          "username": "BJP4India",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2053703215859077120/IH9nn6qD_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/avatar.jpg"
+        },
+        "created_at": "2026-11-29T15:00:04.000Z",
+        "public_metrics": {
+          "reply_count": 224,
+          "repost_count": 454,
+          "like_count": 2726,
+          "quote_count": 25,
+          "bookmark_count": 126,
+          "impression_count": 146582
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/photo-1.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/BJP4India/status/2127054995237539907",
+        "ytdlp_command": "yt-dlp https://x.com/BJP4India/status/2127054995237539907",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127157045984174320",
+            "author": {
+              "name": "Inanna Hathor",
+              "username": "InannaHathor",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1500569469940559872/q7JI73Rh_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/avatars/InannaHathor.jpg"
+            },
+            "text": "@BJP4India All big lies. Reduce the size of MPs not increase it. BJP will pay for this mess up with the democracy. Cant stand these b@st@rds.",
+            "created_at": "2026-11-29T21:45:35.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 4
+            },
+            "in_reply_to_id": "2127054995237539907"
+          },
+          {
+            "id": "2127161738395291913",
+            "author": {
+              "name": "Odisha_speaks",
+              "username": "lastexit07",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2099766448201875456/3DMVmehv_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/avatars/lastexit07.jpg"
+            },
+            "text": "@BJP4India Leave 66 . All MP must be of age- 30-60 age , literate. no single criminal case. And children's should study in govt schools, and stay,work in India until he is in seat.",
+            "created_at": "2026-11-29T22:04:13.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127054995237539907"
+          },
+          {
+            "id": "2127153776784281931",
+            "author": {
+              "name": "LastSpade ನೃತ್ಯ",
+              "username": "spade_last",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2028842161588826112/eamp3W4i_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/avatars/spade_last.jpg"
+            },
+            "text": "@BJP4India @pavanrhindu18 Although South supports delimitation bill. \n\nStop this nonsense of stronger representation \n\nPercentage wise nothing changed. If this continues South will continue and demand for a separate administration stake. Don’t even try north politics in South and take us for fool.",
+            "created_at": "2026-11-29T21:32:35.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 16
+            },
+            "in_reply_to_id": "2127054995237539907"
+          },
+          {
+            "id": "2127152569634205700",
+            "author": {
+              "name": "Ajith Victory🇮🇳",
+              "username": "Vetrive45046622",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1969107705022595072/73iqpvB1_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127054995237539907/avatars/Vetrive45046622.jpg"
+            },
+            "text": "@BJP4India What a clowny decision to increase the seates🤡  if BJB doesn't able to win ,ok fine please we have Delimitation we are gonna split One constituency as two based on where BJB got more votes what a maater plan 🤡🤦",
+            "created_at": "2026-11-29T21:27:47.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127054995237539907"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "7b517773bab6c47292a1757b8687d38382b0c332",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "543c7bf3b5d66867",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "14f05954aa3b2861",
+      "url": "https://x.com/RahulGandhi/status/2127033180553392383",
+      "title_en": "Expanding the Lok Sabha to 850 seats gives the BJP the power to redraw India's electoral map in its favour. This power will be extremely damaging not just to the Indian nation but especially to South India and Tamil Nadu in particular. We requested Brother Stalin, who is a staunch defender of Tamil ",
+      "title_zh": "拉胡尔·甘地：人民院扩到850席，是让BJP“偷走选区地图”",
+      "summary_en": "Expanding the Lok Sabha to 850 seats gives the BJP the power to redraw India's electoral map in its favour.\n\nThis power will be extremely damaging not just to the Indian nation but especially to South India and Tamil Nadu in particular. \n\nWe requested Brother Stalin, who is a staunch defender of Tamil culture, to protect Tamil Nadu and ensure the BJP’s nefarious design is not implemented. \n\nIt’s not just a few seats. Every single constituency will be redrawn. \n\nAnd who will draw it? A Delimitation Commission that includes Gyanesh Kumar, who has been caught helping the BJP steal votes.\n\nAssam and Jammu & Kashmir have already seen what this looks like - boundaries cut to break communities and silence the opposition.\n\nFirst they stole votes. Now they want to steal the map. If they succeed, elections will be decided before a single vote is cast.\n\nIt will be the death of democracy in India.",
+      "summary_zh": "印度国大党领袖、人民院反对党领袖拉胡尔·甘地发视频称，把人民院扩大到850席会让执政的BJP按自己利益重划全国选区，尤其损害南印度和泰米尔纳德邦。他说已请“斯大林兄弟”保护泰米尔纳德邦，并指责划界委员会成员帮BJP“偷票”，称“先偷票、再偷地图”，这将是“印度民主之死”。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127033180553392383/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-29T21:33:23+08:00",
+      "fetched_at": "2026-11-30T06:31:41+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127033180553392383",
+        "lang": "en",
+        "text": "Expanding the Lok Sabha to 850 seats gives the BJP the power to redraw India's electoral map in its favour.\n\nThis power will be extremely damaging not just to the Indian nation but especially to South India and Tamil Nadu in particular. \n\nWe requested Brother Stalin, who is a staunch defender of Tamil culture, to protect Tamil Nadu and ensure the BJP’s nefarious design is not implemented. \n\nIt’s not just a few seats. Every single constituency will be redrawn. \n\nAnd who will draw it? A Delimitation Commission that includes Gyanesh Kumar, who has been caught helping the BJP steal votes.\n\nAssam and Jammu & Kashmir have already seen what this looks like - boundaries cut to break communities and silence the opposition.\n\nFirst they stole votes. Now they want to steal the map. If they succeed, elections will be decided before a single vote is cast.\n\nIt will be the death of democracy in India.",
+        "author": {
+          "name": "Rahul Gandhi",
+          "username": "RahulGandhi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2048691685794930688/AEEaltaE_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127033180553392383/avatar.jpg"
+        },
+        "created_at": "2026-11-29T13:33:23.000Z",
+        "public_metrics": {
+          "reply_count": 1697,
+          "repost_count": 8397,
+          "like_count": 31386,
+          "quote_count": 349,
+          "bookmark_count": 636,
+          "impression_count": 618138
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127033180553392383/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127032940848881664/vid/avc1/1920x1080/DvCNEs3ZOFXoVwp1.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:31:41+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/RahulGandhi/status/2127033180553392383",
+        "ytdlp_command": "yt-dlp https://x.com/RahulGandhi/status/2127033180553392383",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127033180553392383/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127164600538058973",
+            "author": {
+              "name": "PUNIT- पवित्र-काफीर",
+              "username": "PUNITJANI8",
+              "verified": false,
+              "avatar_source_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127033180553392383/avatars/PUNITJANI8.jpg"
+            },
+            "text": "@RahulGandhi ब्रदर स्टालिन तो गयो मोदी के खेमे मे\nऔर तुम्हारे सपोर्ट से चलने वाली जोसेफ विजय की सरकार ने तमिल कल्याण तमिल कल्चर का कीतना ध्यान रखा है वह पुरे देश ने देखा कार्तिक पूर्णिमा के दिन  दीप जलाने के लिए तुने ही मना कीया होगा और कहा होगा की अगर दीप जलाने दीया तो सरकार गीरा देंगे",
+            "created_at": "2026-11-29T22:15:36.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127033180553392383"
+          },
+          {
+            "id": "2127164079618023887",
+            "author": {
+              "name": "Pratik Mahajan",
+              "username": "PRATIK_MAHAJAN1",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2126637386641854464/Q4l3OcNq_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127033180553392383/avatars/PRATIK_MAHAJAN1.jpg"
+            },
+            "text": "@RahulGandhi I put together an interactive atlas simulating what India's 816 Lok Sabha constituencies could look like after delimitation and with 2024/2019 polling booth votes. You can explore the proposed boundaries and electoral outcomes here: https://t.co/Q31m4fFmoG https://t.co/mDigKXmFl2 https://t.co/vVfgCIwwQo",
+            "created_at": "2026-11-29T22:13:32.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127033180553392383"
+          },
+          {
+            "id": "2127162833200943305",
+            "author": {
+              "name": "ਹਰਕੰਵਲ ਸਿੰਘ ہرکنول سنگھ Harkanwal Singh 🇵🇸🇮🇷🪯",
+              "username": "Harkanwal911",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2123663425138266112/q7Ft-GBx_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127033180553392383/avatars/Harkanwal911.jpg"
+            },
+            "text": "@RahulGandhi RSS BJP will remain in power till India exists using corrupt means.\n\nThose who were enemies of freedom fighters before independence are now enemies of freedoms Indians got due to sacrifices of freedom fighters.\n\nIndians are losing their rights while andhbhakts are enjoying it.",
+            "created_at": "2026-11-29T22:08:34.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127033180553392383"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "048457c9d5b412920e17347321c2d9469124f63b",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "14f05954aa3b2861",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "bfb0bbd37d9e5e3b",
+      "url": "https://x.com/TweetsOfLamaa_/status/2126944803975819579",
+      "title_en": "INDIA HAS A SERIOUS SHORTAGE OF CIVIC SENSE AND AN UNLIMITED SUPPLY OF MORAL POLICE Three friends wanted a workout. Uncle wanted a wardrobe inspection. No rules to show, but plenty of authority to invent. Chairman Of Society ❌ CEO Of Patriarchy ✅ Apparently, the biggest threat to Indian societies is",
+      "title_zh": "古吉拉特小区“主席”大爷管女生健身穿短裤，被要求出示书面规定",
+      "summary_en": "INDIA  HAS  A  SERIOUS  SHORTAGE  OF  CIVIC  SENSE  AND  AN  UNLIMITED  SUPPLY  OF  MORAL  POLICE\n\nThree friends wanted a workout. Uncle wanted a wardrobe inspection. No rules to show, but plenty of authority to invent.\n\nChairman Of Society ❌ \nCEO Of Patriarchy  ✅\n\nApparently, the biggest threat to Indian societies isn't corruption, poor infrastructure or broken civic sense. It's a woman in shorts. 🏃‍♀️🤦",
+      "summary_zh": "古吉拉特邦一段视频里，一名年长男子自称小区主席，要求几个穿短裤和背心锻炼的女生遵守着装规定；女生们要求他出示书面规定，然后继续锻炼。视频引发“道德警察”讨论，浏览量超80万。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126944803975819579/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-29T15:42:12+08:00",
+      "fetched_at": "2026-11-30T06:32:10+08:00",
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2126944803975819579",
+        "lang": "en",
+        "text": "INDIA  HAS  A  SERIOUS  SHORTAGE  OF  CIVIC  SENSE  AND  AN  UNLIMITED  SUPPLY  OF  MORAL  POLICE\n\nThree friends wanted a workout. Uncle wanted a wardrobe inspection. No rules to show, but plenty of authority to invent.\n\nChairman Of Society ❌ \nCEO Of Patriarchy  ✅\n\nApparently, the biggest threat to Indian societies isn't corruption, poor infrastructure or broken civic sense. It's a woman in shorts. 🏃‍♀️🤦",
+        "author": {
+          "name": "The Lie Lamaa™ 🏹",
+          "username": "TweetsOfLamaa_",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2098417615622598656/v2ApVcpz_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126944803975819579/avatar.jpg"
+        },
+        "created_at": "2026-11-29T07:42:12.000Z",
+        "public_metrics": {
+          "reply_count": 307,
+          "repost_count": 464,
+          "like_count": 4524,
+          "quote_count": 68,
+          "bookmark_count": 2055,
+          "impression_count": 837657
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126944803975819579/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2126944533435011072/vid/avc1/1080x1900/cVsImfEfsz7MaqEX.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:32:10+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/TweetsOfLamaa_/status/2126944803975819579",
+        "ytdlp_command": "yt-dlp https://x.com/TweetsOfLamaa_/status/2126944803975819579",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126944803975819579/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127145121850482826",
+            "author": {
+              "name": "Abhay Baisoya Gurjar",
+              "username": "BasoyaAbhay",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1558169243895533568/rbOf10Gj_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126944803975819579/avatars/BasoyaAbhay.jpg"
+            },
+            "text": "@TweetsOfLamaa_ Maybe wear proper clothes.",
+            "created_at": "2026-11-29T20:58:12.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 3
+            },
+            "in_reply_to_id": "2126944803975819579"
+          },
+          {
+            "id": "2127137183303942165",
+            "author": {
+              "name": "Biswajit Biswas",
+              "username": "LostInTheEcho0",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1685075528078991360/BKbv76Ha_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126944803975819579/avatars/LostInTheEcho0.jpg"
+            },
+            "text": "@TweetsOfLamaa_ Kuch log doom scrolling chd kr apni fitness pr dhyan de rhe hy or iss mote pet ke prani ko mirchi lgri hy. Uncle ka mindset hy do drugs, do doom scrolling in social media and Sit inside in your flat.. me yha ka chairmen hu isliye meh khi pr bhi hug skta hu..",
+            "created_at": "2026-11-29T20:26:39.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2126944803975819579"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "b80ed13534db1c5f9cdc301e723b6c24ed377391",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "bfb0bbd37d9e5e3b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "fe516dced5d8bd62",
+      "url": "https://x.com/SiniiMayo/status/2126916860784546070",
+      "title_en": "I think I have seen everything in life... I can d!e peacefully now 😭 https://t.co/MxzfaGlRfw",
+      "title_zh": "印度苏拉特街头出现“芝士（帕尼尔）沙威玛”塔",
+      "summary_en": "I think I have seen everything in life... I can d!e peacefully now 😭 https://t.co/MxzfaGlRfw",
+      "summary_zh": "古吉拉特邦苏拉特Adajan一带的小贩把腌好的印度奶酪（paneer）垒成沙威玛烤肉塔，切片后加酱料、蔬菜和饼卷着卖，做成素食版沙威玛。视频浏览量超90万，网友调侃“沙威玛生于中东、死于印度”。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-29T13:51:10+08:00",
+      "fetched_at": "2026-11-30T06:32:06+08:00",
+      "tags": [
+        "街头食物",
+        "奇人奇事"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2126916860784546070",
+        "lang": "en",
+        "text": "I think I have seen everything in life... I can d!e peacefully now 😭 https://t.co/MxzfaGlRfw",
+        "author": {
+          "name": "Sini",
+          "username": "SiniiMayo",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2033988363758579713/QtQ5fx1L_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/avatar.jpg"
+        },
+        "created_at": "2026-11-29T05:51:10.000Z",
+        "public_metrics": {
+          "reply_count": 220,
+          "repost_count": 93,
+          "like_count": 2381,
+          "quote_count": 162,
+          "bookmark_count": 734,
+          "impression_count": 926562
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2126916803922481152/vid/avc1/720x1280/2P6Oqml5Y6jhjUD-.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:32:06+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/SiniiMayo/status/2126916860784546070",
+        "ytdlp_command": "yt-dlp https://x.com/SiniiMayo/status/2126916860784546070",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127078604832186789",
+            "author": {
+              "name": "note",
+              "username": "0_notee_0",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2102880676764913664/P4oEI_3B_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/avatars/0_notee_0.jpg"
+            },
+            "text": "@SiniiMayo nightmare of gym people",
+            "created_at": "2026-11-29T16:33:53.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 8
+            },
+            "in_reply_to_id": "2126916860784546070"
+          },
+          {
+            "id": "2127162759775215632",
+            "author": {
+              "name": "Charlotte Asaaba",
+              "username": "AsaabaCharlotte",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1953104639101980672/qGM_CiPu_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/avatars/AsaabaCharlotte.jpg"
+            },
+            "text": "@SiniiMayo Hilarious",
+            "created_at": "2026-11-29T22:08:17.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 14
+            },
+            "in_reply_to_id": "2126916860784546070"
+          },
+          {
+            "id": "2127143940717461627",
+            "author": {
+              "name": "Kallan Anthikkad",
+              "username": "Bheekaran123",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2015012357886361601/PVj3BCim_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/avatars/Bheekaran123.jpg"
+            },
+            "text": "@SiniiMayo Next is Dal Al Fahm .",
+            "created_at": "2026-11-29T20:53:30.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2126916860784546070"
+          },
+          {
+            "id": "2127128736654917852",
+            "author": {
+              "name": "ACube",
+              "username": "aakmosye",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2026912790347124736/Azp7qZkD_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126916860784546070/avatars/aakmosye.jpg"
+            },
+            "text": "@SiniiMayo Mc",
+            "created_at": "2026-11-29T19:53:05.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2126916860784546070"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "cd047dd858355329595f16ec7c34605d1de24987",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "fe516dced5d8bd62",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "e2cba73a94996b34",
       "url": "https://www.ndtv.com/offbeat/woman-cuts-birthday-cake-mid-air-during-paragliding-video-raises-safety-concerns-12391104",
@@ -98,6 +928,197 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4121866f21a85d71",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "7409893bfbadc30a",
+      "url": "https://x.com/Agent00update/status/2126821387650081084",
+      "title_en": "Agent reacts to a MrBeast contestant getting furious after crashing a scooter while driving a Lamborghini in India 😳😭 https://t.co/k54341XDek",
+      "title_zh": "MrBeast挑战选手开兰博基尼在印度撞上摩托车，当场崩溃",
+      "summary_en": "Agent reacts to a MrBeast contestant getting furious after crashing a scooter while driving a Lamborghini in India 😳😭 https://t.co/k54341XDek",
+      "summary_zh": "MrBeast挑战：开一辆全新兰博基尼环游世界、开完就能留下。选手开到印度时与一辆两轮车相撞，视频里他抓狂崩溃；不少网友认为是他在路中间突然转弯不看后方。主播Agent00的反应视频浏览量近20万。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-29T07:31:47+08:00",
+      "fetched_at": "2026-11-30T06:32:13+08:00",
+      "tags": [
+        "交通火车",
+        "奇人奇事"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2126821387650081084",
+        "lang": "en",
+        "text": "Agent reacts to a MrBeast contestant getting furious after crashing a scooter while driving a Lamborghini in India 😳😭 https://t.co/k54341XDek",
+        "author": {
+          "name": "Agent Updates",
+          "username": "Agent00update",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2069496578193158144/ZWOT5SnJ_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/avatar.jpg"
+        },
+        "created_at": "2026-11-28T23:31:47.000Z",
+        "public_metrics": {
+          "reply_count": 14,
+          "repost_count": 18,
+          "like_count": 771,
+          "quote_count": 0,
+          "bookmark_count": 207,
+          "impression_count": 193499
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2126820970212003840/vid/avc1/1920x1080/h8Mtxa1LbMxwhlu6.mp4?tag=29",
+        "video_url_resolved_at": "2026-11-30T06:32:13+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/Agent00update/status/2126821387650081084",
+        "ytdlp_command": "yt-dlp https://x.com/Agent00update/status/2126821387650081084",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2126889669233455446",
+            "author": {
+              "name": "adrav",
+              "username": "0412aadi",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1806203034676195329/JrMFQjk2_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/avatars/0412aadi.jpg"
+            },
+            "text": "@Agent00update @CallMeAgent00 Took a wrong Turn and blamed others.. Hippocrates",
+            "created_at": "2026-11-29T04:03:07.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 92,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 5752
+            },
+            "in_reply_to_id": "2126821387650081084"
+          },
+          {
+            "id": "2126904506436976868",
+            "author": {
+              "name": "Nen",
+              "username": "Nendunjan",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2048684935272361984/6EUVrR_W_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/avatars/Nendunjan.jpg"
+            },
+            "text": "@Agent00update @CallMeAgent00 Who the fucks makes a turn in the middle of the road.",
+            "created_at": "2026-11-29T05:02:04.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 61,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 5207
+            },
+            "in_reply_to_id": "2126821387650081084"
+          },
+          {
+            "id": "2126867999143727183",
+            "author": {
+              "name": "anvx dhinma",
+              "username": "ADhinma47369",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2054200777250590720/Ektq-hlh_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/avatars/ADhinma47369.jpg"
+            },
+            "text": "@Agent00update @CallMeAgent00 why he took that sharrp turn in middle of chaotic road and why peopple don't feel rules",
+            "created_at": "2026-11-29T02:37:00.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 61,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 6302
+            },
+            "in_reply_to_id": "2126821387650081084"
+          },
+          {
+            "id": "2126822180440944939",
+            "author": {
+              "name": "ty",
+              "username": "tyylrr22",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127093526915698688/f2-52zgl_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/avatars/tyylrr22.jpg"
+            },
+            "text": "@Agent00update @CallMeAgent00 why is he ripping his hair out 😭",
+            "created_at": "2026-11-28T23:34:56.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 17,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 5718
+            },
+            "in_reply_to_id": "2126821387650081084"
+          },
+          {
+            "id": "2126911539710169407",
+            "author": {
+              "name": "Lafz By-Habu🪄",
+              "username": "user143v",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2125458543533056000/cYM7fj8B_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/avatars/user143v.jpg"
+            },
+            "text": "@Agent00update @CallMeAgent00 This was his mistake that he took a turn without seeing anything, but in the comments people were just hating india by spreading the hate comments",
+            "created_at": "2026-11-29T05:30:01.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 6,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1124
+            },
+            "in_reply_to_id": "2126821387650081084"
+          },
+          {
+            "id": "2126912041374064772",
+            "author": {
+              "name": "Nen",
+              "username": "Nendunjan",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2048684935272361984/6EUVrR_W_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2126821387650081084/avatars/Nendunjan.jpg"
+            },
+            "text": "@Agent00update @CallMeAgent00 fuck*\n?*",
+            "created_at": "2026-11-29T05:32:01.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 453
+            },
+            "in_reply_to_id": "2126904506436976868"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "73874f1fed0cf5429318948918fe76b48bd859a6",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "7409893bfbadc30a",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
