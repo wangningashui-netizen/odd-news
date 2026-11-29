@@ -1,8 +1,33 @@
 {
   "date": "2026-06-22",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "0a12c8bac69cd9cf",
+      "url": "https://www.news18.com/viral/nobody-bothered-me-indian-womans-430-am-walk-in-france-goes-viral-ws-l-10165318.html",
+      "title_en": "'Nobody Bothered Me': Indian Woman's 4:30 AM Walk In France Goes Viral",
+      "title_zh": "“没人打扰我”：印度女子凌晨 4:30 在法国散步的行为走红",
+      "summary_en": "",
+      "summary_zh": "“没人打扰我”：印度女子凌晨 4:30 在法国散步的行为走红",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-06-22T17:03:24+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0a12c8bac69cd9cf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "78ba60bbb292dde1",
       "url": "https://www.news18.com/viral/would-you-want-a-random-man-next-to-your-daughter-orry-questions-genderless-washrooms-in-viral-interview-watch-10165332.html",

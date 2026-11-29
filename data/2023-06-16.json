@@ -1,0 +1,32 @@
+{
+  "date": "2023-06-16",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "348deb8a946b93bc",
+      "url": "https://www.news18.com/viral/rajasthan-village-witnesses-unique-wedding-between-peepal-and-banyan-tree-8095657.html",
+      "title_en": "Rajasthan Village Witnesses Unique Wedding Between Peepal and Banyan Tree",
+      "title_zh": "拉贾斯坦邦村庄见证菩提树与悦榕庄的独特婚礼",
+      "summary_en": "",
+      "summary_zh": "拉贾斯坦邦村庄见证菩提树与悦榕庄的独特婚礼",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-06-16T20:51:34+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "348deb8a946b93bc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

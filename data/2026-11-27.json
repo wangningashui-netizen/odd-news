@@ -1,7 +1,7 @@
 {
   "date": "2026-11-27",
   "timezone": "Asia/Shanghai",
-  "count": 127,
+  "count": 136,
   "items": [
     {
       "id": "9f4beabdd08f484d",
@@ -252,7 +252,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "806f184475429fed",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -568,8 +568,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "2a9f9ea433ec0a2c",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "96666f130b68ad16",
@@ -1135,8 +1135,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e9617cbb523db305",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "c51662e281c2f30f",
@@ -1509,6 +1509,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "bbb39855e220a807",
+      "url": "https://www.ndtv.com/offbeat/thank-you-kiran-mazumdar-shaw-praises-foreigner-helping-keep-india-clean-12385111",
+      "title_en": "\"Thank You\": Kiran Mazumdar-Shaw Praises Serbian Man For Helping Keep India Clean",
+      "title_zh": "“谢谢”：基兰·马宗达尔-肖赞扬塞尔维亚男子帮助保持印度清洁",
+      "summary_en": "",
+      "summary_zh": "“谢谢”：基兰·马宗达尔-肖赞扬塞尔维亚男子帮助保持印度清洁",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-11-27T19:49:38+08:00",
+      "fetched_at": "2026-11-29T11:37:11+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "72555bf683c70e98",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
       "id": "72555bf683c70e98",
       "url": "https://www.ndtv.com/offbeat/thank-you-kiran-mazumdar-shaw-praises-foreigner-helping-keep-india-clean-12385111?pfrom=",
       "title_en": "\"Thank You\": Kiran Mazumdar-Shaw Praises Serbian Man For Helping Keep India Clean",
@@ -1530,7 +1555,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "72555bf683c70e98",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -1606,8 +1631,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "76c8909a1eef0955",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "7a38d971d13ceb5c",
@@ -1781,6 +1806,58 @@
       "source_region": "印度",
       "cluster_id": "33d1e22e3c2e7d08",
       "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "7e8a4e472acd6c8f",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/diljit-dosanjh-mumbai-concert-over-500-police-officers-deployed-amid-bomb-threat-article-156575200",
+      "title_en": "Diljit Dosanjh Mumbai Concert Security Tightened; 500 Plus Police Officers Deployed Amid Bomb Threat",
+      "title_zh": "Diljit Dosanjh 孟买演唱会安保措施加强； 500 多名警察出动应对炸弹威胁",
+      "summary_en": "For Diljit Dosanjh's Mumbai concert, more than 500 police officers are deployed after an email threat warned of attacks at the venue and Metro stations. A no-car zone around the racecourse will also be enforced, as no parking is allowed., Bollywood, Times Now",
+      "summary_zh": "在迪尔吉特·多桑吉 (Diljit Dosanjh) 的孟买音乐会上，在收到电子邮件威胁，警告会场和地铁站遭受袭击后，部署了 500 多名警察。赛马场周围也将强制设立禁车区，因为不允许停车。, 宝莱坞, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156575203,thumbsize-1503790,width-1280,height-720,resizemode-75/156575203.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T18:29:01+08:00",
+      "fetched_at": "2026-11-29T11:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧",
+        "交通火车",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d93c779dd2de8782",
+      "cluster_item_count": 3,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "f6e0c93eea1b8b53",
+      "url": "https://www.timesnownews.com/business-economy/companies/tata-trusts-bombay-hc-hearing-what-happened-article-156574713",
+      "title_en": "Tata Trusts Matter: Bombay High Court Hearing Underway",
+      "title_zh": "塔塔信托很重要：孟买高等法院听证会正在进行",
+      "summary_en": "Tata Trusts Bombay HC Hearing: What Happened?, Companies, Times Now",
+      "summary_zh": "塔塔信托孟买 HC 听证会：发生了什么？、公司、时代现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156574713,thumbsize-160705,width-1280,height-720,resizemode-75/156574713.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T18:19:39+08:00",
+      "fetched_at": "2026-11-29T11:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8000653ba93fc91f",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -2322,7 +2399,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "8000653ba93fc91f",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -2399,6 +2476,56 @@
       "cluster_id": "964a88fbcd37a015",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "f80e314a00962dab",
+      "url": "https://www.news18.com/viral/watch-4-carat-engagement-ring-disappears-into-ocean-minutes-after-romantic-beach-proposal-ws-l-10443245.html",
+      "title_en": "Watch: 4-Carat Engagement Ring Disappears Into Ocean Minutes After Romantic Beach Proposal",
+      "title_zh": "观看：浪漫海滩求婚后几分钟，4 克拉订婚戒指就消失在海洋中",
+      "summary_en": "",
+      "summary_zh": "观看：浪漫海滩求婚后几分钟，4 克拉订婚戒指就消失在海洋中",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T15:55:19+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f80e314a00962dab",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d93c779dd2de8782",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/diljit-dosanjh-mumbai-concert-faces-mns-cancellation-demand-over-drug-concerns-bomb-threat-article-156574172",
+      "title_en": "Diljit Dosanjh's Mumbai Concert Faces MNS Cancellation Demand Over Drug Concerns, Bomb Threat",
+      "title_zh": "Diljit Dosanjh 的孟买演唱会因毒品问题和炸弹威胁而面临 MNS 取消要求",
+      "summary_en": "Diljit Dosanjh's Mumbai concert has faced opposition from the MNS, which has demanded its cancellation over alleged drug consumption at large events. The party has also threatened a road blockade., Bollywood, Times Now",
+      "summary_zh": "迪尔吉特·多桑吉 (Diljit Dosanjh) 的孟买演唱会遭到了 MNS 的反对，该演唱会因涉嫌在大型活动中吸毒而要求取消演唱会。该党还威胁要封锁道路。，宝莱坞，时代现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156574269,thumbsize-75402,width-1280,height-720,resizemode-75/156574269.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T15:47:06+08:00",
+      "fetched_at": "2026-11-29T11:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d93c779dd2de8782",
+      "cluster_item_count": 3,
+      "cluster_source_count": 2
     },
     {
       "id": "c4fed0073ed0ba8d",
@@ -2601,6 +2728,32 @@
       "cluster_source_count": 1
     },
     {
+      "id": "18b2b50bbf67eeb3",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/supreme-court-refuses-to-hear-petition-against-ranbir-kapoor-yash-ramayana-article-156573983",
+      "title_en": "Don't Waste Our Time: Supreme Court Refuses To Hear Petition Against Ranbir Kapoor-Yash's Ramayana",
+      "title_zh": "不要浪费我们的时间：最高法院拒绝听取针对兰比尔·卡普尔-亚什的《罗摩衍那》的请愿书",
+      "summary_en": "The Supreme Court has refused an urgent hearing on a petition challenging Ranbir Kapoor's Ramayana. The plea accused the filmmakers of distorting the Hindu epic., Bollywood, Times Now",
+      "summary_zh": "最高法院拒绝就质疑兰比尔·卡普尔《罗摩衍那》的请愿书举行紧急听证会。请求书指责电影制片人歪曲了印度教史诗。，宝莱坞，时代现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156574024,thumbsize-132685,width-1280,height-720,resizemode-75/156574024.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T15:06:40+08:00",
+      "fetched_at": "2026-11-29T11:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "18b2b50bbf67eeb3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a6b416f16110adbf",
       "url": "https://www.news18.com/viral/29-year-old-irish-man-who-left-job-is-on-a-mission-to-cover-100-villages-in-india-says-my-biggest-challenge-yet-ws-l-10443026.html",
       "title_en": "29-Year-Old Irish Man Who Left Job Is On A Mission To Cover 100 Villages In India, Says ‘My Biggest Challen",
@@ -2647,6 +2800,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "468b27e09bd258cb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "9ec8fedc91a0b7d8",
+      "url": "https://www.timesnownews.com/sports/chess/fide-world-chess-championship-sindarov-admits-gukesh-was-better-prepared-after-game-3-draw-article-156573890",
+      "title_en": "FIDE World Chess Championship: Sindarov Admits Gukesh Was Better Prepared After Game 3 Draw",
+      "title_zh": "国际棋联世界国际象棋锦标赛：辛达罗夫承认古克什在第三场抽签后准备得更好",
+      "summary_en": "Game 3 of the 2026 FIDE World Championship ended in a draw, but D Gukesh showcased superior preparation against Javokhir Sindarov. , Chess, Times Now",
+      "summary_zh": "2026 年国际棋联世界锦标赛第三场比赛以平局告终，但 D Gukesh 在对阵 Javokhir Sindarov 的比赛中表现出了出色的准备。 , 国际象棋, 时代现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156573901,thumbsize-143259,width-1280,height-720,resizemode-75/156573901.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T14:46:08+08:00",
+      "fetched_at": "2026-11-29T11:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9ec8fedc91a0b7d8",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3113,6 +3291,31 @@
       "cluster_source_count": 3
     },
     {
+      "id": "e86722bda888830b",
+      "url": "https://www.timesnownews.com/business-economy/industry/icra-sees-indias-corporate-revenue-growth-slowing-to-18-20-in-q3-fy27-article-156573360",
+      "title_en": "Icra Sees India's Corporate Revenue Growth Slowing to 18-20% In Q3 FY27",
+      "title_zh": "Icra 预计 2027 财年第三季度印度企业收入增速将放缓至 18-20%",
+      "summary_en": "Icra expects India Inc's revenue growth to slow to 18-20 per cent in Q3 FY27 as rising input costs, inflation and pricing pressures weigh on margins., Industry, Times Now",
+      "summary_zh": "Icra 预计，由于投入成本上升、通胀和定价压力对利润率构成压力，印度公司 27 财年第三季度的收入增长将放缓至 18-20%。, Industry, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156573400,thumbsize-2497111,width-1280,height-720,resizemode-75/156573400.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T13:26:43+08:00",
+      "fetched_at": "2026-11-29T11:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e86722bda888830b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "d2d0316e42f1f493",
       "url": "https://www.news18.com/viral/delhi-based-startup-lets-you-plan-your-own-last-rites-offers-funeral-packages-from-rs-6000-to-rs-1-5-lakh-ws-l-10442942.html",
       "title_en": "Delhi-Based Startup Lets You Plan Your Own Last Rites, Offers Funeral Packages From Rs 6,000 To Rs 1.5 Lakh",
@@ -3263,6 +3466,31 @@
         "angle_source": "inbox"
       },
       "cluster_id": "f7465b02e13e61a5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "784eda33b3b5bb52",
+      "url": "https://www.news18.com/viral/who-is-raul-john-aju-16-year-old-indian-ai-prodigy-meets-vladimir-putin-shares-his-reaction-ws-l-10442940.html",
+      "title_en": "Who Is Raul John Aju? 16-Year-Old Indian AI Prodigy Meets Vladimir Putin, Shares His Reaction",
+      "title_zh": "劳尔·约翰·阿朱是谁？ 16 岁印度人工智能神童会见弗拉基米尔·普京并分享了他的反应",
+      "summary_en": "",
+      "summary_zh": "劳尔·约翰·阿朱是谁？ 16 岁印度人工智能神童会见弗拉基米尔·普京并分享了他的反应",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-11-27T13:16:56+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "784eda33b3b5bb52",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

@@ -1,7 +1,7 @@
 {
   "date": "2026-06-19",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "5139f5e7a4e6fc6a",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5139f5e7a4e6fc6a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "41d8891aa9b6c48c",
+      "url": "https://www.news18.com/viral/beauty-creator-leisha-patidars-fifa-makeup-looks-go-viral-internet-says-girl-you-just-ate-10160585.html",
+      "title_en": "Beauty Creator Leisha Patidar's FIFA Makeup Looks Go Viral, Internet Says 'Girl, You Just Ate!'",
+      "title_zh": "美妆创作者莱莎·帕蒂达尔 (Leisha Patidar) 的 FIFA 妆容走红，互联网上称“女孩，你刚刚吃了饭！”",
+      "summary_en": "",
+      "summary_zh": "美妆创作者莱莎·帕蒂达尔 (Leisha Patidar) 的 FIFA 妆容走红，互联网上称“女孩，你刚刚吃了饭！”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-06-19T15:54:48+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "41d8891aa9b6c48c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

@@ -1,7 +1,29 @@
 {
   "month": "2026-06",
-  "count": 5,
+  "count": 7,
   "items": [
+    {
+      "id": "0a12c8bac69cd9cf",
+      "date": "2026-06-22",
+      "published_at": "2026-06-22T17:03:24+08:00",
+      "title_zh": "“没人打扰我”：印度女子凌晨 4:30 在法国散步的行为走红",
+      "title_en": "'Nobody Bothered Me': Indian Woman's 4:30 AM Walk In France Goes Viral",
+      "summary_zh": "“没人打扰我”：印度女子凌晨 4:30 在法国散步的行为走红",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/nobody-bothered-me-indian-womans-430-am-walk-in-france-goes-viral-ws-l-10165318.html",
+      "translation_status": "fallback",
+      "cluster_id": "0a12c8bac69cd9cf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "78ba60bbb292dde1",
       "date": "2026-06-22",
@@ -41,6 +63,28 @@
       "url": "https://www.news18.com/viral/his-first-instinct-was-to-assault-her-knicks-parade-video-shows-revived-fan-trying-to-kiss-woman-who-saved-his-life-10161128.html",
       "translation_status": "fallback",
       "cluster_id": "5139f5e7a4e6fc6a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "41d8891aa9b6c48c",
+      "date": "2026-06-19",
+      "published_at": "2026-06-19T15:54:48+08:00",
+      "title_zh": "美妆创作者莱莎·帕蒂达尔 (Leisha Patidar) 的 FIFA 妆容走红，互联网上称“女孩，你刚刚吃了饭！”",
+      "title_en": "Beauty Creator Leisha Patidar's FIFA Makeup Looks Go Viral, Internet Says 'Girl, You Just Ate!'",
+      "summary_zh": "美妆创作者莱莎·帕蒂达尔 (Leisha Patidar) 的 FIFA 妆容走红，互联网上称“女孩，你刚刚吃了饭！”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/beauty-creator-leisha-patidars-fifa-makeup-looks-go-viral-internet-says-girl-you-just-ate-10160585.html",
+      "translation_status": "fallback",
+      "cluster_id": "41d8891aa9b6c48c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

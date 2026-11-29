@@ -1,6 +1,6 @@
 {
   "month": "2023-06",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "deec4ba5b6208d0c",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/viral/fetus-in-fetu-this-nagpur-man-thought-to-be-pregnant-carried-his-twin-for-36-years-8151571.html",
       "translation_status": "fallback",
       "cluster_id": "ce88b9ac36fae871",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "348deb8a946b93bc",
+      "date": "2023-06-16",
+      "published_at": "2023-06-16T20:51:34+08:00",
+      "title_zh": "拉贾斯坦邦村庄见证菩提树与悦榕庄的独特婚礼",
+      "title_en": "Rajasthan Village Witnesses Unique Wedding Between Peepal and Banyan Tree",
+      "summary_zh": "拉贾斯坦邦村庄见证菩提树与悦榕庄的独特婚礼",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/viral/rajasthan-village-witnesses-unique-wedding-between-peepal-and-banyan-tree-8095657.html",
+      "translation_status": "fallback",
+      "cluster_id": "348deb8a946b93bc",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

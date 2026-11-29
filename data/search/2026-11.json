@@ -1,7 +1,339 @@
 {
   "month": "2026-11",
-  "count": 3264,
+  "count": 3355,
   "items": [
+    {
+      "id": "e2cba73a94996b34",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T10:59:22+08:00",
+      "title_zh": "女子滑翔伞期间在半空中切生日蛋糕，视频引发安全担忧",
+      "title_en": "Woman Cuts Birthday Cake Mid-Air During Paragliding, Video Raises Safety Concerns",
+      "summary_zh": "女子滑翔伞期间在半空中切生日蛋糕，视频引发安全担忧",
+      "summary_en": "",
+      "image": null,
+      "source": "NDTV Offbeat",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.ndtv.com/offbeat/woman-cuts-birthday-cake-mid-air-during-paragliding-video-raises-safety-concerns-12391104",
+      "translation_status": "fallback",
+      "cluster_id": "e2cba73a94996b34",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9651f12874ff7877",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T10:32:00+08:00",
+      "title_zh": "在通风不良的房间睡觉会让您面临隐藏的癌症风险吗？",
+      "title_en": "Can Sleeping In Poorly Ventilated Rooms Expose You To A Hidden Cancer Risk?",
+      "summary_zh": "通风不良的房间可能含有氡气，这是一种与肺癌有关的不可见放射性气体。专家解释了它如何进入家庭、谁面临更大的风险以及测试如何帮助减少接触。, 健康, Times Now",
+      "summary_en": "Poorly ventilated rooms may harbour radon, an invisible radioactive gas linked to lung cancer. Experts explain how it enters homes, who faces greater risks and how testing can help reduce exposure., Health, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156576375,thumbsize-1337760,width-1280,height-720,resizemode-75/156576375.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "健康医疗"
+      ],
+      "url": "https://www.timesnownews.com/health/can-sleeping-in-poorly-ventilated-rooms-expose-you-to-a-hidden-cancer-risk-article-156576357",
+      "translation_status": "fallback",
+      "cluster_id": "9651f12874ff7877",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "db7e1661dafd49b6",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T10:14:20+08:00",
+      "title_zh": "17 岁人工智能初创公司创始人透露 LinkedIn 如何帮助他获得在联合国总部演讲的机会",
+      "title_en": "17-year-old AI startup founder reveals how LinkedIn helped him secure speaking opportunity at UN headquarters",
+      "summary_zh": "一位 17 岁的企业家分享了 LinkedIn 上的人际网络如何帮助他获得在联合国演讲的机会。",
+      "summary_en": "A 17-year-old entrepreneur shared how networking on LinkedIn helped him secure an opportunity to speak at the UN.",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/1791044974106_1795918118360_zRUW_1795918128145_hUVu_bc6225f0-e411-428e-9458-5d1a122f7c9d_cS81.jpg",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "商业套路"
+      ],
+      "url": "https://www.hindustantimes.com/trending/17yearold-ai-startup-founder-reveals-how-linkedin-helped-him-secure-speaking-opportunity-at-un-headquarters-101795917397860.html",
+      "translation_status": "fallback",
+      "cluster_id": "db7e1661dafd49b6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "4121866f21a85d71",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T09:18:57+08:00",
+      "title_zh": "Pune 创始人详细列出了每月 11 万卢比的开支，在快速商务方面的支出高达 3 万卢比",
+      "title_en": "Pune founder breaks down ₹1.1 lakh monthly expenses, spends up to ₹30,000 on quick commerce",
+      "summary_zh": "一位来自浦那的创始人透露，他每月在房租、杂货、健身和生活开支上花费约 11 万卢比。",
+      "summary_en": "A Pune-based founder revealed how he spent around ₹1.1 lakh a month on rent, groceries, fitness and lifestyle expenses.",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/vbfdd_1795914854460_o9M1_1795914854596_2Zzb_e75f78c0-afb1-4f0c-9550-87735a3e7ec7_hbCB.jpeg",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.hindustantimes.com/trending/pune-founder-breaks-down-1-1-lakh-monthly-expenses-spends-up-to-30-000-on-quick-commerce-101795914685934.html",
+      "translation_status": "fallback",
+      "cluster_id": "4121866f21a85d71",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "ae7d9f645dfe4bb2",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T05:43:09+08:00",
+      "title_zh": "人工智能破解了密码吗？秘密突破可能使银行和政府面临风险",
+      "title_en": "Has AI Cracked The Code? Secret Breakthrough Could Put Banks, Governments At Risk",
+      "summary_zh": "领先的计算机科学家担心，人工智能的进步可能会通过解决与密码学相关的长期数学问题来破坏银行和政府的安全。 , 世界新闻, 时代现在",
+      "summary_en": "Leading computer scientists are concerned that advancements in AI could undermine the security of banks and governments by solving longstanding mathematical problems related to cryptography. , World News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156581348,thumbsize-155092,width-1280,height-720,resizemode-75/156581348.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "科学发现"
+      ],
+      "url": "https://www.timesnownews.com/world/has-ai-cracked-the-code-secret-breakthrough-could-put-banks-governments-at-risk-article-156581322",
+      "translation_status": "fallback",
+      "cluster_id": "ae7d9f645dfe4bb2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c4554157de56f097",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T03:01:44+08:00",
+      "title_zh": "美国海军推进攻击潜艇核武装巡航导弹",
+      "title_en": "US Navy Moves Ahead With Nuclear-Armed Cruise Missile for Attack Submarines",
+      "summary_zh": "雷神公司表示，它与美国海军达成了一项协议，将其核武装巡航导弹概念转入“重点开发阶段”，恢复美国于 2013 年退役的能力。, 美国新闻, Times Now",
+      "summary_en": "Raytheon says it has a US Navy deal to move its nuclear-armed cruise missile concept into a \"focused development phase,\" bringing back a capability the US retired in 2013. , US News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156581131,thumbsize-110882,width-1280,height-720,resizemode-75/156581131.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://www.timesnownews.com/world/us/us-news/us-navy-moves-ahead-with-nuclear-armed-cruise-missile-for-attack-submarines-article-156581067",
+      "translation_status": "fallback",
+      "cluster_id": "c4554157de56f097",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "6725edb12eefc471",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T02:11:33+08:00",
+      "title_zh": "在炸弹威胁下，迪尔吉特·多桑吉 (Diljit Dosanjh) 的班加罗尔演出将按计划进行；警方加强保安",
+      "title_en": "Amid Bomb Threat, Diljit Dosanjh's Bengaluru Show to Go Ahead as Planned; Police Step Up Security",
+      "summary_zh": "尽管受到炸弹威胁，迪尔吉特·多桑吉 (Diljit Dosanjh) 的班加罗尔演唱会仍将如期举行。警方已加强 NICE Grounds 和 Madavara 地铁站的安保措施并展开调查。",
+      "summary_en": "Diljit Dosanjh&#39;s Bengaluru concert will proceed as scheduled despite a bomb threat. Police have heightened security at NICE Grounds and Madavara Metro Station and launched a probe.",
+      "image": "https://img.republicworld.com/all_images/2026/11/attending-diljit-dosanjhs-mumbai-concert-phone-rules-and-what-to-expect-amid-high-security-1794660085647-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车",
+        "犯罪法律"
+      ],
+      "url": "https://www.republicworld.com/entertainment/amid-bomb-threat-diljit-dosanjh-s-bengaluru-show-to-go-ahead-as-planned-police-step-up-security-2026-11-28-142092",
+      "translation_status": "fallback",
+      "cluster_id": "d93c779dd2de8782",
+      "cluster_item_count": 3,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1b852566d9fb9266",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T01:58:44+08:00",
+      "title_zh": "北方邦建设平等社会的新篇章",
+      "title_en": "A New Chapter In Building An Egalitarian Society In Uttar Pradesh",
+      "summary_zh": "作者：Digvijay Singh，德里大学助理教授，政治赋权研究与创新基金会创始主任，印度新闻，Times Now",
+      "summary_en": "By Digvijay Singh, Assistant Professor, University of Delhi, and Founding Director, House of Political Empowerment Research and Innovation Foundation., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580847,thumbsize-1545014,width-1280,height-720,resizemode-75/156580847.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/india/a-new-chapter-in-building-an-egalitarian-society-in-uttar-pradesh-article-156580575",
+      "translation_status": "fallback",
+      "cluster_id": "1b852566d9fb9266",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9cf9baccb33cadd2",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T01:49:04+08:00",
+      "title_zh": "NEET-UG 2026：CJP 在 11 月 30 日 SC 截止日期之前就补偿政策致函中心",
+      "title_en": "NEET-UG 2026: CJP Writes To Centre Over Compensation Policy Ahead Of Nov 30 SC Deadline",
+      "summary_zh": "蟑螂简塔党已写信给政府，敦促立即对最高法院关于尼特族学生自杀赔偿的裁决采取行动。, 印度新闻, Times Now",
+      "summary_en": "The Cockroach Janta Party has written to the government, urging immediate action on a Supreme Court ruling regarding compensation for NEET-related student suicides., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580935,thumbsize-68576,width-1280,height-720,resizemode-75/156580935.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.timesnownews.com/india/neet-ug-2026-cjp-writes-to-centre-over-compensation-policy-ahead-of-nov-30-sc-deadline-article-156580928",
+      "translation_status": "fallback",
+      "cluster_id": "9cf9baccb33cadd2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "68e1fbe2933233a0",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T01:25:15+08:00",
+      "title_zh": "Diljit Dosanjh 孟买音乐会：两人因毒品检测呈阳性而被捕 - 报告",
+      "title_en": "Diljit Dosanjh Mumbai Concert: Two People Arrested After Testing Positive For Drugs - Report",
+      "summary_zh": "在迪尔吉特·多桑吉 (Diljit Dosanjh) 的孟买音乐会上，两人毒品检测呈阳性，随后被捕。 2026 年 11 月 27 日，缉毒小组在戒备森严的情况下检查了约 40 名与会者是否携带毒品。，宝莱坞，Times Now",
+      "summary_en": "At Diljit Dosanjh's Mumbai concert, two people tested positive for drugs and were later arrested. The Anti-Narcotics Cell checked around 40 attendees for drugs amid heavy security on November 27, 2026., Bollywood, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580934,thumbsize-804200,width-1280,height-720,resizemode-75/156580934.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/diljit-dosanjh-mumbai-concert-two-people-arrested-after-testing-positive-for-drugs-report-article-156580936",
+      "translation_status": "fallback",
+      "cluster_id": "2883fc7748826af5",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "54bb7b7f389d6563",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T00:48:38+08:00",
+      "title_zh": "巴基斯坦的中国潜艇赌博：发动机问题如何破坏其隐形能力",
+      "title_en": "Pakistan's Chinese Submarine Gamble: How An Engine Problem Could Blow Its Stealth",
+      "summary_zh": "巴基斯坦于 2015 年从中国订购的新型汉戈尔级潜艇由于采用柴油发动机而面临重大的隐身挑战。, 印度新闻, Times Now",
+      "summary_en": "Pakistan's new Hangor-class submarines, ordered from China in 2015, face significant stealth challenges due to their diesel engines., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580830,thumbsize-2653279,width-1280,height-720,resizemode-75/156580830.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/india/pakistans-chinese-submarine-gamble-how-an-engine-problem-could-blow-its-stealth-article-156580822",
+      "translation_status": "fallback",
+      "cluster_id": "54bb7b7f389d6563",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "bfd1d8a6cba381fd",
+      "date": "2026-11-29",
+      "published_at": "2026-11-29T00:24:39+08:00",
+      "title_zh": "DMK 支持划界法案，在 Lok Sabha 获得与 Cong 分开的席位",
+      "title_en": "DMK Backs Delimitation Bill, Gets Separate Seating Away From Cong In Lok Sabha",
+      "summary_zh": "DMK 宣布支持该中心的划界和妇女保留法案，从而为其 22 名议员在人民院进行单独的座位安排。, 印度新闻, Times Now",
+      "summary_en": "The DMK has declared its support for the Centre’s Delimitation and Women's Reservation Bills, leading to a separate seating arrangement for its 22 MPs in the Lok Sabha., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580742,thumbsize-1238386,width-1280,height-720,resizemode-75/156580742.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/india/dmk-backs-delimitation-bill-gets-separate-seating-away-from-cong-in-lok-sabha-article-156580736",
+      "translation_status": "fallback",
+      "cluster_id": "bfd1d8a6cba381fd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e2ea7aecee5b062d",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T23:57:40+08:00",
+      "title_zh": "人民院制定周一快速议程：撤回 4 月法案、新划界、列出第 132 条修正案",
+      "title_en": "Lok Sabha Sets Fast-Track Agenda for Monday: Withdrawal of April Bills, Fresh Delimitation, 132nd Amendment Listed",
+      "summary_zh": "人民院在周一列出了三项新法案、新的划界和妇女保留提案，同时撤回了两项先前的法案，并提出了一项快速通过的动议。",
+      "summary_en": "Lok Sabha lists three new Bills, fresh delimitation and women&#39;s reservation proposals for Monday, alongside withdrawal of two earlier Bills and a motion to fast-track their passage.",
+      "image": "https://img.republicworld.com/all_images/2026/04/lok-sabha-1776163637887-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/india/lok-sabha-sets-fast-track-agenda-for-monday-withdrawal-of-april-bills-fresh-delimitation-132nd-amendment-listed-2026-11-28-142087",
+      "translation_status": "fallback",
+      "cluster_id": "e2ea7aecee5b062d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "af45d4e3c6ade2e7",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T23:46:12+08:00",
+      "title_zh": "“支持划界法案的盟友不会失去印度集团的立场”：拉胡尔·甘地",
+      "title_en": "'Allies Backing Delimitation Bill Won't Lose INDIA Bloc Position': LoP Rahul Gandhi",
+      "summary_zh": "由于议会即将通过的划界法案，印度集团内部的紧张局势正在升级。拉胡尔·甘地保证，即使盟友支持该法案，他们的立场也将保持不变。, 印度新闻, Times Now",
+      "summary_en": "Tensions are escalating within the INDIA bloc regarding the upcoming delimitation bill in Parliament. Rahul Gandhi reassured that allies' positions would remain unchanged even if they support the bill., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580619,thumbsize-105786,width-1280,height-720,resizemode-75/156580619.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://www.timesnownews.com/india/allies-backing-delimitation-bill-wont-lose-india-bloc-position-lop-rahul-gandhi-article-156580617",
+      "translation_status": "fallback",
+      "cluster_id": "af45d4e3c6ade2e7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9b1f5e5a2a138b2e",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T23:32:57+08:00",
+      "title_zh": "孟买妇女将当地火车车厢变成婚前庆祝场所，铁路公司回应",
+      "title_en": "Mumbai women turn local train coach into pre-wedding celebration venue, Railways responds",
+      "summary_zh": "一群孟买妇女在当地火车内举行了婚前仪式，引起了铁路部门的回应。",
+      "summary_en": "A group of Mumbai women held a pre-wedding ceremony inside a local train, prompting a response from the Railways.",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/bdfbfbccxcccxscccvdsvc_1795879767698_1mqp_1795879785947_Tkij_eed33c5a-f984-4597-9290-940401507e87_rTgt.jpg",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教",
+        "交通火车"
+      ],
+      "url": "https://www.hindustantimes.com/trending/mumbai-women-turn-local-train-coach-into-pre-wedding-celebration-venue-railways-responds-101795879125078.html",
+      "translation_status": "fallback",
+      "cluster_id": "76c8909a1eef0955",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "d89b6152ecbcf16c",
       "date": "2026-11-28",
@@ -232,6 +564,28 @@
       }
     },
     {
+      "id": "a987eaef999a5022",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T23:14:26+08:00",
+      "title_zh": "马哈拉施特拉邦查获 2 升疑似眼镜王蛇毒液和大型猫科动物皮；六人被 DRI 逮捕",
+      "title_en": "2 Litres Of Suspected King Cobra Venom, Big Cat Skins Seized In Maharashtra; Six Arrested By DRI",
+      "summary_zh": "税务情报局在马哈拉施特拉邦捣毁了两个野生动物贩运网络，在浦那和新孟买分别开展行动，逮捕了六人，缴获了两升疑似眼镜王蛇毒液、老虎、豹子和猎豹皮，以及一支气步枪。",
+      "summary_en": "The Directorate of Revenue Intelligence has busted two wildlife trafficking networks in Maharashtra, arresting six people and seizing two litres of suspected King Cobra venom, tiger, leopard and cheetah skins, and an air rifle during separate operations in Pune and Navi Mumbai.",
+      "image": "https://img.republicworld.com/all_images/2026/11/2-litres-of-king-cobra-venom-big-cat-skins-seized-six-arrested-by-dri-1795878848395-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.republicworld.com/india/2-litres-of-suspected-king-cobra-venom-big-cat-skins-seized-in-maharashtra-six-arrested-by-dri-2026-11-28-142085",
+      "translation_status": "fallback",
+      "cluster_id": "a987eaef999a5022",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "3af9c2a4a0dda3d7",
       "date": "2026-11-28",
       "published_at": "2026-11-28T23:07:39+08:00",
@@ -417,6 +771,73 @@
         "angle": "官方",
         "angle_source": "inbox"
       }
+    },
+    {
+      "id": "53eb6829c77d9239",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T23:02:08+08:00",
+      "title_zh": "俄罗斯堪察加半岛发生6.7级地震，震源深度205公里",
+      "title_en": "6.7-Magnitude Earthquake Strikes Russia's Kamchatka, Tremors Recorded At 205 Km Depth",
+      "summary_zh": "印度国家地震局称，俄罗斯堪察加地区发生里氏 6.7 级地震，震源深度 205 公里。目前还没有关于人员伤亡或结构损坏的立即报告。",
+      "summary_en": "A 6.7-magnitude earthquake struck Russia&#39;s Kamchatka region at a depth of 205 km, according to India&#39;s NCS. No immediate reports of casualties or structural damage have emerged.",
+      "image": "https://img.republicworld.com/all_images/2026/11/54-magnitude-earthquake-rocks-nepal-tremors-felt-across-parts-of-bihar-1795487551450-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/global-news/67-magnitude-earthquake-strikes-russia-s-kamchatka-tremors-recorded-at-205-km-depth-2026-11-28-142084",
+      "translation_status": "fallback",
+      "cluster_id": "53eb6829c77d9239",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c8c2838130e0b083",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T22:53:48+08:00",
+      "title_zh": "旁遮普州选拔赛：迪维扬什击败阿德瓦伊特夺得 U12 男子单打冠军",
+      "title_en": "Punjab State Selection Trials: Divyansh Beats Advait to Win the U12 Boys Singles Title",
+      "summary_zh": "Divyansh 在 Mohali 举行的旁遮普邦选拔赛中击败 Advait，夺得 12 岁以下男子单打冠军，距离代表该邦参加 IPA 国民赛又近了一步。, Pickleball, Times Now",
+      "summary_en": "Divyansh defeated Advait to claim the Under 12 Boys Singles title at the Punjab State Selection Trials in Mohali, taking a step closer to representing the state at the IPA Nationals., Pickleball, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580459,thumbsize-571891,width-1280,height-720,resizemode-75/156580459.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/sports/pickleball/punjab-state-selection-trials-divyansh-beats-advait-to-win-the-u12-boys-singles-title-article-156580443",
+      "translation_status": "fallback",
+      "cluster_id": "52abfdbcc45efc59",
+      "cluster_item_count": 3,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "2e0df645a51c6b7e",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T22:53:29+08:00",
+      "title_zh": "抗议者要求总理埃迪·拉马下台，燃烧弹、催泪瓦斯和冲突震撼阿尔巴尼亚首都",
+      "title_en": "Molotovs, Tear Gas And Clashes Rock Albania Capital As Protesters Demand PM Edi Rama's Exit",
+      "summary_zh": "在阿尔巴尼亚地拉那，数千名抗议者与警察发生冲突，要求总理埃迪·拉马辞职的示威活动中动用了催泪瓦斯和高压水枪。",
+      "summary_en": "Thousands of protesters clashed with police in Albania&#39;s Tirana, as tear gas and water cannons were deployed during demonstrations demanding Prime Minister Edi Rama&#39;s resignation.",
+      "image": "https://img.republicworld.com/all_images/2026/11/clashes-erupt-in-albania-s-capital-as-protesters-call-for-prime-minister-edi-rama-to-resign-1795877580050-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "url": "https://www.republicworld.com/world-news/molotovs-tear-gas-and-clashes-rock-albania-capital-as-protesters-demand-pm-edi-rama-s-exit-2026-11-28-142083",
+      "translation_status": "fallback",
+      "cluster_id": "2e0df645a51c6b7e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
     },
     {
       "id": "10f67e9f4ff62bce",
@@ -608,6 +1029,72 @@
       }
     },
     {
+      "id": "cafa705f735e580e",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T22:27:53+08:00",
+      "title_zh": "“90卢比”买一份罗蒂？面包危机酝酿，巴基斯坦忙着称重罗蒂斯，官员失态引发模因节",
+      "title_en": "‘90 Rupees’ For A Roti? Pakistan Busy Weighing Rotis As Bread Crisis Brews, Official’s Gaffe Sparks Meme Fest",
+      "summary_zh": "一名巴基斯坦官员在拉合尔检查烤肉时的“90卢比”言论引发了热议，面粉价格上涨助长了一场酝酿中的面包危机。",
+      "summary_en": "A Pakistani official’s ‘90 rupees’ remark during a roti inspection in Lahore has sparked memes, as rising flour prices fuel a brewing bread crisis.",
+      "image": "https://img.republicworld.com/all_images/2026/11/lahore-faces-possible-roti-shortage-from-december-4-as-vendors-threaten-strike-over-rising-flour-lpg-prices-1795860546699-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/viral/90-rupees-for-a-roti-pakistan-busy-weighing-rotis-as-bread-crisis-brews-officials-gaffe-sparks-meme-fest-2026-09-28-137827",
+      "translation_status": "fallback",
+      "cluster_id": "cafa705f735e580e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "89baa385397a9315",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T22:17:06+08:00",
+      "title_zh": "MP学生向CM投诉风扇故障，校长威胁要让他失败",
+      "title_en": "MP Student Complains To CM Over Faulty Fan, Principal Threatens To Fail Him",
+      "summary_zh": "国会议员的一名学生想要一个可以使用的吊扇。随后，他的校长威胁要让他不及格，因为他向首席部长投诉。现在印多尔校长面临停职，旅馆的惨状被曝光。, 印度新闻, Times Now",
+      "summary_en": "A student from MP asked for a working ceiling fan. His school prinicipal then threatened to fail him, for complaining to the Chief Minister. Now the Indore principal faces suspension, and the hostel's sorry state is exposed., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580340,thumbsize-1563443,width-1280,height-720,resizemode-75/156580340.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://www.timesnownews.com/india/mp-student-complains-to-cm-over-faulty-fan-principal-threatens-to-fail-him-article-156580280",
+      "translation_status": "fallback",
+      "cluster_id": "89baa385397a9315",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "12c1a5a35b364d55",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T22:16:56+08:00",
+      "title_zh": "席位增加 50%、2051 年冻结和女性配额：印度人民党的划界蓝图如何寻求保护各邦",
+      "title_en": "Flat 50% Seat Hike, 2051 Freeze & Women’s Quota: How BJP’s Delimitation Blueprint Seeks to Protect States",
+      "summary_zh": "该中心修订后的划界法案提议将各州人民院席位统一增加 50%，使众议院席位达到 816 个，同时保留州际席位份额直至 2051 年。在 DMK 和 NCP-SP 的支持下，NDA 的预计席位数将增至 350 名左右。",
+      "summary_en": "The Centre&#39;s revised delimitation bills propose a uniform 50% increase in Lok Sabha seats across states, taking the House strength to 816, while preserving inter-state seat shares until 2051. With DMK and NCP-SP backing, the NDA&#39;s projected tally rises to around 350 MPs.",
+      "image": "https://img.republicworld.com/all_images/2026/11/delimitation-bill-nda-s-numbers-game-opposition-resistance-and-battle-for-two-thirds-majority-could-decide-its-fate-1795850073063-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/india/flat-50-seat-hike-2051-freeze-womens-quota-how-bjps-delimitation-blueprint-seeks-to-protect-states-2026-11-28-142078",
+      "translation_status": "fallback",
+      "cluster_id": "12c1a5a35b364d55",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "366d388fb06103df",
       "date": "2026-11-28",
       "published_at": "2026-11-28T22:07:19+08:00",
@@ -712,6 +1199,183 @@
       }
     },
     {
+      "id": "e3f956696093826b",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T22:05:25+08:00",
+      "title_zh": "莫迪总理宣布为北阿坎德邦峡谷事故中遇难的 7 人家庭提供 20 万卢比的特惠，为受伤者提供 5 万卢比的特惠",
+      "title_en": "PM Modi Announces Rs 2 Lakh Ex-Gratia For Families Of 7 Killed In Uttarakhand Gorge Accident, Rs 50,000 For Injured",
+      "summary_zh": "印度总理纳伦德拉·莫迪 (Narendra Modi) 宣布向北阿坎德邦保里加瓦尔 (Pauri Garhwal) 一辆过度拥挤的汽车坠入峡谷后遇难的 7 人家属提供 20 万卢比的特惠，并为每名伤者提供 5 万卢比的救助。",
+      "summary_en": "PM Narendra Modi announces Rs 2 lakh ex-gratia for the families of seven people killed after an overcrowded car plunged into a gorge in Uttarakhand&#39;s Pauri Garhwal, and Rs 50,000 for each injured person.",
+      "image": "https://img.republicworld.com/all_images/2026/11/victory-to-lord-murugan-pm-modi-ahead-of-karthigai-deepam-lighting-at-thiruparankundram-after-sc-order-1795846661598-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "url": "https://www.republicworld.com/india/pm-modi-announces-rs-2-lakh-ex-gratia-for-families-of-7-killed-in-uttarakhand-gorge-accident-rs-50000-for-injured-2026-11-28-142077",
+      "translation_status": "fallback",
+      "cluster_id": "e3f956696093826b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "205971487022bc02",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T22:01:16+08:00",
+      "title_zh": "旁遮普州选拔赛：哈迪克夺得 U14 男子单打冠军",
+      "title_en": "Punjab State Selection Trials: Hardik Clinches U14 Boys Singles Title",
+      "summary_zh": "哈迪克在莫哈里举行的“Road to IPA Nationals”锦标赛中获得了 14 岁以下男子单打类别的冠军，距离代表旁遮普邦参加全国锦标赛又近了一步。, Pickleball, Times Now",
+      "summary_en": "Hardik emerged champion in the Under-14 Boys Singles category at the 'Road to IPA Nationals' tournament in Mohali, taking a step closer to representing Punjab at the national championships., Pickleball, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156580278,thumbsize-790243,width-1280,height-720,resizemode-75/156580278.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/sports/pickleball/punjab-state-selection-trials-hardik-clinches-u14-boys-singles-title-article-156580191",
+      "translation_status": "fallback",
+      "cluster_id": "52abfdbcc45efc59",
+      "cluster_item_count": 3,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "345f5bf4cbb03846",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T21:59:13+08:00",
+      "title_zh": "印度移民之子仅带着8澳元抵达澳大利亚被任命为副首席法官",
+      "title_en": "Son of Indian migrants who arrived in Australia with just $8 appointed deputy chief judge",
+      "summary_zh": "从卑微的移民出身到司法领导，卡尔·布莱克被任命为澳大利亚副首席法官。",
+      "summary_en": "From humble migrant roots to judicial leadership, Karl Blake was appointed deputy chief judge in Australia.",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/bdfbfbccxcccxscccvdsv_1795873325992_u3uA_1795873329629_DyJQ_e9eaf660-fb3c-4720-b8eb-246a23fe9cd8_8GEh.jpg",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.hindustantimes.com/trending/son-of-indian-migrants-who-arrived-in-australia-with-just-8-appointed-deputy-chief-judge-101795872631322.html",
+      "translation_status": "fallback",
+      "cluster_id": "345f5bf4cbb03846",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "411de4b108fb8248",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T21:18:03+08:00",
+      "title_zh": "“最后一轮，还没开始就感觉像是被拒绝了”：求职者分享压力很大的面试经历",
+      "title_en": "‘Final Round, Felt Like A Rejection Before It Even Started’: Job Seeker Shares Stressful Interview Experien",
+      "summary_zh": "“最后一轮，还没开始就感觉像是被拒绝了”：求职者分享压力很大的面试经历",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/final-round-felt-like-a-rejection-before-it-even-started-job-seeker-shares-stressful-interview-experience-after-7-months-of-unemployment-ws-l-10444916.html",
+      "translation_status": "fallback",
+      "cluster_id": "411de4b108fb8248",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "29787a81dfd67894",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T21:14:01+08:00",
+      "title_zh": "观看：大规模雷击击中游泳池，男子跳入泳池前数秒！",
+      "title_en": "WATCH: Massive Lightning Strike Hits Swimming Pool Seconds Before Man Jumps In!",
+      "summary_zh": "如果“幸运”这个词是一个视频，那么这个令人毛骨悚然的视频可能就是一个男人在跳进游泳池时险些被雷击的视频了！使困惑？最近网上分享的一段视频在网上疯传，主要是因为它的怪异。视频中，一名男子在大雨中兴奋地跑向游泳池。",
+      "summary_en": "If the term ‘lucky’ were a video, this rather spine-chilling clip of a man narrowly escaping a lightning strike while jumping into a swimming pool would probably be it! Confused? A video shared online recently went viral, mostly because of its bizarreness. The clip showed a man excitedly running towards his swimming pool amid heavy rainfall.",
+      "image": "https://images.timesnownews.com/thumb/msid-156580115,thumbsize-562045,width-1280,height-720,resizemode-75/156580115.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.timesnownews.com/viral/watch-massive-lightning-strike-hits-swimming-pool-seconds-before-man-jumps-in-viral-video-video-156580115",
+      "translation_status": "fallback",
+      "cluster_id": "29787a81dfd67894",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "36602d04798f668d",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T20:45:34+08:00",
+      "title_zh": "Reddit 用户在已婚女同事不断与他调情后寻求建议：“不知道如何处理”",
+      "title_en": "Reddit User Seeks Advice After Married Female Coworker Keeps Flirting With Him: ‘Not Sure How To Handle It’",
+      "summary_zh": "Reddit 用户在已婚女同事不断与他调情后寻求建议：“不知道如何处理”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/reddit-user-seeks-advice-after-married-female-coworker-keeps-flirting-with-him-not-sure-how-to-handle-it-ws-l-10444882.html",
+      "translation_status": "fallback",
+      "cluster_id": "36602d04798f668d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d90a98bb079e7f5f",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T20:43:17+08:00",
+      "title_zh": "美国百万富翁CEO凌晨4:30起床，每天工作14小时，节假日也不休息",
+      "title_en": "Millionaire US CEO wakes up at 4:30 am, works up to 14 hours a day and doesn't switch off even on holidays",
+      "summary_zh": "百万富翁美国首席执行官查理·科尔 (Charlie Cole) 分享了他如何遵循严格的工作流程并拒绝在假期断线",
+      "summary_en": "Millionaire US CEO Charlie Cole shared how he followed a demanding work routine and refused to disconnect on holidays",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/bfbdb_1795869543217_92Gx_1795869547509_lUDf_8f848bec-7e88-458a-b888-9d2b105ebc99_ybgQ.png",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.hindustantimes.com/trending/millionaire-us-ceo-wakes-up-at-4-30-am-works-up-to-14-hours-a-day-and-doesnt-switch-off-even-on-holidays-101795868810985.html",
+      "translation_status": "fallback",
+      "cluster_id": "d90a98bb079e7f5f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "75affd95d6c42bbb",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T20:40:05+08:00",
+      "title_zh": "Rao Inderjeet Singh Yadav：从哈里亚纳邦村庄到迪拜的商业和奢华生活方式",
+      "title_en": "Rao Inderjeet Singh Yadav: From a Haryana Village to Dubai’s Business and Luxury Lifestyle",
+      "summary_zh": "从哈里亚纳邦的 Berli Khurd 到迪拜的豪华商业景观，Rao Inderjeet Singh Yadav 的旅程跨越了创业、地区娱乐、酒店业和奢华汽车收藏。",
+      "summary_en": "From Berli Khurd in Haryana to Dubai&#39;s luxury business landscape, Rao Inderjeet Singh Yadav&#39;s journey spans entrepreneurship, regional entertainment, hospitality ventures and an extravagant automobile collection.",
+      "image": "https://img.republicworld.com/all_images/2026/11/rao-inderjeet-singh-yadav-from-a-haryana-village-to-dubais-business-and-luxury-lifestyle-1795869599565-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/info/rao-inderjeet-singh-yadav-from-a-haryana-village-to-dubais-business-and-luxury-lifestyle-2026-11-28-142074",
+      "translation_status": "fallback",
+      "cluster_id": "75affd95d6c42bbb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "cdab6e4bfe0d2454",
       "date": "2026-11-28",
       "published_at": "2026-11-28T20:34:14+08:00",
@@ -814,6 +1478,94 @@
         "angle": "官方",
         "angle_source": "inbox"
       }
+    },
+    {
+      "id": "4a5494c7bd2e4267",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T20:33:32+08:00",
+      "title_zh": "带上奖杯：童年教练迪内什·拉德（Dinesh Lad）在 MI 队长回归后给罗希特的信息",
+      "title_en": "Bring The Cup: Childhood Coach Dinesh Lad's Message To Rohit After MI Captaincy Return",
+      "summary_zh": "罗希特·夏尔马 (Rohit Sharma) 儿时教练迪内什·拉德 (Dinesh Lad) 在再次被任命为孟买印地安人队队长后，向他的门生发出了一条信息。罗希特取代了哈迪克·潘迪亚（Hardik Pandya），后者在保留日之前被交易到旁遮普国王队。, 板球, Times Now",
+      "summary_en": "Dinesh Lad, Rohit Sharma's childhood coach, has sent a message to his protege following his reappointment as Mumbai Indians' captain. Rohit has replaced Hardik Pandya, who was traded to Punjab Kings before the Retention Day., Cricket, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156579904,thumbsize-2216905,width-1280,height-720,resizemode-75/156579904.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/sports/cricket/bring-the-cup-rohit-sharma-childhood-coach-dinesh-lad-message-after-mi-captaincy-reappointment-article-156579875",
+      "translation_status": "fallback",
+      "cluster_id": "4a5494c7bd2e4267",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "7bb04a342b48b10b",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T20:25:21+08:00",
+      "title_zh": "Abhishek Manu Singhvi 独家报道 TVS 资产案：三份签署的家庭文件“终止”针对 Venu Srinivasan 和 Sudarshan Venu 的案件",
+      "title_en": "Abhishek Manu Singhvi Exclusive On TVS Assets Case: Three Signed Family Documents ‘Terminate' Case Against Venu Srinivasan and Sudarshan Venu",
+      "summary_zh": "Venu Srinivasan 的代表 Abhishek Manu Singhvi 表示，2017 年、2020 年和 2024 年签署的三份家庭文件破坏了 TVS 家族资产纠纷中针对 Venu 和 Sudarshan Venu 的案件。",
+      "summary_en": "Abhishek Manu Singhvi, representing Venu Srinivasan, says three signed family documents from 2017, 2020 and 2024 undermine the case against Venu and Sudarshan Venu in the TVS family assets dispute.",
+      "image": "https://img.republicworld.com/all_images/2026/11/abhishek-manu-singhvi-exclusive-on-tvs-assets-case-three-signed-family-documents-terminate-case-against-venu-srinivasan-and-sudarshan-venu-1795868939767-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/business/abhishek-manu-singhvi-exclusive-on-tvs-assets-case-three-signed-family-documents-terminate-case-against-venu-srinivasan-and-sudarshan-venu-2026-11-28-142073",
+      "translation_status": "fallback",
+      "cluster_id": "7bb04a342b48b10b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "819a75dd6c002500",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T20:18:33+08:00",
+      "title_zh": "泰国歌手在音乐会上被指控性骚扰后踢粉丝的脸：“道歉并不能消除骚扰”",
+      "title_en": "Thai Singer Kicks Fan In Face After Alleged Sexual Harassment At Concert: ‘An Apology Does Not Undo Harassm",
+      "summary_zh": "泰国歌手在音乐会上被指控性骚扰后踢粉丝的脸：“道歉并不能消除骚扰”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/thai-singer-kicks-fan-in-face-after-alleged-sexual-harassment-at-concert-an-apology-does-not-undo-harassment-ws-l-10444853.html",
+      "translation_status": "fallback",
+      "cluster_id": "819a75dd6c002500",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "747be84e6c54282c",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T19:58:06+08:00",
+      "title_zh": "丹麦支持印度申请常任联合国安理会席位，推动印度与欧盟早日签署自由贸易协定",
+      "title_en": "Denmark Backs India's Permanent UNSC Seat Bid, Pushes For Early Signing Of India-EU Free Trade Agreement",
+      "summary_zh": "丹麦支持印度申请联合国安理会常任理事国席位，并呼吁在苏杰生和丹麦外长拉斯穆森审查双边关系之际尽早签署印度-欧盟自由贸易协定。",
+      "summary_en": "Denmark backs India&#39;s bid for a permanent UNSC seat and calls for early signing of the India-EU FTA as Jaishankar and Danish FM Lars Rasmussen review bilateral ties.",
+      "image": "https://img.republicworld.com/all_images/2026/11/denmark-backs-india-s-permanent-unsc-seat-bid-pushes-for-early-signing-of-india-eu-free-trade-agreement-1795867080051-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/global-news/denmark-backs-india-s-permanent-unsc-seat-bid-pushes-for-early-signing-of-india-eu-free-trade-agreement-2026-11-28-142071",
+      "translation_status": "fallback",
+      "cluster_id": "747be84e6c54282c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
     },
     {
       "id": "29cf2ce1a1a39673",
@@ -1009,6 +1761,292 @@
       }
     },
     {
+      "id": "6967be34fb8d908c",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T19:45:20+08:00",
+      "title_zh": "那格浦尔健身房老板推出 999 卢比的日票，额外赚取近 50,000 卢比，方法如下",
+      "title_en": "Nagpur Gym Owner Launches Rs 999 Day Pass, Earns Nearly Rs 50,000 Extra, Here’s How",
+      "summary_zh": "那格浦尔健身房老板推出 999 卢比的日票，额外赚取近 50,000 卢比，方法如下",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/nagpur-gym-owner-launches-rs-999-day-pass-earns-nearly-rs-50000-extra-heres-how-ws-l-10444817.html",
+      "translation_status": "fallback",
+      "cluster_id": "6967be34fb8d908c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "6787b53afcadfce9",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T19:36:49+08:00",
+      "title_zh": "Karthigai Deepam 在 Thirupparankundram 山的 Deepathoon 点燃，信徒们在严密的安全保护下庆祝",
+      "title_en": "Karthigai Deepam Lit At Deepathoon On Thirupparankundram Hill, Devotees Celebrate Amid Tight Security",
+      "summary_zh": "11 月 28 日，根据最高法院的指示，Karthigai Deepam 在马杜赖 Thirupparankundram 山顶有争议的 Deepathoon 石柱上点燃。在严密的安全保护下，中央后备警察部队人员被部署在山上，而穆斯林信徒也参观了附近的达尔加。",
+      "summary_en": "The Karthigai Deepam was lit at the disputed Deepathoon stone pillar atop Thirupparankundram Hill in Madurai on November 28, following the Supreme Court&#39;s directive. CRPF personnel were deployed across the hill amid tight security, while Muslim devotees also visited the nearby dargah.",
+      "image": "https://img.republicworld.com/all_images/2026/11/karthigai-deepam-lit-atop-stone-pillar-on-thirupparankundram-hill-1795866857203-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "犯罪法律"
+      ],
+      "url": "https://www.republicworld.com/india/karthigai-deepam-lit-at-deepathoon-on-thirupparankundram-hill-amid-tight-security-2026-11-28-142070",
+      "translation_status": "fallback",
+      "cluster_id": "139aa6766cf7a78d",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "84c84291eb123a46",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T19:20:51+08:00",
+      "title_zh": "“库克的收入为 4 万卢比，而工作岗位的工资为 3 万卢比”：班加罗尔男子回忆“令人震惊的现实检查”",
+      "title_en": "‘Cook Earns Rs 40K, While Jobs Are Offering Rs 30K’: Bengaluru Man Recalls ‘Shocking Reality Check’",
+      "summary_zh": "一名班加罗尔男子在得知厨师的月薪后感到震惊，他别无选择，只能质疑毕业生的“市场价值”。, 病毒式传播, Times Now",
+      "summary_en": "A Bengaluru man was left shocked after knowing his cook’s monthly salary, leaving him with no other option but to question the ‘market value’ of a graduate., Viral, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156579620,thumbsize-1792061,width-1280,height-720,resizemode-75/156579620.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/viral/bengaluru-man-recalls-shocking-reality-check-cook-earns-rs-40000-while-jobs-are-offering-rs-30000-viral-video-article-156579615",
+      "translation_status": "fallback",
+      "cluster_id": "84c84291eb123a46",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "6231d7e1fdc4a7de",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T19:16:29+08:00",
+      "title_zh": "“预订了一辆根本不存在的长途汽车”：Reddit 用户分享铁路错误",
+      "title_en": "‘Got Reservation In A Coach That Doesn’t Even Exist’: Reddit User Shares Railway Blunder",
+      "summary_zh": "“预订了一辆根本不存在的长途汽车”：Reddit 用户分享铁路错误",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/got-reservation-in-a-coach-that-doesnt-even-exist-reddit-user-shares-railway-blunder-ws-l-10444786.html",
+      "translation_status": "fallback",
+      "cluster_id": "6231d7e1fdc4a7de",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "cbb75b21c7853ea6",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T18:52:31+08:00",
+      "title_zh": "“博尔特达尔瓦达”？乘客在 Vande Bharat 餐食中发现生锈的金属螺栓，IRCTC 采取行动",
+      "title_en": "'Bolt Dal Vada'? Passenger Finds Rusty Metal Bolt In Vande Bharat Meal, IRCTC Takes Action",
+      "summary_zh": "一名 Vande Bharat 乘客在从班加罗尔飞往贝拉加维的途中，在他的瓦达餐中发现了生锈的金属螺栓，促使 IRCTC 采取行动。",
+      "summary_en": "A Vande Bharat passenger finds a rusty metal bolt in his vada meal while travelling from Bengaluru to Belagavi, prompting IRCTC to take action.",
+      "image": "https://img.republicworld.com/all_images/2026/11/bolt-dal-vada-passenger-finds-rusty-metal-bolt-in-vande-bharat-meal-irctc-takes-action-1795863144414-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/viral/bolt-dal-vada-passenger-finds-rusty-metal-bolt-in-vande-bharat-meal-irctc-takes-action-2026-11-28-142067",
+      "translation_status": "fallback",
+      "cluster_id": "65c68fb549db09fb",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "139aa6766cf7a78d",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T18:51:55+08:00",
+      "title_zh": "超过 100 名穆斯林信徒在 SC 下达 Karthigai Deepam 照明令期间参观 Thirupparankundram Dargah",
+      "title_en": "Over 100 Muslim Devotees Visit Thirupparankundram Dargah Amid SC Order on Karthigai Deepam Lighting",
+      "summary_zh": "在最高法院指导的 Karthigai Deepam 仪式举行之际，100 多名穆斯林信徒在高度戒备的情况下参观了马杜赖的 Thirupparankundram Dargah。",
+      "summary_en": "Over 100 Muslim devotees visited the Thirupparankundram Dargah in Madurai amid heightened security as the Supreme Court-directed Karthigai Deepam ceremony took place.",
+      "image": "https://img.republicworld.com/all_images/2026/11/over-100-muslims-visit-thirupparankundram-dargah-amid-sc-s-deepam-order-1795863746617-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.republicworld.com/india/over-100-muslim-devotees-visit-thirupparankundram-dargah-amid-sc-order-on-karthigai-deepam-lighting-2026-11-28-142069",
+      "translation_status": "fallback",
+      "cluster_id": "139aa6766cf7a78d",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "27501cce6303f187",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T18:50:28+08:00",
+      "title_zh": "苏拉特一棵大树突然倒塌压在行驶中的汽车上，导致4名乘客被困",
+      "title_en": "Massive tree suddenly collapses on moving car in Surat, leaves 4 occupants trapped",
+      "summary_zh": "苏拉特的一棵大树倒塌压在一辆行驶中的 WagonR 上，并损坏了附近的一辆巴尼诺 (Baleno)。该事件引起了人们对路边大型树木检查和修剪的担忧。",
+      "summary_en": "A massive tree collapsed onto a moving WagonR and damaged a nearby Baleno in Surat. The incident raised concerns over inspections and pruning of large roadside trees.",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/massive-tree-suddenly-collapses-on-moving-car-in-surat--leaves-4-occupants-trapped-281445321-16x9_0.jpg?VersionId=iYqNF_8G0JqBi4xHVH24KmUW7DLWlkeM",
+      "source": "India Today Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.indiatoday.in/trending-news/story/massive-tree-suddenly-collapses-on-moving-car-in-surat-leaves-4-occupants-trapped-3049015-2026-11-28",
+      "translation_status": "fallback",
+      "cluster_id": "27501cce6303f187",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0e05865ed3df6476",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T18:32:03+08:00",
+      "title_zh": "Bisleri 就西孟加拉邦批次 PB201 的测试结果相互矛盾寻求 FSSAI 审查",
+      "title_en": "Bisleri Seeks FSSAI Review Over Conflicting Test Results for West Bengal Batch PB201",
+      "summary_zh": "在监管实验室检测到大肠菌后，Bisleri 已寻求 FSSAI 对批次 PB201 的相互矛盾的测试结果进行审查，而据报道独立实验室已清除了样本。",
+      "summary_en": "Bisleri has sought an FSSAI review over conflicting test results for batch PB201 after regulatory labs detected coliform bacteria, while independent labs reportedly cleared the samples.",
+      "image": "https://img.republicworld.com/all_images/2026/11/safe-for-consumption-bisleri-responds-to-fssai-sanction-for-prosecution-1795414314551-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.republicworld.com/business/bisleri-seeks-fssai-review-over-conflicting-test-results-for-west-bengal-batch-pb201-2026-11-28-142065",
+      "translation_status": "fallback",
+      "cluster_id": "0e05865ed3df6476",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "96ecfb6f12c5b9f1",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T18:31:25+08:00",
+      "title_zh": "“严重背叛”：CJP警告反对党不要支持划界法案",
+      "title_en": "'Grave Betrayal': CJP Warns Opposition Parties Against Backing Delimitation Bill",
+      "summary_zh": "蟑螂简塔党（CJP）呼吁所有政治派别反对划界法案，声称该法案的通过将辜负公众的信任。, 印度新闻, Times Now",
+      "summary_en": "The Cockroach Janta Party (CJP) has called on all political factions to oppose the delimitation bill, asserting that its passage would betray the public's trust., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156579403,thumbsize-1538324,width-1280,height-720,resizemode-75/156579403.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.timesnownews.com/india/grave-betrayal-cjp-warns-opposition-parties-against-backing-delimitation-bill-article-156579212",
+      "translation_status": "fallback",
+      "cluster_id": "96ecfb6f12c5b9f1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "6a4f5772cb3016ac",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T18:15:10+08:00",
+      "title_zh": "辞职仅三个月后，工人想重返原来的工作，在 Reddit 上寻求建议",
+      "title_en": "Worker Wants To Return To Old Job Just 3 Months After Quitting, Seeks Advice On Reddit",
+      "summary_zh": "辞职仅三个月后，工人想重返原来的工作，在 Reddit 上寻求建议",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/worker-wants-to-return-to-old-job-just-3-months-after-quitting-seeks-advice-on-reddit-ws-l-10444720.html",
+      "translation_status": "fallback",
+      "cluster_id": "806f184475429fed",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "5bb725aea05478bd",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T17:46:36+08:00",
+      "title_zh": "一名男子接近独自坐在果阿咖啡馆的外国女子，拍摄她。然后...",
+      "title_en": "Man approaches foreign woman sitting alone at Goa cafe, films her. And then...",
+      "summary_zh": "一名外国女子在果阿的一家咖啡馆享受独处时光，一名男子走近她并开始拍摄她。意想不到的互动发生了她可能没有预料到的转折。接下来发生了什么事。",
+      "summary_en": "A foreign woman enjoying some time alone at a café in Goa was approached by a man who began filming her. The unexpected interaction took a turn she probably didn't see coming. Here's what happened next.",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/man-approaches-foreign-woman-sitting-alone-at-goa-cafe--films-her-285917283-16x9_0.jpg?VersionId=UK1ul14pbYWIAR4cx46adXyXRB0SlhVO",
+      "source": "India Today Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.indiatoday.in/trending-news/story/man-approaches-foreign-woman-sitting-alone-at-goa-cafe-films-her-and-then-3048972-2026-11-28",
+      "translation_status": "fallback",
+      "cluster_id": "5bb725aea05478bd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a514f871f92dedc4",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T17:43:04+08:00",
+      "title_zh": "“愚蠢的人力资源政策”：员工猛烈抨击严格的上午 10 点至下午 5 点办公室规则，引发争论",
+      "title_en": "'Stupid HR Policies': Employee Slams Strict 10 AM–5 PM Office Rule, Sparks Debate",
+      "summary_zh": "“愚蠢的人力资源政策”：员工猛烈抨击严格的上午 10 点至下午 5 点办公室规则，引发争论",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/stupid-hr-policies-employee-slams-strict-10-am-5-pm-office-rule-sparks-debate-ws-el-10444661.html",
+      "translation_status": "fallback",
+      "cluster_id": "a514f871f92dedc4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f5a0742f31e7b8d5",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T17:35:31+08:00",
+      "title_zh": "180 年前，尼古拉·果戈里 (Nikolai Gogol) 请求读者帮助塑造《死魂灵》。现在AI继续着他未完成的小说",
+      "title_en": "180 years ago, Nikolai Gogol asked readers to help shape Dead Souls. Now AI has continued his unfinished novel",
+      "summary_zh": "1846 年，尼古拉·果戈里 (Nikolai Gogol) 邀请读者为《死魂灵》提出想法，人工智能在近两个世纪后继续进行。",
+      "summary_en": "In 1846, Nikolai Gogol invited readers to suggest ideas for Dead Souls, which AI continued nearly two centuries later.",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/AI-RUSSIA-GOGOL-4_1795857649970_Kjsv_1795857666218_LzkG_5f8d5b41-b033-4eb1-9f0d-25f5948d2be0_kaKo.JPG",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.hindustantimes.com/trending/180-years-ago-nikolai-gogol-asked-readers-to-help-shape-dead-souls-now-ai-has-continued-his-unfinished-novel-101795856928557.html",
+      "translation_status": "fallback",
+      "cluster_id": "f5a0742f31e7b8d5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "8fccb639b7538f27",
       "date": "2026-11-28",
       "published_at": "2026-11-28T17:01:56+08:00",
@@ -1173,6 +2211,316 @@
         "angle": "官方",
         "angle_source": "inbox"
       }
+    },
+    {
+      "id": "2081c64ccc4f729a",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T17:00:05+08:00",
+      "title_zh": "员工称经理在绩效考核中撒谎，询问 Reddit 是否联系 HR",
+      "title_en": "Employee Says Manager Lied In Performance Review, Asks Reddit Whether To Approach HR",
+      "summary_zh": "员工称经理在绩效考核中撒谎，询问 Reddit 是否联系 HR",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/employee-says-manager-lied-in-performance-review-asks-reddit-whether-to-approach-hr-ws-l-10444620.html",
+      "translation_status": "fallback",
+      "cluster_id": "2081c64ccc4f729a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "439d2da616ef8319",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T16:44:31+08:00",
+      "title_zh": "“如果你请病假，就阻止你的老板……”：德里创始人对员工休假的看法走红",
+      "title_en": "‘If You Take Sick Leave, Block Your Boss…’: Delhi Founder’s Take On Employee Leaves Goes Viral",
+      "summary_zh": "德里一家人工智能公司的创始人在 LinkedIn 上发布了一篇关于员工病假的帖子，最近在社交媒体上疯传，因为它听起来多么“真实”。看看……，病毒式传播，时代现在",
+      "summary_en": "A LinkedIn post about employee sick leaves by the founder of a Delhi-based AI company recently went viral on social media for how “real” it sounded. Take a look…, Viral, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578966,thumbsize-633209,width-1280,height-720,resizemode-75/156578966.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.timesnownews.com/viral/delhi-founder-take-on-employee-sick-leaves-goes-viral-article-156578933",
+      "translation_status": "fallback",
+      "cluster_id": "439d2da616ef8319",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "52abfdbcc45efc59",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T16:44:12+08:00",
+      "title_zh": "旁遮普州选拔赛：斯马卡什在惊悚片中击败曼山赢得 U18 男子单打冠军",
+      "title_en": "Punjab State Selection Trials: Smakash Edges Man Shan in Thriller to Win U18 Boys Singles Title",
+      "summary_zh": "在旁遮普邦选拔赛的 18 岁以下男子单打决赛中，斯马卡什以 15-13 击败曼山，莫哈里赛事作为 IPA 国民队的预选赛。, Pickleball, Times Now",
+      "summary_en": "Smakash edged Man Shan 15-13 in the Under 18 Boys Singles final at the Punjab State Selection Trials, with the Mohali event serving as a qualifier for the IPA Nationals., Pickleball, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156579069,thumbsize-107119,width-1280,height-720,resizemode-75/156579069.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/sports/pickleball/punjab-state-selection-trials-smakash-edges-man-shan-in-thriller-to-win-u18-boys-singles-title-article-156578974",
+      "translation_status": "fallback",
+      "cluster_id": "52abfdbcc45efc59",
+      "cluster_item_count": 3,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "4c2f379a683d0866",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T16:32:02+08:00",
+      "title_zh": "“没有任何力量可以阻止妇女的保留”：莫迪总理在议会特别会议前发出强烈信息",
+      "title_en": "'No Force Can Stop Women's Reservation': PM Modi's Strong Message Ahead Of Special Parliament Session",
+      "summary_zh": "在社交媒体平台 X 上分享的视频消息中，总理表示，政府仍然致力于履行对印度“Nari Shakti”的承诺。",
+      "summary_en": "In a video message shared on social media platform X, the Prime Minister said that the government remained committed to fulfilling its promise to India&#39;s &#39;Nari Shakti&#39;.",
+      "image": "https://img.republicworld.com/all_images/2026/11/no-force-can-stop-women-s-reservation-pm-modi-s-strong-message-ahead-of-special-parliament-session-1795854703290-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://www.republicworld.com/india/no-force-can-stop-women-s-reservation-pm-modi-s-strong-message-ahead-of-special-parliament-session-2026-11-28-142058",
+      "translation_status": "fallback",
+      "cluster_id": "4c2f379a683d0866",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e9930d382a1d633c",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T16:28:31+08:00",
+      "title_zh": "比哈尔邦男子在卡车前移动自行车进行危险特技，视频引发愤怒",
+      "title_en": "Man Performs Dangerous Stunt On Moving Bike In Front Of Truck In Bihar, Video Sparks Outrage",
+      "summary_zh": "比哈尔邦男子在卡车前移动自行车进行危险特技，视频引发愤怒",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.news18.com/viral/man-performs-dangerous-stunt-on-moving-bike-in-front-of-truck-in-bihar-video-sparks-outrage-ws-l-10444560.html",
+      "translation_status": "fallback",
+      "cluster_id": "6477bab827abe269",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "b280e84b9fff2094",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:57:32+08:00",
+      "title_zh": "从讨厌单曲到追逐前 20 名：凯莉·古德诺 (Kelly Goodnow) 的惊人转变",
+      "title_en": "From Hating Singles To Hunting Top 20: Kelly Goodnow's Remarkable Turnaround",
+      "summary_zh": "一位运动心理学家帮助 14 岁的凯莉·古德诺 (Kelly Goodnow) 克服了她的单打困境，为突破吉尼·布沙尔 (Genie Bouchard) 的胜利铺平了道路，因为她的目标是进入 PPA 巡回赛前 20 名。, Pickleball, Times Now",
+      "summary_en": "A sports psychologist helped 14-year-old Kelly Goodnow overcome her singles struggles, paving the way for a breakthrough win over Genie Bouchard as she sets her sights on a top-20 PPA Tour ranking., Pickleball, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578867,thumbsize-42100,width-1280,height-720,resizemode-75/156578867.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/sports/pickleball/from-hating-singles-to-hunting-top-20-kelly-goodnows-remarkable-turnaround-article-156578827",
+      "translation_status": "fallback",
+      "cluster_id": "b280e84b9fff2094",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "65c68fb549db09fb",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:49:34+08:00",
+      "title_zh": "IRCTC 回应，乘客在 Vande Bharat 服务的 vada 内发现大型金属螺栓",
+      "title_en": "Passenger finds large metal bolt inside vada served on Vande Bharat, IRCTC responds",
+      "summary_zh": "一名乘客在 Vande Bharat 列车上的 vada 中发现了一个巨大的金属螺栓。这一发现促使 IRCTC 道歉、采取惩罚措施并加强厨房检查。",
+      "summary_en": "A passenger found a large metal bolt in a vada served aboard a Vande Bharat train. The discovery prompted an IRCTC apology, punitive action and tighter kitchen checks.",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/passenger-finds-large-metal-bolt-inside-vada-served-on-vande-bharat-281507243-16x9_0.jpg?VersionId=6_G_jKHqbhHbRnkzo.9tmqCfMoeDv2yE",
+      "source": "India Today Trending",
+      "region": "印度",
+      "tags": [
+        "交通火车",
+        "科学发现"
+      ],
+      "url": "https://www.indiatoday.in/trending-news/story/passenger-finds-large-metal-bolt-inside-vada-served-on-vande-bharat-irctc-responds-3048913-2026-11-28",
+      "translation_status": "fallback",
+      "cluster_id": "65c68fb549db09fb",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "8d617c60cdba1e61",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:43:36+08:00",
+      "title_zh": "被认为“太胖而无法飞翔”的鹰减肥后飞上天空",
+      "title_en": "Hawk Deemed 'Too Fat To Fly' Soars Into Sky After Weight Loss",
+      "summary_zh": "被认为“太胖而无法飞翔”的鹰减肥后飞上天空",
+      "summary_en": "",
+      "image": null,
+      "source": "NDTV Offbeat",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.ndtv.com/offbeat/hawk-deemed-too-fat-to-fly-soars-into-sky-after-weight-loss-12388240",
+      "translation_status": "fallback",
+      "cluster_id": "8d617c60cdba1e61",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f6c9064b5814b81d",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:40:52+08:00",
+      "title_zh": "DMK 支持划界，MK 斯大林称“南方各州的胜利”",
+      "title_en": "DMK Backs Delimitation, MK Stalin Says 'Victory For Southern States'",
+      "summary_zh": "在党领袖斯大林领导的讨论之后，DMK 宣布支持该中心的划界法案。, 印度新闻, Times Now",
+      "summary_en": "The DMK has declared its support for the Centre's Delimitation Bills following discussions led by party leader M K Stalin., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578777,thumbsize-149817,width-1280,height-720,resizemode-75/156578777.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/india/dmk-officially-backs-delimitation-women-reservation-bill-mk-stalin-says-victory-for-southern-states-must-think-camly-article-156578759",
+      "translation_status": "fallback",
+      "cluster_id": "f6c9064b5814b81d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d3cf999c642d2014",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:30:57+08:00",
+      "title_zh": "Vande Bharat 乘客在班加罗尔-贝拉加维火车上的瓦达发现金属螺栓； IRCTC 回应",
+      "title_en": "Vande Bharat Passenger Finds Metal Bolt In Vada On Bengaluru-Belagavi Train; IRCTC Responds",
+      "summary_zh": "Vande Bharat 乘客在班加罗尔-贝拉加维火车上的瓦达发现金属螺栓； IRCTC 回应",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/vande-bharat-passenger-finds-metal-bolt-in-vada-on-bengaluru-belagavi-train-irctc-responds-ws-l-10444523.html",
+      "translation_status": "fallback",
+      "cluster_id": "1305b2ab2ead00f3",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "4b64bb1f34a5aaa3",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:23:26+08:00",
+      "title_zh": "2004年海啸幸存者与家人时隔近22年后重返印度寺庙表达谢意",
+      "title_en": "Man who survived 2004 tsunami with family returns to Indian temple after nearly 22 years to express gratitude",
+      "summary_zh": "2004 年，一名男子与家人在海啸中幸存下来，近 22 年后，他再次拜访一座印度寺庙以表达谢意。",
+      "summary_en": "Nearly 22 years after surviving the 2004 tsunami with his family, a man revisited an Indian temple to express his gratitude.",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/Devotee_at_a_Coastal_Stone_Temple_1795850419840_Bm05_1795850430332_F2cy_02c70827-983c-4baf-9a5a-b30d24264046_HeDY.png",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.hindustantimes.com/trending/man-who-survived-2004-tsunami-with-family-returns-to-indian-temple-after-nearly-22-years-to-express-gratitude-101795849404432.html",
+      "translation_status": "fallback",
+      "cluster_id": "4b64bb1f34a5aaa3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "21b75ca2ad071648",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:19:47+08:00",
+      "title_zh": "“食品安全重大失误”：班加罗尔男子在 Vande Bharat 餐中发现铁螺栓",
+      "title_en": "‘Major Food Safety Lapse’: Bengaluru Man Finds Iron Bolt in Vande Bharat Meal",
+      "summary_zh": "一名从班加罗尔飞往贝拉加维的 Vande Bharat 乘客据称在他的饭菜中发现了一个大铁螺栓后感到震惊。, 病毒式传播, Times Now",
+      "summary_en": "A Vande Bharat passenger travelling from Bengaluru to Belagavi was left shocked after allegedly finding a large iron bolt in his meal., Viral, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578629,thumbsize-1144386,width-1280,height-720,resizemode-75/156578629.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.timesnownews.com/viral/bengaluru-man-finds-iron-bolt-in-vande-bharat-meal-major-food-safety-lapse-article-156578634",
+      "translation_status": "fallback",
+      "cluster_id": "21b75ca2ad071648",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d4e30da3faf5efae",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:12:53+08:00",
+      "title_zh": "Diljit Dosanjh 在孟买音乐会上与年轻歌迷分享温馨时刻，演唱“Tu Mujhe Kabool” |手表",
+      "title_en": "Diljit Dosanjh Shares Heartwarming Moment With Young Fan At Mumbai Concert, Sings 'Tu Mujhe Kabool' | Watch",
+      "summary_zh": "Diljit Dosanjh 在孟买音乐会上与年轻歌迷分享温馨时刻，演唱“Tu Mujhe Kabool” |手表",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/diljit-dosanjh-shares-heartwarming-moment-with-young-fan-at-mumbai-concert-sings-tu-mujhe-kabool-watch-ws-l-10444521.html",
+      "translation_status": "fallback",
+      "cluster_id": "2883fc7748826af5",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "5ac3cea52ffb7242",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T15:00:53+08:00",
+      "title_zh": "妇女们将孟买当地火车变成婚前庆祝场所，视频引发争论",
+      "title_en": "Women Turn Mumbai Local Train Into Pre-Wedding Celebration Venue, Video Sparks Debate",
+      "summary_zh": "妇女们将孟买当地火车变成婚前庆祝场所，视频引发争论",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车",
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/viral/women-turn-mumbai-local-train-into-pre-wedding-celebration-venue-video-sparks-debate-ws-l-10444424.html",
+      "translation_status": "fallback",
+      "cluster_id": "76c8909a1eef0955",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4,
+      "reddit_score": null,
+      "reddit_comments": null
     },
     {
       "id": "44eeb0ecfac5b85b",
@@ -1386,6 +2734,204 @@
       }
     },
     {
+      "id": "2d83de65bd6a87a2",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:50:57+08:00",
+      "title_zh": "瑞沙布·潘特 (Rishabh Pant) 成为世界测试锦标赛历史上最多六杆击球手",
+      "title_en": "Rishabh Pant Becomes Batter with Most Sixes in World Test Championship History",
+      "summary_zh": "第二节比赛结束时，印度队的战绩为 59/3，印度队失去了亚沙斯维·贾斯瓦尔 (0)、德夫杜特·帕迪卡尔 (21) 和队长舒布曼·吉尔 (17)，马特·亨利 (Matt Henry) 获得一球，凯尔·贾米森 (Kyle Jamieson) 获得两个三柱门。",
+      "summary_en": "At the end of the second session, India was 59/3, with India losing Yashasvi Jaiswal (0), Devdutt Padikkal (21) and skipper Shubman Gill (17), with Matt Henry getting one and Kyle Jamieson picking two wickets.",
+      "image": "https://img.republicworld.com/all_images/2026/11/ani-20260824103130-1795848636991-file_16_9-1795848654786.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/cricket/rishabh-pant-becomes-batter-with-most-sixes-in-world-test-championship-history-2026-11-28-142051",
+      "translation_status": "fallback",
+      "cluster_id": "2d83de65bd6a87a2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f1f16bdc6611a634",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:45:38+08:00",
+      "title_zh": "Bisleri 敦促 FSSAI 调查西孟加拉邦水测试，称两个实验室发现样本合规",
+      "title_en": "Bisleri Urges FSSAI Probe Into West Bengal Water Test, Says Two Labs Found Samples Compliant",
+      "summary_zh": "Bisleri 对 FSSAI 的西孟加拉邦水测试结果提出异议，援引两个独立实验室发现其包装饮用水符合标准。, Companies, Times Now",
+      "summary_en": "Bisleri disputes FSSAI's West Bengal water test results, citing two independent laboratories that found its packaged drinking water compliant., Companies, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578552,thumbsize-2558061,width-1280,height-720,resizemode-75/156578552.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.timesnownews.com/business-economy/companies/bisleri-urges-fssai-probe-into-west-bengal-water-test-says-two-labs-found-samples-compliant-article-156578554",
+      "translation_status": "fallback",
+      "cluster_id": "f1f16bdc6611a634",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "2883fc7748826af5",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:44:59+08:00",
+      "title_zh": "Sanya Malhotra 惊喜亮相 Diljit Dosanjh 孟买演唱会 |手表",
+      "title_en": "Sanya Malhotra Makes Surprise Appearance at Diljit Dosanjh’s Mumbai Concert | WATCH",
+      "summary_zh": "Diljit 在他的 Instagram 账号上分享了这段视频，并写道：“Sanya Ji 真是太有魅力了。”这一庆祝时刻是在围绕音乐会的安全担忧的背景下发生的。演出前，据称的炸弹威胁促使场地加强了安全安排。",
+      "summary_en": "Sharing the video on his Instagram handle, Diljit wrote, “Sanya Ji what a Charm” The celebratory moment came against the backdrop of security concerns surrounding the concert. Ahead of the performance, alleged bomb threats prompted heightened security arrangements at the venue.",
+      "image": "https://img.republicworld.com/all_images/2026/11/sanya-malhotra-joins-diljit-dosanjh-on-stage-during-mumbai-concert-1795848288718-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/entertainment/sanya-malhotra-joins-diljit-dosanjh-on-stage-during-mumbai-concert-2026-11-28-142049",
+      "translation_status": "fallback",
+      "cluster_id": "2883fc7748826af5",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "260fb7f09c03b5e5",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:37:51+08:00",
+      "title_zh": "Karthigai Deepam Row：SC 任命的法官 S Vaidyanathan 和 V Parthiban 在点灯前抵达马杜赖",
+      "title_en": "Karthigai Deepam Row: SC-Appointed Justices S Vaidyanathan, V Parthiban Arrive in Madurai Ahead of Lamp Lighting",
+      "summary_zh": "最高法院法官发现，该公司故意违反了先前的命令，并指出，尽管有法院的指示，而且马杜赖地区税收官向马德拉斯高等法院做出了确保遵守的承诺，但 11 月 24 日，仪式灯并未点亮。",
+      "summary_en": "The Supreme Court bench had found wilful disobedience of its earlier order, noting that the ceremonial lamp was not lit on November 24 despite the Court&#39;s directions and an undertaking given by the Madurai District Collector before the Madras High Court to ensure compliance.",
+      "image": "https://img.republicworld.com/all_images/2026/11/karthigai-deepam-row-sc-appointed-justices-s-vaidyanathan-v-parthiban-arrive-in-madurai-ahead-of-lamp-lighting-1795847863491-1280x720.webp",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "犯罪法律"
+      ],
+      "url": "https://www.republicworld.com/india/karthigai-deepam-row-sc-appointed-justices-s-vaidyanathan-v-parthiban-arrive-in-madurai-ahead-of-lamp-lighting-2026-11-28-142048",
+      "translation_status": "fallback",
+      "cluster_id": "260fb7f09c03b5e5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "22614e2f10ca6118",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:35:41+08:00",
+      "title_zh": "巴基斯坦女子深情演绎马拉地语热门歌曲《Apsara Aali》，值得一看",
+      "title_en": "Pakistani woman gives Marathi hit Apsara Aali a soulful rendition, it's a must watch",
+      "summary_zh": "巴基斯坦 Instagram 歌手 Nomal Rao 演唱了马拉地语歌曲 Apsara Aali。 Zee5 Marathi和来自马哈拉施特拉邦的观众对这场跨境表演表示赞赏。",
+      "summary_en": "Pakistani Instagram singer Nomal Rao performed a rendition of the Marathi song Apsara Aali. Zee5 Marathi and viewers from Maharashtra praised the cross-border performance.",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/pakistani-woman-gives-marathi-hit-apsara-aali-a-soulful-rendition--its-a-must-watch-282316660-16x9_0.jpg?VersionId=V3NWhF6XvOCi2CIXihVuHarLy2WZX58l",
+      "source": "India Today Trending",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://www.indiatoday.in/trending-news/story/pakistani-woman-gives-marathi-hit-apsara-aali-a-soulful-rendition-its-a-must-watch-3048886-2026-11-28",
+      "translation_status": "fallback",
+      "cluster_id": "22614e2f10ca6118",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "33e93495a12652ca",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:33:25+08:00",
+      "title_zh": "影响者与德里男子对峙，指责他向亚穆纳扔垃圾。受到威胁",
+      "title_en": "Influencer Confronts Delhi Man For Throwing Waste Into Yamuna. Gets Threats",
+      "summary_zh": "影响者与德里男子对峙，指责他向亚穆纳扔垃圾。受到威胁",
+      "summary_en": "",
+      "image": null,
+      "source": "NDTV Offbeat",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.ndtv.com/offbeat/will-hit-you-with-shoe-delhi-man-threatens-content-creator-over-yamuna-pollution-video-goes-viral-12388026",
+      "translation_status": "fallback",
+      "cluster_id": "33e93495a12652ca",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1305b2ab2ead00f3",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:22:46+08:00",
+      "title_zh": "一名男子在班加罗尔-Belagavi Vande Bharat之旅中在瓦达发现了巨大的生锈螺栓，IRCTC表示已采取严格行动",
+      "title_en": "Man finds large rusty bolt in vada during Bengaluru–Belagavi Vande Bharat trip, IRCTC says strict action taken",
+      "summary_zh": "IRCTC 在 X 帖子中表示，已对相关服务提供商采取了严厉的惩罚措施。",
+      "summary_en": "IRCTC said in an X post that strict punitive action was taken against the concerned service provider.",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/IRCTC_Vada_Rusty_Bolt_Vande_Bharat_1795846289108_xs6Z_1795846289419_FFy0_cb4ec42e-e4a3-4708-8ea4-3846e3aa7096_U1nR.png",
+      "source": "Hindustan Times Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.hindustantimes.com/trending/man-finds-large-rusty-bolt-in-vada-during-bengaluru-belagavi-vande-bharat-trip-irctc-says-strict-action-taken-101795846012665.html",
+      "translation_status": "fallback",
+      "cluster_id": "1305b2ab2ead00f3",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "521813994ce2e549",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:18:48+08:00",
+      "title_zh": "男子因定期不午休提早下班而失业，电子邮件引发争论",
+      "title_en": "Man Loses Job For Skipping Lunch Break Regularly To Leave Office Early, Email Sparks Debate",
+      "summary_zh": "男子因定期不午休提早下班而失业，电子邮件引发争论",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/man-loses-job-for-skipping-lunch-break-regularly-to-leave-office-early-email-sparks-debate-ws-l-10444469.html",
+      "translation_status": "fallback",
+      "cluster_id": "521813994ce2e549",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e2185d66f6737add",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T14:03:19+08:00",
+      "title_zh": "“不存在退出问题”：SP 驳斥报告，称将投票反对划界法案：消息来源",
+      "title_en": "'No Question of Walk-Out': SP Rubbishes Reports, Says Will Vote Against Delimitation Bill: Sources",
+      "summary_zh": "在人民院于 11 月 30 日审议与划界有关的妇女保留法案之前，萨马杰瓦迪党坚定表示他们将反对该法案，并否认有任何罢工计划。, 印度新闻, Times Now",
+      "summary_en": "Ahead of the Lok Sabha's consideration of a delimitation-linked women’s reservation bill on November 30, the Samajwadi Party firmly stated they will oppose the bill, denying any plans for a walkout., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578431,thumbsize-815919,width-1280,height-720,resizemode-75/156578431.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/india/samajwadi-party-rubbishes-walk-out-reports-says-will-vote-against-delimitation-bill-sources-article-156578364",
+      "translation_status": "fallback",
+      "cluster_id": "e2185d66f6737add",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "2cbe5399176ca091",
       "date": "2026-11-28",
       "published_at": "2026-11-28T13:54:52+08:00",
@@ -1488,6 +3034,206 @@
         "angle": "离谱",
         "angle_source": "inbox"
       }
+    },
+    {
+      "id": "32f4c135258cebf5",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:52:43+08:00",
+      "title_zh": "“一首永远不会过时的好歌”：阿努·马利克 (Anu Malik) 谈《Saajan Saajan》随着人工智能蝙蝠侠剪辑而走红",
+      "title_en": "'A Good Song Never Really Ages': Anu Malik On 'Saajan Saajan' Going Viral With AI Batman Edits",
+      "summary_zh": "“一首永远不会过时的好歌”：阿努·马利克 (Anu Malik) 谈《Saajan Saajan》随着人工智能蝙蝠侠剪辑而走红",
+      "summary_en": "",
+      "image": null,
+      "source": "NDTV Offbeat",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.ndtv.com/offbeat/a-good-song-never-really-ages-anu-malik-on-saajan-saajan-going-viral-with-ai-batman-edits-12387911",
+      "translation_status": "fallback",
+      "cluster_id": "e9617cbb523db305",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "bdecceb24c46260d",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:49:05+08:00",
+      "title_zh": "划界：为什么反对派真正担心的是不公正选区，而不是增加席位",
+      "title_en": "Delimitation: Why Gerrymandering, Not Increase In Seats, Is Opposition's Real Fear",
+      "summary_zh": "反对派最大的担忧可能不是增加席位，而是不公正地划分选区，担心重新划定选区边界可能会使选举竞争向有利于印度人民党的方向倾斜。, 印度新闻, Times Now",
+      "summary_en": "The Opposition's biggest delimitation fear may not be a seat increase but gerrymandering, with concerns that redrawn constituency boundaries could tilt electoral contests in the BJP's favour., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578291,thumbsize-3666388,width-1280,height-720,resizemode-75/156578291.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/india/delimitation-why-gerrymandering-not-increase-in-seats-is-oppositions-real-fear-article-156578294",
+      "translation_status": "fallback",
+      "cluster_id": "bdecceb24c46260d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "8ee7bd3b2a4c037f",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:30:12+08:00",
+      "title_zh": "“人类虽然罕见，但并未灭绝”：男子爬上电线杆救被困狗，赢得互联网的青睐",
+      "title_en": "'Humanity Is Rare, But Not Extinct': Man Climbs Electric Pole To Rescue Stranded Dog, Wins Internet's Heart",
+      "summary_zh": "“人类虽然罕见，但并未灭绝”：男子爬上电线杆救被困狗，赢得互联网的青睐",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/viral/humanity-is-rare-but-not-extinct-man-climbs-electric-pole-to-rescue-stranded-dog-wins-internets-hearts-ws-l-10440759.html",
+      "translation_status": "fallback",
+      "cluster_id": "8ee7bd3b2a4c037f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d62ae1c2a5afa574",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:30:00+08:00",
+      "title_zh": "为什么社交媒体影响者的销量超过了知名作家",
+      "title_en": "Why Social Media Influencers Are Outselling Established Authors",
+      "summary_zh": "一位播客击败了《饥饿游戏》，登上了排行榜榜首。为什么拥有忠实追随者的创作者的销量现在超过了如此多的顶级小说家。, 书籍, Times Now",
+      "summary_en": "A podcaster beat the Hunger Games to the top of the charts. Why creators with loyal followers are now outselling so many top novelists., Books, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156554755,thumbsize-1766382,width-1280,height-720,resizemode-75/156554755.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/lifestyle/books/why-social-media-influencers-are-outselling-established-authors-article-156554665",
+      "translation_status": "fallback",
+      "cluster_id": "d62ae1c2a5afa574",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "5b416d54f173c67a",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:11:55+08:00",
+      "title_zh": "今日黄金价格（2026 年 11 月 28 日）：查看德里、孟买、加尔各答、班加罗尔、钦纳的 24K、22K 和 18K 价格",
+      "title_en": "Gold Rate Today (November 28, 2026): Check 24K, 22K And 18K Rates In Delhi, Mumbai, Kolkata, Bengaluru, Chenna",
+      "summary_zh": "今日黄金价格（2026 年 11 月 28 日）：2026 年 11 月 28 日印度黄金价格飙升。查看主要城市最新的 24K、22K 和 18K 汇率以及市场趋势。, 个人理财，Times Now",
+      "summary_en": "Gold Rate Today (November 28, 2026): Gold prices surge in India on November 28, 2026. Check the latest 24K, 22K and 18K rates across major cities and market trends., Personal Finance, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578254,thumbsize-97318,width-1280,height-720,resizemode-75/156578254.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/business-economy/personal-finance/gold-rate-today-november-28-2026-check-24k-22k-and-18k-rates-in-delhi-mumbai-kolkata-bengaluru-chennai-and-other-cities-article-156578259",
+      "translation_status": "fallback",
+      "cluster_id": "5b416d54f173c67a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "6477bab827abe269",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:04:56+08:00",
+      "title_zh": "比哈尔邦男子站在移动的自行车上，身后有卡车，危险的特技引发愤怒",
+      "title_en": "Bihar man stands on moving bike with truck behind him, risky stunt sparks outrage",
+      "summary_zh": "比哈尔邦的一名男子被拍到站在一辆卡车前的一辆行驶的自行车上摆姿势。这段病毒视频引发了有关道路安全、刑事责任和可能的交通行动的问题。",
+      "summary_en": "A man in Bihar was filmed standing and posing on a moving bike in front of a truck. The viral video prompted questions about road safety, criminal liability and possible traffic action.",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/bihar-man-stands-on-moving-bike-with-truck-behind-him--risky-stunt-sparks-outrage-280058328-16x9_0.jpg?VersionId=MeZb4C33bXB4yDaMcBs6HMlk3swKgjYN",
+      "source": "India Today Trending",
+      "region": "印度",
+      "tags": [
+        "奇人奇事",
+        "交通火车",
+        "影视神剧"
+      ],
+      "url": "https://www.indiatoday.in/trending-news/story/bihar-man-stands-on-moving-bike-with-truck-behind-him-risky-stunt-sparks-outrage-3048839-2026-11-28",
+      "translation_status": "fallback",
+      "cluster_id": "6477bab827abe269",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e1284b45db9efad1",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:03:46+08:00",
+      "title_zh": "印度麻疹疫苗接种活动取得历史性成果，但世卫组织 2026 年消除麻疹的目标仍遥不可及",
+      "title_en": "India's Measles Vaccination Drive Makes Historic Gains But WHO's 2026 Elimination Goal Remains Out Of Reach",
+      "summary_zh": "专家称，尽管麻疹疫苗覆盖率接近全民，并且已跻身儿童未接种疫苗人数最多的 10 个国家之列，但印度仍将无法实现世卫组织 2026 年消除麻疹疫苗的目标。, Health, Times Now",
+      "summary_en": "Despite near-universal measles vaccine coverage and leaving the list of top 10 countries with the most unvaccinated children, India will miss WHO's 2026 elimination target, experts say., Health, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156578274,thumbsize-92047,width-1280,height-720,resizemode-75/156578274.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "健康医疗"
+      ],
+      "url": "https://www.timesnownews.com/health/indias-measles-vaccination-drive-makes-historic-gains-but-whos-2026-elimination-goal-remains-out-of-reach-article-156578271",
+      "translation_status": "fallback",
+      "cluster_id": "e1284b45db9efad1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1ee02a4d55a71e49",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T13:00:39+08:00",
+      "title_zh": "男子因向亚穆纳倾倒垃圾而被质问后威胁要用鞋子砸内容创作者；视频",
+      "title_en": "Man Threatens To Hit Content Creator With Shoe After Being Confronted For Dumping Waste Into Yamuna; Video",
+      "summary_zh": "男子因向亚穆纳倾倒垃圾而被质问后威胁要用鞋子砸内容创作者；视频",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/man-threatens-to-hit-content-creator-with-shoe-after-being-confronted-for-dumping-waste-into-yamuna-video-goes-viral-ws-l-10444343.html",
+      "translation_status": "fallback",
+      "cluster_id": "2a9f9ea433ec0a2c",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "24dead55592aa79d",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T12:40:38+08:00",
+      "title_zh": "“这不是威胁吗？”：弗拉基米尔·普京向印度青少年询问人工智能在教育中的应用，喀拉拉邦青少年的研究",
+      "title_en": "‘Is It Not A Threat?’: Vladimir Putin Questions Indian Teenager On AI Use In Education, Kerala Teenager’s R",
+      "summary_zh": "“这不是威胁吗？”：弗拉基米尔·普京向印度青少年询问人工智能在教育中的应用，喀拉拉邦青少年的研究",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/is-it-not-a-threat-vladimir-putin-questions-indian-teenager-on-ai-use-in-education-kerala-teenagers-reply-stands-out-ws-l-10444362.html",
+      "translation_status": "fallback",
+      "cluster_id": "cefbed937c3bf9e5",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
     },
     {
       "id": "a5d743c88d972d14",
@@ -1927,6 +3673,30 @@
       "reddit_comments": null
     },
     {
+      "id": "443b108d08218302",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T01:30:00+08:00",
+      "title_zh": "目标 纳伦德拉·莫迪 (Narendra Modi)，CBI 主任在不成文指示中表示：前 CBI 官员",
+      "title_en": "Target Narendra Modi, Director CBI Said In Unwritten Instructions: Former CBI Officer",
+      "summary_zh": "退休 IPS 官员桑杰·辛格 (Sanjay Singh) 在他的处女作《荣誉准则》中写道，他在印度医学委员会诈骗调查期间拒绝对古吉拉特邦政客进行钓鱼调查后，受到调职威胁。, 印度新闻, Times Now",
+      "summary_en": "In his debut book, Code of Honour, retired IPS officer Sanjay Singh writes he was threatened with a transfer after refusing to conduct a fishing inquiry against Gujarat politicians during the Medical Council of India scam investigation., India News, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156575981,thumbsize-213737,width-1280,height-720,resizemode-75/156575981.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "诈骗骗局",
+        "军事政治",
+        "健康医疗"
+      ],
+      "url": "https://www.timesnownews.com/india/target-narendra-modi-director-cbi-said-in-unwritten-instructions-former-cbi-officer-article-156575956",
+      "translation_status": "fallback",
+      "cluster_id": "443b108d08218302",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "b4ca5443df8a292b",
       "date": "2026-11-28",
       "published_at": "2026-11-28T01:15:00+08:00",
@@ -2111,8 +3881,8 @@
       "url": "https://www.hindustantimes.com/trending/vladimir-putin-asks-indian-schoolboy-if-ai-is-a-threat-to-education-his-response-wins-attention-101795796201847.html",
       "translation_status": "ai",
       "cluster_id": "cefbed937c3bf9e5",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1,
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -2134,8 +3904,30 @@
       "url": "https://www.ndtv.com/offbeat/mumbai-local-train-turns-into-venue-for-pre-wedding-celebration-railway-seva-responds-12386486",
       "translation_status": "ai",
       "cluster_id": "76c8909a1eef0955",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2,
+      "cluster_item_count": 4,
+      "cluster_source_count": 4,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e9384096c0b65c15",
+      "date": "2026-11-28",
+      "published_at": "2026-11-28T00:37:05+08:00",
+      "title_zh": "“我们创造了历史”：八届世界冠军马克·马克斯宣布从 MotoGP 退役",
+      "title_en": "'We Made History': Eight-Time World Champion Marc Marquez Announces Retirement From MotoGP",
+      "summary_zh": "Marc Marquez 在完成历史性的 102 分复出并获得第八个世界冠军后宣布退役",
+      "summary_en": "Marc Marquez announced his MotoGP retirement after completing a historic 102-point comeback to secure his eighth world championship, Sports, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156576726,thumbsize-1353785,width-1280,height-720,resizemode-75/156576726.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "历史考古"
+      ],
+      "url": "https://www.timesnownews.com/sports/we-made-history-eight-time-world-champion-marc-marquez-announces-retirement-from-motogp-article-156576711",
+      "translation_status": "fallback",
+      "cluster_id": "e9384096c0b65c15",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -2557,7 +4349,7 @@
       "url": "https://www.news18.com/viral/how-should-i-explain-this-techie-seeks-advice-on-reddit-after-being-laid-off-in-4-months-ws-l-10443902.html",
       "translation_status": "fallback",
       "cluster_id": "806f184475429fed",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1,
       "reddit_score": null,
       "reddit_comments": null
@@ -2855,8 +4647,8 @@
       "url": "https://www.indiatoday.in/trending-news/story/delhi-creator-confronts-man-dumping-waste-into-yamuna-gets-threatened-in-return-3048500-2026-11-27",
       "translation_status": "fallback",
       "cluster_id": "2a9f9ea433ec0a2c",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1,
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -3387,8 +5179,8 @@
       "url": "https://www.republicworld.com/entertainment/celebrities/anu-malik-elated-by-viral-batman-edits-of-his-song-saajan-saajan-calls-it-surreal-2026-11-27-141996",
       "translation_status": "fallback",
       "cluster_id": "e9617cbb523db305",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1,
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -3738,6 +5530,28 @@
       "reddit_comments": null
     },
     {
+      "id": "bbb39855e220a807",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T19:49:38+08:00",
+      "title_zh": "“谢谢”：基兰·马宗达尔-肖赞扬塞尔维亚男子帮助保持印度清洁",
+      "title_en": "\"Thank You\": Kiran Mazumdar-Shaw Praises Serbian Man For Helping Keep India Clean",
+      "summary_zh": "“谢谢”：基兰·马宗达尔-肖赞扬塞尔维亚男子帮助保持印度清洁",
+      "summary_en": "",
+      "image": null,
+      "source": "NDTV Offbeat",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.ndtv.com/offbeat/thank-you-kiran-mazumdar-shaw-praises-foreigner-helping-keep-india-clean-12385111",
+      "translation_status": "fallback",
+      "cluster_id": "72555bf683c70e98",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "72555bf683c70e98",
       "date": "2026-11-27",
       "published_at": "2026-11-27T19:49:38+08:00",
@@ -3754,7 +5568,7 @@
       "url": "https://www.ndtv.com/offbeat/thank-you-kiran-mazumdar-shaw-praises-foreigner-helping-keep-india-clean-12385111?pfrom=",
       "translation_status": "fallback",
       "cluster_id": "72555bf683c70e98",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1,
       "reddit_score": null,
       "reddit_comments": null
@@ -3821,8 +5635,8 @@
       "url": "https://www.indiatoday.in/trending-news/story/mumbai-women-host-pre-wedding-celebration-inside-local-train-users-question-the-move-3048312-2026-11-27",
       "translation_status": "fallback",
       "cluster_id": "76c8909a1eef0955",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2,
+      "cluster_item_count": 4,
+      "cluster_source_count": 4,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -3976,6 +5790,52 @@
       "translation_status": "fallback",
       "cluster_id": "33d1e22e3c2e7d08",
       "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "7e8a4e472acd6c8f",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T18:29:01+08:00",
+      "title_zh": "Diljit Dosanjh 孟买演唱会安保措施加强； 500 多名警察出动应对炸弹威胁",
+      "title_en": "Diljit Dosanjh Mumbai Concert Security Tightened; 500 Plus Police Officers Deployed Amid Bomb Threat",
+      "summary_zh": "在迪尔吉特·多桑吉 (Diljit Dosanjh) 的孟买音乐会上，在收到电子邮件威胁，警告会场和地铁站遭受袭击后，部署了 500 多名警察。赛马场周围也将强制设立禁车区，因为不允许停车。, 宝莱坞, Times Now",
+      "summary_en": "For Diljit Dosanjh's Mumbai concert, more than 500 police officers are deployed after an email threat warned of attacks at the venue and Metro stations. A no-car zone around the racecourse will also be enforced, as no parking is allowed., Bollywood, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156575203,thumbsize-1503790,width-1280,height-720,resizemode-75/156575203.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧",
+        "交通火车",
+        "犯罪法律"
+      ],
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/diljit-dosanjh-mumbai-concert-over-500-police-officers-deployed-amid-bomb-threat-article-156575200",
+      "translation_status": "fallback",
+      "cluster_id": "d93c779dd2de8782",
+      "cluster_item_count": 3,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f6e0c93eea1b8b53",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T18:19:39+08:00",
+      "title_zh": "塔塔信托很重要：孟买高等法院听证会正在进行",
+      "title_en": "Tata Trusts Matter: Bombay High Court Hearing Underway",
+      "summary_zh": "塔塔信托孟买 HC 听证会：发生了什么？、公司、时代现在",
+      "summary_en": "Tata Trusts Bombay HC Hearing: What Happened?, Companies, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156574713,thumbsize-160705,width-1280,height-720,resizemode-75/156574713.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "犯罪法律"
+      ],
+      "url": "https://www.timesnownews.com/business-economy/companies/tata-trusts-bombay-hc-hearing-what-happened-article-156574713",
+      "translation_status": "fallback",
+      "cluster_id": "8000653ba93fc91f",
+      "cluster_item_count": 2,
       "cluster_source_count": 1,
       "reddit_score": null,
       "reddit_comments": null
@@ -4458,7 +6318,7 @@
       "url": "https://www.timesnownews.com/business-economy/companies/noel-tata-tata-trusts-move-charity-commissioner-ahead-of-bombay-high-court-hearing-article-156574466",
       "translation_status": "fallback",
       "cluster_id": "8000653ba93fc91f",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1,
       "reddit_score": null,
       "reddit_comments": null
@@ -4526,6 +6386,50 @@
       "cluster_id": "964a88fbcd37a015",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f80e314a00962dab",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T15:55:19+08:00",
+      "title_zh": "观看：浪漫海滩求婚后几分钟，4 克拉订婚戒指就消失在海洋中",
+      "title_en": "Watch: 4-Carat Engagement Ring Disappears Into Ocean Minutes After Romantic Beach Proposal",
+      "summary_zh": "观看：浪漫海滩求婚后几分钟，4 克拉订婚戒指就消失在海洋中",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/watch-4-carat-engagement-ring-disappears-into-ocean-minutes-after-romantic-beach-proposal-ws-l-10443245.html",
+      "translation_status": "fallback",
+      "cluster_id": "f80e314a00962dab",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d93c779dd2de8782",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T15:47:06+08:00",
+      "title_zh": "Diljit Dosanjh 的孟买演唱会因毒品问题和炸弹威胁而面临 MNS 取消要求",
+      "title_en": "Diljit Dosanjh's Mumbai Concert Faces MNS Cancellation Demand Over Drug Concerns, Bomb Threat",
+      "summary_zh": "迪尔吉特·多桑吉 (Diljit Dosanjh) 的孟买演唱会遭到了 MNS 的反对，该演唱会因涉嫌在大型活动中吸毒而要求取消演唱会。该党还威胁要封锁道路。，宝莱坞，时代现在",
+      "summary_en": "Diljit Dosanjh's Mumbai concert has faced opposition from the MNS, which has demanded its cancellation over alleged drug consumption at large events. The party has also threatened a road blockade., Bollywood, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156574269,thumbsize-75402,width-1280,height-720,resizemode-75/156574269.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/diljit-dosanjh-mumbai-concert-faces-mns-cancellation-demand-over-drug-concerns-bomb-threat-article-156574172",
+      "translation_status": "fallback",
+      "cluster_id": "d93c779dd2de8782",
+      "cluster_item_count": 3,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -4707,6 +6611,29 @@
       "reddit_comments": null
     },
     {
+      "id": "18b2b50bbf67eeb3",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T15:06:40+08:00",
+      "title_zh": "不要浪费我们的时间：最高法院拒绝听取针对兰比尔·卡普尔-亚什的《罗摩衍那》的请愿书",
+      "title_en": "Don't Waste Our Time: Supreme Court Refuses To Hear Petition Against Ranbir Kapoor-Yash's Ramayana",
+      "summary_zh": "最高法院拒绝就质疑兰比尔·卡普尔《罗摩衍那》的请愿书举行紧急听证会。请求书指责电影制片人歪曲了印度教史诗。，宝莱坞，时代现在",
+      "summary_en": "The Supreme Court has refused an urgent hearing on a petition challenging Ranbir Kapoor's Ramayana. The plea accused the filmmakers of distorting the Hindu epic., Bollywood, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156574024,thumbsize-132685,width-1280,height-720,resizemode-75/156574024.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧",
+        "犯罪法律"
+      ],
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/supreme-court-refuses-to-hear-petition-against-ranbir-kapoor-yash-ramayana-article-156573983",
+      "translation_status": "fallback",
+      "cluster_id": "18b2b50bbf67eeb3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "a6b416f16110adbf",
       "date": "2026-11-27",
       "published_at": "2026-11-27T15:00:41+08:00",
@@ -4745,6 +6672,28 @@
       "url": "https://www.republicworld.com/india/if-it-suits-us-we-will-accept-it-dmk-s-tks-elangovan-on-revised-delimitation-bill-ahead-of-special-parliament-session-2026-11-27-141955",
       "translation_status": "fallback",
       "cluster_id": "468b27e09bd258cb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9ec8fedc91a0b7d8",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T14:46:08+08:00",
+      "title_zh": "国际棋联世界国际象棋锦标赛：辛达罗夫承认古克什在第三场抽签后准备得更好",
+      "title_en": "FIDE World Chess Championship: Sindarov Admits Gukesh Was Better Prepared After Game 3 Draw",
+      "summary_zh": "2026 年国际棋联世界锦标赛第三场比赛以平局告终，但 D Gukesh 在对阵 Javokhir Sindarov 的比赛中表现出了出色的准备。 , 国际象棋, 时代现在",
+      "summary_en": "Game 3 of the 2026 FIDE World Championship ended in a draw, but D Gukesh showcased superior preparation against Javokhir Sindarov. , Chess, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156573901,thumbsize-143259,width-1280,height-720,resizemode-75/156573901.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.timesnownews.com/sports/chess/fide-world-chess-championship-sindarov-admits-gukesh-was-better-prepared-after-game-3-draw-article-156573890",
+      "translation_status": "fallback",
+      "cluster_id": "9ec8fedc91a0b7d8",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -5165,6 +7114,28 @@
       "reddit_comments": null
     },
     {
+      "id": "e86722bda888830b",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T13:26:43+08:00",
+      "title_zh": "Icra 预计 2027 财年第三季度印度企业收入增速将放缓至 18-20%",
+      "title_en": "Icra Sees India's Corporate Revenue Growth Slowing to 18-20% In Q3 FY27",
+      "summary_zh": "Icra 预计，由于投入成本上升、通胀和定价压力对利润率构成压力，印度公司 27 财年第三季度的收入增长将放缓至 18-20%。, Industry, Times Now",
+      "summary_en": "Icra expects India Inc's revenue growth to slow to 18-20 per cent in Q3 FY27 as rising input costs, inflation and pricing pressures weigh on margins., Industry, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156573400,thumbsize-2497111,width-1280,height-720,resizemode-75/156573400.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "商业套路"
+      ],
+      "url": "https://www.timesnownews.com/business-economy/industry/icra-sees-indias-corporate-revenue-growth-slowing-to-18-20-in-q3-fy27-article-156573360",
+      "translation_status": "fallback",
+      "cluster_id": "e86722bda888830b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "d2d0316e42f1f493",
       "date": "2026-11-27",
       "published_at": "2026-11-27T13:20:07+08:00",
@@ -5311,6 +7282,28 @@
         "angle": "官方",
         "angle_source": "inbox"
       }
+    },
+    {
+      "id": "784eda33b3b5bb52",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T13:16:56+08:00",
+      "title_zh": "劳尔·约翰·阿朱是谁？ 16 岁印度人工智能神童会见弗拉基米尔·普京并分享了他的反应",
+      "title_en": "Who Is Raul John Aju? 16-Year-Old Indian AI Prodigy Meets Vladimir Putin, Shares His Reaction",
+      "summary_zh": "劳尔·约翰·阿朱是谁？ 16 岁印度人工智能神童会见弗拉基米尔·普京并分享了他的反应",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/who-is-raul-john-aju-16-year-old-indian-ai-prodigy-meets-vladimir-putin-shares-his-reaction-ws-l-10442940.html",
+      "translation_status": "fallback",
+      "cluster_id": "784eda33b3b5bb52",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
     },
     {
       "id": "579696acee214389",
@@ -7394,6 +9387,28 @@
       "url": "https://www.timesnownews.com/india/constitution-is-more-than-a-guidebook-amit-shah-tells-opposition-to-understand-its-spirit-article-156570354",
       "translation_status": "fallback",
       "cluster_id": "a69b4c48143c05c1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "944df44892320a60",
+      "date": "2026-11-26",
+      "published_at": "2026-11-26T22:06:47+08:00",
+      "title_zh": "发现铝污染后，布洛芬片剂在美国被召回",
+      "title_en": "Ibuprofen Tablets Recalled Across US After Aluminum Contamination Found",
+      "summary_zh": "美国 FDA 宣布在全国范围内召回 800 毫克布洛芬片剂，原因是可能存在铝污染。以下是患者需要了解的有关受影响批次和安全问题的信息。, Health, Times Now",
+      "summary_en": "The US FDA has announced a nationwide recall of specific 800 mg ibuprofen tablets over possible aluminum contamination. Here is what patients need to know about the affected batch and safety concerns., Health, Times Now",
+      "image": "https://images.timesnownews.com/thumb/msid-156571072,thumbsize-568489,width-1280,height-720,resizemode-75/156571072.jpg",
+      "source": "Times Now Viral",
+      "region": "印度",
+      "tags": [
+        "健康医疗"
+      ],
+      "url": "https://www.timesnownews.com/health/ibuprofen-tablets-recalled-across-us-after-aluminum-contamination-found-article-156571040",
+      "translation_status": "fallback",
+      "cluster_id": "944df44892320a60",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -46910,8 +48925,8 @@
       "cluster_id": "bf587e9d835539bf",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "f0b029211e695c83",
@@ -50022,8 +52037,8 @@
       "cluster_id": "2af5232d1b242b30",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "bb12ea8a58e24b1e",
@@ -52123,8 +54138,8 @@
       "cluster_id": "4bb84bffbd1f3634",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "18bf0907f0665aca",
@@ -53518,8 +55533,8 @@
       "cluster_id": "b13facee40834268",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "b05fae2f5dbce236",
@@ -58769,8 +60784,8 @@
       "cluster_id": "dc95677958283464",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "08ed2020766d94e4",
@@ -68238,8 +70253,8 @@
       "cluster_id": "a1d443d7dfd90351",
       "cluster_item_count": 71,
       "cluster_source_count": 9,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "1487e0e21d51f14f",
@@ -68414,8 +70429,8 @@
       "cluster_id": "280e74145d1d89e3",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "692fd210f94816b3",
@@ -70846,8 +72861,8 @@
       "cluster_id": "448aec12cd3229f4",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "26c703efe396e974",
@@ -74763,8 +76778,8 @@
       "cluster_id": "4a0115464bc954e5",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "4d38d70cb2a93fca",
@@ -78583,8 +80598,8 @@
       "cluster_id": "65362ade65c0c979",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "821a2527f47edfd2",
@@ -78627,8 +80642,8 @@
       "cluster_id": "097e11ab7d129664",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "c2525f24a9c48360",
@@ -84742,8 +86757,8 @@
       "cluster_id": "629690ced1ea535b",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "c6f9c19552dadffe",
@@ -89911,8 +91926,8 @@
       "cluster_id": "3d1c65c82f404907",
       "cluster_item_count": 3,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "d3c374bd1f2feedc",
@@ -91115,8 +93130,8 @@
       "cluster_id": "c51b9600e573beb2",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "d4768e28d2fe7832",
@@ -92982,8 +94997,8 @@
       "cluster_id": "a1d443d7dfd90351",
       "cluster_item_count": 71,
       "cluster_source_count": 9,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "b531c2013e530eba",
@@ -94324,8 +96339,8 @@
       "cluster_id": "89dfb4d729e95dc1",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
-      "reddit_score": 69,
-      "reddit_comments": 4
+      "reddit_score": 55,
+      "reddit_comments": 2
     },
     {
       "id": "d435a32586e59878",

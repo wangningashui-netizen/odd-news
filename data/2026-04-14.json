@@ -1,8 +1,33 @@
 {
   "date": "2026-04-14",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "a967d57c168b0ae9",
+      "url": "https://www.news18.com/viral/top-10-tallest-buildings-in-hyderabad-one-mega-tower-is-set-to-rise-far-above-the-rest-ws-el-10033025.html",
+      "title_en": "Top 10 Tallest Buildings In Hyderabad: One Mega Tower Is Set To Rise Far Above The Rest",
+      "title_zh": "海得拉巴最高的 10 座建筑：一座巨型塔楼将远远高于其他建筑",
+      "summary_en": "",
+      "summary_zh": "海得拉巴最高的 10 座建筑：一座巨型塔楼将远远高于其他建筑",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-04-14T23:32:27+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a967d57c168b0ae9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "69016baa25807bd7",
       "url": "https://www.news18.com/viral/samay-rainas-alleged-rs-140-210-crore-net-worth-goes-viral-internet-questions-tax-bharta-hai-ye-ws-l-10031942.html",

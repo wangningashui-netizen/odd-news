@@ -1,7 +1,7 @@
 {
   "date": "2026-10-14",
   "timezone": "Asia/Shanghai",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "a410062287004663",
@@ -120,6 +120,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "ffa2a7562bec25df",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "58fbdc3ba5f3c28d",
+      "url": "https://www.news18.com/viral/mumbai-worker-finds-wallet-with-rs-6000-returns-it-intact-founder-says-integrity-isnt-tied-to-income-ws-l-10380993.html",
+      "title_en": "Mumbai Worker Finds Wallet With Rs 6,000, Returns It Intact; Founder Says ‘Integrity Isn’t Tied To Income…’",
+      "title_zh": "孟买工人找到装有 6,000 卢比的钱包，并将其完好无损归还；创始人表示“诚信与收入无关……”",
+      "summary_en": "",
+      "summary_zh": "孟买工人找到装有 6,000 卢比的钱包，并将其完好无损归还；创始人表示“诚信与收入无关……”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-14T13:01:24+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "58fbdc3ba5f3c28d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

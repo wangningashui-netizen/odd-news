@@ -1,0 +1,32 @@
+{
+  "date": "2026-09-15",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "b90fec06f596330d",
+      "url": "https://www.news18.com/viral/remember-president-murmus-adc-major-rishabh-singh-sambyal-his-rs-180-instagram-subscription-has-sparked-a-downfall-debate-heres-why-ws-l-10330258.html",
+      "title_en": "Remember President Murmu’s ADC Major Sambyal? His Rs 180 Instagram Subscription Has Sparked A ‘Downfall’ De",
+      "title_zh": "还记得穆尔穆总统的 ADC 少校桑比亚尔吗？他 180 卢比的 Instagram 订阅引发了“垮台”",
+      "summary_en": "",
+      "summary_zh": "还记得穆尔穆总统的 ADC 少校桑比亚尔吗？他 180 卢比的 Instagram 订阅引发了“垮台”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-09-15T16:05:52+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b90fec06f596330d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

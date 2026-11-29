@@ -1,7 +1,7 @@
 {
   "date": "2026-10-31",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "443b27a8eddc7635",
@@ -24,6 +24,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "443b27a8eddc7635",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "8efbfe685f45b787",
+      "url": "https://www.news18.com/viral/iim-graduates-family-demands-rs-7-crore-to-be-spent-on-wedding-gets-called-out-wheres-this-audacity-coming-from-ws-l-10406178.html",
+      "title_en": "IIM Graduate’s Family Demands Rs 7 Crore To Be Spent On Wedding, Gets Called Out: ‘Where’s This Audacity Co",
+      "title_zh": "IIM 毕业生的家人要求婚礼花费 7 千万卢比，却被喊出：“这家 Audacity 公司在哪里？”",
+      "summary_en": "",
+      "summary_zh": "IIM 毕业生的家人要求婚礼花费 7 千万卢比，却被喊出：“这家 Audacity 公司在哪里？”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-31T13:32:15+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8efbfe685f45b787",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

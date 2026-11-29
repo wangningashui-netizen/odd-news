@@ -1,0 +1,32 @@
+{
+  "date": "2025-11-04",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "2c9d5bcb9c052753",
+      "url": "https://www.news18.com/viral/vedant-birla-tejal-kulkarnis-fairytale-wedding-is-setting-a-benchmark-for-the-shaadi-season-aa-ws-l-9679853.html",
+      "title_en": "Spiritual Guru Swami Kailashanand Giri Blesses Newlyweds Vedant Birla & Tejal Kulkarni. Desis Chant ‘Har Ha",
+      "title_zh": "精神导师斯瓦米·凯拉沙南德·吉里 (Swami Kailashanand Giri) 祝福新婚夫妇韦丹特·比尔拉 (Vedant Birla) 和泰加尔·库尔卡尼 (Tejal Kulkarni)。德西斯圣歌“哈哈”",
+      "summary_en": "",
+      "summary_zh": "精神导师斯瓦米·凯拉沙南德·吉里 (Swami Kailashanand Giri) 祝福新婚夫妇韦丹特·比尔拉 (Vedant Birla) 和泰加尔·库尔卡尼 (Tejal Kulkarni)。德西斯圣歌“哈哈”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-11-04T18:45:11+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2c9d5bcb9c052753",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

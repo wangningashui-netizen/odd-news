@@ -1,6 +1,6 @@
 {
   "month": "2025-11",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "098e8dd2a8a9a399",
@@ -152,6 +152,28 @@
       "url": "https://www.news18.com/viral/toy-cow-replaces-gau-mata-at-desi-familys-griha-pravesh-ritual-nandi-is-remote-working-today-aa-ws-l-9693670.html",
       "translation_status": "fallback",
       "cluster_id": "8552903919b19da5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "2c9d5bcb9c052753",
+      "date": "2025-11-04",
+      "published_at": "2025-11-04T18:45:11+08:00",
+      "title_zh": "精神导师斯瓦米·凯拉沙南德·吉里 (Swami Kailashanand Giri) 祝福新婚夫妇韦丹特·比尔拉 (Vedant Birla) 和泰加尔·库尔卡尼 (Tejal Kulkarni)。德西斯圣歌“哈哈”",
+      "title_en": "Spiritual Guru Swami Kailashanand Giri Blesses Newlyweds Vedant Birla & Tejal Kulkarni. Desis Chant ‘Har Ha",
+      "summary_zh": "精神导师斯瓦米·凯拉沙南德·吉里 (Swami Kailashanand Giri) 祝福新婚夫妇韦丹特·比尔拉 (Vedant Birla) 和泰加尔·库尔卡尼 (Tejal Kulkarni)。德西斯圣歌“哈哈”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/vedant-birla-tejal-kulkarnis-fairytale-wedding-is-setting-a-benchmark-for-the-shaadi-season-aa-ws-l-9679853.html",
+      "translation_status": "fallback",
+      "cluster_id": "2c9d5bcb9c052753",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

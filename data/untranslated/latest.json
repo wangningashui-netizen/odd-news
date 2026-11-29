@@ -1,4 +1,125 @@
 {
-  "date": "2026-11-28",
-  "items": []
+  "date": "2026-11-29",
+  "items": [
+    {
+      "id": "4121866f21a85d71",
+      "title_en": "Pune founder breaks down ₹1.1 lakh monthly expenses, spends up to ₹30,000 on quick commerce",
+      "summary_en": "A Pune-based founder revealed how he spent around ₹1.1 lakh a month on rent, groceries, fitness and lifestyle expenses.",
+      "title_zh": "Pune 创始人详细列出了每月 11 万卢比的开支，在快速商务方面的支出高达 3 万卢比",
+      "summary_zh": "一位来自浦那的创始人透露，他每月在房租、杂货、健身和生活开支上花费约 11 万卢比。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/pune-founder-breaks-down-1-1-lakh-monthly-expenses-spends-up-to-30-000-on-quick-commerce-101795914685934.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "db7e1661dafd49b6",
+      "title_en": "17-year-old AI startup founder reveals how LinkedIn helped him secure speaking opportunity at UN headquarters",
+      "summary_en": "A 17-year-old entrepreneur shared how networking on LinkedIn helped him secure an opportunity to speak at the UN.",
+      "title_zh": "17 岁人工智能初创公司创始人透露 LinkedIn 如何帮助他获得在联合国总部演讲的机会",
+      "summary_zh": "一位 17 岁的企业家分享了 LinkedIn 上的人际网络如何帮助他获得在联合国演讲的机会。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/17yearold-ai-startup-founder-reveals-how-linkedin-helped-him-secure-speaking-opportunity-at-un-headquarters-101795917397860.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "e2cba73a94996b34",
+      "title_en": "Woman Cuts Birthday Cake Mid-Air During Paragliding, Video Raises Safety Concerns",
+      "summary_en": "",
+      "title_zh": "女子滑翔伞期间在半空中切生日蛋糕，视频引发安全担忧",
+      "summary_zh": "女子滑翔伞期间在半空中切生日蛋糕，视频引发安全担忧",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/woman-cuts-birthday-cake-mid-air-during-paragliding-video-raises-safety-concerns-12391104",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "6725edb12eefc471",
+      "title_en": "Amid Bomb Threat, Diljit Dosanjh's Bengaluru Show to Go Ahead as Planned; Police Step Up Security",
+      "summary_en": "Diljit Dosanjh&#39;s Bengaluru concert will proceed as scheduled despite a bomb threat. Police have heightened security at NICE Grounds and Madavara Metro Station and launched a probe.",
+      "title_zh": "在炸弹威胁下，迪尔吉特·多桑吉 (Diljit Dosanjh) 的班加罗尔演出将按计划进行；警方加强保安",
+      "summary_zh": "尽管受到炸弹威胁，迪尔吉特·多桑吉 (Diljit Dosanjh) 的班加罗尔演唱会仍将如期举行。警方已加强 NICE Grounds 和 Madavara 地铁站的安保措施并展开调查。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/entertainment/amid-bomb-threat-diljit-dosanjh-s-bengaluru-show-to-go-ahead-as-planned-police-step-up-security-2026-11-28-142092",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "1b852566d9fb9266",
+      "title_en": "A New Chapter In Building An Egalitarian Society In Uttar Pradesh",
+      "summary_en": "By Digvijay Singh, Assistant Professor, University of Delhi, and Founding Director, House of Political Empowerment Research and Innovation Foundation., India News, Times Now",
+      "title_zh": "北方邦建设平等社会的新篇章",
+      "summary_zh": "作者：Digvijay Singh，德里大学助理教授，政治赋权研究与创新基金会创始主任，印度新闻，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/a-new-chapter-in-building-an-egalitarian-society-in-uttar-pradesh-article-156580575",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "54bb7b7f389d6563",
+      "title_en": "Pakistan's Chinese Submarine Gamble: How An Engine Problem Could Blow Its Stealth",
+      "summary_en": "Pakistan's new Hangor-class submarines, ordered from China in 2015, face significant stealth challenges due to their diesel engines., India News, Times Now",
+      "title_zh": "巴基斯坦的中国潜艇赌博：发动机问题如何破坏其隐形能力",
+      "summary_zh": "巴基斯坦于 2015 年从中国订购的新型汉戈尔级潜艇由于采用柴油发动机而面临重大的隐身挑战。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/pakistans-chinese-submarine-gamble-how-an-engine-problem-could-blow-its-stealth-article-156580822",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "68e1fbe2933233a0",
+      "title_en": "Diljit Dosanjh Mumbai Concert: Two People Arrested After Testing Positive For Drugs - Report",
+      "summary_en": "At Diljit Dosanjh's Mumbai concert, two people tested positive for drugs and were later arrested. The Anti-Narcotics Cell checked around 40 attendees for drugs amid heavy security on November 27, 2026., Bollywood, Times Now",
+      "title_zh": "Diljit Dosanjh 孟买音乐会：两人因毒品检测呈阳性而被捕 - 报告",
+      "summary_zh": "在迪尔吉特·多桑吉 (Diljit Dosanjh) 的孟买音乐会上，两人毒品检测呈阳性，随后被捕。 2026 年 11 月 27 日，缉毒小组在戒备森严的情况下检查了约 40 名与会者是否携带毒品。，宝莱坞，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/diljit-dosanjh-mumbai-concert-two-people-arrested-after-testing-positive-for-drugs-report-article-156580936",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "9651f12874ff7877",
+      "title_en": "Can Sleeping In Poorly Ventilated Rooms Expose You To A Hidden Cancer Risk?",
+      "summary_en": "Poorly ventilated rooms may harbour radon, an invisible radioactive gas linked to lung cancer. Experts explain how it enters homes, who faces greater risks and how testing can help reduce exposure., Health, Times Now",
+      "title_zh": "在通风不良的房间睡觉会让您面临隐藏的癌症风险吗？",
+      "summary_zh": "通风不良的房间可能含有氡气，这是一种与肺癌有关的不可见放射性气体。专家解释了它如何进入家庭、谁面临更大的风险以及测试如何帮助减少接触。, 健康, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/health/can-sleeping-in-poorly-ventilated-rooms-expose-you-to-a-hidden-cancer-risk-article-156576357",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "9cf9baccb33cadd2",
+      "title_en": "NEET-UG 2026: CJP Writes To Centre Over Compensation Policy Ahead Of Nov 30 SC Deadline",
+      "summary_en": "The Cockroach Janta Party has written to the government, urging immediate action on a Supreme Court ruling regarding compensation for NEET-related student suicides., India News, Times Now",
+      "title_zh": "NEET-UG 2026：CJP 在 11 月 30 日 SC 截止日期之前就补偿政策致函中心",
+      "summary_zh": "蟑螂简塔党已写信给政府，敦促立即对最高法院关于尼特族学生自杀赔偿的裁决采取行动。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/neet-ug-2026-cjp-writes-to-centre-over-compensation-policy-ahead-of-nov-30-sc-deadline-article-156580928",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "ae7d9f645dfe4bb2",
+      "title_en": "Has AI Cracked The Code? Secret Breakthrough Could Put Banks, Governments At Risk",
+      "summary_en": "Leading computer scientists are concerned that advancements in AI could undermine the security of banks and governments by solving longstanding mathematical problems related to cryptography. , World News, Times Now",
+      "title_zh": "人工智能破解了密码吗？秘密突破可能使银行和政府面临风险",
+      "summary_zh": "领先的计算机科学家担心，人工智能的进步可能会通过解决与密码学相关的长期数学问题来破坏银行和政府的安全。 , 世界新闻, 时代现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/world/has-ai-cracked-the-code-secret-breakthrough-could-put-banks-governments-at-risk-article-156581322",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "bfd1d8a6cba381fd",
+      "title_en": "DMK Backs Delimitation Bill, Gets Separate Seating Away From Cong In Lok Sabha",
+      "summary_en": "The DMK has declared its support for the Centre’s Delimitation and Women's Reservation Bills, leading to a separate seating arrangement for its 22 MPs in the Lok Sabha., India News, Times Now",
+      "title_zh": "DMK 支持划界法案，在 Lok Sabha 获得与 Cong 分开的席位",
+      "summary_zh": "DMK 宣布支持该中心的划界和妇女保留法案，从而为其 22 名议员在人民院进行单独的座位安排。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/dmk-backs-delimitation-bill-gets-separate-seating-away-from-cong-in-lok-sabha-article-156580736",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "c4554157de56f097",
+      "title_en": "US Navy Moves Ahead With Nuclear-Armed Cruise Missile for Attack Submarines",
+      "summary_en": "Raytheon says it has a US Navy deal to move its nuclear-armed cruise missile concept into a \"focused development phase,\" bringing back a capability the US retired in 2013. , US News, Times Now",
+      "title_zh": "美国海军推进攻击潜艇核武装巡航导弹",
+      "summary_zh": "雷神公司表示，它与美国海军达成了一项协议，将其核武装巡航导弹概念转入“重点开发阶段”，恢复美国于 2013 年退役的能力。, 美国新闻, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/world/us/us-news/us-navy-moves-ahead-with-nuclear-armed-cruise-missile-for-attack-submarines-article-156581067",
+      "source": "Times Now Viral"
+    }
+  ]
 }

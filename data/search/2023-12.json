@@ -1,7 +1,29 @@
 {
   "month": "2023-12",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "33ee8713effc14c0",
+      "date": "2023-12-09",
+      "published_at": "2023-12-09T17:11:34+08:00",
+      "title_zh": "罕见视频显示 1928 年的英属印度护照",
+      "title_en": "Rare Video Shows British Indian Passport From 1928",
+      "summary_zh": "罕见视频显示 1928 年的英属印度护照",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/rare-video-shows-british-indian-passport-from-1928-8696961.html",
+      "translation_status": "fallback",
+      "cluster_id": "33ee8713effc14c0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "4f12693117aae7c5",
       "date": "2023-12-01",

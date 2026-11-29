@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -130,6 +130,28 @@
       "url": "https://www.news18.com/viral/this-is-a-hindu-nation-bjp-leader-storms-lenskart-store-applies-tilak-to-staff-video-ws-l-10046539.html",
       "translation_status": "fallback",
       "cluster_id": "f0145f023365a12b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a967d57c168b0ae9",
+      "date": "2026-04-14",
+      "published_at": "2026-04-14T23:32:27+08:00",
+      "title_zh": "海得拉巴最高的 10 座建筑：一座巨型塔楼将远远高于其他建筑",
+      "title_en": "Top 10 Tallest Buildings In Hyderabad: One Mega Tower Is Set To Rise Far Above The Rest",
+      "summary_zh": "海得拉巴最高的 10 座建筑：一座巨型塔楼将远远高于其他建筑",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/top-10-tallest-buildings-in-hyderabad-one-mega-tower-is-set-to-rise-far-above-the-rest-ws-el-10033025.html",
+      "translation_status": "fallback",
+      "cluster_id": "a967d57c168b0ae9",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

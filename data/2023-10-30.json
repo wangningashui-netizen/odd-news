@@ -1,0 +1,32 @@
+{
+  "date": "2023-10-30",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "390e9f8e67856d42",
+      "url": "https://www.news18.com/viral/construction-resumes-at-jeddah-tower-the-worlds-next-tallest-building-8639896.html",
+      "title_en": "Construction Resumes At Jeddah Tower, The World's Next Tallest Building",
+      "title_zh": "世界第二高楼吉达塔恢复施工",
+      "summary_en": "",
+      "summary_zh": "世界第二高楼吉达塔恢复施工",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-10-30T14:55:32+08:00",
+      "fetched_at": "2026-11-29T11:37:14+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "390e9f8e67856d42",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

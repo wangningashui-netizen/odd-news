@@ -1,7 +1,29 @@
 {
   "month": "2025-05",
-  "count": 2,
+  "count": 3,
   "items": [
+    {
+      "id": "ad5f364a66f92302",
+      "date": "2025-05-23",
+      "published_at": "2025-05-23T15:43:32+08:00",
+      "title_zh": "金奈住宅下发现二战炸弹，再次引发人们对日本轰炸马德拉斯的兴趣",
+      "title_en": "World War II Bomb Found Beneath Chennai Home Renews Interest In Japanese Bombing Of Madras",
+      "summary_zh": "金奈住宅下发现二战炸弹，再次引发人们对日本轰炸马德拉斯的兴趣",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://www.news18.com/viral/world-war-ii-bomb-found-beneath-chennai-home-renews-interest-in-japanese-bombing-of-madras-ws-dkl-9349177.html",
+      "translation_status": "fallback",
+      "cluster_id": "ad5f364a66f92302",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "67516011e3badb5b",
       "date": "2025-05-21",
