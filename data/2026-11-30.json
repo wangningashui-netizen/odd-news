@@ -1,8 +1,901 @@
 {
   "date": "2026-11-30",
   "timezone": "Asia/Shanghai",
-  "count": 19,
+  "count": 26,
   "items": [
+    {
+      "id": "f581a35072822e89",
+      "url": "https://x.com/DrSJaishankar/status/2127388758660321682",
+      "title_en": "🇮🇳’s robust Growth Story India’s impressive 7.9% real GDP growth in Q2 of FY 2026–27 reflects the strength, resilience & direction of India’s economy. Under PM @narendramodi ji’s visionary leadership, India continues to overcome global headwinds, strengthen its economic foundations and remain a driv",
+      "title_zh": "外长苏杰生晒成绩单：印度二季度GDP实际增长7.9%",
+      "summary_en": "🇮🇳’s robust Growth Story\n\nIndia’s impressive 7.9% real GDP growth in Q2 of FY 2026–27 reflects the strength, resilience & direction of India’s economy. \n\nUnder PM @narendramodi ji’s visionary leadership, India continues to overcome global headwinds, strengthen its economic foundations and remain a driver of global growth & prosperity.",
+      "summary_zh": "印度外长苏杰生发帖称，2026–27财年第二季度印度实际GDP增长7.9%，说这体现了经济的韧性，并归功于莫迪的领导。评论区有人嘲讽，有人追问各项福利补贴的开支。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/photo-1.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T21:06:19+08:00",
+      "fetched_at": "2026-12-01T06:39:55+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127388758660321682",
+        "lang": "en",
+        "text": "🇮🇳’s robust Growth Story\n\nIndia’s impressive 7.9% real GDP growth in Q2 of FY 2026–27 reflects the strength, resilience & direction of India’s economy. \n\nUnder PM @narendramodi ji’s visionary leadership, India continues to overcome global headwinds, strengthen its economic foundations and remain a driver of global growth & prosperity.",
+        "author": {
+          "name": "Dr. S. Jaishankar",
+          "username": "DrSJaishankar",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2054595946550525952/FZ_aqzRF_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatar.jpg"
+        },
+        "created_at": "2026-11-30T13:06:19.000Z",
+        "public_metrics": {
+          "reply_count": 178,
+          "repost_count": 1048,
+          "like_count": 6509,
+          "quote_count": 28,
+          "bookmark_count": 62,
+          "impression_count": 62466
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/photo-1.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/DrSJaishankar/status/2127388758660321682",
+        "ytdlp_command": "yt-dlp https://x.com/DrSJaishankar/status/2127388758660321682",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127431698707341766",
+            "author": {
+              "name": "SoulConnect",
+              "username": "SoulConnectIndi",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2108525509932105728/txDb9SEq_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/SoulConnectIndi.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi SAID THE INTERNATIONAL LIAR. 🤡 https://t.co/h4IaYEua05",
+            "created_at": "2026-11-30T15:56:57.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 7,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 138
+            },
+            "in_reply_to_id": "2127388758660321682"
+          },
+          {
+            "id": "2127471474269385120",
+            "author": {
+              "name": "Baap bhi Jayega",
+              "username": "AkshayKhanna68",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2115123138535329795/RS91X8gu_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/AkshayKhanna68.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi His reality 😂 https://t.co/3UimCYLts2",
+            "created_at": "2026-11-30T18:35:00.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 4,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 34
+            },
+            "in_reply_to_id": "2127388758660321682"
+          },
+          {
+            "id": "2127444196252647881",
+            "author": {
+              "name": "JayaKumar",
+              "username": "medhajayakumar",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1809928336543510528/GA1_gJbQ_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/medhajayakumar.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi When  we don't grow we Blame external factors and when we grow we cteafut modi ..joke",
+            "created_at": "2026-11-30T16:46:37.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 3,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 125
+            },
+            "in_reply_to_id": "2127388758660321682"
+          },
+          {
+            "id": "2127455816223756503",
+            "author": {
+              "name": "Aniruddha",
+              "username": "aNr1857",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1432179132431880192/hibMj01v_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/aNr1857.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi What is the growth rate of freebies Mr Jaishankar?  2.7 lakh crores for PMGKAJ , 78,000 crores for PMAY , 63000 crores PM- Kisan schemes,  20,000 crores for PM surya ghar , 12,000 crores for PM Ujjwala yojana.... All schemes allocation projected to be increased for 26-27 by 10%",
+            "created_at": "2026-11-30T17:32:47.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 90
+            },
+            "in_reply_to_id": "2127388758660321682"
+          },
+          {
+            "id": "2127531090533605740",
+            "author": {
+              "name": "architect omr",
+              "username": "architectorsh5",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2067936785427013633/Xlqyiavo_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/architectorsh5.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi Protect Indian Democracy and Federalism!\n\nStates with lower revenue should not automatically receive more parliamentary seats. The Central Government must stop using South Indian states' tax contributions to politically benefit states like UP and Bihar.",
+            "created_at": "2026-11-30T22:31:54.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127388758660321682"
+          },
+          {
+            "id": "2127530870487605710",
+            "author": {
+              "name": "Hetalbahen Bhupendrakumar Patel",
+              "username": "bhupendrak97010",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2112665921902821377/CsizUeW-_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/bhupendrak97010.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi India will be suprem power country  of the world soon",
+            "created_at": "2026-11-30T22:31:01.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127388758660321682"
+          },
+          {
+            "id": "2127522386182386032",
+            "author": {
+              "name": "formula_echilibrului",
+              "username": "chem_peace1",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2121727796972036096/g_yBetRR_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/chem_peace1.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi https://t.co/dfSj6u46yy",
+            "created_at": "2026-11-30T21:57:18.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127388758660321682"
+          },
+          {
+            "id": "2127515852757152241",
+            "author": {
+              "name": "Lal salam Cockroaches",
+              "username": "Deeproot211",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2058265861820121088/SINNpgUI_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127388758660321682/avatars/Deeproot211.jpg"
+            },
+            "text": "@DrSJaishankar @narendramodi Later Indians be like over hype of GDP https://t.co/ZVDcCVCRWz",
+            "created_at": "2026-11-30T21:31:21.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 5
+            },
+            "in_reply_to_id": "2127388758660321682"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "83e8655da60a0d4945e06c6973d039cd6e20f9fd",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "f581a35072822e89",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "90cd518ee5821729",
+      "url": "https://x.com/rajnathsingh/status/2127381771050491923",
+      "title_en": "हमारे Young Scientists DRDO की बड़ी ताकत हैं। हमारी सरकार DRDO के Young Scientists की Creativity और Innovation को प्रोत्साहित करने के लिए निरंतर प्रयास कर रही है। उन्हें Leadership के अवसर देने और नए विचारों व Experimentation को बढ़ावा देने वाला वातावरण तैयार किया जा रहा है, ताकि वे देश की Future De",
+      "title_zh": "国防部长拉杰纳特·辛格：要给DRDO年轻科学家更多领导机会",
+      "summary_en": "हमारे Young Scientists DRDO की बड़ी ताकत हैं। हमारी सरकार DRDO के Young Scientists की Creativity और Innovation को प्रोत्साहित करने के लिए निरंतर प्रयास कर रही है। उन्हें Leadership के अवसर देने और नए विचारों व Experimentation को बढ़ावा देने वाला वातावरण तैयार किया जा रहा है, ताकि वे देश की Future Defence Technologies के विकास में महत्वपूर्ण भूमिका निभा सकें।",
+      "summary_zh": "印度国防部长拉杰纳特·辛格发视频称，年轻科学家是国防研究与发展组织（DRDO）的重要力量，政府在营造鼓励创新和试验的环境，让他们参与未来国防技术研发。评论区有人抱怨招考结果太慢、职位太少。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T20:38:33+08:00",
+      "fetched_at": "2026-12-01T06:40:07+08:00",
+      "tags": [
+        "军事政治",
+        "科技发明"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127381771050491923",
+        "lang": "hi",
+        "text": "हमारे Young Scientists DRDO की बड़ी ताकत हैं। हमारी सरकार DRDO के Young Scientists की Creativity और Innovation को प्रोत्साहित करने के लिए निरंतर प्रयास कर रही है। उन्हें Leadership के अवसर देने और नए विचारों व Experimentation को बढ़ावा देने वाला वातावरण तैयार किया जा रहा है, ताकि वे देश की Future Defence Technologies के विकास में महत्वपूर्ण भूमिका निभा सकें।",
+        "author": {
+          "name": "Rajnath Singh",
+          "username": "rajnathsingh",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2054969826700058625/i-bLXh6B_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatar.jpg"
+        },
+        "created_at": "2026-11-30T12:38:33.000Z",
+        "public_metrics": {
+          "reply_count": 19,
+          "repost_count": 95,
+          "like_count": 452,
+          "quote_count": 0,
+          "bookmark_count": 6,
+          "impression_count": 15537
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127381441684312064/vid/avc1/1280x720/cK8UY0-QdoYFPTDk.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-01T06:40:07+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/rajnathsingh/status/2127381771050491923",
+        "ytdlp_command": "yt-dlp https://x.com/rajnathsingh/status/2127381771050491923",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127456024286343624",
+            "author": {
+              "name": "gorelal kewat",
+              "username": "gorelalkewat",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127451910135558144/JTXSEHFL_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatars/gorelalkewat.jpg"
+            },
+            "text": "@rajnathsingh Hame TA ki bharti chahiye hame indian army ko or majbot banana h🙏🙏",
+            "created_at": "2026-11-30T17:33:37.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127381771050491923"
+          },
+          {
+            "id": "2127425305090646187",
+            "author": {
+              "name": "चंद्रभान सिंह‌ गवेल🇮🇳⚙️ 𝕩",
+              "username": "2Chandrabhan",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1704080356834770944/cIddPF-t_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatars/2Chandrabhan.jpg"
+            },
+            "text": "@rajnathsingh #शास्त्रार्थ_का_शंखनाद_क़िस्त18 \nअब तक का सबसे बड़ा रहस्य अब खुलने वाला है।\nदेखना न भूलें 29 नवंबर को शास्त्रार्थ का शंखनाद क़िस्त 18 शाम 07:30 बजे Sant Rampal Ji Maharaj YouTube Channel और साधना चैनल पर।\n\nSant RampalJi YouTube Channel https://t.co/yiwMlCwzVI",
+            "created_at": "2026-11-30T15:31:33.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127381771050491923"
+          },
+          {
+            "id": "2127468802086465637",
+            "author": {
+              "name": "OPI (Mr. Chelsea)",
+              "username": "OpinderP",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/833119615022686209/2z7ubpoj_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatars/OpinderP.jpg"
+            },
+            "text": "@rajnathsingh A puppet \nNebu mirchi defence minister",
+            "created_at": "2026-11-30T18:24:23.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 4
+            },
+            "in_reply_to_id": "2127381771050491923"
+          },
+          {
+            "id": "2127464382217257418",
+            "author": {
+              "name": "Manojvamsi",
+              "username": "Manojvamsi16",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/858923620860477440/jLDXJp7B_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatars/Manojvamsi16.jpg"
+            },
+            "text": "@rajnathsingh I wrote the DRDO CEPTAM 11 Tier 2 exam on June 15. Results were declared on November 16, too late. Less vacancies",
+            "created_at": "2026-11-30T18:06:49.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 4
+            },
+            "in_reply_to_id": "2127381771050491923"
+          },
+          {
+            "id": "2127461332064813369",
+            "author": {
+              "name": "Yuvi1998",
+              "username": "Yuvi77939169",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2001251589462609920/PDWlZjwi_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatars/Yuvi77939169.jpg"
+            },
+            "text": "@rajnathsingh Hire directly from IIT on good package",
+            "created_at": "2026-11-30T17:54:42.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 5
+            },
+            "in_reply_to_id": "2127381771050491923"
+          },
+          {
+            "id": "2127446695730696247",
+            "author": {
+              "name": "Er karan Singh (India)",
+              "username": "ErKaranSingh10",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2079243313543254018/QfidFg61_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatars/ErKaranSingh10.jpg"
+            },
+            "text": "@rajnathsingh Kahe ab modi aur shah ku twiit ko apne account se twit nhi krenge kyu scientist pr aa gye apne bahut achha kiya shah ke chkkr me apka bdnmi ho raha tha achha kiya duri bna kr desh brbd ho rha h election commission ko swatnr kijiye ap khud aawaz uthiye",
+            "created_at": "2026-11-30T16:56:32.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127381771050491923"
+          },
+          {
+            "id": "2127429628067496124",
+            "author": {
+              "name": "srinivasa rao",
+              "username": "sriniva21307671",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1506160644869193731/xjACTkBy_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127381771050491923/avatars/sriniva21307671.jpg"
+            },
+            "text": "@rajnathsingh 🙏Harihi Om🙏deham, dharmam, desham, Daivam🪷vande matharam👏negosri",
+            "created_at": "2026-11-30T15:48:43.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127381771050491923"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "ee7434bcc0a797084770745873301237bea7a398",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "90cd518ee5821729",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "576a45534d1e58b2",
+      "url": "https://x.com/narendramodi/status/2127368139671478286",
+      "title_en": "Canteen conversations... #Parliament https://t.co/vF9cibsa18",
+      "title_zh": "莫迪晒议会食堂“闲聊”视频，一天3.8万赞",
+      "summary_en": "Canteen conversations... #Parliament https://t.co/vF9cibsa18",
+      "summary_zh": "印度总理莫迪在X发布一段约55秒的议会食堂视频，配文只有“食堂里的对话…… #议会”。当时人民院正在审议宪法修正案和选区重划（Delimitation）法案。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T19:44:23+08:00",
+      "fetched_at": "2026-12-01T06:39:53+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127368139671478286",
+        "lang": "en",
+        "text": "Canteen conversations... #Parliament https://t.co/vF9cibsa18",
+        "author": {
+          "name": "Narendra Modi",
+          "username": "narendramodi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2090480155240378368/suu43duO_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatar.jpg"
+        },
+        "created_at": "2026-11-30T11:44:23.000Z",
+        "public_metrics": {
+          "reply_count": 1360,
+          "repost_count": 6608,
+          "like_count": 38324,
+          "quote_count": 456,
+          "bookmark_count": 1695,
+          "impression_count": 1628144
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127367872469188608/vid/avc1/1080x1920/VMHPyq5NmRYQf1fO.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-01T06:39:53+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/narendramodi/status/2127368139671478286",
+        "ytdlp_command": "yt-dlp https://x.com/narendramodi/status/2127368139671478286",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127501088123453631",
+            "author": {
+              "name": "PRADEEP PANDIT",
+              "username": "pradeep_indiaa",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1387659890127106049/GoDD9my4_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/pradeep_indiaa.jpg"
+            },
+            "text": "@narendramodi India needs direct democracy rather than indirect democracy and sending idiot in parliament on behalf of ourselves..India don’t need 850 idiots…",
+            "created_at": "2026-11-30T20:32:41.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 4
+            },
+            "in_reply_to_id": "2127368139671478286"
+          },
+          {
+            "id": "2127499192344166796",
+            "author": {
+              "name": "YugPurush",
+              "username": "shivlahri18",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2042593487535669249/RKDOZF0z_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/shivlahri18.jpg"
+            },
+            "text": "@narendramodi मोदी की नई पुस्तक, जिसमे उसका महिला प्रेम काफ़ी विस्तृत तरीके से दर्शाया गया है, देखना ये पुस्तक सहारा के रेगिस्तान में सारे ऊँट 🐪 भी ख़रीदकर पढ़ेंगे 😁😁😁 https://t.co/Vze3qQjhVs",
+            "created_at": "2026-11-30T20:25:09.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 4
+            },
+            "in_reply_to_id": "2127368139671478286"
+          },
+          {
+            "id": "2127496403215937806",
+            "author": {
+              "name": "krishanpal Prajapati",
+              "username": "Krishnpalpraja",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2124071150473068545/-DuYk4Dq_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/Krishnpalpraja.jpg"
+            },
+            "text": "@narendramodi https://t.co/DALreDLfp5",
+            "created_at": "2026-11-30T20:14:04.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 3
+            },
+            "in_reply_to_id": "2127368139671478286"
+          },
+          {
+            "id": "2127494676693332233",
+            "author": {
+              "name": "Sandra Wilson",
+              "username": "SandraWils1009",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2122882178753409024/wGVio02C_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/SandraWils1009.jpg"
+            },
+            "text": "@narendramodi Just act with your conscience Modi ji and all others sitting in that canteen. God is watching and whatever you sow you will reap.. nothing else!.",
+            "created_at": "2026-11-30T20:07:12.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 39
+            },
+            "in_reply_to_id": "2127368139671478286"
+          },
+          {
+            "id": "2127490454547833022",
+            "author": {
+              "name": "शेखावत साहब⚕️",
+              "username": "gswat8426",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1971242933065076736/o9bIB6VJ_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/gswat8426.jpg"
+            },
+            "text": "@narendramodi भाई आपने कौनसा घर के पेसे से parliament बनाया है जनता के खून पसीने की टैक्स की कमाई है महामानव बता एसे रहे हैं जेसे घर से पेसे लेके बना दिया हो",
+            "created_at": "2026-11-30T19:50:25.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 9
+            },
+            "in_reply_to_id": "2127368139671478286"
+          },
+          {
+            "id": "2127476664083030053",
+            "author": {
+              "name": "Rohit Desale",
+              "username": "DesaleRohit_",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1639969050095648770/yHPmEv_Z_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/DesaleRohit_.jpg"
+            },
+            "text": "@narendramodi Biwi ko chhod ke bhaag gaya aur ab women reservation ki baat kar raha hai!",
+            "created_at": "2026-11-30T18:55:37.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 11
+            },
+            "in_reply_to_id": "2127368139671478286"
+          },
+          {
+            "id": "2127530674752250358",
+            "author": {
+              "name": "🇮🇳PALOJU JAI SRIRAM🇮🇳PSSPPP🇮🇳FILM🎬DIRECTOR",
+              "username": "jai_paloju",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/993146924936060928/MX97nAWs_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/jai_paloju.jpg"
+            },
+            "text": "@narendramodi 🇮🇳🔥🚩🙏. Bhartiya vasiyon sacche Imandar Bharat ke Pradhanmantri Modi ji Bhajpa ki sarkar mahilaon ko bahanon ko betiyon ko Itni Badi pradanyata Dene Ka vajah Mahila ko aadar karna Hamari Sanatan Dharm ki Parampara Hai Hamari Astitva hai aur Hamari vasiyat hai 🇮🇳🔥🚩🙏 https://t.co/W8SIH1rjCv",
+            "created_at": "2026-11-30T22:30:15.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127368139671478286"
+          },
+          {
+            "id": "2127530093207839102",
+            "author": {
+              "name": "🇮🇳PALOJU JAI SRIRAM🇮🇳PSSPPP🇮🇳FILM🎬DIRECTOR",
+              "username": "jai_paloju",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/993146924936060928/MX97nAWs_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127368139671478286/avatars/jai_paloju.jpg"
+            },
+            "text": "@narendramodi 🙏🚩🔥🇮🇳 నిస్వార్ధమైన సేవ భారత స్వాతంత్రం తర్వాత ఇంత పెద్ద గౌరవాన్ని ఇస్తున్న ఏకైక ప్రభుత్వము భారతీయజనతాపార్టీ శ్రీ నరేంద్ర దామోదర్ దాస్ మోడీ గారు హిందూ సనాతన ధర్మాన్ని భారతీయ సభ్యతను సువర్ణ అక్షరాలతో అమెండ్మెంట్ బిల్ శుభాకాంక్షలు మహిళలకు చెల్లెండ్లు తల్లులు కూతుర్లకు🇮🇳 PSSPPP 🇮🇳 https://t.co/ZECtlqMDY3",
+            "created_at": "2026-11-30T22:27:56.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127368139671478286"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "dbcef62ebbefd5bfeae08abb1529a9c111252f89",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "576a45534d1e58b2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "a87023102facfd28",
+      "url": "https://x.com/mid_day/status/2127346259895980465",
+      "title_en": "An elephant calf climbed to the first floor of a building at Narangi Military Station in Guwahati, prompting its mother to search for it. The unusual incident was shared by Army veteran Lieutenant Colonel Sushil Singh Sheoran on X. The mother and calf were eventually reunited. The military station, ",
+      "title_zh": "小象爬上军营楼房二楼，象妈妈在楼下到处找",
+      "summary_en": "An elephant calf climbed to the first floor of a building at Narangi Military Station in Guwahati, prompting its mother to search for it. The unusual incident was shared by Army veteran Lieutenant Colonel Sushil Singh Sheoran on X.\n\nThe mother and calf were eventually reunited. The military station, located near Amchang Wildlife Sanctuary, regularly witnesses elephant movement, highlighting the challenges of human-wildlife coexistence.",
+      "summary_zh": "在古瓦哈蒂的纳朗吉军营，一头小象爬上了一栋楼的二楼，象妈妈在楼下四处寻找。视频由退役陆军中校苏希尔·辛格·谢奥兰在X上分享，母子最后团聚。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127346259895980465/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T18:17:27+08:00",
+      "fetched_at": "2026-12-01T06:40:16+08:00",
+      "tags": [
+        "动物",
+        "奇人奇事"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127346259895980465",
+        "lang": "en",
+        "text": "An elephant calf climbed to the first floor of a building at Narangi Military Station in Guwahati, prompting its mother to search for it. The unusual incident was shared by Army veteran Lieutenant Colonel Sushil Singh Sheoran on X.\n\nThe mother and calf were eventually reunited. The military station, located near Amchang Wildlife Sanctuary, regularly witnesses elephant movement, highlighting the challenges of human-wildlife coexistence.",
+        "author": {
+          "name": "Mid Day",
+          "username": "mid_day",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2058821745042444288/4Q4PwY_4_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127346259895980465/avatar.jpg"
+        },
+        "created_at": "2026-11-30T10:17:27.000Z",
+        "public_metrics": {
+          "reply_count": 0,
+          "repost_count": 1,
+          "like_count": 6,
+          "quote_count": 0,
+          "bookmark_count": 1,
+          "impression_count": 1080
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127346259895980465/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127346037094543360/vid/avc1/1080x1920/LNT8dhd-_ndQaj6m.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-01T06:40:16+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/mid_day/status/2127346259895980465",
+        "ytdlp_command": "yt-dlp https://x.com/mid_day/status/2127346259895980465",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127346259895980465/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [],
+        "replies_omitted": 0,
+        "content_sha": "40e05fc0e9b9eba436ed6413668ddfe614bedf90",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "a87023102facfd28",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "4681ad2f97968b93",
+      "url": "https://x.com/rushlane/status/2127319238503497802",
+      "title_en": "Mahindra’s Ethanol Flex Fuel Tractor made its public debut at Agrovision 2026 in Nagpur. Based on the 49 hp Yuvo Tech+, it runs on ethanol-petrol blends. Mahindra also showcased the NOVO 605 DI PS 4WD and OJA 2130. #MahindraTractors #Agrovision2026 #RushLane https://t.co/SUIkmDS8VV",
+      "title_zh": "马恒达乙醇灵活燃料拖拉机在那格浦尔首次亮相",
+      "summary_en": "Mahindra’s Ethanol Flex Fuel Tractor made its public debut at Agrovision 2026 in Nagpur. \n\nBased on the 49 hp Yuvo Tech+, it runs on ethanol-petrol blends. Mahindra also showcased the NOVO 605 DI PS 4WD and OJA 2130.\n\n#MahindraTractors #Agrovision2026 #RushLane https://t.co/SUIkmDS8VV",
+      "summary_zh": "据RushLane，马恒达的乙醇灵活燃料拖拉机在那格浦尔Agrovision 2026农业展上首次公开亮相。这台拖拉机基于49马力的Yuvo Tech+，可以烧乙醇汽油混合燃料。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127319238503497802/photo-1.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T16:30:04+08:00",
+      "fetched_at": "2026-12-01T06:40:11+08:00",
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127319238503497802",
+        "lang": "en",
+        "text": "Mahindra’s Ethanol Flex Fuel Tractor made its public debut at Agrovision 2026 in Nagpur. \n\nBased on the 49 hp Yuvo Tech+, it runs on ethanol-petrol blends. Mahindra also showcased the NOVO 605 DI PS 4WD and OJA 2130.\n\n#MahindraTractors #Agrovision2026 #RushLane https://t.co/SUIkmDS8VV",
+        "author": {
+          "name": "RushLane",
+          "username": "rushlane",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1560301981977042945/DFc7d22O_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127319238503497802/avatar.jpg"
+        },
+        "created_at": "2026-11-30T08:30:04.000Z",
+        "public_metrics": {
+          "reply_count": 0,
+          "repost_count": 0,
+          "like_count": 13,
+          "quote_count": 0,
+          "bookmark_count": 1,
+          "impression_count": 1402
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2127319238503497802/photo-1.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/rushlane/status/2127319238503497802",
+        "ytdlp_command": "yt-dlp https://x.com/rushlane/status/2127319238503497802",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127319238503497802/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [],
+        "replies_omitted": 0,
+        "content_sha": "3e572523f7e1604c3248f1730c62a83470b9a3dc",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "4681ad2f97968b93",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "994c7760044b3060",
+      "url": "https://x.com/ndtv/status/2127308747190235183",
+      "title_en": "Thief Seeks God's Blessings Before Robbing Farmhouse, CCTV Video Goes Viral https://t.co/JwfbbUUGu9",
+      "title_zh": "小偷动手前先拜神祈福，监控拍下全过程",
+      "summary_en": "Thief Seeks God's Blessings Before Robbing Farmhouse, CCTV Video Goes Viral https://t.co/JwfbbUUGu9",
+      "summary_zh": "NDTV发布一段监控视频：一名小偷在偷一处农舍之前，先向神像祈求保佑，然后才动手。视频在网上疯传。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127308747190235183/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T15:48:23+08:00",
+      "fetched_at": "2026-12-01T06:40:14+08:00",
+      "tags": [
+        "犯罪法律",
+        "奇人奇事"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127308747190235183",
+        "lang": "en",
+        "text": "Thief Seeks God's Blessings Before Robbing Farmhouse, CCTV Video Goes Viral https://t.co/JwfbbUUGu9",
+        "author": {
+          "name": "NDTV",
+          "username": "ndtv",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2088619391072313344/klvKZ14z_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127308747190235183/avatar.jpg"
+        },
+        "created_at": "2026-11-30T07:48:23.000Z",
+        "public_metrics": {
+          "reply_count": 1,
+          "repost_count": 2,
+          "like_count": 16,
+          "quote_count": 0,
+          "bookmark_count": 1,
+          "impression_count": 7990
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127308747190235183/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127308554495528960/vid/avc1/1080x1920/KRRzqUsuSG1l2MIV.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-01T06:40:14+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/ndtv/status/2127308747190235183",
+        "ytdlp_command": "yt-dlp https://x.com/ndtv/status/2127308747190235183",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127308747190235183/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127325868683055355",
+            "author": {
+              "name": "SANTHOSH",
+              "username": "thomascochie",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2108998394702397440/lV_RSSdt_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127308747190235183/avatars/thomascochie.jpg"
+            },
+            "text": "@ndtv EVEN THIEF'S SEEKS GOD'S HELP...Before starting their risky &amp; adventurous Profession Watch....😜",
+            "created_at": "2026-11-30T08:56:25.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 14
+            },
+            "in_reply_to_id": "2127308747190235183"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "12e024ffe9f83dbf669248134785c5c4b4edcf43",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "994c7760044b3060",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "af6c8155e9f93df1",
       "url": "https://www.timesnownews.com/business-economy/markets/stock-market-today-november-30-sensex-jumps-over-700-points-gdp-data-rbi-policy-and-oil-in-focus-article-156586229",
@@ -102,6 +995,70 @@
       "cluster_id": "3d6d2b2afc0171f2",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "e692554de49122b2",
+      "url": "https://x.com/IndiaToday/status/2127239121362178461",
+      "title_en": "A dowry dispute in Meerut's Gyanpur village led to the end of two engagements after the groom's family allegedly demanded a Maruti Fronx car. The bride's family, unable to meet the demand, invited the groom's family over and handed them a yellow toy Scorpio instead. The groom's family reportedly thr",
+      "title_zh": "男方索要汽车当嫁妆，女方家递上一辆黄色玩具车",
+      "summary_en": "A dowry dispute in Meerut's Gyanpur village led to the end of two engagements after the groom's family allegedly demanded a Maruti Fronx car. The bride's family, unable to meet the demand, invited the groom's family over and handed them a yellow toy Scorpio instead. The groom's family reportedly threw the toy car away and left. A video of the incident has gone viral on social media.\n\n#Meerut #Dowry #DowryDemand #UttarPradesh #ViralVideo #IndiaTodaySocial",
+      "summary_zh": "北方邦密拉特（Meerut）吉安普尔村，男方家庭据称索要一辆铃木Fronx汽车当嫁妆。女方家拿不出来，就把男方请上门，递给他们一辆黄色玩具斯科皮奥。男方据称把玩具车扔掉走人，两门亲事都告吹，视频在网上疯传。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127239121362178461/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-11-30T11:11:43+08:00",
+      "fetched_at": "2026-12-01T06:40:18+08:00",
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127239121362178461",
+        "lang": "en",
+        "text": "A dowry dispute in Meerut's Gyanpur village led to the end of two engagements after the groom's family allegedly demanded a Maruti Fronx car. The bride's family, unable to meet the demand, invited the groom's family over and handed them a yellow toy Scorpio instead. The groom's family reportedly threw the toy car away and left. A video of the incident has gone viral on social media.\n\n#Meerut #Dowry #DowryDemand #UttarPradesh #ViralVideo #IndiaTodaySocial",
+        "author": {
+          "name": "IndiaToday",
+          "username": "IndiaToday",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2018221822471495680/N4dSGrXM_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127239121362178461/avatar.jpg"
+        },
+        "created_at": "2026-11-30T03:11:43.000Z",
+        "public_metrics": {
+          "reply_count": 0,
+          "repost_count": 7,
+          "like_count": 35,
+          "quote_count": 1,
+          "bookmark_count": 6,
+          "impression_count": 8488
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127239121362178461/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127239071936520192/vid/avc1/720x1280/YJbKnDbCU-t2cYh2.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-01T06:40:18+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/IndiaToday/status/2127239121362178461",
+        "ytdlp_command": "yt-dlp https://x.com/IndiaToday/status/2127239121362178461",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127239121362178461/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [],
+        "replies_omitted": 0,
+        "content_sha": "c2e550f6b4209d56d0dda305fe893f6367a3e9b9",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "3220b89d5d2681b4",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "ff8e59b2c1ed35f5",
@@ -225,8 +1182,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "3220b89d5d2681b4",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "eb22816c5dd6d565",
@@ -395,7 +1352,7 @@
       "region": "印度",
       "source_region": "印度",
       "published_at": "2026-11-30T02:16:37+08:00",
-      "fetched_at": "2026-11-30T06:31:48+08:00",
+      "fetched_at": "2026-12-01T06:39:30+08:00",
       "tags": [
         "军事政治"
       ],
@@ -634,7 +1591,7 @@
       "region": "印度",
       "source_region": "印度",
       "published_at": "2026-11-30T01:54:19+08:00",
-      "fetched_at": "2026-11-30T06:31:55+08:00",
+      "fetched_at": "2026-12-01T06:39:31+08:00",
       "tags": [
         "军事政治"
       ],
@@ -664,7 +1621,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127098847658909853/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127098802494660608/vid/avc1/1080x1364/-n49ATyiUd_atVXf.mp4?tag=29",
-        "video_url_resolved_at": "2026-11-30T06:31:55+08:00",
+        "video_url_resolved_at": "2026-12-01T06:39:31+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/KirenRijiju/status/2127098847658909853",
@@ -824,7 +1781,7 @@
       "region": "印度",
       "source_region": "印度",
       "published_at": "2026-11-30T00:55:32+08:00",
-      "fetched_at": "2026-11-30T06:32:02+08:00",
+      "fetched_at": "2026-12-01T06:39:33+08:00",
       "tags": [
         "军事政治",
         "犯罪法律"
@@ -855,7 +1812,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127084053111373916/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127083703386222592/vid/avc1/1920x1080/KoQBWWVjjSrPEWJO.mp4?tag=29",
-        "video_url_resolved_at": "2026-11-30T06:32:02+08:00",
+        "video_url_resolved_at": "2026-12-01T06:39:33+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/ysjagan/status/2127084053111373916",
