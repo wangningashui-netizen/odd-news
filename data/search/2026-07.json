@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "ec9cd3d5db257200",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/google-or-microsoft-bengaluru-techie-shares-the-biggest-difference-after-working-at-both-ws-l-10210199.html",
       "translation_status": "fallback",
       "cluster_id": "305b012fd0cd20bf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9df59614a03a28eb",
+      "date": "2026-07-13",
+      "published_at": "2026-07-13T19:24:13+08:00",
+      "title_zh": "经理命令员工休息日登录，她的回复引发网上热议",
+      "title_en": "Manager Orders Employee To Log In On Her Day Off, Her Reply Sparks Massive Debate Online",
+      "summary_zh": "经理命令员工休息日登录，她的回复引发网上热议",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/employee-refuses-to-show-up-on-her-day-off-without-extra-pay-internet-says-indian-work-culture-is-the-worst-ws-l-10208705.html",
+      "translation_status": "fallback",
+      "cluster_id": "9df59614a03a28eb",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

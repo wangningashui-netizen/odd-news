@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -240,6 +240,28 @@
       "url": "https://www.news18.com/viral/poor-kid-got-exhausted-viral-school-video-shows-student-switching-hands-to-fan-busy-teacher-10023233.html",
       "translation_status": "fallback",
       "cluster_id": "30019af90fdc08cd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "18061f540290176f",
+      "date": "2026-04-04",
+      "published_at": "2026-04-04T13:31:18+08:00",
+      "title_zh": "复古魅力：1800 年代末和 1900 年初发明的最具创新性（也是最奇异）的美容小工具",
+      "title_en": "Vintage Glamour: The Most Innovative (And Bizarre) Beauty Gadgets Invented In The Late 1800s And Early 1900",
+      "summary_zh": "复古魅力：1800 年代末和 1900 年初发明的最具创新性（也是最奇异）的美容小工具",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/vintage-glamour-the-most-innovative-and-bizarre-beauty-gadgets-invented-in-the-late-1800s-and-early-1900s-ws-l-10013927.html",
+      "translation_status": "fallback",
+      "cluster_id": "18061f540290176f",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,7 +1,29 @@
 {
   "month": "2026-06",
-  "count": 7,
+  "count": 8,
   "items": [
+    {
+      "id": "0be638800a1b4406",
+      "date": "2026-06-28",
+      "published_at": "2026-06-28T15:32:10+08:00",
+      "title_zh": "IIT 德里毕业生拒绝了日本公司为追逐 IPS 梦想而提供的 35 卢比 LPA 工作邀请；互联网称之为“Ins”",
+      "title_en": "IIT Delhi Graduate Rejected ₹35 LPA Job Offer From Japanese Firm To Chase IPS Dream; Internet Calls It 'Ins",
+      "summary_zh": "IIT 德里毕业生拒绝了日本公司为追逐 IPS 梦想而提供的 35 卢比 LPA 工作邀请；互联网称之为“Ins”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/iit-delhi-graduate-rejected-35-lpa-job-offer-from-japanese-firm-to-chase-ips-dream-internet-calls-it-inspirational-ws-l-10178123.html",
+      "translation_status": "fallback",
+      "cluster_id": "0be638800a1b4406",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "0a12c8bac69cd9cf",
       "date": "2026-06-22",

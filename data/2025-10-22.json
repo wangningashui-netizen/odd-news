@@ -1,0 +1,32 @@
+{
+  "date": "2025-10-22",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "f19b98ff44dd9bea",
+      "url": "https://www.news18.com/viral/ghodbunder-road-next-f1-fans-cant-keep-calm-as-redbull-car-zooms-past-mumbais-sea-link-video-aa-ws-l-9651631.html",
+      "title_en": "‘Ghodbunder Road Next’: F1 Fans Can’t Keep Calm As Redbull Car Zooms Past Mumbai’s Sea Link | Video",
+      "title_zh": "“Ghodbunder Road Next”：当红牛赛车驶过孟买的 Sea Link 时，F1 车迷们无法保持冷静 |视频",
+      "summary_en": "",
+      "summary_zh": "“Ghodbunder Road Next”：当红牛赛车驶过孟买的 Sea Link 时，F1 车迷们无法保持冷静 |视频",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-10-22T17:05:55+08:00",
+      "fetched_at": "2026-11-30T12:04:34+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f19b98ff44dd9bea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

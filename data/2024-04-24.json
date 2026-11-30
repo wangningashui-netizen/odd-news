@@ -1,0 +1,32 @@
+{
+  "date": "2024-04-24",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "c77ae2365efca653",
+      "url": "https://www.news18.com/viral/leave-pending-works-and-come-this-2015-wedding-card-in-haryanvi-is-making-internet-go-rofl-8864178.html",
+      "title_en": "'Leave Pending Works And Come': This 2015 Wedding Card In Haryanvi Is Making Internet Go ROFL",
+      "title_zh": "“留下待处理的作品，来吧”：Haryanvi 的这张 2015 年婚礼卡正在让互联网走向 ROFL",
+      "summary_en": "",
+      "summary_zh": "“留下待处理的作品，来吧”：Haryanvi 的这张 2015 年婚礼卡正在让互联网走向 ROFL",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-04-24T12:59:29+08:00",
+      "fetched_at": "2026-11-30T12:04:34+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c77ae2365efca653",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

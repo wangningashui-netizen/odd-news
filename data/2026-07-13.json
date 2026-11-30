@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-13",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9df59614a03a28eb",
+      "url": "https://www.news18.com/viral/employee-refuses-to-show-up-on-her-day-off-without-extra-pay-internet-says-indian-work-culture-is-the-worst-ws-l-10208705.html",
+      "title_en": "Manager Orders Employee To Log In On Her Day Off, Her Reply Sparks Massive Debate Online",
+      "title_zh": "经理命令员工休息日登录，她的回复引发网上热议",
+      "summary_en": "",
+      "summary_zh": "经理命令员工休息日登录，她的回复引发网上热议",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-13T19:24:13+08:00",
+      "fetched_at": "2026-11-30T12:04:34+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9df59614a03a28eb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

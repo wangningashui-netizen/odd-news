@@ -1,6 +1,6 @@
 {
   "month": "2023-12",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "33ee8713effc14c0",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/rare-video-shows-british-indian-passport-from-1928-8696961.html",
       "translation_status": "fallback",
       "cluster_id": "33ee8713effc14c0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0c4afd0d9d802d33",
+      "date": "2023-12-09",
+      "published_at": "2023-12-09T13:47:24+08:00",
+      "title_zh": "这家斋浦尔餐馆为 32 英寸 Paratha 挑战赛的获胜者提供 10 万卢比的奖励",
+      "title_en": "This Jaipur Eatery Has Rs 1 Lakh Reward For Winners Of Its 32-inch Paratha Challenge",
+      "summary_zh": "这家斋浦尔餐馆为 32 英寸 Paratha 挑战赛的获胜者提供 10 万卢比的奖励",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/this-jaipur-eatery-has-rs-1-lakh-reward-for-winners-of-its-32-inch-paratha-challenge-8696824.html",
+      "translation_status": "fallback",
+      "cluster_id": "0c4afd0d9d802d33",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

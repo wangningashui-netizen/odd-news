@@ -1,6 +1,6 @@
 {
   "month": "2025-10",
-  "count": 3,
+  "count": 5,
   "items": [
     {
       "id": "00f19c3c872b09e4",
@@ -19,6 +19,50 @@
       "url": "https://www.news18.com/viral/how-difficult-is-arranged-marriage-once-you-cross-30-finding-out-expectations-in-2025-aa-ws-l-9658658.html",
       "translation_status": "fallback",
       "cluster_id": "00f19c3c872b09e4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "55cb1b47960a0111",
+      "date": "2025-10-25",
+      "published_at": "2025-10-25T17:21:56+08:00",
+      "title_zh": "Raja Yadav 是谁，与警察一起在巴特那路上奔跑的“比哈里人猿泰山”？ “Isko Olympic Mein Bhejo”| V",
+      "title_en": "Who Is Raja Yadav, The ‘Bihari Tarzan’ Running On Patna Road With The Police? ‘Isko Olympic Mein Bhejo’ | V",
+      "summary_zh": "Raja Yadav 是谁，与警察一起在巴特那路上奔跑的“比哈里人猿泰山”？ “Isko Olympic Mein Bhejo”| V",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "犯罪法律"
+      ],
+      "url": "https://www.news18.com/viral/who-is-raja-yadav-the-bihari-tarzan-running-on-patna-road-with-the-police-isko-olympic-mein-bhejo-video-aa-9658155.html",
+      "translation_status": "fallback",
+      "cluster_id": "55cb1b47960a0111",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f19b98ff44dd9bea",
+      "date": "2025-10-22",
+      "published_at": "2025-10-22T17:05:55+08:00",
+      "title_zh": "“Ghodbunder Road Next”：当红牛赛车驶过孟买的 Sea Link 时，F1 车迷们无法保持冷静 |视频",
+      "title_en": "‘Ghodbunder Road Next’: F1 Fans Can’t Keep Calm As Redbull Car Zooms Past Mumbai’s Sea Link | Video",
+      "summary_zh": "“Ghodbunder Road Next”：当红牛赛车驶过孟买的 Sea Link 时，F1 车迷们无法保持冷静 |视频",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/ghodbunder-road-next-f1-fans-cant-keep-calm-as-redbull-car-zooms-past-mumbais-sea-link-video-aa-ws-l-9651631.html",
+      "translation_status": "fallback",
+      "cluster_id": "f19b98ff44dd9bea",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
