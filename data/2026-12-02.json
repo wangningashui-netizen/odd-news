@@ -1,0 +1,747 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "count": 4,
+  "items": [
+    {
+      "id": "9f5d500e4e901227",
+      "url": "https://x.com/MahuaMoitra/status/2127823277431353532",
+      "title_en": "Thank you @abhishekaitc for saying this clearly - all 21 will be disqualified. Sabh antaratma ki awaz sunte rahe… https://t.co/ss3zIOoAu2",
+      "title_zh": "马胡阿·莫伊特拉：21名跨党投票议员都将被取消资格",
+      "summary_en": "Thank you @abhishekaitc for saying this clearly - all 21 will be disqualified. Sabh antaratma ki awaz sunte rahe… https://t.co/ss3zIOoAu2",
+      "summary_zh": "草根国大党女议员马胡阿·莫伊特拉转发党内领导人阿比谢克·班纳吉的表态，称在选区重划法案表决中跨党投票的21人都将被取消资格，并调侃“大家都听从了内心的声音”。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-02T01:52:57+08:00",
+      "fetched_at": "2026-12-02T06:39:45+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127823277431353532",
+        "lang": "en",
+        "text": "Thank you @abhishekaitc for saying this clearly - all 21 will be disqualified. Sabh antaratma ki awaz sunte rahe… https://t.co/ss3zIOoAu2",
+        "author": {
+          "name": "Mahua Moitra",
+          "username": "MahuaMoitra",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1559378267953451008/rmFqFFjE_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/avatar.jpg"
+        },
+        "created_at": "2026-12-01T17:52:57.000Z",
+        "public_metrics": {
+          "reply_count": 12,
+          "repost_count": 679,
+          "like_count": 4349,
+          "quote_count": 14,
+          "bookmark_count": 118,
+          "impression_count": 73120
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127823221663907840/vid/avc1/1280x720/fWgPDfe5OQQlIfdJ.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:45+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/MahuaMoitra/status/2127823277431353532",
+        "ytdlp_command": "yt-dlp https://x.com/MahuaMoitra/status/2127823277431353532",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127825562836291689",
+            "author": {
+              "name": "PerfectRizwan",
+              "username": "perfect_rizwan",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1730504877090996225/ml07Zpsv_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/avatars/perfect_rizwan.jpg"
+            },
+            "text": "@MahuaMoitra @abhishekaitc बाकी के वो 6 भी अयोग्य घोषित कर दीजिए वो भी वक्त आने पर ग़द्दारी ही करेंगे फिर से शुरुआत करेंगे बाकी बंगल की जनता ने आज सब देख लिया है,",
+            "created_at": "2026-12-01T18:02:01.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 2,
+              "like_count": 10,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 1861
+            },
+            "in_reply_to_id": "2127823277431353532"
+          },
+          {
+            "id": "2127823613932007826",
+            "author": {
+              "name": "Pt. Mukesh Tiwari",
+              "username": "PATRIOTNumber01",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1922913886170423296/odZHY4_u_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/avatars/PATRIOTNumber01.jpg"
+            },
+            "text": "@MahuaMoitra @abhishekaitc गद्दारों को तुरंत बाहर कर दो.\nकपूत से निःसंतान होना अधिक सुखदाई है.",
+            "created_at": "2026-12-01T17:54:17.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 8,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1633
+            },
+            "in_reply_to_id": "2127823277431353532"
+          },
+          {
+            "id": "2127826633231073680",
+            "author": {
+              "name": "SHAH IMTIYAZ SHAHID ALI",
+              "username": "iamimtiyaz95",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2121351331818733568/5XTUUKJP_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/avatars/iamimtiyaz95.jpg"
+            },
+            "text": "@MahuaMoitra @abhishekaitc Khela hobey 😇",
+            "created_at": "2026-12-01T18:06:17.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 4,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1240
+            },
+            "in_reply_to_id": "2127823277431353532"
+          },
+          {
+            "id": "2127831897489522742",
+            "author": {
+              "name": "veena pandey",
+              "username": "veenapa63862707",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1481898923644301316/zqKUnNg1_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/avatars/veenapa63862707.jpg"
+            },
+            "text": "@MahuaMoitra @abhishekaitc The country will never forget these traitors. Today, those betraying the nation have also openly exposed themselves before everyone.",
+            "created_at": "2026-12-01T18:27:12.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 3,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 727
+            },
+            "in_reply_to_id": "2127823277431353532"
+          },
+          {
+            "id": "2127829810219299145",
+            "author": {
+              "name": "amitesh",
+              "username": "theamiteshsufi",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1643577479955886080/ZTZoZ3Ju_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/avatars/theamiteshsufi.jpg"
+            },
+            "text": "@MahuaMoitra @abhishekaitc खुली आंखों से अच्छा सपना देखती हो Mahua , keep it up",
+            "created_at": "2026-12-01T18:18:54.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 471
+            },
+            "in_reply_to_id": "2127823277431353532"
+          },
+          {
+            "id": "2127827509966430407",
+            "author": {
+              "name": "🔻🇮🇳❤🇮🇳🔻",
+              "username": "ZR_loveeMyIndia",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2116431090080784384/2aI2j8wB_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/avatars/ZR_loveeMyIndia.jpg"
+            },
+            "text": "@MahuaMoitra @abhishekaitc Sabh antaratma ki awaz sunte rahe…😂😂😂",
+            "created_at": "2026-12-01T18:09:46.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 691
+            },
+            "in_reply_to_id": "2127823277431353532"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "7293d17da3554b3ed924be53bd6a5f73a8f5e2f6",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "9f5d500e4e901227",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "e410c7c8091bd9f1",
+      "url": "https://x.com/RahulGandhi/status/2127814825959108796",
+      "title_en": "जनता सब देख रही है - और समझ भी रही है कि ये क्या हो रहा है, और कैसे। वोट चोरी पकड़ी गई, तो अब सीट चोरी करने चले हैं। ये कुछ भी कर लें - बचेंगे नहीं। https://t.co/8u6noTYFm1",
+      "title_zh": "拉胡尔·甘地发视频：“偷选票被抓了，现在又来偷议席”",
+      "summary_en": "जनता सब देख रही है - और समझ भी रही है कि ये क्या हो रहा है, और कैसे।\n\nवोट चोरी पकड़ी गई, तो अब सीट चोरी करने चले हैं।\n\nये कुछ भी कर लें - बचेंगे नहीं। https://t.co/8u6noTYFm1",
+      "summary_zh": "国大党领袖拉胡尔·甘地在选区重划法案通过后发视频，称“人民都在看”，指执政党“偷选票被抓到后又来偷议席”，并说“他们怎么做都逃不掉”。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-02T01:19:22+08:00",
+      "fetched_at": "2026-12-02T06:39:29+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127814825959108796",
+        "lang": "hi",
+        "text": "जनता सब देख रही है - और समझ भी रही है कि ये क्या हो रहा है, और कैसे।\n\nवोट चोरी पकड़ी गई, तो अब सीट चोरी करने चले हैं।\n\nये कुछ भी कर लें - बचेंगे नहीं। https://t.co/8u6noTYFm1",
+        "author": {
+          "name": "Rahul Gandhi",
+          "username": "RahulGandhi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2048691685794930688/AEEaltaE_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/avatar.jpg"
+        },
+        "created_at": "2026-12-01T17:19:22.000Z",
+        "public_metrics": {
+          "reply_count": 1817,
+          "repost_count": 6077,
+          "like_count": 23598,
+          "quote_count": 274,
+          "bookmark_count": 399,
+          "impression_count": 387094
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127814480885317632/vid/avc1/1920x1080/d3h-aHJwMc-W5GRD.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:29+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/RahulGandhi/status/2127814825959108796",
+        "ytdlp_command": "yt-dlp https://x.com/RahulGandhi/status/2127814825959108796",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127831907975245925",
+            "author": {
+              "name": "गोपाल सनातनी",
+              "username": "GopalSa22721269",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1750760909730136064/TmGHIBk5_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/avatars/GopalSa22721269.jpg"
+            },
+            "text": "@RahulGandhi चेहरा तुम्हारा देखने लायक है।",
+            "created_at": "2026-12-01T18:27:14.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 9
+            },
+            "in_reply_to_id": "2127814825959108796"
+          },
+          {
+            "id": "2127874230218002758",
+            "author": {
+              "name": "अदिति Aditi ادیتی",
+              "username": "adititanya",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1710119639697805312/WumsQFxB_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/avatars/adititanya.jpg"
+            },
+            "text": "@RahulGandhi Dis isn't https://t.co/8qPBarL9RC there no way to stop #DelimitationBill now?I had high hopes frm U.any legal way?hit d street, don't let it pass rajya Sabha.u can't just let India die.u R LOP,not just another \n@INCIndia\n leader,it ws Ur responsibility to stop it :( do something",
+            "created_at": "2026-12-01T21:15:25.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 20
+            },
+            "in_reply_to_id": "2127814825959108796"
+          },
+          {
+            "id": "2127833131571159127",
+            "author": {
+              "name": "Kushal Biswas",
+              "username": "KushalBisw49473",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1788502827285032960/RPu39lWz_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/avatars/KushalBisw49473.jpg"
+            },
+            "text": "@RahulGandhi Pappu phir haar gaya….🤭🤭😂😂😂",
+            "created_at": "2026-12-01T18:32:06.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127814825959108796"
+          },
+          {
+            "id": "2127890663081738605",
+            "author": {
+              "name": "M.Raju",
+              "username": "Mohdraju981071",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1486342339585273857/O-a3x2io_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/avatars/Mohdraju981071.jpg"
+            },
+            "text": "@RahulGandhi Now you should separate yourself from the traitors and field your leader on every seat whether he loses or wins. https://t.co/F8eyj5B0Qt",
+            "created_at": "2026-12-01T22:20:43.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127814825959108796"
+          },
+          {
+            "id": "2127892657619747215",
+            "author": {
+              "name": "jvenk",
+              "username": "jvenkat1",
+              "verified": false,
+              "avatar_source_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/avatars/jvenkat1.jpg"
+            },
+            "text": "@RahulGandhi You are a joker 😂😂🤣🤣🤣🤣🤣",
+            "created_at": "2026-12-01T22:28:38.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2127814825959108796"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "120b9b7995659b661d6e51625c884c9f3f92b9a8",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "e410c7c8091bd9f1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "da72d24346d7871e",
+      "url": "https://x.com/narendramodi/status/2127806231750566111",
+      "title_en": "An unforgettable day for India’s Nari Shakti. History has been created as the Lok Sabha passes The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Delimitation (Second) Bill, 2026 and The Union Territories Laws (Amendment) Second Bill, 2026. Grateful to all MPs cutting across ",
+      "title_zh": "莫迪：人民院通过第132次修宪等三项法案，“女性力量历史性的一天”",
+      "summary_en": "An unforgettable day for India’s Nari Shakti. \n\nHistory has been created as the Lok Sabha passes The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Delimitation (Second) Bill, 2026 and The Union Territories Laws (Amendment) Second Bill, 2026.\n\nGrateful to all MPs cutting across party lines who supported these important Bills. \n\nThese Bills ensure a greater say for women in the decision making process. They ensure a greater canvas for fulfilling the aspirations of a rising India.",
+      "summary_zh": "印度总理莫迪发视频称，人民院（下院）通过《2026年宪法（第132修正案）》、《第二次选区重划法案》和中央直辖区法律修正案，感谢跨党派议员支持，称这些法案让女性在决策中有更大发言权。帖子获4万多赞、超1万转发。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-02T00:45:13+08:00",
+      "fetched_at": "2026-12-02T06:39:26+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127806231750566111",
+        "lang": "en",
+        "text": "An unforgettable day for India’s Nari Shakti. \n\nHistory has been created as the Lok Sabha passes The Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026, The Delimitation (Second) Bill, 2026 and The Union Territories Laws (Amendment) Second Bill, 2026.\n\nGrateful to all MPs cutting across party lines who supported these important Bills. \n\nThese Bills ensure a greater say for women in the decision making process. They ensure a greater canvas for fulfilling the aspirations of a rising India.",
+        "author": {
+          "name": "Narendra Modi",
+          "username": "narendramodi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2090480155240378368/suu43duO_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/avatar.jpg"
+        },
+        "created_at": "2026-12-01T16:45:13.000Z",
+        "public_metrics": {
+          "reply_count": 2298,
+          "repost_count": 10342,
+          "like_count": 40584,
+          "quote_count": 589,
+          "bookmark_count": 798,
+          "impression_count": 688402
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127806051341017088/vid/avc1/1080x1920/7joigjTwyNDvkeKL.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:26+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/narendramodi/status/2127806231750566111",
+        "ytdlp_command": "yt-dlp https://x.com/narendramodi/status/2127806231750566111",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127823873358123339",
+            "author": {
+              "name": "Ajay Kushwaha 🇮🇳",
+              "username": "AjayKushwaha_",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2054432279372734464/nBl_UkZS_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/avatars/AjayKushwaha_.jpg"
+            },
+            "text": "@narendramodi Thanku Modi Ji 🙏🏻🇮🇳✌️ https://t.co/KggyqHu2Sj",
+            "created_at": "2026-12-01T17:55:19.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 2,
+              "like_count": 9,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 233
+            },
+            "in_reply_to_id": "2127806231750566111"
+          },
+          {
+            "id": "2127825054352470129",
+            "author": {
+              "name": "Siddarth Pai",
+              "username": "siddarthpaim",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2124851614662225920/H5f4zXTw_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/avatars/siddarthpaim.jpg"
+            },
+            "text": "@narendramodi Great job Modi ji",
+            "created_at": "2026-12-01T18:00:00.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 4,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 65
+            },
+            "in_reply_to_id": "2127806231750566111"
+          },
+          {
+            "id": "2127824474397700549",
+            "author": {
+              "name": "k.m.nalinishree",
+              "username": "MNalinishree",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2078508919501254657/rZdIAaby_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/avatars/MNalinishree.jpg"
+            },
+            "text": "@narendramodi Sir heartfelt thanks to you. May Lord Ram shower you ji a long healthy life.",
+            "created_at": "2026-12-01T17:57:42.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 138
+            },
+            "in_reply_to_id": "2127806231750566111"
+          },
+          {
+            "id": "2127887149706150256",
+            "author": {
+              "name": "Arvind Yadav",
+              "username": "AskArvindYadav",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2098568239559397376/VVjvc4t8_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/avatars/AskArvindYadav.jpg"
+            },
+            "text": "@narendramodi Great! Now let's move forward with the next bill to promote gender neutrality.",
+            "created_at": "2026-12-01T22:06:45.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127806231750566111"
+          },
+          {
+            "id": "2127873116995268978",
+            "author": {
+              "name": "IsserHarel (Trump ka Parivaar)",
+              "username": "IsserHarrel",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1870219159017263104/RR7C9wsI_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/avatars/IsserHarrel.jpg"
+            },
+            "text": "@narendramodi More likes of Mahua Moitra will now come to Indian parliament.  Modi has done a blunder of gigantic proprtions.\n\n#WomensReservationBillIsADisaster https://t.co/VddTQEdMQH",
+            "created_at": "2026-12-01T21:10:59.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 128
+            },
+            "in_reply_to_id": "2127806231750566111"
+          },
+          {
+            "id": "2127868539575144734",
+            "author": {
+              "name": "Right Wing Wire",
+              "username": "RightWingWire26",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2094834849383346178/odSFOXdT_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/avatars/RightWingWire26.jpg"
+            },
+            "text": "@narendramodi You are getting old 😔",
+            "created_at": "2026-12-01T20:52:48.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 13
+            },
+            "in_reply_to_id": "2127806231750566111"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "8828023f88b52377d26ffef750e54d08c53ab4d7",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "da72d24346d7871e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "3a70322da1c16a84",
+      "url": "https://x.com/yadavakhilesh/status/2127803839613177918",
+      "title_en": "माननीय इलाहाबाद उच्च न्यायालय द्वारा यूपी पीसीएस 2024 भर्ती परीक्षा को रद्द किया जाना बताता है कि भाजपा राज युवाओं के सपनों पर किस तरह पानी फेर रहा है। इसमें उत्तीर्ण अभ्यर्थियों को तो नौकरी भी मिल चुकी है और सब प्रशिक्षणरत भी हैं। नौकरी भाजपा के एजेंडे में है ही नहीं। भाजपा सांसदों के लिए सीटें बढ़",
+      "title_zh": "阿基莱什·亚达夫：北方邦PCS 2024招考被高院取消，已上岗者也受影响",
+      "summary_en": "माननीय इलाहाबाद उच्च न्यायालय द्वारा यूपी पीसीएस 2024 भर्ती परीक्षा को रद्द किया जाना बताता है कि भाजपा राज युवाओं के सपनों पर किस तरह पानी फेर रहा है। इसमें उत्तीर्ण अभ्यर्थियों को तो नौकरी भी मिल चुकी है और सब प्रशिक्षणरत भी हैं। \n\nनौकरी भाजपा के एजेंडे में है ही नहीं। \n\nभाजपा सांसदों के लिए सीटें बढ़ा रही है, जबकि ज़रूरत बेतहाशा बेरोज़गारी से जूझ रहे युवाओं के लिए नौकरी-भर्ती में सीटें बढ़ाने की है। घोर निंदनीय! \n\nहम युवाओं के साथ हैं! हम मिलकर भाजपा को हटाएंगे… और हमेशा के लिए हटाएंगे।",
+      "summary_zh": "社会党领袖阿基莱什·亚达夫称，阿拉哈巴德高等法院取消了北方邦公务员（PCS）2024招录考试，而通过考试的人已经拿到工作、正在培训。他讽刺执政党在给议员加席位，却不给失业青年增加招聘名额。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-02T00:35:42+08:00",
+      "fetched_at": "2026-12-02T06:39:38+08:00",
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127803839613177918",
+        "lang": "hi",
+        "text": "माननीय इलाहाबाद उच्च न्यायालय द्वारा यूपी पीसीएस 2024 भर्ती परीक्षा को रद्द किया जाना बताता है कि भाजपा राज युवाओं के सपनों पर किस तरह पानी फेर रहा है। इसमें उत्तीर्ण अभ्यर्थियों को तो नौकरी भी मिल चुकी है और सब प्रशिक्षणरत भी हैं। \n\nनौकरी भाजपा के एजेंडे में है ही नहीं। \n\nभाजपा सांसदों के लिए सीटें बढ़ा रही है, जबकि ज़रूरत बेतहाशा बेरोज़गारी से जूझ रहे युवाओं के लिए नौकरी-भर्ती में सीटें बढ़ाने की है। घोर निंदनीय! \n\nहम युवाओं के साथ हैं! हम मिलकर भाजपा को हटाएंगे… और हमेशा के लिए हटाएंगे।",
+        "author": {
+          "name": "Akhilesh Yadav",
+          "username": "yadavakhilesh",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1364807128683143168/Q2hcCtVT_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/avatar.jpg"
+        },
+        "created_at": "2026-12-01T16:35:42.000Z",
+        "public_metrics": {
+          "reply_count": 200,
+          "repost_count": 1602,
+          "like_count": 5617,
+          "quote_count": 99,
+          "bookmark_count": 48,
+          "impression_count": 124531
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127803772298792962/vid/avc1/720x1280/rIg-frCWocCTbwJk.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:38+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/yadavakhilesh/status/2127803839613177918",
+        "ytdlp_command": "yt-dlp https://x.com/yadavakhilesh/status/2127803839613177918",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127818682466451818",
+            "author": {
+              "name": "deepak yadav",
+              "username": "jjh1545620",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2122621285293600768/LEc7T421_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/avatars/jjh1545620.jpg"
+            },
+            "text": "@yadavakhilesh #akhileshyadav @yadavakhilesh https://t.co/N3KhtS5f3E",
+            "created_at": "2026-12-01T17:34:41.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 3,
+              "like_count": 11,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 467
+            },
+            "in_reply_to_id": "2127803839613177918"
+          },
+          {
+            "id": "2127814034263330968",
+            "author": {
+              "name": "RAHUL SKSP",
+              "username": "RAHULSKSPPARTY",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2108903923461545984/SGfzNess_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/avatars/RAHULSKSPPARTY.jpg"
+            },
+            "text": "@yadavakhilesh माननीय @yadavakhilesh जी, आज UPPCS अभ्यर्थियों को आपके मजबूत नेतृत्व और आवाज़ की जरूरत है। युवाओं के भविष्य को देखते हुए 6 दिसंबर की UPPCS परीक्षा स्थगित कराने की मांग को मजबूती से उठाइए। लाखों छात्रों की उम्मीदें आपसे जुड़ी हैं। 🙏\n#Postpone_UPPCS_2026",
+            "created_at": "2026-12-01T17:16:13.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 4,
+              "like_count": 5,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 356
+            },
+            "in_reply_to_id": "2127803839613177918"
+          },
+          {
+            "id": "2127837659884347421",
+            "author": {
+              "name": "TheAravalli",
+              "username": "Thearavliii",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1561406317654224896/tJ1rDhzZ_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/avatars/Thearavliii.jpg"
+            },
+            "text": "@yadavakhilesh माननीय पूर्व मुख्यमंत्री एवं सांसद महोदय जी आपसे विनम्र निवेदन है कि ऐसे ही मैंम की तरह आप भी एक बार लोकसेवा आयोग आ जाइए, फिर देखिए बाबा जी का चिलम पूरी तरह बुझ के खत्म हो जाएगा।\nमहोदय एक बार लोक सेवा आयोग आने का कष्ट जरूर करें। केवल ट्वीट करने से कोई काम नहीं चलने वाला है। 👏 https://t.co/SnhcQWz5jd",
+            "created_at": "2026-12-01T18:50:06.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 95
+            },
+            "in_reply_to_id": "2127803839613177918"
+          },
+          {
+            "id": "2127840782686331330",
+            "author": {
+              "name": "बाबा जी UP वाले",
+              "username": "Baba_420_420",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2108932497044361216/12cTUW8__normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/avatars/Baba_420_420.jpg"
+            },
+            "text": "@yadavakhilesh सरकार डबल बेंच से फैसले को पलटवाने की कोशिश में है\n\nसपा को अपने टॉप के वकीलों के माध्यम से छात्रों के हित के लिए लडाई लड़नी चाहिए\n\nसड़क और कोर्ट दोनों जगह दमदारी से",
+            "created_at": "2026-12-01T19:02:30.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 58
+            },
+            "in_reply_to_id": "2127803839613177918"
+          },
+          {
+            "id": "2127816722770207183",
+            "author": {
+              "name": "कल्पना श्रीवास्तव 🇮🇳",
+              "username": "Lawyer_Kalpana",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1690674454312210432/rkz0yxqi_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/avatars/Lawyer_Kalpana.jpg"
+            },
+            "text": "@yadavakhilesh अखिलेश यादव जी, आप हर बार की तरह इस बार भी सच्चाई से मुंह मोड़कर राजनीतिक लाभ लेने में जुट गए हैं। इलाहाबाद हाईकोर्ट ने यूपीपीएससी की आरक्षण नीति लागू करने में जो खामी पाई है, उसके चलते मेरिट लिस्ट दोबारा बनाने और मेंस परीक्षा फिर से कराने का आदेश दिया है। यह मेरिटोरियस",
+            "created_at": "2026-12-01T17:26:54.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 435
+            },
+            "in_reply_to_id": "2127803839613177918"
+          },
+          {
+            "id": "2127815641042440281",
+            "author": {
+              "name": "Sudhir Mishra 🇮🇳",
+              "username": "Sudhir_mish",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1551517584968671232/M901t281_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/avatars/Sudhir_mish.jpg"
+            },
+            "text": "@yadavakhilesh आपके खोए सांसद अपने दामाद के घर में छुपे थे, आपने किडनैप की झूठी अफवाह उड़ा दिया, आपके ट्वीट पर जनता को भरोसा ही नहीं रहा!",
+            "created_at": "2026-12-01T17:22:36.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 102
+            },
+            "in_reply_to_id": "2127803839613177918"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "87c9235628fe0b2c404ce1f4aae40d143793947b",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "3a70322da1c16a84",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,8 +1,475 @@
 {
   "date": "2026-12-01",
   "timezone": "Asia/Shanghai",
-  "count": 102,
+  "count": 109,
   "items": [
+    {
+      "id": "ba0684dc89251a06",
+      "url": "https://x.com/kharge/status/2127769976593609088",
+      "title_en": "आज जो हुआ है, यह सरकार की जीत नहीं है। हमारे पांच-छह सांसदों को मतदान से रोककर और महज नौ वोटों के अंतर से इन्होंने यह विधेयक पारित करवाया है। DMK, NCP और TMC जैसे राजनीतिक दलों में तोड़फोड़ करके इन्होंने अपना संख्याबल जुटाया है। इस तरह राजनीतिक दलों को तोड़कर विधेयक पारित करवाना न देश के लिए अच्छा ह",
+      "title_zh": "国大党主席哈尔格：法案只以9票之差通过，我们五六名议员被阻止投票",
+      "summary_en": "आज जो हुआ है, यह सरकार की जीत नहीं है। हमारे पांच-छह सांसदों को मतदान से रोककर और महज नौ वोटों के अंतर से इन्होंने यह विधेयक पारित करवाया है।\n\nDMK, NCP और TMC जैसे राजनीतिक दलों में तोड़फोड़ करके इन्होंने अपना संख्याबल जुटाया है। इस तरह राजनीतिक दलों को तोड़कर विधेयक पारित करवाना न देश के लिए अच्छा है, न देश के लोकतंत्र के लिए।\n\nइस प्रकार के कानून पारित करने से देश और हमारे लोकतंत्र को बहुत नुकसान होगा।\n\nलोकसभा की सदस्य संख्या 850 तक बढ़ाने का जो फैसला इन्होंने आज किया है, उसी से हम समझ सकते हैं कि ये किस तरह का लोकतंत्र देश में लाना चाहते हैं और इनकी असली मंशा क्या है।",
+      "summary_zh": "国大党主席马利卡琼·哈尔格称，这不是政府的胜利：执政方阻止国大党五六名议员投票，并通过分化DMK、NCP、TMC等政党凑够票数，仅以9票之差通过法案；他还批评把人民院议席扩大到850席的决定。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-01T22:21:09+08:00",
+      "fetched_at": "2026-12-02T06:39:34+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127769976593609088",
+        "lang": "hi",
+        "text": "आज जो हुआ है, यह सरकार की जीत नहीं है। हमारे पांच-छह सांसदों को मतदान से रोककर और महज नौ वोटों के अंतर से इन्होंने यह विधेयक पारित करवाया है।\n\nDMK, NCP और TMC जैसे राजनीतिक दलों में तोड़फोड़ करके इन्होंने अपना संख्याबल जुटाया है। इस तरह राजनीतिक दलों को तोड़कर विधेयक पारित करवाना न देश के लिए अच्छा है, न देश के लोकतंत्र के लिए।\n\nइस प्रकार के कानून पारित करने से देश और हमारे लोकतंत्र को बहुत नुकसान होगा।\n\nलोकसभा की सदस्य संख्या 850 तक बढ़ाने का जो फैसला इन्होंने आज किया है, उसी से हम समझ सकते हैं कि ये किस तरह का लोकतंत्र देश में लाना चाहते हैं और इनकी असली मंशा क्या है।",
+        "author": {
+          "name": "Mallikarjun Kharge",
+          "username": "kharge",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1661342721372454912/S7esZn3O_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/avatar.jpg"
+        },
+        "created_at": "2026-12-01T14:21:09.000Z",
+        "public_metrics": {
+          "reply_count": 588,
+          "repost_count": 1805,
+          "like_count": 7841,
+          "quote_count": 48,
+          "bookmark_count": 126,
+          "impression_count": 167265
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127769899963670528/vid/avc1/1024x576/st3nTqbF6dgx32UC.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:34+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/kharge/status/2127769976593609088",
+        "ytdlp_command": "yt-dlp https://x.com/kharge/status/2127769976593609088",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127855570296492484",
+            "author": {
+              "name": "Pramod",
+              "username": "Pramod197061",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2058170493681958912/MlwMPqpa_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/avatars/Pramod197061.jpg"
+            },
+            "text": "@kharge पांच-छह सांसदों का नाम पोस्ट क्यों नहीं किया ? तोड़ फोड़ तो कांग्रेस से भाजपा सिखा है 😎 खैर तू विराम कर और अगले जन्म में कोशिश करना 🤣 https://t.co/zm4303e9Ef",
+            "created_at": "2026-12-01T20:01:16.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127769976593609088"
+          },
+          {
+            "id": "2127838629460680851",
+            "author": {
+              "name": "துறைமுகம் காலித்🇵🇸",
+              "username": "HarbourKhalid",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2061497868889055232/DVjPZf3x_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/avatars/HarbourKhalid.jpg"
+            },
+            "text": "@kharge It's a beginning traitor https://t.co/UOb0dwJnEg",
+            "created_at": "2026-12-01T18:53:57.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127769976593609088"
+          },
+          {
+            "id": "2127825780495516127",
+            "author": {
+              "name": "🚩 हिन्दू सुनिल🚩",
+              "username": "HinduSunil13",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2126888759648227328/NTDU13JD_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/avatars/HinduSunil13.jpg"
+            },
+            "text": "@kharge वाह रे नौटंकी बाजों  😁😁😁 https://t.co/f5gc5GGSCw",
+            "created_at": "2026-12-01T18:02:53.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 23
+            },
+            "in_reply_to_id": "2127769976593609088"
+          },
+          {
+            "id": "2127827164343173628",
+            "author": {
+              "name": "अज्ञात",
+              "username": "Agyat_On_X",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2101184923210305536/ERghSMU8_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/avatars/Agyat_On_X.jpg"
+            },
+            "text": "@kharge 😃😃😃 https://t.co/SPCj9cLwwo",
+            "created_at": "2026-12-01T18:08:23.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 39
+            },
+            "in_reply_to_id": "2127769976593609088"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "9a802e45bf009e1c09f1f9410e25a9a4d8605d6e",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "ba0684dc89251a06",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "65740b1215393ef4",
+      "url": "https://x.com/mkstalin/status/2127768189216116966",
+      "title_en": "DMK has fought! Tamil Nadu has won! Amid attempts to undermine Tamil Nadu’s parliamentary representation through misleading narratives, the DMK, by supporting the #DelimitationBill, has secured fair representation for Tamil Nadu for the next 25 years. தி.மு.க. போராடியது! தமிழ்நாடு வென்றது! தவறான கரு",
+      "title_zh": "斯大林：DMK支持选区重划法案，为泰米尔纳德邦保住25年公平席位",
+      "summary_en": "DMK has fought! Tamil Nadu has won!\n\nAmid attempts to undermine Tamil Nadu’s parliamentary representation through misleading narratives, the DMK, by supporting the #DelimitationBill, has secured fair representation for Tamil Nadu for the next 25 years.\n\nதி.மு.க. போராடியது! தமிழ்நாடு வென்றது!\n\nதவறான கருத்தாக்கங்கள் மூலம் நாடாளுமன்றத்தில் தமிழ்நாட்டின் பிரதிநிதித்துவத்தைக் குறைக்க முயற்சிகள் நடைபெற்ற சூழலில், #DelimitationBill-ஐ ஆதரித்ததன் மூலம் அடுத்த 25 ஆண்டுகளுக்குத் தமிழ்நாட்டின் நியாயமான பிரதிநிதித்துவத்தைத் தி.மு.க. காப்பாற்றியிருக்கிறது.\n\n#TamilNaduFirst #FairDelimitation",
+      "summary_zh": "泰米尔纳德邦DMK党领袖M.K.斯大林发帖称“DMK战斗了，泰米尔纳德赢了”，表示DMK支持选区重划法案，为该邦争取到未来25年的公平议会代表权。帖子近96万浏览、3800多条回复，评论区骂声不少。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/photo-1.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-01T22:14:02+08:00",
+      "fetched_at": "2026-12-02T06:39:31+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127768189216116966",
+        "lang": "en",
+        "text": "DMK has fought! Tamil Nadu has won!\n\nAmid attempts to undermine Tamil Nadu’s parliamentary representation through misleading narratives, the DMK, by supporting the #DelimitationBill, has secured fair representation for Tamil Nadu for the next 25 years.\n\nதி.மு.க. போராடியது! தமிழ்நாடு வென்றது!\n\nதவறான கருத்தாக்கங்கள் மூலம் நாடாளுமன்றத்தில் தமிழ்நாட்டின் பிரதிநிதித்துவத்தைக் குறைக்க முயற்சிகள் நடைபெற்ற சூழலில், #DelimitationBill-ஐ ஆதரித்ததன் மூலம் அடுத்த 25 ஆண்டுகளுக்குத் தமிழ்நாட்டின் நியாயமான பிரதிநிதித்துவத்தைத் தி.மு.க. காப்பாற்றியிருக்கிறது.\n\n#TamilNaduFirst #FairDelimitation",
+        "author": {
+          "name": "M.K.Stalin",
+          "username": "mkstalin",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2055324987280732160/YamfgsTH_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/avatar.jpg"
+        },
+        "created_at": "2026-12-01T14:14:02.000Z",
+        "public_metrics": {
+          "reply_count": 3824,
+          "repost_count": 4774,
+          "like_count": 22306,
+          "quote_count": 782,
+          "bookmark_count": 532,
+          "impression_count": 957726
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/photo-1.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/mkstalin/status/2127768189216116966",
+        "ytdlp_command": "yt-dlp https://x.com/mkstalin/status/2127768189216116966",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127786562998194303",
+            "author": {
+              "name": "Jumla Buster",
+              "username": "FekuBuster",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1620153204263763970/mgsDrxQE_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/avatars/FekuBuster.jpg"
+            },
+            "text": "@mkstalin Shame on you!\nShame on DMK!",
+            "created_at": "2026-12-01T15:27:03.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 6,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 79
+            },
+            "in_reply_to_id": "2127768189216116966"
+          },
+          {
+            "id": "2127856413745852495",
+            "author": {
+              "name": "Selvaraj S",
+              "username": "selvadgr82013",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2016640137753673728/Crol2-0Z_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/avatars/selvadgr82013.jpg"
+            },
+            "text": "@mkstalin The Protest DMK did was against Delimitation https://t.co/vNs3PMhWdu",
+            "created_at": "2026-12-01T20:04:37.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 81
+            },
+            "in_reply_to_id": "2127768189216116966"
+          },
+          {
+            "id": "2127893460749287797",
+            "author": {
+              "name": "Gautam Francis Castello",
+              "username": "Gautam_Castello",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2110621690665312256/z9mLpdPE_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/avatars/Gautam_Castello.jpg"
+            },
+            "text": "@mkstalin Your sister celebrating with BJP already. https://t.co/EYUWq3tj1N",
+            "created_at": "2026-12-01T22:31:50.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2127768189216116966"
+          },
+          {
+            "id": "2127890191188914456",
+            "author": {
+              "name": "Libin Joseph",
+              "username": "libinjoseph10",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1057989724617363456/b001xY-3_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127768189216116966/avatars/libinjoseph10.jpg"
+            },
+            "text": "@mkstalin You betrayed the people of India. I was a big fan of you. I am not anymore. I am sure people of Tamil Nadu will make sure you will be given the right treatment with 0 seats",
+            "created_at": "2026-12-01T22:18:50.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 5
+            },
+            "in_reply_to_id": "2127768189216116966"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "abe7698e23fa05c5d9ad6ab00ebb84ff67457de3",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "65740b1215393ef4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "fb5075435ea110f8",
+      "url": "https://x.com/AmitShah/status/2127763815370789210",
+      "title_en": "SIR में 13 करोड़ नाम काटने के कांग्रेस द्वारा फैलाये जा रहे भ्रम का सच... https://t.co/KldpoQKkmy",
+      "title_zh": "阿米特·沙阿发视频回应：SIR删除1.3亿选民名字是国大党在制造误解",
+      "summary_en": "SIR में 13 करोड़ नाम काटने के कांग्रेस द्वारा फैलाये जा रहे भ्रम का सच... https://t.co/KldpoQKkmy",
+      "summary_zh": "印度内政部长阿米特·沙阿发视频，称国大党散布的“选民名册特别深度修订（SIR）删掉1.3亿个名字”是误导，并在视频中讲解所谓“真相”。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-01T21:56:40+08:00",
+      "fetched_at": "2026-12-02T06:39:41+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127763815370789210",
+        "lang": "hi",
+        "text": "SIR में 13 करोड़ नाम काटने के कांग्रेस द्वारा फैलाये जा रहे भ्रम का सच... https://t.co/KldpoQKkmy",
+        "author": {
+          "name": "Amit Shah",
+          "username": "AmitShah",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2054423554737983489/dhxe-t8m_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/avatar.jpg"
+        },
+        "created_at": "2026-12-01T13:56:40.000Z",
+        "public_metrics": {
+          "reply_count": 129,
+          "repost_count": 1495,
+          "like_count": 5389,
+          "quote_count": 10,
+          "bookmark_count": 138,
+          "impression_count": 172013
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127763508930793472/vid/avc1/1920x1080/ePLuPHNbpDkM98jj.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:41+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/AmitShah/status/2127763815370789210",
+        "ytdlp_command": "yt-dlp https://x.com/AmitShah/status/2127763815370789210",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127766579534610437",
+            "author": {
+              "name": "Ravi Mathur",
+              "username": "ravimathur0012",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1641332311496224768/CaracEIf_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/avatars/ravimathur0012.jpg"
+            },
+            "text": "@AmitShah पूरे देश में भ्रम फैलाया है सच कुछ और ही है बीजेपी ने बर्बाद कर दिया देश को",
+            "created_at": "2026-12-01T14:07:39.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 2,
+              "like_count": 11,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 391
+            },
+            "in_reply_to_id": "2127763815370789210"
+          },
+          {
+            "id": "2127773635683451174",
+            "author": {
+              "name": "Yogesh Kumar 🇮🇳",
+              "username": "YogeshKr150",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2116066527112011776/uThaQ0Jr_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/avatars/YogeshKr150.jpg"
+            },
+            "text": "@AmitShah कुछ शर्म बची है... \nगुंडागर्दी करके जीत गया निर्लज बेशर्म \nआने वाला पीढ़ी जिंदगी भर गाली देगा तुम लोग को\nसबका सब चोर है",
+            "created_at": "2026-12-01T14:35:41.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 7,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 322
+            },
+            "in_reply_to_id": "2127763815370789210"
+          },
+          {
+            "id": "2127767611656269923",
+            "author": {
+              "name": "पूर्व अंधभक्त",
+              "username": "AdvocateRenuAI",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2079762097240784896/GqWI1mM2_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/avatars/AdvocateRenuAI.jpg"
+            },
+            "text": "@AmitShah Thanks शाह जी।\nदेश में सांसद बढ़ने बहुत जरूरी थे।\nअगर न बढ़ते, तो प्रलय आ जाती,\nभारत की हालत नेपाल और बंगला देश से भी बदतर हो जाती।\nआपका धन्यवाद।\nआपने देश बर्बाद होने से बचा लिया।",
+            "created_at": "2026-12-01T14:11:45.000Z",
+            "public_metrics": {
+              "reply_count": 2,
+              "repost_count": 1,
+              "like_count": 5,
+              "quote_count": 1,
+              "bookmark_count": 1,
+              "impression_count": 361
+            },
+            "in_reply_to_id": "2127763815370789210"
+          },
+          {
+            "id": "2127796934811521358",
+            "author": {
+              "name": "monu.kesarwani.BJP",
+              "username": "monukeshwani91",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2056007877039624192/1nllNuv7_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/avatars/monukeshwani91.jpg"
+            },
+            "text": "@AmitShah देश के हित में लिया गया यह फैसला हर नागरिक के लिए नई आशा लेकर आएगा।\nमाननीय प्रधानमंत्री जी और गृह मंत्री जी का साधुवाद।\nएनडीए के सभी सांसदों को बधाई! जय हिंद! 🇮🇳\n#BillPassed  #ViksitBharat2047 https://t.co/xQnVQJfOVV",
+            "created_at": "2026-12-01T16:08:16.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 54
+            },
+            "in_reply_to_id": "2127763815370789210"
+          },
+          {
+            "id": "2127767181454987612",
+            "author": {
+              "name": "Nimish Goyal",
+              "username": "_nimish91",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1604379822234275841/AV74r5Kt_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/avatars/_nimish91.jpg"
+            },
+            "text": "@AmitShah Iska spashtikaran tum doge ya ECI degi ?",
+            "created_at": "2026-12-01T14:10:02.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 313
+            },
+            "in_reply_to_id": "2127763815370789210"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "cbb6b081fd97c34f1c406de70ab1f99c408b2be5",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "fb5075435ea110f8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "53d73df175c00069",
       "url": "https://www.timesnownews.com/city/karnataka-murder-convict-who-casually-walked-out-of-ballari-central-jail-nabbed-in-koppal-article-156594291",
@@ -178,6 +645,70 @@
       "cluster_source_count": 1
     },
     {
+      "id": "c376846e7d9cb168",
+      "url": "https://x.com/IndiaLiveIN/status/2127719370239692823",
+      "title_en": "🚨 Rats spotted running around the cafe inside Max Hospital, Panchsheel Park, Delhi. The hospital apologised for the incident. https://t.co/rw1ESvz3qO",
+      "title_zh": "德里Max医院咖啡厅里老鼠到处跑，医院道歉",
+      "summary_en": "🚨 Rats spotted running around the cafe inside Max Hospital, Panchsheel Park, Delhi. The hospital apologised for the incident. https://t.co/rw1ESvz3qO",
+      "summary_zh": "有视频拍到德里潘奇希尔公园Max医院院内咖啡厅里老鼠四处乱窜，引发食品卫生担忧，医院已就此道歉。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127719370239692823/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-01T19:00:03+08:00",
+      "fetched_at": "2026-12-02T06:39:53+08:00",
+      "tags": [
+        "卫生环境",
+        "健康医疗"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127719370239692823",
+        "lang": "en",
+        "text": "🚨 Rats spotted running around the cafe inside Max Hospital, Panchsheel Park, Delhi. The hospital apologised for the incident. https://t.co/rw1ESvz3qO",
+        "author": {
+          "name": "India Live",
+          "username": "IndiaLiveIN",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1978471377167368192/2DW2l7hk_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127719370239692823/avatar.jpg"
+        },
+        "created_at": "2026-12-01T11:00:03.000Z",
+        "public_metrics": {
+          "reply_count": 0,
+          "repost_count": 0,
+          "like_count": 13,
+          "quote_count": 0,
+          "bookmark_count": 2,
+          "impression_count": 937
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127719370239692823/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127656746349166592/vid/avc1/720x1280/feSDD3YE5c1v38XK.mp4?tag=14",
+        "video_url_resolved_at": "2026-12-02T06:39:53+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/IndiaLiveIN/status/2127719370239692823",
+        "ytdlp_command": "yt-dlp https://x.com/IndiaLiveIN/status/2127719370239692823",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127719370239692823/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [],
+        "replies_omitted": 0,
+        "content_sha": "f45a4f3f85ea99a8cc93761a390afe8642c6f25b",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "c376846e7d9cb168",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a0ef67d1a752ea92",
       "url": "https://www.timesnownews.com/business-economy/markets/sebi-eyes-t3-listing-timeline-easier-fundraising-for-reits-and-invits-article-156593410",
       "title_en": "SEBI Eyes T+3 Listing Timeline, Easier Fundraising For REITs And InvITs",
@@ -279,6 +810,197 @@
       "cluster_source_count": 1
     },
     {
+      "id": "978da91de5d6549f",
+      "url": "https://x.com/dpkBopanna/status/2127712375252144498",
+      "title_en": "Frenzy over fallen money on Mangaluru highway! A gunny bag full of money allegedly fell from a bike on kollya road. People passing by were seen scrambling to grab the notes. When cops arrived, there was nothing. Later a man handed over a bag with remaining 7 lakhs to cops. Owner still unknown.",
+      "title_zh": "芒格洛尔公路上一袋钞票从摩托车掉落，路人疯抢500卢比纸币",
+      "summary_en": "Frenzy over fallen money on Mangaluru highway! \nA gunny bag full of money allegedly fell from a bike on kollya road. People passing by were seen scrambling to grab the notes. When cops arrived, there was nothing. Later a man handed over a bag with remaining 7 lakhs to cops. Owner still unknown.",
+      "summary_zh": "卡纳塔克邦芒格洛尔Kollya路上，一麻袋钱据称从摩托车上掉下，路过的人纷纷停下抢捡500卢比钞票。警察赶到时现场已空无一物，后来有一名男子把剩下约70万卢比交给警方，失主仍不明。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-01T18:32:15+08:00",
+      "fetched_at": "2026-12-02T06:39:50+08:00",
+      "tags": [
+        "奇人奇事",
+        "交通火车"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127712375252144498",
+        "lang": "en",
+        "text": "Frenzy over fallen money on Mangaluru highway! \nA gunny bag full of money allegedly fell from a bike on kollya road. People passing by were seen scrambling to grab the notes. When cops arrived, there was nothing. Later a man handed over a bag with remaining 7 lakhs to cops. Owner still unknown.",
+        "author": {
+          "name": "Deepak Bopanna",
+          "username": "dpkBopanna",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2055177687212441601/gInms5Mj_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/avatar.jpg"
+        },
+        "created_at": "2026-12-01T10:32:15.000Z",
+        "public_metrics": {
+          "reply_count": 12,
+          "repost_count": 18,
+          "like_count": 169,
+          "quote_count": 1,
+          "bookmark_count": 50,
+          "impression_count": 44938
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127712347536199680/vid/avc1/480x864/Hq84vG-6606cjGhI.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:50+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/dpkBopanna/status/2127712375252144498",
+        "ytdlp_command": "yt-dlp https://x.com/dpkBopanna/status/2127712375252144498",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127725500441436574",
+            "author": {
+              "name": "Ganesh R 🇮🇳",
+              "username": "greatganesh",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2036328177212203009/QLegSb6W_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/avatars/greatganesh.jpg"
+            },
+            "text": "@dpkBopanna For once, cops regretted being late at the scene 😉",
+            "created_at": "2026-12-01T11:24:25.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 30,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 2111
+            },
+            "in_reply_to_id": "2127712375252144498"
+          },
+          {
+            "id": "2127795852265844960",
+            "author": {
+              "name": "Amoghavarsha Nrupatunga",
+              "username": "heegeSummane",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2072218802457387009/IyezmzVR_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/avatars/heegeSummane.jpg"
+            },
+            "text": "@dpkBopanna If i was there at that time, i don't know how i would stop myself from collecting those notes. Omg if i collect, i would stop respecting myself, if i don't, it is fking money man, no one ever gives it to others just like that.",
+            "created_at": "2026-12-01T16:03:58.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 1,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 192
+            },
+            "in_reply_to_id": "2127712375252144498"
+          },
+          {
+            "id": "2127752237707563358",
+            "author": {
+              "name": "vinayak karigar ವಿನಾಯಕ ಕರಿಗಾರ",
+              "username": "vinayak_karigar",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1778458274876256256/myZr524B_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/avatars/vinayak_karigar.jpg"
+            },
+            "text": "@dpkBopanna If it doesn’t belong to us, we shouldn’t touch it.",
+            "created_at": "2026-12-01T13:10:39.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 762
+            },
+            "in_reply_to_id": "2127712375252144498"
+          },
+          {
+            "id": "2127739471206723929",
+            "author": {
+              "name": "IdiraMatter",
+              "username": "idiramatter",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1964407201889734656/R7SztnFy_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/avatars/idiramatter.jpg"
+            },
+            "text": "@dpkBopanna @grok give me full details",
+            "created_at": "2026-12-01T12:19:56.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 675
+            },
+            "in_reply_to_id": "2127712375252144498"
+          },
+          {
+            "id": "2127739605654888710",
+            "author": {
+              "name": "Grok",
+              "username": "grok",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/avatars/grok.jpg"
+            },
+            "text": "@idiramatter @dpkBopanna On 1 Dec 2026 around 10:30 am, a gunny bag of Rs 500 notes fell from a scooter travelling Talapady to Mangaluru on the Kolya highway stretch (near Mookambika Temple, Ullal limits). A following vehicle ran over it, scattering the cash. Passers-by and bus passengers scrambled to",
+            "created_at": "2026-12-01T12:20:28.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 108
+            },
+            "in_reply_to_id": "2127739471206723929"
+          },
+          {
+            "id": "2127848862178283655",
+            "author": {
+              "name": "Sathish",
+              "username": "edakatmana",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1260244916501745664/7cnubM2u_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/avatars/edakatmana.jpg"
+            },
+            "text": "@dpkBopanna Is it real incident ? Unbelievable..",
+            "created_at": "2026-12-01T19:34:36.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 21
+            },
+            "in_reply_to_id": "2127712375252144498"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "f52eb223871716b3747be1a02abf5fbaacc05bd5",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "978da91de5d6549f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "60054b5963dc3b66",
       "url": "https://www.news18.com/viral/man-calls-out-people-for-ignoring-fti-ttp-rules-at-airport-says-trust-indians-to-find-ways-to-slow-down-ws-l-10448084.html",
       "title_en": "Man Calls Out People For Ignoring FTI-TTP Rules At Airport, Says ‘Trust Indians To Find Ways To Slow Down’",
@@ -349,6 +1071,113 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "2cbb13b3a5cffc1f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "df1997100c626cd3",
+      "url": "https://x.com/ndtv/status/2127708849541120149",
+      "title_en": "Samajwadi Party MP @PriyaSarojMP, who is set to marry cricketer Rinku Singh, cut short her pre-wedding rituals to attend Parliament in Delhi. Explaining her decision, Priya Saroj said she has as much responsibility towards her party as she does towards her family. https://t.co/Kh38LGLlfw",
+      "title_zh": "准新娘议员中断婚前姜黄仪式，赶去议会开会",
+      "summary_en": "Samajwadi Party MP @PriyaSarojMP, who is set to marry cricketer Rinku Singh, cut short her pre-wedding rituals to attend Parliament in Delhi. Explaining her decision, Priya Saroj said she has as much responsibility towards her party as she does towards her family. https://t.co/Kh38LGLlfw",
+      "summary_zh": "社会党议员普丽娅·萨罗吉即将嫁给板球运动员林库·辛格，她中断婚前仪式赶到德里出席议会。她解释说，自己对党的责任和对家庭的责任一样重。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127708849541120149/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-01T18:18:15+08:00",
+      "fetched_at": "2026-12-02T06:39:57+08:00",
+      "tags": [
+        "婚俗宗教",
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127708849541120149",
+        "lang": "en",
+        "text": "Samajwadi Party MP @PriyaSarojMP, who is set to marry cricketer Rinku Singh, cut short her pre-wedding rituals to attend Parliament in Delhi. Explaining her decision, Priya Saroj said she has as much responsibility towards her party as she does towards her family. https://t.co/Kh38LGLlfw",
+        "author": {
+          "name": "NDTV",
+          "username": "ndtv",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2088619391072313344/klvKZ14z_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127708849541120149/avatar.jpg"
+        },
+        "created_at": "2026-12-01T10:18:15.000Z",
+        "public_metrics": {
+          "reply_count": 3,
+          "repost_count": 2,
+          "like_count": 100,
+          "quote_count": 0,
+          "bookmark_count": 6,
+          "impression_count": 15201
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127708849541120149/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2127708680309329920/vid/avc1/720x1280/TnOYuvjtJ-p6hhay.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-02T06:39:57+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/ndtv/status/2127708849541120149",
+        "ytdlp_command": "yt-dlp https://x.com/ndtv/status/2127708849541120149",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127708849541120149/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2127735794035298581",
+            "author": {
+              "name": "Dino Vibes Daily",
+              "username": "DinoLeadingNews",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2068161173162512384/7GLkVvw7_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127708849541120149/avatars/DinoLeadingNews.jpg"
+            },
+            "text": "@ndtv @PriyaSarojMP Showing up when it costs you something says more about your priorities than any speech.",
+            "created_at": "2026-12-01T12:05:19.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 3
+            },
+            "in_reply_to_id": "2127708849541120149"
+          },
+          {
+            "id": "2127800044682453193",
+            "author": {
+              "name": "ਭਾINਰDIਤA",
+              "username": "GurdeepSinghb13",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2123801370499436544/8N-JOnO0_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127708849541120149/avatars/GurdeepSinghb13.jpg"
+            },
+            "text": "@ndtv @PriyaSarojMP Wel done.",
+            "created_at": "2026-12-01T16:20:37.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2127708849541120149"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "604e3184200210cf03063f81b9efdae4c178400a",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "df1997100c626cd3",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1674,6 +2503,72 @@
       "cluster_source_count": 1
     },
     {
+      "id": "f20a361e09e6d20f",
+      "url": "https://x.com/IndianInfoGuid/status/2127622678936969319",
+      "title_en": "🚨India Achieves 20% Ethanol blending in Petrol five years ahead of 2030 Target. https://t.co/WbEDzJ1TYI",
+      "title_zh": "印度宣布汽油乙醇掺混率达到20%，比2030年目标提前五年",
+      "summary_en": "🚨India Achieves 20% Ethanol blending in Petrol five years ahead of 2030 Target. https://t.co/WbEDzJ1TYI",
+      "summary_zh": "资讯账号India & The World发帖称，印度汽油中乙醇掺混比例已达到20%（E20），比原定2030年的目标提前五年完成。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127622678936969319/photo-1.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-01T12:35:50+08:00",
+      "fetched_at": "2026-12-02T06:39:46+08:00",
+      "tags": [
+        "科技发明",
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2127622678936969319",
+        "lang": "en",
+        "text": "🚨India Achieves 20% Ethanol blending in Petrol five years ahead of 2030 Target. https://t.co/WbEDzJ1TYI",
+        "author": {
+          "name": "India & The World",
+          "username": "IndianInfoGuid",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1880916547100688384/M9OT3dWU_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127622678936969319/avatar.jpg"
+        },
+        "created_at": "2026-12-01T04:35:50.000Z",
+        "public_metrics": {
+          "reply_count": 0,
+          "repost_count": 7,
+          "like_count": 168,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 1036
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2127622678936969319/photo-1.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/IndianInfoGuid/status/2127622678936969319",
+        "ytdlp_command": "yt-dlp https://x.com/IndianInfoGuid/status/2127622678936969319",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127622678936969319/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [],
+        "replies_omitted": 0,
+        "content_sha": "0a6190ca8c1ac652a9592852d699bf5e0afb9ec1",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "4681ad2f97968b93",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a1dd6f02c1357906",
       "url": "https://www.news18.com/viral/whatsapp-head-kunal-shah-issues-security-alert-for-iphone-users-on-older-ios-versions-update-your-device-today-ws-l-10447562.html",
       "title_en": "WhatsApp Head Kunal Shah Issues Security Alert For iPhone Users On Older iOS Versions: 'Update Your Device",
@@ -2311,7 +3206,7 @@
       "region": "印度",
       "source_region": "印度",
       "published_at": "2026-12-01T03:55:52+08:00",
-      "fetched_at": "2026-12-01T06:40:09+08:00",
+      "fetched_at": "2026-12-02T06:39:11+08:00",
       "tags": [
         "军事政治"
       ],
@@ -2341,7 +3236,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127491823056871537/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127487679378153472/vid/avc1/1916x1080/Kye2RzFKOWEU432P.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-01T06:40:09+08:00",
+        "video_url_resolved_at": "2026-12-02T06:39:11+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/INCIndia/status/2127491823056871537",
@@ -2543,7 +3438,7 @@
       "region": "印度",
       "source_region": "印度",
       "published_at": "2026-12-01T03:32:51+08:00",
-      "fetched_at": "2026-12-01T06:40:01+08:00",
+      "fetched_at": "2026-12-02T06:39:08+08:00",
       "tags": [
         "军事政治"
       ],
@@ -2573,7 +3468,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127486033180995748/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127485233536901121/vid/avc1/1920x1080/yh3gAwZfKSsUUsLt.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-01T06:40:01+08:00",
+        "video_url_resolved_at": "2026-12-02T06:39:08+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/MahuaMoitra/status/2127486033180995748",
@@ -2800,7 +3695,7 @@
       "region": "印度",
       "source_region": "印度",
       "published_at": "2026-12-01T02:23:36+08:00",
-      "fetched_at": "2026-12-01T06:39:58+08:00",
+      "fetched_at": "2026-12-02T06:39:07+08:00",
       "tags": [
         "军事政治"
       ],
@@ -2830,7 +3725,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127468603415138791/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127468460368367616/vid/avc1/1920x1080/EBKnxhoI0WSQMX96.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-01T06:39:58+08:00",
+        "video_url_resolved_at": "2026-12-02T06:39:07+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/INCIndia/status/2127468603415138791",
@@ -3081,7 +3976,7 @@
       "region": "印度",
       "source_region": "印度",
       "published_at": "2026-12-01T01:05:20+08:00",
-      "fetched_at": "2026-12-01T06:40:04+08:00",
+      "fetched_at": "2026-12-02T06:39:09+08:00",
       "tags": [
         "军事政治"
       ],
@@ -3111,7 +4006,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127448910071517228/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127448187812352000/vid/avc1/1080x904/aFiEqm43H8zJ1Pae.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-01T06:40:04+08:00",
+        "video_url_resolved_at": "2026-12-02T06:39:09+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/KirenRijiju/status/2127448910071517228",
