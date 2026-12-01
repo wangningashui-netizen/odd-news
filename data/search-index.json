@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:46:24+08:00",
+  "updated_at": "2026-12-01T19:55:45+08:00",
   "tags": [
     "街头食物",
     "卫生环境",
@@ -22,17 +22,17 @@
   "months": [
     {
       "month": "2026-12",
-      "count": 4,
+      "count": 102,
       "file": "data/search/2026-12.json"
     },
     {
       "month": "2026-11",
-      "count": 3464,
+      "count": 3573,
       "file": "data/search/2026-11.json"
     },
     {
       "month": "2026-10",
-      "count": 104,
+      "count": 105,
       "file": "data/search/2026-10.json"
     },
     {
@@ -42,12 +42,12 @@
     },
     {
       "month": "2026-08",
-      "count": 5,
+      "count": 7,
       "file": "data/search/2026-08.json"
     },
     {
       "month": "2026-07",
-      "count": 6,
+      "count": 7,
       "file": "data/search/2026-07.json"
     },
     {
@@ -72,12 +72,12 @@
     },
     {
       "month": "2026-02",
-      "count": 4,
+      "count": 6,
       "file": "data/search/2026-02.json"
     },
     {
       "month": "2026-01",
-      "count": 5,
+      "count": 6,
       "file": "data/search/2026-01.json"
     },
     {
@@ -152,13 +152,18 @@
     },
     {
       "month": "2024-10",
-      "count": 1,
+      "count": 2,
       "file": "data/search/2024-10.json"
     },
     {
       "month": "2024-09",
-      "count": 4,
+      "count": 5,
       "file": "data/search/2024-09.json"
+    },
+    {
+      "month": "2024-08",
+      "count": 2,
+      "file": "data/search/2024-08.json"
     },
     {
       "month": "2024-06",
@@ -207,7 +212,7 @@
     },
     {
       "month": "2023-09",
-      "count": 4,
+      "count": 6,
       "file": "data/search/2023-09.json"
     },
     {
@@ -237,7 +242,7 @@
     },
     {
       "month": "2023-03",
-      "count": 7,
+      "count": 8,
       "file": "data/search/2023-03.json"
     },
     {
@@ -252,7 +257,7 @@
     },
     {
       "month": "2022-12",
-      "count": 3,
+      "count": 4,
       "file": "data/search/2022-12.json"
     },
     {

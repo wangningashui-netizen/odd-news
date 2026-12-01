@@ -1,0 +1,32 @@
+{
+  "date": "2024-10-26",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "b533562379d1cabd",
+      "url": "https://www.news18.com/viral/5-storey-bengaluru-building-on-250-sq-ft-land-to-be-demolished-internet-calls-it-burj-khalifa-9100139.html",
+      "title_en": "5-Storey Bengaluru Building On 250 Sq Ft Land To Be Demolished. Internet Calls It ‘Burj Khalifa’",
+      "title_zh": "班加罗尔 5 层建筑，占地 250 平方英尺，待拆除。互联网称其为“哈利法塔”",
+      "summary_en": "",
+      "summary_zh": "班加罗尔 5 层建筑，占地 250 平方英尺，待拆除。互联网称其为“哈利法塔”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-10-26T19:02:31+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b533562379d1cabd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

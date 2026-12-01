@@ -1,6 +1,6 @@
 {
   "month": "2026-01",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "7e36595f43d20d1a",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/chinese-woman-extreme-weight-loss-journey-leads-to-prediabetes-aa-ws-l-9857862.html",
       "translation_status": "fallback",
       "cluster_id": "7e36595f43d20d1a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "4089c42e8e16a5a6",
+      "date": "2026-01-23",
+      "published_at": "2026-01-23T12:18:42+08:00",
+      "title_zh": "非洲学生分享印度生活如何改变她：“这个地方教会了我耐心”",
+      "title_en": "African Student Shares How Life In India Changed Her: ‘This Place Has Taught Me Patience’",
+      "summary_zh": "非洲学生分享印度生活如何改变她：“这个地方教会了我耐心”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/african-woman-shares-how-life-in-india-changed-her-video-aa-9850653.html",
+      "translation_status": "fallback",
+      "cluster_id": "4089c42e8e16a5a6",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

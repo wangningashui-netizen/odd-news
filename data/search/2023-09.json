@@ -1,6 +1,6 @@
 {
   "month": "2023-09",
-  "count": 4,
+  "count": 6,
   "items": [
     {
       "id": "a6045cd2475bfffe",
@@ -19,6 +19,28 @@
       "url": "https://timesofindia.indiatimes.com/viral-news/alligator-ally-oops-phillies-fan-denied-entry-with-emotional-support-gator/articleshow/104043227.cms",
       "translation_status": "fallback",
       "cluster_id": "a6045cd2475bfffe",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "974e99a91f64c3ef",
+      "date": "2023-09-28",
+      "published_at": "2023-09-28T08:05:04+08:00",
+      "title_zh": "“如果我不参加比赛”：桑州萨姆森尽管被选拔冷落，但仍保持高昂的情绪，这是人生的一课",
+      "title_en": "'If I Don't Play': Sanju Samson Keeping Spirits High Despite Selection Snub is a Lesson in Life",
+      "summary_zh": "“如果我不参加比赛”：桑州萨姆森尽管被选拔冷落，但仍保持高昂的情绪，这是人生的一课",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/if-i-dont-play-sanju-samson-keeping-spirits-high-despite-selection-snub-is-a-lesson-in-life-5226385.html",
+      "translation_status": "fallback",
+      "cluster_id": "974e99a91f64c3ef",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -85,6 +107,28 @@
       "url": "https://www.news18.com/viral/this-jaw-dropping-neck-dance-video-of-asian-girl-looks-straight-out-of-a-horror-film-8585722.html",
       "translation_status": "fallback",
       "cluster_id": "1ac58f8906177efe",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0581184b975c1bf7",
+      "date": "2023-09-12",
+      "published_at": "2023-09-12T18:49:06+08:00",
+      "title_zh": "“Kaccha Kela”的这首诗会让你回顾“Sarabhai vs Sarabhai”的标志性情节",
+      "title_en": "This Poem By 'Kaccha Kela' Will Make You Rewind the Iconic Episode of 'Sarabhai vs Sarabhai'",
+      "summary_zh": "“Kaccha Kela”的这首诗会让你回顾“Sarabhai vs Sarabhai”的标志性情节",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/this-poem-by-kaccha-kela-will-make-you-rewind-the-iconic-episode-of-sarabhai-vs-sarabhai-8574612.html",
+      "translation_status": "fallback",
+      "cluster_id": "0581184b975c1bf7",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -547,8 +547,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "53eb6829c77d9239",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "c8c2838130e0b083",
@@ -1799,7 +1799,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "96ecfb6f12c5b9f1",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -2657,7 +2657,7 @@
         "angle_source": "inbox"
       },
       "cluster_id": "477de78095da412d",
-      "cluster_item_count": 17,
+      "cluster_item_count": 18,
       "cluster_source_count": 6
     },
     {

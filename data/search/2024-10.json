@@ -1,6 +1,6 @@
 {
   "month": "2024-10",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "2e82e0ce00b19d84",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/watch-man-weeps-at-diljit-dosanjhs-concert-after-singer-throws-jacket-at-him-9103829.html",
       "translation_status": "fallback",
       "cluster_id": "2e82e0ce00b19d84",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "b533562379d1cabd",
+      "date": "2024-10-26",
+      "published_at": "2024-10-26T19:02:31+08:00",
+      "title_zh": "班加罗尔 5 层建筑，占地 250 平方英尺，待拆除。互联网称其为“哈利法塔”",
+      "title_en": "5-Storey Bengaluru Building On 250 Sq Ft Land To Be Demolished. Internet Calls It ‘Burj Khalifa’",
+      "summary_zh": "班加罗尔 5 层建筑，占地 250 平方英尺，待拆除。互联网称其为“哈利法塔”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/5-storey-bengaluru-building-on-250-sq-ft-land-to-be-demolished-internet-calls-it-burj-khalifa-9100139.html",
+      "translation_status": "fallback",
+      "cluster_id": "b533562379d1cabd",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

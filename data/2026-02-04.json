@@ -1,0 +1,32 @@
+{
+  "date": "2026-02-04",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "b6ff91ee03bb25bf",
+      "url": "https://www.news18.com/viral/vada-pav-girl-chandrika-dixit-husband-yugam-gera-responds-to-cheating-claims-video-aa-9878320.html",
+      "title_en": "‘Vada Pav Girl’ Chandrika Dixit’s Husband Reacts To Cheating Claims: ‘Galti Meri Hai Lekin Itni Badi Bhi Na",
+      "title_zh": "“Vada Pav Girl”Chandrika Dixit 的丈夫对出轨指控作出反应：“Galti Meri Hai Lekin Itni Badi Bhi Na",
+      "summary_en": "",
+      "summary_zh": "“Vada Pav Girl”Chandrika Dixit 的丈夫对出轨指控作出反应：“Galti Meri Hai Lekin Itni Badi Bhi Na",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-02-04T14:56:28+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "街头食物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b6ff91ee03bb25bf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

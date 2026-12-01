@@ -1,6 +1,6 @@
 {
   "month": "2026-02",
-  "count": 4,
+  "count": 6,
   "items": [
     {
       "id": "d953ed6a81e5ec6c",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/viral-baby-monkey-punch-who-slept-with-a-plush-toy-orangutan-finally-finds-a-real-family-see-video-9918689.html",
       "translation_status": "fallback",
       "cluster_id": "d953ed6a81e5ec6c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d64af40d276744b8",
+      "date": "2026-02-11",
+      "published_at": "2026-02-11T16:50:17+08:00",
+      "title_zh": "卡纳塔克邦森林男子靠树叶生存10年，练出六块腹肌",
+      "title_en": "Man Survives On Leaves For 10 Years In Karnataka Forest, Sports Six-Pack Body",
+      "summary_zh": "卡纳塔克邦森林男子靠树叶生存10年，练出六块腹肌",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/man-survives-on-leaves-for-10-years-in-karnataka-forest-sports-six-pack-body-skn-ws-l-9895175.html",
+      "translation_status": "fallback",
+      "cluster_id": "d64af40d276744b8",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -86,6 +108,28 @@
       "url": "https://www.news18.com/viral/punjab-man-on-scooter-ditches-death-falls-on-road-in-overtake-attempt-video-aa-ws-l-9885805.html",
       "translation_status": "fallback",
       "cluster_id": "d9e585d658341e23",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "b6ff91ee03bb25bf",
+      "date": "2026-02-04",
+      "published_at": "2026-02-04T14:56:28+08:00",
+      "title_zh": "“Vada Pav Girl”Chandrika Dixit 的丈夫对出轨指控作出反应：“Galti Meri Hai Lekin Itni Badi Bhi Na",
+      "title_en": "‘Vada Pav Girl’ Chandrika Dixit’s Husband Reacts To Cheating Claims: ‘Galti Meri Hai Lekin Itni Badi Bhi Na",
+      "summary_zh": "“Vada Pav Girl”Chandrika Dixit 的丈夫对出轨指控作出反应：“Galti Meri Hai Lekin Itni Badi Bhi Na",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.news18.com/viral/vada-pav-girl-chandrika-dixit-husband-yugam-gera-responds-to-cheating-claims-video-aa-9878320.html",
+      "translation_status": "fallback",
+      "cluster_id": "b6ff91ee03bb25bf",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

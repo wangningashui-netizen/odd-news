@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "dba8c2355fb0fc57",
+      "url": "https://www.news18.com/viral/men-accused-of-eve-teasing-in-uttarakhand-get-bicchu-booti-punishment-before-police-arrest-internet-says-deserved-it-ws-l-10247901.html",
+      "title_en": "Men Accused Of Eve-Teasing In Uttarakhand Get Bicchu Booti Punishment Before Police Arrest; Internet Says ‘Deserved It’",
+      "title_zh": "被指控在北阿坎德邦进行夏娃戏弄的男子在警方逮捕前受到 Bicchu Booti 惩罚；互联网说“应得的”",
+      "summary_en": "",
+      "summary_zh": "被指控在北阿坎德邦进行夏娃戏弄的男子在警方逮捕前受到 Bicchu Booti 惩罚；互联网说“应得的”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-02T18:01:38+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "dba8c2355fb0fc57",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

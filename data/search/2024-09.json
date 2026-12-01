@@ -1,6 +1,6 @@
 {
   "month": "2024-09",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "a8f07e5a72d4a673",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/betrayed-in-love-this-buxar-man-became-bewafa-chai-wala-now-he-earns-9060496.html",
       "translation_status": "fallback",
       "cluster_id": "a8f07e5a72d4a673",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "7156a77b84314908",
+      "date": "2024-09-21",
+      "published_at": "2024-09-21T14:20:49+08:00",
+      "title_zh": "观看：戴着 Ghoonghat 伴随着传统曲调跳舞的哈里亚纳邦女子震惊了互联网",
+      "title_en": "Watch: Haryana Woman In Ghoonghat Dancing To Traditional Tunes Leaves Internet Stunned",
+      "summary_zh": "观看：戴着 Ghoonghat 伴随着传统曲调跳舞的哈里亚纳邦女子震惊了互联网",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/watch-haryana-woman-in-ghoonghat-dancing-to-traditional-tunes-leaves-internet-stunned-9058412.html",
+      "translation_status": "fallback",
+      "cluster_id": "7156a77b84314908",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

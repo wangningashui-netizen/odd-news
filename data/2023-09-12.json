@@ -1,0 +1,32 @@
+{
+  "date": "2023-09-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "0581184b975c1bf7",
+      "url": "https://www.news18.com/viral/this-poem-by-kaccha-kela-will-make-you-rewind-the-iconic-episode-of-sarabhai-vs-sarabhai-8574612.html",
+      "title_en": "This Poem By 'Kaccha Kela' Will Make You Rewind the Iconic Episode of 'Sarabhai vs Sarabhai'",
+      "title_zh": "“Kaccha Kela”的这首诗会让你回顾“Sarabhai vs Sarabhai”的标志性情节",
+      "summary_en": "",
+      "summary_zh": "“Kaccha Kela”的这首诗会让你回顾“Sarabhai vs Sarabhai”的标志性情节",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-12T18:49:06+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0581184b975c1bf7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "Asia/Shanghai",
-  "count": 92,
+  "count": 104,
   "items": [
     {
       "id": "7bd37f8b3c24490c",
@@ -540,7 +540,7 @@
       "region": "印度",
       "published_at": "2026-11-29T22:24:13+08:00",
       "fetched_at": "2026-11-30T12:04:32+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -767,7 +767,7 @@
       "region": "印度",
       "published_at": "2026-11-29T21:30:52+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -867,7 +867,7 @@
       "region": "印度",
       "published_at": "2026-11-29T21:00:22+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -892,7 +892,7 @@
       "region": "印度",
       "published_at": "2026-11-29T20:58:08+08:00",
       "fetched_at": "2026-11-30T12:04:32+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1017,7 +1017,7 @@
       "region": "印度",
       "published_at": "2026-11-29T20:30:01+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -1049,7 +1049,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "ac17c01f5c216dfe",
-      "cluster_item_count": 3,
+      "cluster_item_count": 4,
       "cluster_source_count": 2
     },
     {
@@ -1092,7 +1092,7 @@
       "region": "印度",
       "published_at": "2026-11-29T19:47:55+08:00",
       "fetched_at": "2026-11-30T12:04:32+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1142,7 +1142,7 @@
       "region": "印度",
       "published_at": "2026-11-29T19:30:13+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "影视神剧"
       ],
@@ -1242,7 +1242,7 @@
       "region": "印度",
       "published_at": "2026-11-29T18:58:12+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1251,6 +1251,31 @@
       "cluster_id": "78023d98bc4b9e7f",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "1ae792ef6cbf11c8",
+      "url": "https://www.timesnownews.com/entertainment-news/web-series/netflix-pakistani-series-ban-demand-jo-bachay-hain-sang-samait-lo-not-release-in-india-report-article-156583407",
+      "title_en": "Netflix To NOT Release Pakistani Series Jo Bachay Hain Sang Samait Lo In India; Show Removed From New Slate: R",
+      "title_zh": "Netflix 不会在印度发行巴基斯坦剧集 Jo Bachay Hain Sang Samait Lo；显示从新石板中删除：R",
+      "summary_en": "Netflix reportedly won't release Fawad Khan and Mahira Khan's Jo Bachay Hain Sang Samait Lo in India amid protests, FWICE threats and the 2025 government advisory., OTT, Times Now",
+      "summary_zh": "据报道，由于抗议、FWICE 威胁和 2025 年政府咨询，Netflix 不会在印度上映法瓦德·汗 (Fawad Khan) 和马希拉·汗 (Mahira Khan) 主演的《Jo Bachay Hain Sang Samait Lo》。, OTT, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156583548,thumbsize-926443,width-1280,height-720,resizemode-75/156583548.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T18:51:59+08:00",
+      "fetched_at": "2026-12-01T19:39:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ac17c01f5c216dfe",
+      "cluster_item_count": 4,
+      "cluster_source_count": 2
     },
     {
       "id": "e3539020bf65b6c7",
@@ -1275,6 +1300,31 @@
       "cluster_id": "e3539020bf65b6c7",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "30460e60995ea42e",
+      "url": "https://www.timesnownews.com/sports/cricket/harsha-bhogle-questions-mohammed-siraj-absence-as-akash-deep-suffers-concussion-article-156583540",
+      "title_en": "Harsha Bhogle Questions Mohammed Siraj's Absence After Akash Deep Suffers Concussion",
+      "title_zh": "阿卡什·迪普遭受脑震荡后，哈沙·博格尔质疑穆罕默德·西拉吉缺席",
+      "summary_en": "Harsha Bhogle questioned the management after Mohammed Siraj was ignored as Akash Deep's concussion substitute. Prasidh Krishna replaced Akash Deep in the playing XI., Cricket, Times Now",
+      "summary_zh": "在穆罕默德·西拉吉（Mohammed Siraj）作为阿卡什·迪普（Akash Deep）的脑震荡替补被忽视后，哈沙·博格尔（Harsha Bhogle）对管理层提出了质疑。普拉西德·克里希纳 (Prasidh Krishna) 取代阿卡什·迪普 (Akash Deep) 进入首发阵容。, 板球, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156583574,thumbsize-1538116,width-1280,height-720,resizemode-75/156583574.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T18:51:20+08:00",
+      "fetched_at": "2026-12-01T19:39:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "30460e60995ea42e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "26ea3768eacade60",
@@ -1376,6 +1426,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "108fb0aa4f98ad9f",
+      "url": "https://www.republicworld.com/india/jmm-to-back-delimitation-bill-after-dmk-ncp-sp-hemant-soren-yet-to-take-final-call-2026-11-29-142134",
+      "title_en": "JMM to Back Delimitation Bill After DMK, NCP (SP)? Hemant Soren Yet to Take Final Call",
+      "title_zh": "JMM 将在 DMK、NCP (SP) 之后支持划界法案？赫曼特·索伦尚未做出最后决定",
+      "summary_en": "JMM awaits Hemant Soren&#39;s decision on the Delimitation Bill, seeking a proportionate rise in reserved seats for STs, SCs and OBCs as Lok Sabha strength increases.",
+      "summary_zh": "JMM 等待赫曼特·索伦 (Hemant Soren) 对划界法案做出决定，寻求随着人民院实力的增强，相应增加为 ST、SC 和 OBC 保留的席位。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/hemant-soren-swearing-in-ceremony-1732530305294-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T18:24:36+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "108fb0aa4f98ad9f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "ceee1ed8d0378e8c",
       "url": "https://www.republicworld.com/india/demand-of-the-hour-pm-modi-reaffirms-commitment-to-women-s-reservation-ahead-of-parliament-session-2026-11-29-142133",
       "title_en": "'Demand Of The Hour': PM Modi Reaffirms Commitment To Women's Reservation Ahead Of Parliament Session",
@@ -1401,6 +1476,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "697014952ac20d8a",
+      "url": "https://www.republicworld.com/india/working-so-hard-on-a-sunday-bjp-takes-dig-at-rahul-gandhi-as-congress-rushes-to-chennai-over-delimitation-row-2026-11-29-142131",
+      "title_en": "'Working So Hard On A Sunday’: BJP Takes Dig At Rahul Gandhi As Congress Rushes To Chennai Over Delimitation Row",
+      "title_zh": "“周日工作如此努力”：国会因划界争端赶赴金奈时，印度人民党挖苦拉胡尔·甘地",
+      "summary_en": "BJP takes a swipe at Rahul Gandhi for rushing to Chennai on a Sunday to meet MK Stalin over the delimitation bill, as Congress attempts to prevent a rift within the INDI bloc.",
+      "summary_zh": "印度人民党猛烈抨击拉胡尔·甘地在周日赶赴金奈就划界法案与斯大林会面，国会试图阻止印度工业集团内部出现裂痕。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/rahul-gandhi-escapes-crucial-waqf-amendment-bill-debate-in-lok-sabha-amid-bjp-s-strong-push-1743578607837-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T18:02:54+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "697014952ac20d8a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "9b8dce60687b35f6",
       "url": "https://www.news18.com/viral/45-mins-for-15-mins-job-foreigner-slams-mumbais-immigration-officials-for-being-rude-airport-authority-responds-ws-l-10445418.html",
       "title_en": "‘45 Mins For 15 Mins Job’ Foreigner Slams Mumbai’s Immigration Officials For Being ‘Rude’, Airport Authorit",
@@ -1415,7 +1515,7 @@
       "region": "印度",
       "published_at": "2026-11-29T18:00:17+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -1450,6 +1550,56 @@
       "cluster_source_count": 1
     },
     {
+      "id": "81da21810dc2e6d4",
+      "url": "https://www.republicworld.com/india/kharge-rahul-sonia-and-other-indi-bloc-leaders-arrive-in-chennai-to-woo-stalin-on-delimitation-2026-11-29-142129",
+      "title_en": "Kharge, Rahul, Sonia and Other INDI Bloc Leaders Arrive in Chennai to Woo Stalin on Delimitation",
+      "title_zh": "哈格、拉胡尔、索尼娅和其他印度集团领导人抵达钦奈，就划界问题向斯大林求婚",
+      "summary_en": "Rahul Gandhi, Sonia Gandhi and Mallikarjun Kharge meet MK Stalin in Chennai to discuss opposition to the Centre&#39;s proposed delimitation bills ahead of Parliament&#39;s special session.",
+      "summary_zh": "拉胡尔·甘地、索尼娅·甘地和马利卡琼·哈吉在钦奈会见斯大林，在议会特别会议之前讨论反对该中心拟议的划界法案。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/11/kharge-rahul-sonia-reach-chennai-to-woo-stalin-on-delimitation-bill-1795945136708-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T17:39:09+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "81da21810dc2e6d4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "4490380201bddd99",
+      "url": "https://www.republicworld.com/business/tata-sons-board-to-meet-amid-chandrasekaran-reappointment-row-bombay-hc-refuses-to-defer-meeting-2026-11-29-142128",
+      "title_en": "Tata Sons Board To Meet Amid Chandrasekaran Reappointment Row, Bombay HC Refuses To Defer Meeting",
+      "title_zh": "塔塔之子董事会将在钱德拉塞卡兰连任之际召开会议，孟买 HC 拒绝推迟会议",
+      "summary_en": "Tata Sons&#39; board will meet on November 30 to discuss RBI compliance and a potential public listing, amid a legal dispute over N Chandrasekaran&#39;s reappointment. The Bombay High Court has allowed the meeting to proceed, subject to the outcome of pending applications.",
+      "summary_zh": "塔塔之子董事会将于 11 月 30 日召开会议，讨论印度储备银行 (RBI) 合规性和潜在的公开上市问题，以应对 N Chandrasekaran 连任的法律争议。孟买高等法院已允许会议继续进行，但须视未决申请的结果而定。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/09/noel-tata-calls-chandrasekarans-reappointment-illegal-1789650891862-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T17:39:05+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4490380201bddd99",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "c16433bafd97b19a",
       "url": "https://www.news18.com/viral/proud-dad-moment-father-praises-pilot-son-after-delta-flight-aborts-landing-due-to-earthquake-shares-video-ws-l-10445389.html",
       "title_en": "'Proud Dad Moment': Father Praises Pilot Son After Delta Flight Aborts Landing Due To Earthquake, Shares Vi",
@@ -1464,7 +1614,7 @@
       "region": "印度",
       "published_at": "2026-11-29T17:30:16+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -1563,7 +1713,7 @@
       "region": "印度",
       "published_at": "2026-11-29T17:00:16+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1613,7 +1763,7 @@
       "region": "印度",
       "published_at": "2026-11-29T16:45:57+08:00",
       "fetched_at": "2026-11-30T12:04:32+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1638,7 +1788,7 @@
       "region": "印度",
       "published_at": "2026-11-29T16:30:36+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1763,7 +1913,7 @@
       "region": "印度",
       "published_at": "2026-11-29T16:04:09+08:00",
       "fetched_at": "2026-11-30T12:04:32+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1995,7 +2145,7 @@
       "region": "印度",
       "published_at": "2026-11-29T15:30:08+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "健康医疗",
         "犯罪法律"
@@ -2003,8 +2153,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "3af76b8a7d9494ae",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "db96590322813130",
@@ -2032,6 +2182,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "306979a1138b9495",
+      "url": "https://www.republicworld.com/india/brokering-for-us-britain-part-of-gandhi-nehru-family-s-ideology-bjp-targets-congress-2026-11-29-142117",
+      "title_en": "'Brokering for US, Britain Part of Gandhi-Nehru Family's Ideology': BJP Targets Congress",
+      "title_zh": "“为美国和英国做斡旋是甘地-尼赫鲁家族意识形态的一部分”：印度人民党瞄准国会",
+      "summary_en": "The BJP MP alleged that following India&#39;s defeat in the 1962 war with China, British Cabinet Minister Duncan Sandys and US Secretary of State Avril Harriman arrived in Delhi on November 27 and met Nehru, where they proposed the division of Jammu and Kashmir.",
+      "summary_zh": "这位印度人民党议员声称，印度在1962年与中国的战争中战败后，英国内阁大臣邓肯·桑迪斯和美国国务卿艾薇儿·哈里曼于11月27日抵达德里并会见了尼赫鲁，并提出了划分查谟和克什米尔的建议。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/11/bjp-slams-rahul-gandhi-over-political-regime-change-call-1793692680114-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T15:07:07+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "306979a1138b9495",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "ef5ff189f1068870",
       "url": "https://www.news18.com/viral/employee-accidentally-sends-ai-prompt-along-with-sick-leave-email-internet-reacts-dont-think-theres-anything-wrong-ws-l-10445337.html",
       "title_en": "Employee Accidentally Sends AI Prompt Along With Sick Leave Email; Internet Reacts: ‘Don't Think There's An",
@@ -2046,7 +2221,7 @@
       "region": "印度",
       "published_at": "2026-11-29T15:00:02+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2223,7 +2398,7 @@
       "region": "印度",
       "published_at": "2026-11-29T14:00:49+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2397,7 +2572,7 @@
       "region": "印度",
       "published_at": "2026-11-29T13:30:58+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2432,6 +2607,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "b326d723318610cd",
+      "url": "https://www.timesnownews.com/sports/cricket/eknath-shinde-assures-medical-treatment-for-vinod-kambli-shiv-sena-to-fund-childrens-education-article-156582287",
+      "title_en": "Eknath Shinde Assures Medical Treatment For Vinod Kambli, Shiv Sena To Fund Children's Education",
+      "title_zh": "埃克纳特·欣德 (Eknath Shinde) 保证维诺德·坎布利 (Vinod Kambli) 和希夫·塞纳 (Shiv Sena) 接受治疗并资助儿童教育",
+      "summary_en": "Maharashtra's Deputy CM Eknath Shinde has assured that former cricketer Vinod Kambli will receive proper medical care at Jupiter Hospital. Shinde also pledged to support Kambli's children's education through Shiv Sena., Cricket, Times Now",
+      "summary_zh": "马哈拉施特拉邦副首席部长埃克纳特·辛德 (Eknath Shinde) 保证，前板球运动员维诺德·坎布利 (Vinod Kambli) 将在朱庇特医院接受适当的医疗护理。 Shinde 还承诺通过 Shiv Sena 支持 Kambli 儿童的教育。, Cricket, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156582289,thumbsize-542114,width-1280,height-720,resizemode-75/156582289.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T13:13:21+08:00",
+      "fetched_at": "2026-12-01T19:39:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b326d723318610cd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "3fed57c216acdf59",
       "url": "https://www.news18.com/viral/singer-sanam-puris-wife-says-she-was-labelled-unruly-by-air-india-cabin-crew-alleges-mistreatment-take-action-ws-l-10445252.html",
       "title_en": "Singer Sanam Puri’s Wife Says She Was Labelled ‘Unruly’ By Air India Cabin Crew, Alleges Mistreatment: ‘Tak",
@@ -2446,7 +2646,7 @@
       "region": "印度",
       "published_at": "2026-11-29T13:00:10+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -2522,7 +2722,7 @@
       "region": "印度",
       "published_at": "2026-11-29T12:30:44+08:00",
       "fetched_at": "2026-11-30T12:04:34+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -2531,6 +2731,31 @@
       "cluster_id": "e2cba73a94996b34",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "1ea4c86d5e07e8ca",
+      "url": "https://www.republicworld.com/india/delhi-wakes-up-to-toxic-haze-as-overall-aqi-hits-329-chandni-chowk-slips-into-severe-zone-at-428-2026-11-29-142108",
+      "title_en": "Delhi Wakes Up to Toxic Haze as Overall AQI Hits 329; Chandni Chowk Slips Into 'Severe' Zone at 428",
+      "title_zh": "德里整体空气质量指数达到 329，迎来有毒雾霾； Chandni Chowk 滑入“严重”区域 428",
+      "summary_en": "Sunday morning also brought a noticeable winter chill, with minimum temperatures dropping to around 10 degrees Celsius—a meteorological shift that typically exacerbates pollution levels near ground level.",
+      "summary_zh": "周日早上还带来了明显的冬季寒冷，最低气温降至 10 摄氏度左右，这种气象变化通常会加剧地面附近的污染水平。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/delhi-aqi-very-poor-as-thick-smog-blankets-the-capital-delhi-airport-issues-advisory-1766030436231-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T12:15:12+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "477de78095da412d",
+      "cluster_item_count": 18,
+      "cluster_source_count": 6
     },
     {
       "id": "36b532122405f1eb",
@@ -2753,6 +2978,32 @@
       "cluster_id": "4121866f21a85d71",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "3998d9d9a1b59362",
+      "url": "https://www.republicworld.com/india/13-devotees-on-way-to-rajrappa-temple-jharkhand-killed-in-deadly-ranchi-patna-highway-crash-2026-11-29-142095",
+      "title_en": "Jharkhand Road Accident: 13 Bihar Devotees Killed As Scorpio Crashes In Ramgarh On Way To Rajrappa",
+      "title_zh": "贾坎德邦道路事故：天蝎座在前往拉杰拉帕途中在拉姆加尔发生车祸，导致 13 名比哈尔邦信徒丧生",
+      "summary_en": "At least 13 devotees, including 4 children and 4 women from Bihar’s Nalanda, were killed when their Scorpio crashed on NH-33 in Ramgarh early Sunday while heading to Rajrappa, leaving one injured, weeks after the Khunti tragedy killed 7.",
+      "summary_zh": "周日早些时候，在昆提惨案造成 7 人死亡后，至少 13 名信徒在前往拉杰拉帕 (Rajrappa) 途中在拉姆加尔 (Ramgarh) 乘坐 NH-33 坠毁，其中包括 4 名儿童和 4 名妇女，其中包括来自比哈尔邦那烂陀 (Nalanda) 的 4 名儿童和 4 名妇女。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/11/jharkhand-road-accident-13-bihar-devotees-killed-as-scorpio-crashes-in-ramgarh-on-way-to-rajrappa-1795920171442-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T08:17:04+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3998d9d9a1b59362",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "7409893bfbadc30a",
@@ -3047,6 +3298,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "03493a2c9e3fd071",
+      "url": "https://www.republicworld.com/india/sukhbir-badal-says-sad-bjp-will-jointly-come-up-with-a-plan-to-fight-2027-punjab-elections-2026-11-28-142090",
+      "title_en": "Sukhbir Badal Says SAD, BJP Will 'Jointly Come Up With a Plan' to Fight 2027 Punjab Elections",
+      "title_zh": "苏赫比尔·巴达尔 (Sukhbir Badal) 表示 SAD 和印度人民党将“联合制定一项计划”以应对 2027 年旁遮普邦选举",
+      "summary_en": "Sukhbir Singh Badal announces joint campaign planning with the BJP for the 2027 Punjab polls, following the revival of their alliance to contest all 117 Assembly seats.",
+      "summary_zh": "苏赫比尔·辛格·巴达尔 (Sukhbir Singh Badal) 宣布与印度人民党 (BJP) 为 2027 年旁遮普邦民意调查制定联合竞选计划，此前他们恢复了竞选所有 117 个议会席位的联盟。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/11/akali-dal-bjp-alliance-on-cards-amit-shah-sukhbir-badalakali-dal-bjp-alliance-on-cards-amit-shah-sukhbir-badal-call-for-news-conferencecall-for-news-conference-1795502103904-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T01:56:44+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "03493a2c9e3fd071",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "9cf9baccb33cadd2",
       "url": "https://www.timesnownews.com/india/neet-ug-2026-cjp-writes-to-centre-over-compensation-policy-ahead-of-nov-30-sc-deadline-article-156580928",
       "title_en": "NEET-UG 2026: CJP Writes To Centre Over Compensation Policy Ahead Of Nov 30 SC Deadline",
@@ -3144,6 +3420,31 @@
       "source_region": "印度",
       "cluster_id": "bfd1d8a6cba381fd",
       "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "0ad1d878b4aba554",
+      "url": "https://www.republicworld.com/india/97-dmk-mps-get-new-lok-sabha-seats-to-sit-apart-from-indi-bloc-as-party-backs-centre-s-delimitation-bill-2026-11-28-142088",
+      "title_en": "97 DMK MPs Get New Lok Sabha Seats, To Sit Apart from INDI Bloc As Party Backs Centre's Delimitation Bill",
+      "title_zh": "97名DMK议员获得新的Lok Sabha席位，与INDI Bloc分开，因为该党支持中心的划界法案",
+      "summary_en": "The DMK has backed the Centre&#39;s proposed Delimitation and Women&#39;s Reservation Bills after its demands, including a 25-year freeze on parliamentary representation based on 1971 population figures, were accepted. Meanwhile, seating arrangements of 97 Lok Sabha MPs have been changed.",
+      "summary_zh": "在该中心提出的《划界和妇女保留法案》的要求（包括根据 1971 年人口数据冻结议会代表权 25 年）被接受后，DMK 支持该法案。与此同时，97名人民院议员的座位安排也发生了变化。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/i-hope-he-will-act-mk-stalin-seeks-guarantee-from-pm-modi-on-delimitation-exercise-1743930724294-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-29T00:21:07+08:00",
+      "fetched_at": "2026-12-01T19:39:54+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0ad1d878b4aba554",
+      "cluster_item_count": 1,
       "cluster_source_count": 1
     }
   ]

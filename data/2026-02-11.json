@@ -1,0 +1,32 @@
+{
+  "date": "2026-02-11",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "d64af40d276744b8",
+      "url": "https://www.news18.com/buzz/man-survives-on-leaves-for-10-years-in-karnataka-forest-sports-six-pack-body-skn-ws-l-9895175.html",
+      "title_en": "Man Survives On Leaves For 10 Years In Karnataka Forest, Sports Six-Pack Body",
+      "title_zh": "卡纳塔克邦森林男子靠树叶生存10年，练出六块腹肌",
+      "summary_en": "",
+      "summary_zh": "卡纳塔克邦森林男子靠树叶生存10年，练出六块腹肌",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-02-11T16:50:17+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d64af40d276744b8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

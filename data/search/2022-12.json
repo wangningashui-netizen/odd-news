@@ -1,6 +1,6 @@
 {
   "month": "2022-12",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "96ab02feee382b6a",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/buzz/this-historians-twitter-thread-saying-winston-churchill-didnt-cause-famine-is-getting-flak-6697135.html",
       "translation_status": "fallback",
       "cluster_id": "96ab02feee382b6a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0412f76f467301bc",
+      "date": "2022-12-26",
+      "published_at": "2022-12-26T12:55:48+08:00",
+      "title_zh": "印度美食在世界最佳美食排行榜中排名第五，Desi Twitter 反应",
+      "title_en": "Indian Cuisine Ranks Fifth in The List of Best Cuisines of The World, Desi Twitter Reacts",
+      "summary_zh": "印度美食在世界最佳美食排行榜中排名第五，Desi Twitter 反应",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/indian-cuisine-ranks-fifth-in-the-list-of-best-cuisines-of-the-world-desi-twitter-reacts-6693595.html",
+      "translation_status": "fallback",
+      "cluster_id": "0412f76f467301bc",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

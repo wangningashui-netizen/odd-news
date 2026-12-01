@@ -1,0 +1,32 @@
+{
+  "date": "2024-08-21",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "65ea9725def68357",
+      "url": "https://www.news18.com/viral/rs-15k-for-shoes-dresses-rs-60k-for-food-woman-asks-rs-6-lakh-monthly-maintenance-from-husband-court-says-let-her-earn-9023139.html",
+      "title_en": "‘Let Her Earn’: HC Judge Reprimands Woman Seeking Rs 6 Lakh Monthly Maintenance | Video Goes Viral",
+      "title_zh": "“让她赚钱”：HC 法官谴责一名寻求每月 60 万卢比赡养费的妇女视频疯传",
+      "summary_en": "",
+      "summary_zh": "“让她赚钱”：HC 法官谴责一名寻求每月 60 万卢比赡养费的妇女视频疯传",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-08-21T22:00:34+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "65ea9725def68357",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

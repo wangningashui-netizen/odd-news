@@ -1,0 +1,32 @@
+{
+  "date": "2024-09-21",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "7156a77b84314908",
+      "url": "https://www.news18.com/viral/watch-haryana-woman-in-ghoonghat-dancing-to-traditional-tunes-leaves-internet-stunned-9058412.html",
+      "title_en": "Watch: Haryana Woman In Ghoonghat Dancing To Traditional Tunes Leaves Internet Stunned",
+      "title_zh": "观看：戴着 Ghoonghat 伴随着传统曲调跳舞的哈里亚纳邦女子震惊了互联网",
+      "summary_en": "",
+      "summary_zh": "观看：戴着 Ghoonghat 伴随着传统曲调跳舞的哈里亚纳邦女子震惊了互联网",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-09-21T14:20:49+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7156a77b84314908",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

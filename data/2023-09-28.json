@@ -1,0 +1,32 @@
+{
+  "date": "2023-09-28",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "974e99a91f64c3ef",
+      "url": "https://www.news18.com/buzz/if-i-dont-play-sanju-samson-keeping-spirits-high-despite-selection-snub-is-a-lesson-in-life-5226385.html",
+      "title_en": "'If I Don't Play': Sanju Samson Keeping Spirits High Despite Selection Snub is a Lesson in Life",
+      "title_zh": "“如果我不参加比赛”：桑州萨姆森尽管被选拔冷落，但仍保持高昂的情绪，这是人生的一课",
+      "summary_en": "",
+      "summary_zh": "“如果我不参加比赛”：桑州萨姆森尽管被选拔冷落，但仍保持高昂的情绪，这是人生的一课",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-28T08:05:04+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "974e99a91f64c3ef",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

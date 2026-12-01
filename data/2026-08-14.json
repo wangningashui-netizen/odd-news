@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-14",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "65dda621e09877c7",
+      "url": "https://www.news18.com/viral/kolkata-dance-group-artist-apologise-after-goddess-kali-performance-sparks-backlash-over-costume-10273552.html",
+      "title_en": "Kolkata Dance Group, Artist Apologise After Goddess Kali Performance Sparks Backlash Over Costume",
+      "title_zh": "加尔各答舞蹈团、艺术家在卡莉女神表演引发服装强烈反对后道歉",
+      "summary_en": "",
+      "summary_zh": "加尔各答舞蹈团、艺术家在卡莉女神表演引发服装强烈反对后道歉",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-14T20:12:47+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "65dda621e09877c7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

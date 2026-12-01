@@ -1,0 +1,32 @@
+{
+  "date": "2023-03-04",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "f63e97619d5fe33f",
+      "url": "https://www.news18.com/buzz/kacha-badam-singer-bhuban-badyakar-files-complaint-alleging-copyright-infringement-7215043.html",
+      "title_en": "Kacha Badam Singer Bhuban Badyakar Files Complaint Alleging Copyright Infringement",
+      "title_zh": "Kacha Badam 歌手 Bhuban Badyakar 提出版权侵权投诉",
+      "summary_en": "",
+      "summary_zh": "Kacha Badam 歌手 Bhuban Badyakar 提出版权侵权投诉",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-03-04T13:28:53+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f63e97619d5fe33f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

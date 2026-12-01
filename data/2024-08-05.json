@@ -1,0 +1,32 @@
+{
+  "date": "2024-08-05",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "26ad0d39c4b56520",
+      "url": "https://www.news18.com/viral/rimac-nevera-electric-hypercar-sets-record-for-the-fastest-speed-driving-in-reverse-8990674.html",
+      "title_en": "Rimac Nevera Electric Hypercar Sets Record For The Fastest Speed Driving In Reverse",
+      "title_zh": "Rimac Nevera 电动超级跑车创下倒车最快速度记录",
+      "summary_en": "",
+      "summary_zh": "Rimac Nevera 电动超级跑车创下倒车最快速度记录",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-08-05T17:13:52+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "26ad0d39c4b56520",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

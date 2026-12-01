@@ -1,7 +1,7 @@
 {
   "date": "2022-12-26",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "96ab02feee382b6a",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "96ab02feee382b6a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "0412f76f467301bc",
+      "url": "https://www.news18.com/buzz/indian-cuisine-ranks-fifth-in-the-list-of-best-cuisines-of-the-world-desi-twitter-reacts-6693595.html",
+      "title_en": "Indian Cuisine Ranks Fifth in The List of Best Cuisines of The World, Desi Twitter Reacts",
+      "title_zh": "印度美食在世界最佳美食排行榜中排名第五，Desi Twitter 反应",
+      "summary_en": "",
+      "summary_zh": "印度美食在世界最佳美食排行榜中排名第五，Desi Twitter 反应",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2022-12-26T12:55:48+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0412f76f467301bc",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

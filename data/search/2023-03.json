@@ -1,6 +1,6 @@
 {
   "month": "2023-03",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "b449d17ca86fe160",
@@ -129,6 +129,28 @@
       "url": "https://www.news18.com/buzz/ranbir-kapoor-sadly-leaving-places-shot-returns-in-tjmm-clip-goes-viral-7252849.html",
       "translation_status": "fallback",
       "cluster_id": "6ff350e12e029739",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f63e97619d5fe33f",
+      "date": "2023-03-04",
+      "published_at": "2023-03-04T13:28:53+08:00",
+      "title_zh": "Kacha Badam 歌手 Bhuban Badyakar 提出版权侵权投诉",
+      "title_en": "Kacha Badam Singer Bhuban Badyakar Files Complaint Alleging Copyright Infringement",
+      "summary_zh": "Kacha Badam 歌手 Bhuban Badyakar 提出版权侵权投诉",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/kacha-badam-singer-bhuban-badyakar-files-complaint-alleging-copyright-infringement-7215043.html",
+      "translation_status": "fallback",
+      "cluster_id": "f63e97619d5fe33f",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

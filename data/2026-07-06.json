@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-06",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "f54b83a63b516f9c",
+      "url": "https://www.news18.com/viral/restaurant-was-shut-for-hours-woman-says-swiggy-fined-delivery-executive-850-despite-proof-internet-furious-10192397.html",
+      "title_en": "‘Restaurant Was Shut For Hours’: Woman Says Swiggy Fined Delivery Executive ₹850 Despite Proof, Internet Fu",
+      "title_zh": "“餐厅关门几个小时”：女子称 Swiggy 的送货主管被罚款 850 卢比，尽管有证据，互联网福",
+      "summary_en": "",
+      "summary_zh": "“餐厅关门几个小时”：女子称 Swiggy 的送货主管被罚款 850 卢比，尽管有证据，互联网福",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-06T13:35:36+08:00",
+      "fetched_at": "2026-12-01T19:39:47+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "街头食物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f54b83a63b516f9c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "count": 104,
+  "count": 105,
   "items": [
     {
       "id": "443b27a8eddc7635",
@@ -1278,6 +1278,28 @@
       "url": "https://indianexpress.com/article/trending/trending-globally/indian-woman-maya-gupta-mrbeast-10917811/",
       "translation_status": "fallback",
       "cluster_id": "a3bbfa5efaee0507",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a5591d2f2f1e1ac5",
+      "date": "2026-10-12",
+      "published_at": "2026-10-12T15:24:34+08:00",
+      "title_zh": "埃隆·马斯克 (Elon Musk) 的乐高订单迅速走红，一名男子声称他使用 X 上分享的详细信息取消了订单：“直接取消”",
+      "title_en": "Elon Musk’s Lego Order Goes Viral After Man Claims He Cancelled It Using Details Shared On X: 'Just Cancell",
+      "summary_zh": "埃隆·马斯克 (Elon Musk) 的乐高订单迅速走红，一名男子声称他使用 X 上分享的详细信息取消了订单：“直接取消”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/elon-musks-lego-order-goes-viral-after-man-claims-he-cancelled-it-using-details-shared-on-x-just-cancelled-your-order-ws-l-10377859.html",
+      "translation_status": "fallback",
+      "cluster_id": "a5591d2f2f1e1ac5",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

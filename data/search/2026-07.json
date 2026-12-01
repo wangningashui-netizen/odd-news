@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "ec9cd3d5db257200",
@@ -129,6 +129,28 @@
       "url": "https://www.news18.com/viral/louis-vuitton-diaper-goes-viral-after-huggies-face-off-internet-says-now-he-can-poop-gold-ws-l-10206627.html",
       "translation_status": "fallback",
       "cluster_id": "5c9eb073e1a6a4c0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f54b83a63b516f9c",
+      "date": "2026-07-06",
+      "published_at": "2026-07-06T13:35:36+08:00",
+      "title_zh": "“餐厅关门几个小时”：女子称 Swiggy 的送货主管被罚款 850 卢比，尽管有证据，互联网福",
+      "title_en": "‘Restaurant Was Shut For Hours’: Woman Says Swiggy Fined Delivery Executive ₹850 Despite Proof, Internet Fu",
+      "summary_zh": "“餐厅关门几个小时”：女子称 Swiggy 的送货主管被罚款 850 卢比，尽管有证据，互联网福",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.news18.com/viral/restaurant-was-shut-for-hours-woman-says-swiggy-fined-delivery-executive-850-despite-proof-internet-furious-10192397.html",
+      "translation_status": "fallback",
+      "cluster_id": "f54b83a63b516f9c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
