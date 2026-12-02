@@ -1,8 +1,220 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "count": 4,
+  "count": 6,
   "items": [
+    {
+      "id": "cd67492ed0b05bf5",
+      "url": "https://x.com/yadavakhilesh/status/2128185540055122249",
+      "title_en": "एक कचौड़ी दो समोसा भाजपा से उठा भरोसा! युवा कहे आज का, नहीं चाहिए भाजपा! https://t.co/SNZPD8mLig",
+      "title_zh": "阿基莱什·亚达夫喊出顺口溜：“一个炸饺两个萨莫萨，对人民党没了信任！”",
+      "summary_en": "एक कचौड़ी दो समोसा \nभाजपा से उठा भरोसा!\n\nयुवा कहे आज का, नहीं चाहिए भाजपा! https://t.co/SNZPD8mLig",
+      "summary_zh": "北方邦社会党主席阿基莱什·亚达夫发视频，配押韵口号“一个卡乔里、两个萨莫萨，对印度人民党的信任没了！年轻人说：今天不要人民党！”评论区有人刷北方邦公务员考试延期的话题标签。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-03T01:52:27+08:00",
+      "fetched_at": "2026-12-03T06:35:34+08:00",
+      "tags": [
+        "军事政治",
+        "街头食物"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2128185540055122249",
+        "lang": "hi",
+        "text": "एक कचौड़ी दो समोसा \nभाजपा से उठा भरोसा!\n\nयुवा कहे आज का, नहीं चाहिए भाजपा! https://t.co/SNZPD8mLig",
+        "author": {
+          "name": "Akhilesh Yadav",
+          "username": "yadavakhilesh",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1364807128683143168/Q2hcCtVT_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatar.jpg"
+        },
+        "created_at": "2026-12-02T17:52:27.000Z",
+        "public_metrics": {
+          "reply_count": 111,
+          "repost_count": 788,
+          "like_count": 3403,
+          "quote_count": 31,
+          "bookmark_count": 44,
+          "impression_count": 50233
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2128182516079292416/vid/avc1/576x1024/df8vdjX9d9eMnyF4.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-03T06:35:34+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/yadavakhilesh/status/2128185540055122249",
+        "ytdlp_command": "yt-dlp https://x.com/yadavakhilesh/status/2128185540055122249",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2128252083224859026",
+            "author": {
+              "name": "bon vivanta",
+              "username": "swatantra2702",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/428835019591675904/jG-NyuNG_normal.jpeg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatars/swatantra2702.jpg"
+            },
+            "text": "@yadavakhilesh https://t.co/Cigy3T9nrj https://t.co/RtDKepEShZ",
+            "created_at": "2026-12-02T22:16:52.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2128185540055122249"
+          },
+          {
+            "id": "2128249373125718289",
+            "author": {
+              "name": "Sarvjit MB",
+              "username": "sarvjit_ya9585",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1751466524261445632/2TvTtTYT_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatars/sarvjit_ya9585.jpg"
+            },
+            "text": "@yadavakhilesh बिल्कुल",
+            "created_at": "2026-12-02T22:06:06.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2128185540055122249"
+          },
+          {
+            "id": "2128245183666176254",
+            "author": {
+              "name": "Sanjay singh",
+              "username": "Sanjays71560910",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1416421937815773184/N-t3Fedy_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatars/Sanjays71560910.jpg"
+            },
+            "text": "@yadavakhilesh 👌👌👌👌👌",
+            "created_at": "2026-12-02T21:49:27.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 3
+            },
+            "in_reply_to_id": "2128185540055122249"
+          },
+          {
+            "id": "2128220302928994712",
+            "author": {
+              "name": "Janipasha shaik",
+              "username": "Janipashashaik_",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1251052792845746176/mn2OlinT_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatars/Janipashashaik_.jpg"
+            },
+            "text": "@yadavakhilesh https://t.co/jK2T6O0FkN",
+            "created_at": "2026-12-02T20:10:35.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2128185540055122249"
+          },
+          {
+            "id": "2128219535904006231",
+            "author": {
+              "name": "shiva",
+              "username": "shiva7tx",
+              "verified": false,
+              "avatar_source_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatars/shiva7tx.jpg"
+            },
+            "text": "@yadavakhilesh #UPPCS2026POSTPONE\nPostpone nhi to vote nhi ⚔#UPPCS2026POSTPONE\nPostpone nhi to vote nhi ⚔#UPPCS2026POSTPONE\nPostpone nhi to vote nhi ⚔#UPPCS2026POSTPONE\nPostpone nhi to vote nhi ⚔#UPPCS2026POSTPONE\nPostpone nhi to vote nhi ⚔#UPPCS2026POSTPONE\nPostpone nhi to vote nhi ⚔",
+            "created_at": "2026-12-02T20:07:32.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2128185540055122249"
+          },
+          {
+            "id": "2128217893309665398",
+            "author": {
+              "name": "DEEP",
+              "username": "DeepBharat11",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2073023069434830849/1C_j67PI_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatars/DeepBharat11.jpg"
+            },
+            "text": "@yadavakhilesh https://t.co/grOGrIpJcO",
+            "created_at": "2026-12-02T20:01:00.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2128185540055122249"
+          },
+          {
+            "id": "2128216453916893558",
+            "author": {
+              "name": "aspirant",
+              "username": "Abhishe06576440",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127127649122414592/xtW1PBJE_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/avatars/Abhishe06576440.jpg"
+            },
+            "text": "@yadavakhilesh @samajwadiparty ki jagah bjp hoti opponent main toh poora protest aur students k mudde ko capture kar leti aur election nikal le jaati .Aap k paas golden chance hai bhuna lijiye kal.",
+            "created_at": "2026-12-02T19:55:17.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2128185540055122249"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "aac6591485aae1003c5220581806f0b5df13be93",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "cd67492ed0b05bf5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "a913a637f498176b",
       "url": "https://www.timesnownews.com/sports/cricket/let-us-not-take-things-too-far-mohsin-naqvi-on-india-pakistan-cricket-tensions-article-156602021",
@@ -74,6 +286,217 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b07dc593e29d58f6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6b5c2b5a2d46ad35",
+      "url": "https://x.com/AmitShah/status/2128163010925805803",
+      "title_en": "अप्रैल में हमें सफलता नहीं मिली लेकिन हमने किसी को गद्दार नहीं कहा। जो महलों में रहने वाले लोग हैं, वे दूसरों का सम्मान करना नहीं जानते, हम किसी का अपमान नहीं करते क्योंकि हमारे संस्कार बहुत बलवान हैं : पीएम श्री @narendramodi जी https://t.co/kbHJojkH9l",
+      "title_zh": "阿米特·沙阿转发莫迪讲话：“住在宫殿里的人不懂尊重别人，我们4月失败也没骂谁是叛徒”",
+      "summary_en": "अप्रैल में हमें सफलता नहीं मिली लेकिन हमने किसी को गद्दार नहीं कहा। जो महलों में रहने वाले लोग हैं, वे दूसरों का सम्मान करना नहीं जानते, हम किसी का अपमान नहीं करते क्योंकि हमारे संस्कार बहुत बलवान हैं : पीएम श्री @narendramodi जी https://t.co/kbHJojkH9l",
+      "summary_zh": "内政部长阿米特·沙阿发视频转述莫迪的话：4月法案没通过，但我们没有称任何人为叛徒；住在宫殿里的人不懂得尊重别人，我们的教养很坚实，不羞辱任何人。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/video-thumb.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-03T00:22:55+08:00",
+      "fetched_at": "2026-12-03T06:35:30+08:00",
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2128163010925805803",
+        "lang": "hi",
+        "text": "अप्रैल में हमें सफलता नहीं मिली लेकिन हमने किसी को गद्दार नहीं कहा। जो महलों में रहने वाले लोग हैं, वे दूसरों का सम्मान करना नहीं जानते, हम किसी का अपमान नहीं करते क्योंकि हमारे संस्कार बहुत बलवान हैं : पीएम श्री @narendramodi जी https://t.co/kbHJojkH9l",
+        "author": {
+          "name": "Amit Shah",
+          "username": "AmitShah",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2054423554737983489/dhxe-t8m_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatar.jpg"
+        },
+        "created_at": "2026-12-02T16:22:55.000Z",
+        "public_metrics": {
+          "reply_count": 88,
+          "repost_count": 520,
+          "like_count": 2577,
+          "quote_count": 8,
+          "bookmark_count": 27,
+          "impression_count": 104751
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2128161294209761280/vid/avc1/1920x1080/IB_N2N4jqOl4giH2.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-03T06:35:30+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/AmitShah/status/2128163010925805803",
+        "ytdlp_command": "yt-dlp https://x.com/AmitShah/status/2128163010925805803",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2128190488511701183",
+            "author": {
+              "name": "NilanjannBhar",
+              "username": "NilanjannBhar",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2077271608901906432/mfd4BcQB_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatars/NilanjannBhar.jpg"
+            },
+            "text": "@AmitShah @narendramodi Paiso se desh kharid nahi payega tu..yaad rakh...janta aur bhagwan tujhe maaf nahi karne wala hai.",
+            "created_at": "2026-12-02T18:12:06.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 36
+            },
+            "in_reply_to_id": "2128163010925805803"
+          },
+          {
+            "id": "2128228342549872938",
+            "author": {
+              "name": "Ram",
+              "username": "ram_key",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1558314859913265152/Ro6mufdu_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatars/ram_key.jpg"
+            },
+            "text": "@AmitShah @narendramodi Yes value of money is very strong na baap bada na bhaya sabse bada rupaiya",
+            "created_at": "2026-12-02T20:42:32.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2128163010925805803"
+          },
+          {
+            "id": "2128218434387521902",
+            "author": {
+              "name": "Anand Mishra",
+              "username": "Anandbiha",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127784308261933057/AnHI7dxT_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatars/Anandbiha.jpg"
+            },
+            "text": "@AmitShah @narendramodi Mir jaffer was his close friend ?",
+            "created_at": "2026-12-02T20:03:09.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2128163010925805803"
+          },
+          {
+            "id": "2128216288308920379",
+            "author": {
+              "name": "Shobhi",
+              "username": "Shobi4567",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2091229400490758144/w1W6ZYSI_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatars/Shobi4567.jpg"
+            },
+            "text": "@AmitShah @narendramodi गद्दारों ने गद्दारों को गद्दार नहीं कहा! 😃",
+            "created_at": "2026-12-02T19:54:38.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 9
+            },
+            "in_reply_to_id": "2128163010925805803"
+          },
+          {
+            "id": "2128211826764820521",
+            "author": {
+              "name": "✍️🌸Hey HER GOBINDE ✍️👁️",
+              "username": "HSigha70696",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2127931585433583616/MvB3fJTi_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatars/HSigha70696.jpg"
+            },
+            "text": "@AmitShah @narendramodi 🧠🤷🏻‍♂️ HELL IS WAITING FOR U ! ALL OF THINK U WILL BE HERE FOREVER AND WILL DESTROY HARDWORKING PEOPLE BY YOUR EGO OF CHAIR 🧠🤷🏻‍♂️",
+            "created_at": "2026-12-02T19:36:54.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2128163010925805803"
+          },
+          {
+            "id": "2128207638693630370",
+            "author": {
+              "name": "Ankit Goel",
+              "username": "1503Ankit1503",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2040824377726705664/SSZIwgyK_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatars/1503Ankit1503.jpg"
+            },
+            "text": "@AmitShah @narendramodi Bahot galat kaam kiya hai tum dono ne.. Janta chhodegi nahi",
+            "created_at": "2026-12-02T19:20:15.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 13
+            },
+            "in_reply_to_id": "2128163010925805803"
+          },
+          {
+            "id": "2128205368690171976",
+            "author": {
+              "name": "मिश्रा जी बोलेंगे (राजेश वत्स)",
+              "username": "VattsRajmishra",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2110747036421423104/MHLIhen5_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/avatars/VattsRajmishra.jpg"
+            },
+            "text": "@AmitShah @narendramodi कुकर्म इतने हैं की पीढ़ियां बीतने वाली हैं तुम सबकी जैसे सावरकर की बीत रही हैं। बंगाल चुराया,गैरसंवैधानिक @ECISVEEP ग्यानुमेंडरिंग की, त्रिपाठी का इस्तेमाल किया,पार्टियां तोड़ी,आप तोड़ी,ss तोड़ी और तू सम्मान की बात कर रहा है, तेरे दफ्तर की आवाजें देश में सुनाई दे रही हैं,शर्म करे",
+            "created_at": "2026-12-02T19:11:14.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 13
+            },
+            "in_reply_to_id": "2128163010925805803"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "254fce16f37f3c5b41306fcbfc919d010270040f",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "6b5c2b5a2d46ad35",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
