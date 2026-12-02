@@ -1,7 +1,7 @@
 {
   "date": "2026-09-23",
   "timezone": "Asia/Shanghai",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "d049d62c04f7101a",
@@ -97,6 +97,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1f625baaf25b0482",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6b24edf49406165d",
+      "url": "https://www.news18.com/viral/we-will-not-hire-bengaluru-ceo-names-4-states-cites-employee-misconduct-internet-questions-move-ws-l-10348386.html",
+      "title_en": "'We Will Not Hire': Bengaluru CEO Names 4 States, Cites Employee Misconduct; Internet Questions Move",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-09-23T18:15:05+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6b24edf49406165d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

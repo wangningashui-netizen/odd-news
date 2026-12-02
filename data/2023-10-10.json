@@ -1,0 +1,32 @@
+{
+  "date": "2023-10-10",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "e83111f5931c6bea",
+      "url": "https://www.news18.com/viral/tried-calling-you-thrice-l-sivaramakrishnans-remark-on-tendulkars-wc-2023-post-amuses-internet-8610269.html",
+      "title_en": "'Tried Calling You Thrice': L Sivaramakrishnan's Remark on Tendulkar's WC 2023 Post Amuses Internet",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-10-10T12:17:49+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e83111f5931c6bea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "month": "2023-09",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "a6045cd2475bfffe",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/buzz/priest-who-became-pornstar-at-83-feels-sex-negative-norms-must-be-removed-from-society-5259373.html",
       "translation_status": "fallback",
       "cluster_id": "533284674ddaee89",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f6872acf0f881f69",
+      "date": "2023-09-23",
+      "published_at": "2023-09-23T05:51:43+08:00",
+      "title_zh": null,
+      "title_en": "Why Queen Elizabeth Chose Light Blue Outfit for Her Official Portrait",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/why-queen-elizabeth-chose-light-blue-outfit-for-her-official-portrait-5301427.html",
+      "translation_status": "pending",
+      "cluster_id": "f6872acf0f881f69",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,6 +1,6 @@
 {
   "month": "2023-10",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "390e9f8e67856d42",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/construction-resumes-at-jeddah-tower-the-worlds-next-tallest-building-8639896.html",
       "translation_status": "fallback",
       "cluster_id": "390e9f8e67856d42",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e83111f5931c6bea",
+      "date": "2023-10-10",
+      "published_at": "2023-10-10T12:17:49+08:00",
+      "title_zh": null,
+      "title_en": "'Tried Calling You Thrice': L Sivaramakrishnan's Remark on Tendulkar's WC 2023 Post Amuses Internet",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/tried-calling-you-thrice-l-sivaramakrishnans-remark-on-tendulkars-wc-2023-post-amuses-internet-8610269.html",
+      "translation_status": "pending",
+      "cluster_id": "e83111f5931c6bea",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,8 +1,182 @@
 {
   "date": "2026-12-01",
   "timezone": "Asia/Shanghai",
-  "count": 109,
+  "count": 133,
   "items": [
+    {
+      "id": "3a2ae0f9644597ea",
+      "url": "https://www.ndtv.com/offbeat/flight-attendant-gets-emotional-during-final-announcement-after-9-year-flying-career-12403155",
+      "title_en": "Flight Attendant Bids Goodbye To Flying Career With Emotional Announcement",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-01T23:36:01+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a31733d6aec22773",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "a31733d6aec22773",
+      "url": "https://www.indiatoday.in/trending-news/story/indigo-flight-attendant-bids-goodbye-to-flying-career-with-tearful-final-announcement-3051375-2026-12-01",
+      "title_en": "IndiGo flight attendant bids goodbye to flying career with tearful final announcement",
+      "title_zh": null,
+      "summary_en": "IndiGo flight attendant Drishti delivered an emotional final announcement after nine years with the airline. Passengers applauded her farewell, while social media users wished her well for the future.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/indigo-flight-attendant-bids-goodbye-to-flying-career-with-tearful-final-announcement-012451782-16x9_0.jpg?VersionId=IbSLmf9SDb9539Q3kmzsh0mnrnz5HuMr",
+      "image_checked": true,
+      "source": "India Today Trending",
+      "source_id": "india-today-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T23:00:02+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a31733d6aec22773",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "2bd25ffc6dd634cb",
+      "url": "https://www.hindustantimes.com/trending/us/anthropic-ceo-says-he-asks-new-hires-to-tell-rival-companies-why-they-turned-down-their-job-offer-101796136372682.html",
+      "title_en": "Anthropic CEO says he asks new hires to tell rival companies why they turned down their job offer",
+      "title_zh": null,
+      "summary_en": "The Anthropic CEO said the approach, which relies on peer pressure, has helped influence other companies.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/Dario_Amodei_1796136544047_Ro5q_1796136544201_mzih_a0250a3a-210d-458c-bb72-5db2c16b1142_M2k3.jpg",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T22:56:24+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2bd25ffc6dd634cb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "139f189736d5fd01",
+      "url": "https://www.timesnownews.com/sports/hockey/dilip-tirkey-exits-rp-singh-in-big-changes-ahead-at-hockey-india-article-156595612",
+      "title_en": "Dilip Tirkey Exits, RP Singh In: Big Changes Ahead at Hockey India",
+      "title_zh": null,
+      "summary_en": "Hockey India is set for a leadership change as Dilip Tirkey steps aside, paving the way for RP Singh to take over as president, with contests expected for the top two positions in the December 5 elections., Hockey, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156595655,thumbsize-58146,width-1280,height-720,resizemode-75/156595655.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T22:47:29+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "139f189736d5fd01",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "92c6387b046ddfe9",
+      "url": "https://www.timesnownews.com/viral/neither-bjp-nor-congress-toyota-mahindra-are-real-winners-decoding-delimitation-bill-memefest-article-156595653",
+      "title_en": "‘Neither BJP, Nor Congress– Toyota, Mahindra Are Real Winners’: Decoding ‘Delimitation Bill’ Memefest!",
+      "title_zh": null,
+      "summary_en": "Here why the Delimitation (Second) Bill ended up triggering a rather interesting online memefest in connecting to Toyota and Mahindra! Wait, what?, Viral, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156595656,thumbsize-943745,width-1280,height-720,resizemode-75/156595656.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T22:44:58+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "92c6387b046ddfe9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d58ba779c465b6c5",
+      "url": "https://www.timesnownews.com/india/lok-sabha-vote-bjp-two-thirds-majority-missing-mps-cross-voting-allegations-article-156595336",
+      "title_en": "How NDA Crossed The 2/3rd Majority Mark With 10 Votes To Spare",
+      "title_zh": null,
+      "summary_en": "The BJP-led NDA secured 363 votes for the Constitution Amendment Bill, crossing the two-thirds mark by 10 votes amid missing MPs, hospitalisations and Opposition allegations., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156595649,thumbsize-165491,width-1280,height-720,resizemode-75/156595649.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T22:42:50+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d58ba779c465b6c5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "e5b5042cb5aa33bd",
+      "url": "https://www.republicworld.com/world-news/nvidia-ceo-jensen-huang-to-face-us-lawmakers-with-personal-legal-team-2026-12-01-142319",
+      "title_en": "Nvidia CEO Jensen Huang to Face US Lawmakers with Personal Legal Team",
+      "title_zh": null,
+      "summary_en": "Jensen Huang will be joined by lawyers from the law firms Paul Weiss and Levy Firestone Muse, while Nvidia&#39;s corporate counsel will not be present during the interview, a source familiar with the matter told CNN.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/11/nvidia-1794494071141-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T22:36:34+08:00",
+      "fetched_at": "2026-12-03T02:06:02+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e5b5042cb5aa33bd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "ba0684dc89251a06",
       "url": "https://x.com/kharge/status/2127769976593609088",
@@ -298,8 +472,59 @@
         "angle_source": "inbox"
       },
       "cluster_id": "65740b1215393ef4",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "4de862701cf7eb63",
+      "url": "https://www.indiatoday.in/trending-news/story/rinku-singh-priya-saroj-grand-wedding-invite-features-special-message-from-his-nieces-and-nephews-3051408-2026-12-01",
+      "title_en": "Rinku Singh's grand wedding invite features special message from nieces and nephews",
+      "title_zh": null,
+      "summary_en": "Rinku Singh shared his wedding invitation and a heartfelt message ahead of marrying Priya Saroj. The couple's families have also invited Prime Minister Narendra Modi and Uttar Pradesh Chief Minister Yogi Adityanath.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/rinku-singhs-grand-wedding-invite-features-special-message-from-nieces-and-nephews-014900938-16x9_0.jpg?VersionId=rG3Y3NiPhNPZYri592VmBnFUdlndMzpl",
+      "image_checked": true,
+      "source": "India Today Trending",
+      "source_id": "india-today-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T22:03:26+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治",
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4de862701cf7eb63",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "793116820702cd60",
+      "url": "https://www.news18.com/viral/why-are-you-yelling-foreigner-gets-into-heated-exchange-with-bus-conductor-over-ticket-fare-internet-reacts-ws-l-10448561.html",
+      "title_en": "‘Why Are You Yelling?’: Foreigner Gets Into Heated Exchange With Bus Conductor Over Ticket Fare; Internet R",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T22:00:39+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "793116820702cd60",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "fb5075435ea110f8",
@@ -471,6 +696,255 @@
       "cluster_source_count": 1
     },
     {
+      "id": "06eb108521a27bc8",
+      "url": "https://www.hindustantimes.com/trending/uae-president-waives-debts-worth-over-dh454-million-for-1-316-citizens-ahead-of-national-day-101796130442071.html",
+      "title_en": "UAE President waives debts worth over Dh454 million for 1,316 citizens ahead of National Day",
+      "title_zh": null,
+      "summary_en": "The UAE President granted debt relief worth over Dh454 million to 1,316 Emirati citizens ahead of National Day.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/GERMANY-UAE-POLITICS-DIPLOMACY-50_1796131343716_bURd_1796131358460_cY4U_7f8f7c8a-a770-457a-a100-314aabe283e1_fRpN.jpg",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T21:50:47+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "06eb108521a27bc8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "1382fa65efe505f2",
+      "url": "https://www.news18.com/viral/indian-entrepreneur-captures-630-am-rush-in-us-explains-why-americans-log-off-early-they-log-in-early-ws-l-10448558.html",
+      "title_en": "Indian Entrepreneur Captures 6:30 AM Rush In US, Explains Why Americans Log Off Early: ‘They Log In Early’",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T21:30:06+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1382fa65efe505f2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "e090b78fe9abfae2",
+      "url": "https://www.indiatoday.in/trending-news/story/iit-bombay-student-girls-hostel-room-tour-video-has-everyone-talking-about-one-thing-3051416-2026-12-01",
+      "title_en": "IIT Bombay student's girls' hostel room tour has everyone talking about one thing",
+      "title_zh": null,
+      "summary_en": "Jigyansa Kar shared an Instagram tour of her decorated IIT Bombay hostel room. The Powai Lake and sunset view drew particular attention as views crossed 851,000.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/iit-bombay-students-hostel-room-tour-video-has-everyone-talking-about-one-thing-photos-jigyansa-k-011806356-16x9_0.jpg?VersionId=LRNoP7dYNOyeC8Q765e15kSSKm8NthaP",
+      "image_checked": true,
+      "source": "India Today Trending",
+      "source_id": "india-today-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T21:27:53+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e090b78fe9abfae2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c80daed0d77a3882",
+      "url": "https://www.timesnownews.com/lifestyle/fashion/pantones-2027-colour-of-the-year-aqua-splash-signals-a-return-to-nature-and-emotional-well-being-article-156595044",
+      "title_en": "Pantone's 2027 Colour of the Year Aqua Splash Signals a Return to Nature and Emotional Well-Being",
+      "title_zh": null,
+      "summary_en": "In a about a month's time, the whimsical 'cloud dancer' hue's reign as the Pantone Colour of the Year will conclude. And the colour throne has already found its successor for 2027., Fashion, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156595046,thumbsize-1480134,width-1280,height-720,resizemode-75/156595046.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T21:21:52+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c80daed0d77a3882",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "09607115499f3c1b",
+      "url": "https://www.republicworld.com/world-news/liberia-flagged-tanker-carrying-10-indians-targeted-in-drone-attack-near-hormuz-crew-reported-safe-2026-12-01-142308",
+      "title_en": "Liberia-flagged Tanker Carrying 10 Indians Targeted in Drone Attack near Hormuz, Crew Reported Safe",
+      "title_zh": null,
+      "summary_en": "A Liberia-flagged crude oil tanker carrying 10 Indian seafarers was targeted in a drone attack while exiting the Strait of Hormuz on Tuesday, Union Minister for Ports, Shipping and Waterways Sarbananda Sonowal said, adding that all Indian nationals and the entire crew were safe and accounted for.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/11/strait-of-hormuz-to-remain-closed-until-tehran-s-conditions-are-met-iranian-army-chief-1795921952314-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T21:20:41+08:00",
+      "fetched_at": "2026-12-03T02:06:02+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明",
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "09607115499f3c1b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "9a1f634e163df3b9",
+      "url": "https://www.news18.com/viral/indian-man-calls-indias-customer-service-a-privilege-says-earn-money-go-abroad-then-you-will-understand-ws-l-10448391.html",
+      "title_en": "Indian Man Calls India's Customer Service A Privilege, Says ‘Earn Money, Go Abroad, Then You Will Understan",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T20:30:22+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9a1f634e163df3b9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "a393d56d0135e86f",
+      "url": "https://www.hindustantimes.com/trending/us-voiceover-artist-earns-over-4-500-a-month-by-renting-her-voice-to-ai-companies-101796126531191.html",
+      "title_en": "US voiceover artist earns over $4,500 a month by renting her voice to AI companies",
+      "title_zh": null,
+      "summary_en": "A US voiceover artist revealed how licensing her voice to AI companies helped her earn over $4,500 a month.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/bfbbgfcccsvcc_1796126961826_EJFy_1796126966966_RIRE_0fbbed18-f0bc-4893-b914-46da4aed44f5_EUJZ.jpg",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T20:18:06+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a393d56d0135e86f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "31359eb381254b1d",
+      "url": "https://www.republicworld.com/business/tata-sons-approves-rs-23000-cr-funding-lifeline-for-air-india-amid-mounting-losses-2026-12-01-142303",
+      "title_en": "Tata Sons Approves Rs 23,000-Crore Funding Lifeline For Air India Amid Mounting Losses",
+      "title_zh": null,
+      "summary_en": "Tata Sons has cleared over Rs 29,000 crore for four group firms, including Rs 23,000 crore for loss-making Air India amid mounting losses and fleet expansion plans.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/04/cheap-flight-tickets-of-indigo-and-air-india-1775752289552-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T20:01:52+08:00",
+      "fetched_at": "2026-12-03T02:06:02+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "31359eb381254b1d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6c1bccde2f46677b",
+      "url": "https://www.indiatoday.in/trending-news/story/teaching-physical-education-in-russia-pays-this-indian-man-rs-40-lakh-a-year-3051281-2026-12-01",
+      "title_en": "Teaching Physical Education in Russia pays this Indian man Rs 40 lakh a year",
+      "title_zh": null,
+      "summary_en": "Prem Bahadur revealed his salary and employment benefits as a PE teacher in Moscow. His experience highlights how qualifications and curriculum expertise shape overseas teaching opportunities.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/russia-014242171-16x9_0.jpg?VersionId=T3HwVUh3o_SfK9.81R0VTWOoEq1yV1EZ",
+      "image_checked": true,
+      "source": "India Today Trending",
+      "source_id": "india-today-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T19:43:20+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e9e240130e53a1b4",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "804e07b68f990042",
+      "url": "https://www.news18.com/viral/2-3-fortuners-5-8-scorpios-per-mp-internet-jokes-how-toyota-mahindra-could-win-big-from-delimitation-bill-10448461.html",
+      "title_en": "'2-3 Fortuners, 5-8 Scorpios Per MP': Internet Jokes How Toyota, Mahindra Could Win Big From Delimitation B",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T19:36:52+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "804e07b68f990042",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "53d73df175c00069",
       "url": "https://www.timesnownews.com/city/karnataka-murder-convict-who-casually-walked-out-of-ballari-central-jail-nabbed-in-koppal-article-156594291",
       "title_en": "Karnataka Murder Convict Who Casually Walked Out Of Ballari Central Jail Nabbed In Koppal",
@@ -633,7 +1107,7 @@
       "region": "印度",
       "published_at": "2026-12-01T19:01:48+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车",
         "奇人奇事"
@@ -1001,6 +1475,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "885184edeab84499",
+      "url": "https://www.timesnownews.com/business-economy/economy/invits-reits-to-channel-household-savings-into-infrastructure-dipam-secretary-article-156593394",
+      "title_en": "InvITs, REITs To Channel Household Savings Into Infrastructure: DIPAM Secretary",
+      "title_zh": null,
+      "summary_en": "InvITs and REITs are expected to play a key role in channelising household savings into India's infrastructure sector, according to the DIPAM Secretary., Economy, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156593399,thumbsize-625813,width-1280,height-720,resizemode-75/156593399.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T18:30:14+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "885184edeab84499",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "60054b5963dc3b66",
       "url": "https://www.news18.com/viral/man-calls-out-people-for-ignoring-fti-ttp-rules-at-airport-says-trust-indians-to-find-ways-to-slow-down-ws-l-10448084.html",
       "title_en": "Man Calls Out People For Ignoring FTI-TTP Rules At Airport, Says ‘Trust Indians To Find Ways To Slow Down’",
@@ -1015,7 +1514,7 @@
       "region": "印度",
       "published_at": "2026-12-01T18:27:21+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -1297,7 +1796,7 @@
       "region": "印度",
       "published_at": "2026-12-01T17:30:47+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1347,7 +1846,7 @@
       "region": "印度",
       "published_at": "2026-12-01T17:10:41+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1454,8 +1953,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a889f053342230fc",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e9e240130e53a1b4",
@@ -1478,8 +1977,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e9e240130e53a1b4",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "4dfcdda2e9434de4",
@@ -1546,7 +2045,7 @@
       "region": "印度",
       "published_at": "2026-12-01T16:30:25+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1596,15 +2095,65 @@
       "region": "印度",
       "published_at": "2026-12-01T16:14:00+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1426cf8818fd0c01",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
+    },
+    {
+      "id": "a6700f079bc99089",
+      "url": "https://www.timesnownews.com/business-economy/economy/india-us-trade-deal-announcement-likely-at-g20-summit-on-december-14-15-us-india-forum-advisor-article-156592889",
+      "title_en": "India-US Trade Deal Announcement Likely At G20 Summit On December 14-15: US-India Forum Advisor",
+      "title_zh": null,
+      "summary_en": "India-US Trade Deal Announcement Likely At G20 Summit On December 14-15: US-India Forum Advisor, Economy, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156592995,thumbsize-263378,width-1280,height-720,resizemode-75/156592995.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T16:05:23+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a6700f079bc99089",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "86870a385b640ba2",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/king-kareena-kapoor-shares-daddy-cool-bts-with-shah-rukh-khan-hrithik-roshan-says-too-good-article-156592873",
+      "title_en": "King: Kareena Kapoor Shares Daddy Cool BTS With Shah Rukh Khan; Hrithik Roshan Says 'Too Good'",
+      "title_zh": null,
+      "summary_en": "As Daddy Cool rules charts, Kareena Kapoor shared behind-the-scenes pictures on Instagram today., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156592983,thumbsize-498700,width-1280,height-720,resizemode-75/156592983.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T15:59:42+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "86870a385b640ba2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "d8a08fb31ca49a41",
@@ -1657,6 +2206,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "725ec68831941556",
+      "url": "https://www.republicworld.com/videos/india/delimitation-bill-debate-nishikant-dubey-s-5-explosive-moments-in-lok-sabha-2026-12-01-142282",
+      "title_en": "Delimitation Bill Debate: Nishikant Dubey's 5 Explosive Moments In Lok Sabha",
+      "title_zh": null,
+      "summary_en": "Arnab’s Blunt Message To Rahul Gandhi’s Fearmongering On Delimitation & Women’s Bill",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/delimitation-bill-debate-1796110946967-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T15:49:53+08:00",
+      "fetched_at": "2026-12-03T02:06:02+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "725ec68831941556",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "d6bb520625acdd0b",
       "url": "https://www.republicworld.com/india/we-have-20-more-votes-than-required-piyush-goyal-confident-of-bills-passage-in-lok-sabha-2026-12-01-142287",
       "title_en": "'We Have 20 More Votes Than Required': Piyush Goyal Confident of Bills' Passage in Lok Sabha",
@@ -1696,7 +2270,7 @@
       "region": "印度",
       "published_at": "2026-12-01T15:43:22+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1845,7 +2419,7 @@
       "region": "印度",
       "published_at": "2026-12-01T15:31:58+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1870,7 +2444,7 @@
       "region": "印度",
       "published_at": "2026-12-01T15:26:07+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],
@@ -1920,7 +2494,7 @@
       "region": "印度",
       "published_at": "2026-12-01T15:15:24+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1995,7 +2569,7 @@
       "region": "印度",
       "published_at": "2026-12-01T15:04:57+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "影视神剧"
       ],
@@ -2045,7 +2619,7 @@
       "region": "印度",
       "published_at": "2026-12-01T15:00:23+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2070,7 +2644,7 @@
       "region": "印度",
       "published_at": "2026-12-01T14:45:44+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2219,7 +2793,7 @@
       "region": "印度",
       "published_at": "2026-12-01T14:08:04+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],
@@ -2244,7 +2818,7 @@
       "region": "印度",
       "published_at": "2026-12-01T14:06:06+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "军事政治"
       ],
@@ -2342,7 +2916,7 @@
       "region": "印度",
       "published_at": "2026-12-01T13:29:36+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -2417,7 +2991,7 @@
       "region": "印度",
       "published_at": "2026-12-01T13:07:52+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2442,7 +3016,7 @@
       "region": "印度",
       "published_at": "2026-12-01T13:05:30+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2467,7 +3041,7 @@
       "region": "印度",
       "published_at": "2026-12-01T12:53:11+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2583,7 +3157,7 @@
       "region": "印度",
       "published_at": "2026-12-01T12:34:02+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "科技发明"
       ],
@@ -2707,7 +3281,7 @@
       "region": "印度",
       "published_at": "2026-12-01T12:11:07+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2738,8 +3312,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1426cf8818fd0c01",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "6a098ab9b46e7555",
@@ -2881,7 +3455,7 @@
       "region": "印度",
       "published_at": "2026-12-01T11:11:53+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3032,7 +3606,7 @@
       "region": "印度",
       "published_at": "2026-12-01T10:24:01+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3137,6 +3711,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "cd97f560dccbde94",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "187bf4902ca282a4",
+      "url": "https://www.timesnownews.com/sports/cricket/christchurch-weather-will-rain-wash-out-last-2-sessions-of-india-new-zealand-test-article-156590893",
+      "title_en": "Christchurch Weather: Will Rain Wash Out Last 2 Sessions Of India-New Zealand Test?",
+      "title_zh": null,
+      "summary_en": "The fifth day of the second Test between India and New Zealand was halted due to rain. Here, we see the weather report for the last two sessions of play., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156590894,thumbsize-1774545,width-1280,height-720,resizemode-75/156590894.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T07:38:14+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "187bf4902ca282a4",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3950,7 +4549,7 @@
       "region": "印度",
       "published_at": "2026-12-01T01:14:04+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -4232,7 +4831,7 @@
       "region": "印度",
       "published_at": "2026-12-01T00:41:18+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],

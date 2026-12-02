@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-17",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a9572d98aa2e6e9c",
+      "url": "https://www.news18.com/viral/man-buys-womans-soul-for-rs-33-crore-now-unsure-what-to-do-next-ws-dkl-9578482.html",
+      "title_en": "Man Bought Woman’s ‘Soul’ For Rs 35 Crore, But He Doesn't Know What To Do Next!",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-17T18:29:20+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a9572d98aa2e6e9c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

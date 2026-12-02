@@ -1,0 +1,32 @@
+{
+  "date": "2023-07-17",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a2b0d01c4a3f77e3",
+      "url": "https://www.news18.com/viral/university-allowed-students-to-wear-anything-on-graduation-day-and-they-turned-up-like-this-8354455.html",
+      "title_en": "University Allowed Students To Wear 'Anything' On Graduation Day And They Turned Up Like This",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-07-17T15:16:10+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a2b0d01c4a3f77e3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

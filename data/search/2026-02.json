@@ -1,6 +1,6 @@
 {
   "month": "2026-02",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "d953ed6a81e5ec6c",
@@ -64,6 +64,28 @@
       "url": "https://www.news18.com/viral/womans-comic-take-on-dating-rich-sparks-laughter-debate-video-aa-9892608.html",
       "translation_status": "fallback",
       "cluster_id": "11a535d692f0794f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "995ed39241636334",
+      "date": "2026-02-10",
+      "published_at": "2026-02-10T11:18:36+08:00",
+      "title_zh": null,
+      "title_en": "'Is This Sarcasm?' Influencer Suraj Chavan Dubbed 'India's Justin Bieber', Netizens React",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/is-this-sarcasm-influencer-suraj-chavan-dubbed-indias-justin-bieber-netizens-react-ws-l-9891271.html",
+      "translation_status": "pending",
+      "cluster_id": "995ed39241636334",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

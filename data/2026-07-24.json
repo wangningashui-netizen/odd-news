@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-24",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "492390e2e2a43992",
+      "url": "https://www.news18.com/viral/karnataka-mans-100-crore-stock-portfolio-with-27855-l-internet-asks-whats-the-point-ws-l-10231498.html",
+      "title_en": "Karnataka Man's 100 Crore Stock Portfolio With 27,855 L&T Shares Goes Viral; Internet Asks: ‘What’s The Poi",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-24T18:32:19+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "492390e2e2a43992",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

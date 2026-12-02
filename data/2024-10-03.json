@@ -1,0 +1,32 @@
+{
+  "date": "2024-10-03",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "fdd4ecc378015d36",
+      "url": "https://www.news18.com/viral/how-mahatma-gandhis-photo-made-its-place-on-the-indian-currency-9071920.html",
+      "title_en": "How Mahatma Gandhi’s Photo Made Its Place On The Indian Currency",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-10-03T14:36:05+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fdd4ecc378015d36",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

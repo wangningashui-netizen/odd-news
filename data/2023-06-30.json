@@ -1,0 +1,32 @@
+{
+  "date": "2023-06-30",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "b2dba28faa4088de",
+      "url": "https://www.news18.com/viral/youtuber-who-walked-12500-steps-a-day-surprises-everyone-with-his-transformation-8216239.html",
+      "title_en": "YouTuber, Who Walked 12,500 Steps A Day, Surprises Everyone With His Transformation",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-06-30T19:18:43+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b2dba28faa4088de",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

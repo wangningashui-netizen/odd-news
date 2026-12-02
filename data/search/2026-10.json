@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "count": 105,
+  "count": 106,
   "items": [
     {
       "id": "443b27a8eddc7635",
@@ -904,6 +904,28 @@
       "url": "https://indianexpress.com/article/trending/trending-in-india/law-student-works-for-blinkit-reveals-day-1-earnings-a-boon-for-people-like-me-10922984/",
       "translation_status": "fallback",
       "cluster_id": "9d13b6e582662424",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3617d8e8675c1a07",
+      "date": "2026-10-15",
+      "published_at": "2026-10-15T15:28:27+08:00",
+      "title_zh": null,
+      "title_en": "Blinkit Delivery Riders’ Act Of Kindness Towards A Puppy Restores Internet’s Faith In Humanity: ‘This Is So",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/blinkit-delivery-riders-act-of-kindness-towards-a-puppy-restores-internets-faith-in-humanity-this-is-so-precious-ws-l-10382971.html",
+      "translation_status": "pending",
+      "cluster_id": "3617d8e8675c1a07",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

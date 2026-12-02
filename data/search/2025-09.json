@@ -1,6 +1,6 @@
 {
   "month": "2025-09",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "7a7bff7912bff74f",
@@ -43,6 +43,28 @@
       "url": "https://www.news18.com/viral/dogesh-bhai-narrowly-escapes-death-in-daring-vande-bharat-train-stunt-khatron-ke-khiladi-video-9580260.html",
       "translation_status": "fallback",
       "cluster_id": "d30572847b634f71",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a9572d98aa2e6e9c",
+      "date": "2025-09-17",
+      "published_at": "2025-09-17T18:29:20+08:00",
+      "title_zh": null,
+      "title_en": "Man Bought Woman’s ‘Soul’ For Rs 35 Crore, But He Doesn't Know What To Do Next!",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/man-buys-womans-soul-for-rs-33-crore-now-unsure-what-to-do-next-ws-dkl-9578482.html",
+      "translation_status": "pending",
+      "cluster_id": "a9572d98aa2e6e9c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

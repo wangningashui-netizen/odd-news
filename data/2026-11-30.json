@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "timezone": "Asia/Shanghai",
-  "count": 123,
+  "count": 124,
   "items": [
     {
       "id": "4382a9d4fd418ca1",
@@ -93,7 +93,7 @@
       "region": "印度",
       "published_at": "2026-11-30T23:06:51+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -191,7 +191,7 @@
       "region": "印度",
       "published_at": "2026-11-30T21:30:46+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -267,7 +267,7 @@
       "region": "印度",
       "published_at": "2026-11-30T21:12:48+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -763,7 +763,7 @@
       "region": "印度",
       "published_at": "2026-11-30T20:30:27+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -813,7 +813,7 @@
       "region": "印度",
       "published_at": "2026-11-30T20:03:58+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1070,13 +1070,38 @@
       "region": "印度",
       "published_at": "2026-11-30T19:30:14+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e93be3baba94940b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "4c28ac71fb3cb700",
+      "url": "https://www.republicworld.com/initiatives/every-woman-an-investor-closing-india-s-financial-confidence-gap-2026-11-30-142221",
+      "title_en": "Every Woman an Investor: Closing India's Financial Confidence Gap",
+      "title_zh": null,
+      "summary_en": "Explore why women remain underrepresented in India&#39;s investment market despite strong financial inclusion, and how confidence, awareness and SIPs can help bridge the gap.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/11/every-woman-an-investor-closing-india-s-financial-confidence-gap-1796038150496-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-11-30T19:29:16+08:00",
+      "fetched_at": "2026-12-03T02:06:02+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4c28ac71fb3cb700",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1120,7 +1145,7 @@
       "region": "印度",
       "published_at": "2026-11-30T19:16:01+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1245,7 +1270,7 @@
       "region": "印度",
       "published_at": "2026-11-30T19:00:24+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1320,7 +1345,7 @@
       "region": "印度",
       "published_at": "2026-11-30T18:42:58+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1394,7 +1419,7 @@
       "region": "印度",
       "published_at": "2026-11-30T18:40:06+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],
@@ -1419,7 +1444,7 @@
       "region": "印度",
       "published_at": "2026-11-30T18:28:11+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1608,7 +1633,7 @@
       "region": "印度",
       "published_at": "2026-11-30T18:02:33+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1682,7 +1707,7 @@
       "region": "印度",
       "published_at": "2026-11-30T17:38:16+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1781,7 +1806,7 @@
       "region": "印度",
       "published_at": "2026-11-30T17:19:16+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],
@@ -1830,7 +1855,7 @@
       "region": "印度",
       "published_at": "2026-11-30T17:17:28+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1905,7 +1930,7 @@
       "region": "印度",
       "published_at": "2026-11-30T17:00:11+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1980,7 +2005,7 @@
       "region": "印度",
       "published_at": "2026-11-30T16:41:10+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教"
       ],
@@ -2030,7 +2055,7 @@
       "region": "印度",
       "published_at": "2026-11-30T16:30:12+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2145,7 +2170,7 @@
       "region": "印度",
       "published_at": "2026-11-30T16:24:10+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2505,7 +2530,7 @@
       "region": "印度",
       "published_at": "2026-11-30T15:28:21+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -2530,7 +2555,7 @@
       "region": "印度",
       "published_at": "2026-11-30T15:10:50+08:00",
       "fetched_at": "2026-12-01T19:39:46+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2629,7 +2654,7 @@
       "region": "印度",
       "published_at": "2026-11-30T14:54:39+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2679,7 +2704,7 @@
       "region": "印度",
       "published_at": "2026-11-30T14:45:29+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2754,7 +2779,7 @@
       "region": "印度",
       "published_at": "2026-11-30T14:09:14+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2853,7 +2878,7 @@
       "region": "印度",
       "published_at": "2026-11-30T13:45:43+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2927,7 +2952,7 @@
       "region": "印度",
       "published_at": "2026-11-30T13:15:16+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "科学发现"
       ],
@@ -2977,7 +3002,7 @@
       "region": "印度",
       "published_at": "2026-11-30T13:03:57+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -3076,7 +3101,7 @@
       "region": "印度",
       "published_at": "2026-11-30T12:32:07+08:00",
       "fetched_at": "2026-12-01T19:39:47+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教"
       ],

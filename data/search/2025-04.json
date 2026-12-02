@@ -1,6 +1,6 @@
 {
   "month": "2025-04",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "d133b25275311399",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/this-secret-pencil-shop-in-baghdad-boasts-1-million-stunning-designs-watch-ws-dl-9316558.html",
       "translation_status": "fallback",
       "cluster_id": "d133b25275311399",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0da7770fcaa41e90",
+      "date": "2025-04-24",
+      "published_at": "2025-04-24T14:40:02+08:00",
+      "title_zh": null,
+      "title_en": "'All Eyes On Pahalgam' Goes Viral After Terror Attack. What Is It And How Did It Originate?",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/all-eyes-on-pahalgam-what-is-this-viral-terror-attack-phrase-origin-explained-9311309.html",
+      "translation_status": "pending",
+      "cluster_id": "0da7770fcaa41e90",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

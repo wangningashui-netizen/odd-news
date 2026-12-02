@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "count": 4,
+  "items": [
+    {
+      "id": "a913a637f498176b",
+      "url": "https://www.timesnownews.com/sports/cricket/let-us-not-take-things-too-far-mohsin-naqvi-on-india-pakistan-cricket-tensions-article-156602021",
+      "title_en": "'Let Us Not Take Things Too Far': Mohsin Naqvi On India-Pakistan Cricket Tensions",
+      "title_zh": null,
+      "summary_en": "PCB chief Mohsin Naqvi urges India and Pakistan players to maintain sportsmanship amid on-field tensions, saying he has raised the issue with the ICC and ACC., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156602024,thumbsize-45784,width-1280,height-720,resizemode-75/156602024.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T01:40:01+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a913a637f498176b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c211c618621baaab",
+      "url": "https://www.ndtv.com/offbeat/after-16-years-in-mumbai-and-bengaluru-techie-takes-30-pay-cut-to-work-from-hometown-bhopal-12408883",
+      "title_en": "After 16 Years In Mumbai And Bengaluru, Techie Takes 30% Pay Cut To Work From Hometown Bhopal",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-03T01:37:18+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "cef90783434a040e",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
+    },
+    {
+      "id": "b07dc593e29d58f6",
+      "url": "https://www.hindustantimes.com/trending/kerala-photographer-in-uae-wins-ajman-photography-award-for-viral-floating-cargo-ship-video-i-never-expected-anything-like-this-101796230941775.html",
+      "title_en": "Kerala photographer in UAE wins Ajman Photography Award for viral 'floating' cargo ship video: 'I never expected anything like this'",
+      "title_zh": null,
+      "summary_en": "The photographer said he captured the unusual sight during a brief stop at Ajman Beach after completing a photography assignment in the emirate.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/ajman_1796231066488_ooh0_1796231075834_o9xV_c7f00803-7c6a-4e30-976c-0e108eb52a43_XeY4.jpg",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2026-12-03T01:19:36+08:00",
+      "fetched_at": "2026-12-03T02:05:52+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b07dc593e29d58f6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ad689c46b81c88d5",
+      "url": "https://www.timesnownews.com/business-economy/economy/subsidised-urea-diversion-under-scanner-as-fertiliser-subsidy-bill-soars-article-156601756",
+      "title_en": "Subsidised Urea Diversion Under Scanner As Fertiliser Subsidy Bill Soars",
+      "title_zh": null,
+      "summary_en": "With high subsidy expenditures already impacting the budget, ensuring fair competition and proper distribution of urea to farmers is crucial., Economy, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156601754,thumbsize-73846,width-1280,height-720,resizemode-75/156601754.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T00:07:17+08:00",
+      "fetched_at": "2026-12-03T02:05:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ad689c46b81c88d5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

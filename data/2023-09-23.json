@@ -1,7 +1,7 @@
 {
   "date": "2023-09-23",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "533284674ddaee89",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "533284674ddaee89",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f6872acf0f881f69",
+      "url": "https://www.news18.com/buzz/why-queen-elizabeth-chose-light-blue-outfit-for-her-official-portrait-5301427.html",
+      "title_en": "Why Queen Elizabeth Chose Light Blue Outfit for Her Official Portrait",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-23T05:51:43+08:00",
+      "fetched_at": "2026-12-03T02:05:54+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f6872acf0f881f69",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

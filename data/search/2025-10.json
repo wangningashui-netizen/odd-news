@@ -1,7 +1,29 @@
 {
   "month": "2025-10",
-  "count": 5,
+  "count": 6,
   "items": [
+    {
+      "id": "bc0c9a7bcd566441",
+      "date": "2025-10-30",
+      "published_at": "2025-10-30T19:36:47+08:00",
+      "title_zh": null,
+      "title_en": "Mumbai Taxi Driver Puts Son’s YouTube Channel As QR Code For Views: ‘Creative Way To Promote Talent’",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/mumbai-taxi-driver-puts-sons-youtube-channel-as-qr-code-for-views-creative-way-to-promote-talent-aa-ws-l-9669793.html",
+      "translation_status": "pending",
+      "cluster_id": "bc0c9a7bcd566441",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "00f19c3c872b09e4",
       "date": "2025-10-26",

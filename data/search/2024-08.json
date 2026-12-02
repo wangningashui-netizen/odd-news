@@ -1,7 +1,29 @@
 {
   "month": "2024-08",
-  "count": 2,
+  "count": 3,
   "items": [
+    {
+      "id": "24a20647c78e550e",
+      "date": "2024-08-22",
+      "published_at": "2024-08-22T22:06:47+08:00",
+      "title_zh": null,
+      "title_en": "Watch: Rajasthan Family Discovers King Cobra Inside Washing Machine",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/watch-rajasthan-family-discovers-king-cobra-inside-washing-machine-9024468.html",
+      "translation_status": "pending",
+      "cluster_id": "24a20647c78e550e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "65ea9725def68357",
       "date": "2024-08-21",
