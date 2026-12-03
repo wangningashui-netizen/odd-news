@@ -1,0 +1,33 @@
+{
+  "date": "2025-12-26",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "0e559f12dab4e5ea",
+      "url": "https://www.news18.com/viral/elephant-performs-seva-for-lord-krishna-radha-rani-at-vrindavan-temple-video-aa-ws-l-9793343.html",
+      "title_en": "Elephant Performs Seva For Lord Krishna & Radha Rani At Vrindavan Temple, Devotees Seek His Blessings",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-12-26T18:12:05+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "婚俗宗教",
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0e559f12dab4e5ea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

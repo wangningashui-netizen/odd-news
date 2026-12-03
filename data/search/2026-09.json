@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 52,
+  "count": 53,
   "items": [
     {
       "id": "2b5839571a333b4e",
@@ -1144,6 +1144,28 @@
       "url": "https://www.news18.com/viral/20-year-old-man-cleans-polluted-river-with-his-bare-hands-internet-asks-where-is-the-municipality-10307660.html",
       "translation_status": "fallback",
       "cluster_id": "536d3ce6c067bd4b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "44f8315c7bd08e90",
+      "date": "2026-09-01",
+      "published_at": "2026-09-01T19:52:39+08:00",
+      "title_zh": null,
+      "title_en": "Zerodha Brothers Nithin And Nikhil Turn Photo Confusion Into A Funny Sibling Banter",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/zerodha-brothers-nithin-and-nikhil-turn-photo-confusion-into-a-funny-sibling-banter-ws-l-10304412.html",
+      "translation_status": "pending",
+      "cluster_id": "44f8315c7bd08e90",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

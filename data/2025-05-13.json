@@ -1,0 +1,32 @@
+{
+  "date": "2025-05-13",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "2350cc1a271a3126",
+      "url": "https://www.news18.com/viral/married-in-20s-two-kids-before-30-and-now-fabulous-in-40s-couple-stuns-with-transformation-ws-adkl-9334918.html",
+      "title_en": "Married In 20s, Two Kids Before 30, And Now Fabulous In 40s: Couple Stuns With Transformation",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-05-13T16:23:20+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2350cc1a271a3126",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

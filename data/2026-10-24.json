@@ -1,7 +1,7 @@
 {
   "date": "2026-10-24",
   "timezone": "Asia/Shanghai",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "8bb10589ea80b4a6",
@@ -47,8 +47,32 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "e908ff4f21090ee0",
-      "cluster_item_count": 1,
+      "cluster_id": "d277149617f6d515",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d277149617f6d515",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/very-tiring-bride-walks-18-km-in-lehenga-appeals-to-uttarakhand-cm-for-road-connectivity-10934999/",
+      "title_en": "‘Very tiring’: Bride walks 18 km in lehenga, appeals to Uttarakhand CM for road connectivity",
+      "title_zh": null,
+      "summary_en": "The video was recorded in Undawa, a remote village in Chakrata, Uttarakhand. (photo credit sarcasmicgaginstagram)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/10/The-video-was-recorded-in-Undawa-a-remote-village-in-Chakrata-Uttarakhand.-photo-credit-sarcasmicgaginstagram.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-10-24T20:47:19+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d277149617f6d515",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {

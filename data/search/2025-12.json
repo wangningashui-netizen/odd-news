@@ -1,7 +1,52 @@
 {
   "month": "2025-12",
-  "count": 6,
+  "count": 9,
   "items": [
+    {
+      "id": "a34f4928775dc68f",
+      "date": "2025-12-30",
+      "published_at": "2025-12-30T20:15:52+08:00",
+      "title_zh": null,
+      "title_en": "Kerala Highway Horror: Risky Bus Overtake Sends Truck Into Opposite Lane In Near-Fatal Video",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/kerala-highway-horror-risky-bus-overtake-sends-truck-into-opposite-lane-aa-ws-l-9800802.html",
+      "translation_status": "pending",
+      "cluster_id": "a34f4928775dc68f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0e559f12dab4e5ea",
+      "date": "2025-12-26",
+      "published_at": "2025-12-26T18:12:05+08:00",
+      "title_zh": null,
+      "title_en": "Elephant Performs Seva For Lord Krishna & Radha Rani At Vrindavan Temple, Devotees Seek His Blessings",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教",
+        "动物"
+      ],
+      "url": "https://www.news18.com/viral/elephant-performs-seva-for-lord-krishna-radha-rani-at-vrindavan-temple-video-aa-ws-l-9793343.html",
+      "translation_status": "pending",
+      "cluster_id": "0e559f12dab4e5ea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "6ae4fb7e5bfae5c6",
       "date": "2025-12-23",
@@ -107,6 +152,29 @@
       "url": "https://www.news18.com/viral/new-zealand-kid-shocked-reaction-to-indian-food-bill-goes-viral-video-aa-ws-l-9767829.html",
       "translation_status": "fallback",
       "cluster_id": "352ba063b5c33476",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "8074e7e08f395c48",
+      "date": "2025-12-12",
+      "published_at": "2025-12-12T23:59:05+08:00",
+      "title_zh": null,
+      "title_en": "Woman Gets Stuck Inside Train Toilet After Over 30 Men Storm Coach, Block Door | Video",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "卫生环境",
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/woman-gets-stuck-inside-train-toilet-after-over-30-men-storm-coach-block-door-video-ws-l-9767120.html",
+      "translation_status": "pending",
+      "cluster_id": "8074e7e08f395c48",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

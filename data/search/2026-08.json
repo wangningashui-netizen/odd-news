@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "8cadb489b5bd6482",
@@ -86,6 +86,29 @@
       "url": "https://www.news18.com/viral/chennai-woman-with-1-05-crore-portfolio-asks-if-she-can-quit-work-i-want-to-retire-at-40-42-ws-l-10287899.html",
       "translation_status": "fallback",
       "cluster_id": "fbbf1511e9645457",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "49021ae7414a4a7a",
+      "date": "2026-08-20",
+      "published_at": "2026-08-20T17:08:56+08:00",
+      "title_zh": null,
+      "title_en": "Viral Video: Nagpur Hospital Introduces ‘Flavoured Oxygen’, Internet Asks 'Naankhatai Flavour Hai Kya?'",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事",
+        "健康医疗"
+      ],
+      "url": "https://www.news18.com/viral/viral-video-nagpur-hospital-introduces-flavoured-oxygen-internet-asks-naankhatai-flavour-hai-kya-ws-l-10284019.html",
+      "translation_status": "pending",
+      "cluster_id": "49021ae7414a4a7a",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

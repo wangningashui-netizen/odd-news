@@ -1,0 +1,32 @@
+{
+  "date": "2022-11-29",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "62900f6762276be7",
+      "url": "https://www.news18.com/buzz/spanish-man-sets-guinness-world-record-for-most-watermelons-slapped-in-a-minute-6496351.html",
+      "title_en": "Spanish Man Sets Guinness World Record For Most Watermelons Slapped in a Minute",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2022-11-29T17:31:49+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "62900f6762276be7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

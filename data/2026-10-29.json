@@ -1,7 +1,7 @@
 {
   "date": "2026-10-29",
   "timezone": "Asia/Shanghai",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "1e50974927a7bb2d",
@@ -73,6 +73,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "8780a0d724cf7957",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "212a5b24b42c4a7e",
+      "url": "https://indianexpress.com/article/trending/trending-globally/uae-president-offers-combat-training-to-flydubai-pilot-smit-machchar-10941445/",
+      "title_en": "‘When will you heal?’: UAE President offers combat training to flydubai pilot Smit Machchar",
+      "title_zh": null,
+      "summary_en": "Smit Machchar UAE President Sheikh Mohamed bin Zayed",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/10/Smit-Machchar-UAE-President-Sheikh-Mohamed-bin-Zayed.jpg",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-10-29T12:37:43+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "212a5b24b42c4a7e",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

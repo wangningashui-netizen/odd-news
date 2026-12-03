@@ -1,6 +1,6 @@
 {
   "month": "2025-07",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "49b855011a8ebf7e",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/mumbai-atal-setu-creates-history-as-india-longest-sea-bridge-cost-rs-17840-crore-aa-9461090.html",
       "translation_status": "fallback",
       "cluster_id": "49b855011a8ebf7e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "fe4ff03c0b9a143e",
+      "date": "2025-07-19",
+      "published_at": "2025-07-19T13:36:53+08:00",
+      "title_zh": null,
+      "title_en": "Did The Simpsons Predict Andy Byron’s Cheating Scandal? Here’s The Truth",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/did-the-simpsons-predict-andy-byrons-cheating-scandal-heres-the-truth-9450098.html",
+      "translation_status": "pending",
+      "cluster_id": "fe4ff03c0b9a143e",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

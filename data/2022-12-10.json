@@ -1,0 +1,32 @@
+{
+  "date": "2022-12-10",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a60bfc5f69cb1020",
+      "url": "https://www.news18.com/buzz/woman-reunites-with-biological-parents-51-years-after-being-kidnapped-by-babysitter-6586639.html",
+      "title_en": "Woman Reunites With Biological Parents 51 Years After Being Kidnapped By Babysitter",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2022-12-10T15:08:08+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a60bfc5f69cb1020",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-17",
   "timezone": "Asia/Shanghai",
-  "count": 173,
+  "count": 180,
   "items": [
     {
       "id": "1cc1419f37400192",
@@ -1294,8 +1294,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "db095540e39653e1",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "81fc90cee62f92f8",
@@ -1814,6 +1814,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "d922659d8d28beaa",
+      "url": "https://indianexpress.com/article/trending/trending-globally/jensen-huang-loses-x-blue-tick-elon-musk-free-offer-10966847/",
+      "title_en": "‘On the house’: Elon Musk offers to restore Jensen Huang’s X blue tick",
+      "title_zh": null,
+      "summary_en": "Jensen Huang's X account reportedly lost its blue tick and Nvidia affiliate badge after his exit. Elon Musk offered to restore verification for free.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Jensen-Huang-2.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-17T19:30:35+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1ac06c5ed78d0e4c",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
+    },
+    {
       "id": "e7f827abec2947de",
       "url": "https://www.news18.com/viral/woman-claims-she-almost-fell-prey-to-otp-scam-at-railway-station-internet-asks-is-that-possible-ws-l-10429258.html",
       "title_en": "Woman Claims She Almost Fell Prey To Bank OTP Scam At Railway Station; Internet Asks: ‘Is That Possible?’",
@@ -2304,8 +2329,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1ac06c5ed78d0e4c",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "599c8607e577fe3b",
@@ -2479,6 +2504,31 @@
       "cluster_id": "5509897e61d40056",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "33832545fa675883",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/gta-6-release-chennai-company-holiday-employees-november-19-10966700/",
+      "title_en": "‘It’s been 13 years’: Chennai company declares holiday for employees to mark GTA 6 release",
+      "title_zh": null,
+      "summary_en": "The company said it did not want to treat the occasion as an ordinary working day, adding that employees should be able to enjoy the game’s launch without worrying about work.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/GTA-6-theft-auto-1.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-17T18:14:38+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2726e5ddc644a3f0",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "0eae3c3184868163",
@@ -2995,8 +3045,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1ac06c5ed78d0e4c",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "ef1cc7599bbf9404",
@@ -3072,6 +3122,30 @@
       "cluster_id": "a5117cea9e8dbd8b",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "485c81ffb759d45d",
+      "url": "https://indianexpress.com/article/trending/trending-globally/ai-is-not-taking-our-jobs-pattinson-is-fans-react-to-robert-pattinson-being-cast-as-the-new-james-bond-10966557/",
+      "title_en": "‘AI isn’t taking our jobs, Pattinson is’: Internet reacts to Robert Pattinson becoming James Bond",
+      "title_zh": null,
+      "summary_en": "Amazon MGM has officially cast Robert Pattinson as the next James Bond and fans are joking that he is single-handedly taking every role in Hollywood. (x_ Phum Chonco)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Amazon-MGM-has-officially-cast-Robert-Pattinson-as-the-next-James-Bond-and-fans-are-joking-that-he-is-single-handedly-taking-every-role-in-Hollywood.-x_-Phum-Chonco.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-17T16:43:02+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a5037962821687ac",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "672c650315018165",
@@ -3176,6 +3250,30 @@
       "cluster_source_count": 6
     },
     {
+      "id": "d8bdf6730cccadf9",
+      "url": "https://indianexpress.com/article/trending/top-10-listing/environmental-performance-index-2026-estonia-leads-india-ranks-second-from-bottom-10966539/",
+      "title_en": "Environmental Performance Index 2026: Estonia leads, India ranks second from bottom",
+      "title_zh": null,
+      "summary_en": "Scoring 22.46 out of 100, India finished 176th out of 177 countries in the 2026 Environmental Performance Index—just above Laos—while Estonia claimed the top spot.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Scoring-22.46-out-of-100-India-finished-176th-out-of-177-countries-in-the-2026-Environmental-Performance-Index—just-above-Laos—while-Estonia-claimed-the-top-spot.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-17T16:27:53+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d8bdf6730cccadf9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "6d842515b88ed927",
       "url": "https://www.indiatoday.in/trending-news/story/rosary-beads-thrown-from-crowd-hit-pope-leo-in-the-face-during-peru-visit-3040632-2026-11-17",
       "title_en": "Rosary beads thrown from crowd hit Pope Leo in the face during Peru visit",
@@ -3274,6 +3372,30 @@
       "cluster_id": "54e85db6e6158ca5",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "fd235ae27ae13cd6",
+      "url": "https://indianexpress.com/article/trending/trending-globally/prince-william-drives-electric-autorickshaw-mumbai-kate-middleton-10966515/",
+      "title_en": "Prince William drives electric autorickshaw with Kate Middleton in Mumbai; watch",
+      "title_zh": null,
+      "summary_en": "Prince Williams Kate Middleton autorickshaw Mumbai",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Prince-Williams-Kate-Middleton-autorickshaw-Mumbai.jpg",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-17T16:02:00+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "91e2f6e4a9e06741",
+      "cluster_item_count": 5,
+      "cluster_source_count": 3
     },
     {
       "id": "eb6984d92d057708",
@@ -3448,8 +3570,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "db095540e39653e1",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "bee51189c51f56ac",
@@ -3498,6 +3620,33 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "78c779fb442ecc3d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d939f4c99064ea33",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/indranil-khan-rescues-dog-ganges-chhath-puja-kolkata-10966395/",
+      "title_en": "Viral video: Bengal minister helps save dog swept away in Hooghly river",
+      "title_zh": null,
+      "summary_en": "West Bengal Minister Indranil Khan intervened to rescue a drowning dog at Babu Ghat during Chhath Puja as NDRF personnel saved the animal.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Bengal-minister-dog-rescue-.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-17T14:58:11+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "动物",
+        "婚俗宗教",
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d939f4c99064ea33",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3723,8 +3872,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a5037962821687ac",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "887cca13632a0ce5",
@@ -3750,6 +3899,31 @@
       "cluster_id": "887cca13632a0ce5",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "afa90b488a547b24",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/rahul-gandhi-girlfriend-cambridge-she-is-a-friend-now-10966258/",
+      "title_en": "‘She is a friend now’: Rahul Gandhi on Cambridge girlfriend",
+      "title_zh": null,
+      "summary_en": "Rahul Gandhi recalled visiting the Cambridge restaurant where Rajiv and Sonia Gandhi first met, accompanied by his then-girlfriend.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Rahul-Gandhi-girlfriend.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-17T13:48:27+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "街头食物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "afa90b488a547b24",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "924acb5952035ba5",
@@ -3998,8 +4172,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "91e2f6e4a9e06741",
-      "cluster_item_count": 4,
-      "cluster_source_count": 2
+      "cluster_item_count": 5,
+      "cluster_source_count": 3
     },
     {
       "id": "b9ed5078960e5712",

@@ -1,7 +1,7 @@
 {
   "date": "2026-10-14",
   "timezone": "Asia/Shanghai",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "a410062287004663",
@@ -48,6 +48,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d643934f888f23c9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "3262e6360edb7f9b",
+      "url": "https://www.news18.com/viral/kolkata-cab-driver-lets-passengers-dog-ride-along-internet-thanks-him-for-kind-gesture-never-a-no-ws-l-10381343.html",
+      "title_en": "Kolkata Cab Driver Lets Passenger’s Dog Ride Along, Internet Thanks Him For Kind Gesture: ‘Never A No’",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-14T17:00:08+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3262e6360edb7f9b",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

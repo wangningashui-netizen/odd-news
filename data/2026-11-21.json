@@ -1,7 +1,7 @@
 {
   "date": "2026-11-21",
   "timezone": "Asia/Shanghai",
-  "count": 155,
+  "count": 158,
   "items": [
     {
       "id": "432c029d2b564065",
@@ -1164,6 +1164,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "04d4ca13d1d3b24f",
+      "url": "https://indianexpress.com/article/trending/trending-globally/disabled-sheep-kiki-steers-her-own-wheelchair-dances-to-taylor-swift-watch-10972751/",
+      "title_en": "Disabled sheep Kiki steers her own wheelchair, dances to Taylor Swift. Watch",
+      "title_zh": null,
+      "summary_en": "A disabled sheep uses her specially designed wheelchair to move around, winning hearts online with her determination and adorable spirit. (instagram_dontforgetuspetus)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/A-disabled-sheep-uses-her-specially-designed-wheelchair-to-move-around-winning-hearts-online-with-her-determination-and-adorable-spirit.-instagram_dontforgetuspetus.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-21T21:03:26+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "04d4ca13d1d3b24f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "ef0d52f593539b4f",
       "url": "https://www.news18.com/viral/final-days-of-software-development-programmer-says-ai-has-taken-away-the-joy-of-coding-internet-reacts-ws-l-10435468.html",
       "title_en": "'Final Days Of Software Development': Programmer Says AI Has Taken Away The Joy Of Coding; Internet Reacts",
@@ -1185,6 +1209,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "ef0d52f593539b4f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ed6a0c5e177185b4",
+      "url": "https://indianexpress.com/article/trending/trending-globally/liverpool-fc-joins-bigg-boss-20-professor-meme-trend-watch-viral-reel-10972738/",
+      "title_en": "Liverpool FC joins Bigg Boss 20 ‘Professor’ meme trend; watch viral reel",
+      "title_zh": null,
+      "summary_en": "Liverpool FC’s viral training video sparks comparisons with the Bigg Boss 20 ‘Professor’ spat between Manish Goel and Qazi Touqeer. (instagram_ liverpoolfc_tataplay)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Liverpool-FCs-viral-training-video-sparks-comparisons-with-the-Bigg-Boss-20-‘Professor-spat-between-Manish-Goel-and-Qazi-Touqeer.-instagram_-liverpoolfc_tataplay.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-21T20:59:07+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ed6a0c5e177185b4",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3669,6 +3717,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "60d441c7c2bf548d",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/indian-fans-celebrate-as-rupa-biswass-bengali-hindi-disco-track-aaj-shanibar-plays-in-gta-6-10972549/",
+      "title_en": "Indian fans celebrate as Rupa Biswas’s Bengali-Hindi disco track ‘Aaj Shanibar’ plays in GTA 6",
+      "title_zh": null,
+      "summary_en": "Rupa Biswas’ cult disco track ‘Aaj Shanibar’ features on GTA 6’s Worldwide FM, introducing the Indian singer’s music to a new global audience. (spotify_rockstar games)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Rupa-Biswas-cult-disco-track-‘Aaj-Shanibar-features-on-GTA-6s-Worldwide-FM-introducing-the-Indian-singers-music-to-a-new-global-audience.-spotify_rockstar-games.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-21T14:41:34+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "939eaa7b82ce7417",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
+    },
+    {
       "id": "1dadea107c951690",
       "url": "https://www.republicworld.com/india/us-india-partnership-in-action-sergio-gor-hails-operation-monsoon-thunder-after-major-drug-bust-2026-11-21-141522",
       "title_en": "'US-India Partnership in Action': Sergio Gor Hails Operation Monsoon Thunder After Major Drug Bust",
@@ -3990,8 +4062,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "939eaa7b82ce7417",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "6c2fc71596cc05c0",

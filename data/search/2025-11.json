@@ -1,6 +1,6 @@
 {
   "month": "2025-11",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "098e8dd2a8a9a399",
@@ -107,6 +107,28 @@
       "url": "https://www.news18.com/viral/leaving-city-tomorrow-startup-founder-cuts-delhi-visit-short-says-he-could-smell-pollution-ws-l-9725671.html",
       "translation_status": "fallback",
       "cluster_id": "121f462468485ba7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "b537f42213081286",
+      "date": "2025-11-18",
+      "published_at": "2025-11-18T15:51:27+08:00",
+      "title_zh": null,
+      "title_en": "No Bags Allowed Inside Eden Gardens? Kolkata Man Charges Rs 50 To Keep Cricket Fans’ Stuff Safe: ‘In Wankhe",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/mumbai-wankhede-stadium-kolkata-man-keeps-cricket-fans-bag-safe-eden-gardens-video-9715373.html",
+      "translation_status": "pending",
+      "cluster_id": "b537f42213081286",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

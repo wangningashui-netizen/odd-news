@@ -1,0 +1,33 @@
+{
+  "date": "2025-12-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "8074e7e08f395c48",
+      "url": "https://www.news18.com/viral/woman-gets-stuck-inside-train-toilet-after-over-30-men-storm-coach-block-door-video-ws-l-9767120.html",
+      "title_en": "Woman Gets Stuck Inside Train Toilet After Over 30 Men Storm Coach, Block Door | Video",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-12-12T23:59:05+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "卫生环境",
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8074e7e08f395c48",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

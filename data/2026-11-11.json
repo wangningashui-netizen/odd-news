@@ -1,7 +1,7 @@
 {
   "date": "2026-11-11",
   "timezone": "Asia/Shanghai",
-  "count": 172,
+  "count": 176,
   "items": [
     {
       "id": "5c96acfea218f821",
@@ -112,7 +112,7 @@
         "angle_source": "inbox"
       },
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -2035,6 +2035,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "93c3a8481cd6334f",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/punjab-man-wins-rs-1-5-crore-lottery-daughter-birth-10958980/",
+      "title_en": "‘Barkat’: Punjab carpenter wins Rs 1.5-crore lottery a day after daughter’s birth",
+      "title_zh": null,
+      "summary_en": "Punjab carpenter wins Rs 1.5 crore lottery just a day after his daughter’s birth and names the newborn Barkat, meaning prosperity.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Punjab-carpenter-lottery.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-11T19:17:39+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "93c3a8481cd6334f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a8b3bac7e15bad0c",
       "url": "https://www.ndtv.com/offbeat/woman-credits-mahindra-xuv300-for-saving-family-including-7-month-old-baby-in-highway-crash-12312625",
       "title_en": "Woman Credits Mahindra XUV300 For Saving Family, Including 7-Month-Old Baby, In Highway Crash",
@@ -2181,7 +2206,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -2486,6 +2511,31 @@
       "cluster_id": "793f43283c716f2d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "2377372bdd264cdf",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/mumbai-cook-earns-rs-1-lakh-monthly-linkedin-post-10958876/",
+      "title_en": "Mumbai cook earns Rs 1.05 lakh a month through multiple assignments, plans first trip to Thailand",
+      "title_zh": null,
+      "summary_en": "All his workplaces are within a two-kilometre radius, and he has four employers.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Mumbai-cook-Thailand-trip-.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-11T18:00:42+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e40e714c95f33cd7",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "d2271d758a5a49f2",
@@ -2849,7 +2899,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 18,
       "reddit_comments": 2
@@ -3266,10 +3316,35 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 112,
       "reddit_comments": 3
+    },
+    {
+      "id": "3dc20ff89c0025c4",
+      "url": "https://indianexpress.com/article/trending/trending-globally/chicago-the-bean-push-conspiracy-theory-10958742/",
+      "title_en": "‘Man in the Bean’ conspiracy: Why hundreds gathered to push a famous US sculpture",
+      "title_zh": null,
+      "summary_en": "The bizarre gathering was inspired by an internet conspiracy theory claiming that a man is trapped inside the massive steel structure.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Chicago-giant-bean-push.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-11T16:25:07+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3dc20ff89c0025c4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "9c1c8662f03acade",
@@ -4493,6 +4568,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "07a013165f3937f5",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/btech-security-wala-abhiram-hyderabad-student-security-guard-education-loan-10958377/",
+      "title_en": "BTech student by day, security guard by night: Why this teen works to pay a Rs 10 lakh loan",
+      "title_zh": null,
+      "summary_en": "Hyderabad's 19-year-old BTech student Abhi Ram works night shifts as a security guard to repay his Rs 10 lakh education loan while pursuing engineering.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/BTech-Engineering-Wala-.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-11T11:39:02+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "07a013165f3937f5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "0842c2b2577989a4",
       "url": "https://indianexpress.com/article/cities/delhi/firecrackers-71-percent-delhi-pm25-diwali-night-10958077/",
       "title_en": "Assessment by the Indian Institute of Tropical Meteorology reveals Firecrackers accounted for 71% of Delhi'sPM2.5 on Diwali night. | Delhi News",
@@ -4650,7 +4750,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 5,
       "reddit_comments": 2
@@ -4829,7 +4929,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -4880,7 +4980,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 146,
       "reddit_comments": 27
@@ -5179,7 +5279,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -5812,7 +5912,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {

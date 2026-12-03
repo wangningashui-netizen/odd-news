@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "timezone": "Asia/Shanghai",
-  "count": 124,
+  "count": 128,
   "items": [
     {
       "id": "4382a9d4fd418ca1",
@@ -1787,7 +1787,31 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "c46b50fa4f962430",
+      "cluster_id": "e78e2c733385b21f",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
+    },
+    {
+      "id": "e36cfaec13255de9",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/australian-man-confronts-indian-tourists-littering-sydney-beach-10984556/",
+      "title_en": "Australian man confronts Indian tourists over littering at Sydney beach. Watch video",
+      "title_zh": null,
+      "summary_en": "Australian man confronts Indian tourists",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Australian-man-confronts-Indian-tourists.jpg",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-30T17:31:56+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e36cfaec13255de9",
       "cluster_item_count": 2,
       "cluster_source_count": 2
     },
@@ -2938,6 +2962,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "dd89a1b199f95249",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/meerut-groom-demands-mahindra-thar-dowry-toy-suv-10984330/",
+      "title_en": "Wanted a Mahindra Thar, got a toy: UP wedding ends over dowry demand",
+      "title_zh": null,
+      "summary_en": "According to reports, the man’s family visited the woman’s house as part of the customary pre-wedding formalities.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/UP-groom-Thar-dowry.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-30T13:26:22+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "dd89a1b199f95249",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a89f9b42365d0b9e",
       "url": "https://www.news18.com/viral/man-spends-years-trying-to-crack-open-rock-scientists-identify-it-as-4-6-billion-year-old-meteorite-ws-l-10446149.html",
       "title_en": "Man Spends Years Trying To Crack Open Rock, Scientists Identify It As 4.6-Billion-Year-Old Meteorite",
@@ -3087,6 +3136,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "459e959634bef45a",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/woman-cuts-birthday-cake-paragliding-bir-billing-himachal-video-10984264/",
+      "title_en": "Woman cuts birthday cake mid-air while paragliding: ‘Not a circus’",
+      "title_zh": null,
+      "summary_en": "With the pilot recording the moment, she cuts the cake and even sings the birthday song while flying over the scenic landscape.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Paragliding-birthday-cake-Himachal.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-30T12:32:55+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e2cba73a94996b34",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
+    },
+    {
       "id": "a41aa7ad54f8f68d",
       "url": "https://www.news18.com/viral/you-needed-a-car-not-a-bahu-meerut-family-demands-thar-as-dowry-brides-side-hands-them-a-toy-suv-instead-ws-l-10446156.html",
       "title_en": "'You Needed A Car, Not A Bahu': Meerut Family Demands Thar As Dowry, Bride’s Side Hands Them A Toy SUV Inst",
@@ -3162,6 +3236,31 @@
       "cluster_id": "53eb6829c77d9239",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "c5980d61d4d8aebf",
+      "url": "https://indianexpress.com/article/trending/trending-globally/harry-styles-melbourne-concert-woman-falls-balcony-marvel-stadium-10984232/",
+      "title_en": "Woman’s balcony fall at Harry Styles concert caught on video, sparks online reactions",
+      "title_zh": null,
+      "summary_en": "According to reports, the woman was sitting on the balcony railing and posing for photographs with her friends when she lost her balance and fell backwards into the section below.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Harry-Styles-concert-Melbourne.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-30T12:08:47+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c5980d61d4d8aebf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "b4c4da7fc9eeb2c4",

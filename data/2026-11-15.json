@@ -1,7 +1,7 @@
 {
   "date": "2026-11-15",
   "timezone": "Asia/Shanghai",
-  "count": 114,
+  "count": 118,
   "items": [
     {
       "id": "02ddc1170a26c88e",
@@ -102,6 +102,55 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "8a2784b983d71e3f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "e99d558d207c654c",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/watch-merchant-navy-captain-celebrates-chhath-puja-aboard-ship-10964171/",
+      "title_en": "Watch: Merchant Navy captain celebrates Chhath Puja aboard ship",
+      "title_zh": null,
+      "summary_en": "Miles away from home, a Merchant Navy captain performs Chhath Puja rituals on his ship in the middle of the ocean. (instagramcaptainmithilesh)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Miles-away-from-home-a-Merchant-Navy-captain-performs-Chhath-Puja-rituals-on-his-ship-in-the-middle-of-the-ocean.-instagramcaptainmithilesh.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-15T22:12:26+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "婚俗宗教",
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e99d558d207c654c",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
+    },
+    {
+      "id": "fd9137bab5c4b161",
+      "url": "https://indianexpress.com/article/trending/trending-globally/dont-apply-to-anthropic-if-youre-only-technically-talented-ceo-dario-amodei-10964155/",
+      "title_en": "Don’t apply to Anthropic if you’re only ‘technically talented’: CEO Dario Amodei",
+      "title_zh": null,
+      "summary_en": "Why Anthropic CEO Dario Amodei rejects technically talented candidates (AI generated image)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Why-Anthropic-CEO-Dario-Amodei-rejects-technically-talented-candidates-AI-generated-image.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-15T22:05:06+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fd9137bab5c4b161",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -361,6 +410,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d3b2e7b05e5dcf23",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6a034498b2ba3b25",
+      "url": "https://indianexpress.com/article/trending/trending-globally/tired-of-doomscrolling-this-viral-offline-trend-is-helping-people-ditch-their-phones-10964142/",
+      "title_en": "Tired of doomscrolling? This viral offline trend is helping people ditch their phones",
+      "title_zh": null,
+      "summary_en": "What is brain stacking and why is it going viral on social media. (instagrammu.nisahthe_morningcrafter)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/What-is-brain-stacking-and-why-is-it-going-viral-on-social-media.-instagrammu.nisahthe_morningcrafter.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-15T20:23:22+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6a034498b2ba3b25",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1276,7 +1349,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -1328,6 +1401,30 @@
       "cluster_id": "b6312cd7ef37572d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "691c0d7dc05d5d58",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/solo-traveller-invites-strangers-to-birthday-in-delhi-they-turn-up-with-cakes-and-samosas-10963914/",
+      "title_en": "Solo traveller invites strangers to birthday in Delhi, they turn up with cakes and samosas",
+      "title_zh": null,
+      "summary_en": "Solo traveller puts out open birthday invite online; strangers turn up. (instagram_zoe zannos)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Solo-traveller-puts-out-open-birthday-invite-online-strangers-turn-up.-instagram_zoe-zannos.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-15T16:24:07+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "691c0d7dc05d5d58",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "5a97da0071b098e4",
@@ -1561,9 +1658,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "c04c0fb2bc0faad1",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "c2e0fca1ebc57f34",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "c440970c1724f899",
@@ -2022,8 +2119,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "2726e5ddc644a3f0",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e6fe211d6b9361b9",

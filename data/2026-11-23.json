@@ -1,7 +1,7 @@
 {
   "date": "2026-11-23",
   "timezone": "Asia/Shanghai",
-  "count": 112,
+  "count": 116,
   "items": [
     {
       "id": "fa99e38a84cd39b9",
@@ -827,6 +827,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "25d3500e801fe338",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/kerala-woman-sneha-joy-wins-rs-32-crore-canada-lottery-10975259/",
+      "title_en": "Kerala woman hits $5 million lottery jackpot in Canada; here’s what she plans to do first",
+      "title_zh": null,
+      "summary_en": "She received the prize money on Friday from officials of the Western Canada Lottery Corporation after completing the verification process.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Kerala-woman-lottery-in-Canada.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-23T21:33:20+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "25d3500e801fe338",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "73a7aa13aa910c38",
       "url": "https://www.news18.com/viral/23-year-old-woman-shares-three-bucket-money-strategy-that-helps-her-stay-financially-independent-ws-l-10437593.html",
       "title_en": "23-Year-Old Woman Shares Three-Bucket Money Strategy That Helps Her Stay Financially Independent",
@@ -1480,8 +1505,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5c8323c979328933",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "3d4a8ce59fd7a7eb",
@@ -2383,6 +2408,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "ae9c473598c50403",
+      "url": "https://indianexpress.com/article/trending/trending-globally/gta-6-developers-honour-late-family-members-emotional-tribute-10974805/",
+      "title_en": "She let him play GTA as a child, now she’s immortalised: Developer’s touching tribute",
+      "title_zh": null,
+      "summary_en": "GTA 6 developers reveal how they honoured their late parents and daughter by including their names at a special memorial site in the game.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/GTA-6-memorial.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-23T16:26:41+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ae9c473598c50403",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "bccd90d5136c677e",
       "url": "https://x.com/news24tvchannel/status/2124779839752462841",
       "title_en": "कलेक्टर साहिबा ने गाया 'दिल्ली वाली गर्लफ्रेंड' गाना! ◆ मध्य प्रदेश के श्योपुर जिले की कलेक्टर शीला दाहिमा ने गाया 'दिल्ली वाली गर्लफ्रेंड' गाना ◆ सोशल मीडिया पर वीडियो वायरल हो रहा #MadhyaPradesh | MP | #Sheopur | #IAS | #ViralVideo https://t.co/vjcGN9tNRP",
@@ -2997,8 +3047,33 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "939eaa7b82ce7417",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
+    },
+    {
+      "id": "b5dc07c2f296aab9",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/rs-2-crore-200-feet-of-currency-garlands-up-weddings-mathura-video-10974694/",
+      "title_en": "Rs 2 crore, 200 feet of currency garlands: UP weddings stun social media",
+      "title_zh": null,
+      "summary_en": "Their brother-in-law decided to mark the wedding by presenting each groom with a garland containing currency notes worth Rs 1 crore.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/100-foot-long-garland-UP.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-23T15:13:49+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b5dc07c2f296aab9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "be2988fa33663d71",
@@ -3296,6 +3371,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c87ffefe71f15545",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6bd25abb7fd056f5",
+      "url": "https://indianexpress.com/article/trending/trending-globally/driverless-car-attempts-to-park-868-times-overnight-videot-10974418/",
+      "title_en": "‘More anxiety than me’: Driverless car attempts to park 868 times overnight",
+      "title_zh": null,
+      "summary_en": "The incident took place during Huawei's second Qiankun Intelligent Driving Open competition, a 14-day event held from October 31 to November 13",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/China-driverless-electric-car.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-23T12:44:02+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6bd25abb7fd056f5",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

@@ -1,7 +1,7 @@
 {
   "date": "2026-04-30",
   "timezone": "Asia/Shanghai",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -25,6 +25,32 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "87109170b40a0308",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ab567f3b3ef97fca",
+      "url": "https://www.news18.com/viral/views-ke-liye-kuch-bhi-puneet-superstar-dips-food-in-sewage-water-in-a-viral-video-internet-reacts-with-disgust-ws-l-10065913.html",
+      "title_en": "'Views Ke Liye Kuch Bhi': Puneet Superstar Dips Food In Sewage Water In A Viral Video, Internet Reacts With",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-04-30T17:41:20+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "卫生环境",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ab567f3b3ef97fca",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

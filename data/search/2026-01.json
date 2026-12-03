@@ -1,6 +1,6 @@
 {
   "month": "2026-01",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "7e36595f43d20d1a",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/5-easy-ways-to-find-hidden-cameras-in-hotel-rooms-ws-akl-9832893.html",
       "translation_status": "fallback",
       "cluster_id": "2db122b84c94f62a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "21e738243a21f2a4",
+      "date": "2026-01-13",
+      "published_at": "2026-01-13T18:36:21+08:00",
+      "title_zh": null,
+      "title_en": "She Was Eating 5,000 Calories A Day, Then Gave Up Sugar And Lost 45 Kilos!",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/she-was-eating-5000-calories-a-day-then-gave-up-sugar-and-lost-45-kilos-ws-kl-9827689.html",
+      "translation_status": "pending",
+      "cluster_id": "21e738243a21f2a4",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

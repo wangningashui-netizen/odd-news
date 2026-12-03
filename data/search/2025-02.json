@@ -1,7 +1,51 @@
 {
   "month": "2025-02",
-  "count": 1,
+  "count": 3,
   "items": [
+    {
+      "id": "f2c6c9cbd5836992",
+      "date": "2025-02-28",
+      "published_at": "2025-02-28T12:06:13+08:00",
+      "title_zh": null,
+      "title_en": "Samay Raina Gets Unlikely Support Of Venue Owner Where India’s Got Latent Controversy Began",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/the-habitat-defends-unfiltered-comedy-after-samay-rainas-indias-got-latent-row-these-youngsters-9244037.html",
+      "translation_status": "pending",
+      "cluster_id": "f2c6c9cbd5836992",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "2e12f754cdd4dda2",
+      "date": "2025-02-10",
+      "published_at": "2025-02-10T11:53:08+08:00",
+      "title_zh": null,
+      "title_en": "Ranveer Allahbadia’s ‘Watch Your Parents Have Sex’ Question on India’s Got Latent That Stirred Controversy",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/ranveer-allahbadias-watch-your-parents-have-s-question-on-indias-got-latent-that-stirred-controversy-isnt-original-9221273.html",
+      "translation_status": "pending",
+      "cluster_id": "2e12f754cdd4dda2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "55134e7305d82cf7",
       "date": "2025-02-08",

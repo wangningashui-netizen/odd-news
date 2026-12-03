@@ -1,7 +1,7 @@
 {
   "date": "2026-11-14",
   "timezone": "Asia/Shanghai",
-  "count": 150,
+  "count": 153,
   "items": [
     {
       "id": "fc31b49da437d6d2",
@@ -1410,6 +1410,30 @@
       "reddit_comments": 3
     },
     {
+      "id": "ec91a93bbeaf56e6",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/watch-jharkhand-rjd-mla-climbs-on-mans-back-to-cross-knee-deep-river-tumbles-midway-10962997/",
+      "title_en": "Watch: Jharkhand RJD MLA climbs on man’s back to cross knee-deep river, tumbles midway",
+      "title_zh": null,
+      "summary_en": "Palamu villagers demand bridge over Dhuriya river after MLA viral video. (facebook_Mohammad Safi)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Palamu-villagers-demand-bridge-over-Dhuriya-river-after-MLA-viral-video.-facebook_Mohammad-Safi.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-14T20:41:38+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ec91a93bbeaf56e6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "c7f3d56867396e39",
       "url": "https://www.outlookindia.com/amp/story/national/chinese-military-aircraft-breaches-indian-airspace-hovers-over-sikkim-for-20-minutes",
       "title_en": "Exclusive | Chinese Military Aircraft Breaches Indian Airspace, Hovers Over Sikkim For 20 Minutes",
@@ -1486,7 +1510,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 89,
       "reddit_comments": 5
@@ -1945,7 +1969,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -2249,6 +2273,30 @@
       "cluster_id": "3166fc18d96ed5fc",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "c2e0fca1ebc57f34",
+      "url": "https://indianexpress.com/article/trending/trending-globally/georgian-girl-dances-to-shah-rukh-khans-mehendi-lagake-rakhna-netizens-applaud-10962906/",
+      "title_en": "Georgian girl dances to Shah Rukh Khan’s ‘Mehendi Lagake Rakhna’; netizens applaud",
+      "title_zh": null,
+      "summary_en": "Georgian girl dances to Shah Rukh Khan Mehendi Lagake Rakhna. (instagram_ anamaria_eva_)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Georgian-girl-dances-to-Shah-Rukh-Khan-Mehendi-Lagake-Rakhna.-instagram_-anamaria_eva_.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-14T16:50:08+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c2e0fca1ebc57f34",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "691397644d3257ea",
@@ -2681,6 +2729,30 @@
       "cluster_source_count": 1,
       "reddit_score": 305,
       "reddit_comments": 62
+    },
+    {
+      "id": "eecdae5d6b309fa4",
+      "url": "https://indianexpress.com/article/trending/trending-globally/dear-hacker-take-down-slack-too-microsoft-outage-leaves-employees-celebrating-10962826/",
+      "title_en": "‘Dear hacker, take down Slack too’: Microsoft outage leaves employees celebrating",
+      "title_zh": null,
+      "summary_en": "Workers across 74 countries joked about an unexpected break from their inboxes during a global Microsoft outage, even as the disruption hit businesses, governments, and health services. (instagram_divij.b",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Workers-across-74-countries-joked-about-an-unexpected-break-from-their-inboxes-during-a-global-Microsoft-outage-even-as-the-disruption-hit-businesses-governments-and-health-services.-instagram_divij.b.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-14T15:50:30+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "eecdae5d6b309fa4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "ef5f522d4c18e339",
@@ -5191,7 +5263,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {

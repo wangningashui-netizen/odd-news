@@ -1,7 +1,7 @@
 {
   "date": "2026-11-12",
   "timezone": "Asia/Shanghai",
-  "count": 173,
+  "count": 176,
   "items": [
     {
       "id": "765e9f3e84040959",
@@ -2161,6 +2161,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "c72c26dfad7bc697",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/dhinchak-pooja-announces-first-pregnancy-flaunts-baby-bump-10960402/",
+      "title_en": "Dhinchak Pooja announces first pregnancy, flaunts baby bump",
+      "title_zh": null,
+      "summary_en": "Dhinchak Pooja, known for Selfie Maine Leli Aaj, announces her first pregnancy with husband Yavaan and shares glimpses of her baby shower.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Dhinchak-Pooja-pregnancy.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-12T19:27:19+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c72c26dfad7bc697",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "466305ea742a4ff4",
       "url": "https://www.timesnownews.com/business-economy/economy/india-is-an-oasis-in-the-desert-piyush-goyal-invites-global-businesses-to-invest-in-india-article-156498478",
       "title_en": "'India Is An Oasis In The Desert': Piyush Goyal Invites Global Businesses To Invest In India",
@@ -2795,8 +2820,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "2e47c44f76e90256",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e0bef94359146929",
@@ -3453,6 +3478,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "cef4914d08462d99",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/sonia-gandhi-favourite-indian-food-dal-chawal-kashmiri-haakh-rajiv-gandhi-10960046/",
+      "title_en": "‘Kashmiri haakh, arhar daal, kebabs’: Sonia Gandhi reveals her favourite Indian dishes",
+      "title_zh": null,
+      "summary_en": "From kebabs and chicken tikka to dal makhani and Gujarati snacks, Gandhi shared her favourite dishes.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Sonia-Gandhi-Indian-food.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-12T15:51:01+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "cef4914d08462d99",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "4fcbf0fd0b96262e",
       "url": "https://www.hindustantimes.com/trending/rameshwaram-cafe-warns-public-against-fake-franchise-offers-circulating-in-its-name-101794469381503.html",
       "title_en": "Rameshwaram Cafe warns public against fake franchise offers circulating in its name",
@@ -3713,6 +3763,31 @@
       "reddit_comments": 25
     },
     {
+      "id": "fc504ce21593c569",
+      "url": "https://indianexpress.com/article/trending/trending-globally/jensen-huang-alice-huang-affair-ai-bollywood-memes-viral-10960009/",
+      "title_en": "‘Main barbad hone chahta hoon’: Jensen Huang, Alice become stars of Bollywood memes",
+      "title_zh": null,
+      "summary_en": "AI-generated videos featuring Nvidia CEO Jensen Huang and Alice Huang recreating scenes from Raaz, Aashiqui and other Bollywood films have gone viral.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Jensen-Alice-Huang-Bollywood-memes.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-12T15:17:28+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fc504ce21593c569",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "139eba703f172285",
       "url": "https://www.timesnownews.com/technology-science/amid-multiple-alleged-affairs-of-jensen-huang-whats-at-stake-for-nvidia-article-156497663",
       "title_en": "Amid Multiple Alleged Affairs Of Jensen Huang, What's At Stake For Nvidia? Experts Explain",
@@ -3809,7 +3884,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -3961,7 +4036,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 1,
       "reddit_comments": 1
@@ -4346,8 +4421,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e40e714c95f33cd7",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "f228ddc469cd3b65",
@@ -4818,7 +4893,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -5256,7 +5331,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {

@@ -1,6 +1,6 @@
 {
   "month": "2025-05",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "ad5f364a66f92302",
@@ -64,6 +64,28 @@
       "url": "https://www.news18.com/viral/this-is-indias-most-misunderstood-snake-that-pays-the-price-for-its-looks-ws-akl-9343352.html",
       "translation_status": "fallback",
       "cluster_id": "47a69a15d5361e87",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "2350cc1a271a3126",
+      "date": "2025-05-13",
+      "published_at": "2025-05-13T16:23:20+08:00",
+      "title_zh": null,
+      "title_en": "Married In 20s, Two Kids Before 30, And Now Fabulous In 40s: Couple Stuns With Transformation",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/married-in-20s-two-kids-before-30-and-now-fabulous-in-40s-couple-stuns-with-transformation-ws-adkl-9334918.html",
+      "translation_status": "pending",
+      "cluster_id": "2350cc1a271a3126",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

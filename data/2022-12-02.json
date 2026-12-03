@@ -1,0 +1,32 @@
+{
+  "date": "2022-12-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9bc22f7707d1b9d6",
+      "url": "https://www.news18.com/buzz/south-korean-youtuber-meets-indian-men-who-came-to-her-rescue-on-mumbai-street-6521389.html",
+      "title_en": "South Korean YouTuber Meets Indian Men Who Came to Her Rescue on Mumbai Street",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2022-12-02T20:08:22+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9bc22f7707d1b9d6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

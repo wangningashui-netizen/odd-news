@@ -1,6 +1,6 @@
 {
   "month": "2023-09",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "a6045cd2475bfffe",
@@ -107,6 +107,28 @@
       "url": "https://www.news18.com/buzz/why-queen-elizabeth-chose-light-blue-outfit-for-her-official-portrait-5301427.html",
       "translation_status": "pending",
       "cluster_id": "f6872acf0f881f69",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9967f8c45ddd3182",
+      "date": "2023-09-22",
+      "published_at": "2023-09-22T17:21:08+08:00",
+      "title_zh": null,
+      "title_en": "Tragic Climax of 'Panchayat 2' Shatters 'Mard Ko Dard Nahi Hota' Stereotype",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/tragic-climax-of-panchayat-2-shatters-mard-ko-dard-nahi-hota-stereotype-5235199.html",
+      "translation_status": "pending",
+      "cluster_id": "9967f8c45ddd3182",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

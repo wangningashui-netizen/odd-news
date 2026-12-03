@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 12,
+  "count": 13,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -19,6 +19,29 @@
       "url": "https://www.news18.com/viral/this-country-has-more-billionaires-per-person-than-anywhere-else-ws-l-10065627.html",
       "translation_status": "fallback",
       "cluster_id": "87109170b40a0308",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "ab567f3b3ef97fca",
+      "date": "2026-04-30",
+      "published_at": "2026-04-30T17:41:20+08:00",
+      "title_zh": null,
+      "title_en": "'Views Ke Liye Kuch Bhi': Puneet Superstar Dips Food In Sewage Water In A Viral Video, Internet Reacts With",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "卫生环境",
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/views-ke-liye-kuch-bhi-puneet-superstar-dips-food-in-sewage-water-in-a-viral-video-internet-reacts-with-disgust-ws-l-10065913.html",
+      "translation_status": "pending",
+      "cluster_id": "ab567f3b3ef97fca",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

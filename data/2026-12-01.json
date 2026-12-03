@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "timezone": "Asia/Shanghai",
-  "count": 133,
+  "count": 139,
   "items": [
     {
       "id": "3a2ae0f9644597ea",
@@ -18,7 +18,7 @@
       "region": "印度",
       "published_at": "2026-12-01T23:36:01+08:00",
       "fetched_at": "2026-12-03T02:05:52+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
@@ -516,7 +516,7 @@
       "region": "印度",
       "published_at": "2026-12-01T22:00:39+08:00",
       "fetched_at": "2026-12-03T02:05:54+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],
@@ -734,7 +734,7 @@
       "region": "印度",
       "published_at": "2026-12-01T21:30:06+08:00",
       "fetched_at": "2026-12-03T02:05:54+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -766,8 +766,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e090b78fe9abfae2",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "c80daed0d77a3882",
@@ -835,7 +835,7 @@
       "region": "印度",
       "published_at": "2026-12-01T20:30:22+08:00",
       "fetched_at": "2026-12-03T02:05:54+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -934,13 +934,38 @@
       "region": "印度",
       "published_at": "2026-12-01T19:36:52+08:00",
       "fetched_at": "2026-12-03T02:05:54+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "804e07b68f990042",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "872f49a1cf699503",
+      "url": "https://indianexpress.com/article/trending/trending-globally/monkey-seen-pushing-suv-along-mountain-road-in-viral-video-internet-reacts-10986548/",
+      "title_en": "Monkey seen ‘pushing’ SUV along mountain road in viral video; internet reacts",
+      "title_zh": null,
+      "summary_en": "A monkey is caught on camera pushing an SUV along a mountain road in a bizarre video that has gone viral on social media. (instagram_ daily mail) (1)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/12/A-monkey-is-caught-on-camera-pushing-an-SUV-along-a-mountain-road-in-a-bizarre-video-that-has-gone-viral-on-social-media.-instagram_-daily-mail-1.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T19:33:57+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "奇人奇事",
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "872f49a1cf699503",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1280,6 +1305,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b531118154362b84",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "46bb4c5167441910",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/guinness-record-holder-harnaam-kaur-shaved-her-beard-after-20-years-10986658/",
+      "title_en": "Guinness record holder Harnaam Kaur shaved her beard after 20 years. Here’s why",
+      "title_zh": null,
+      "summary_en": "Harnaam Kaur shared the update on Instagram, reflecting on what the beard meant to her and how her decision marks a new chapter in her life.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/12/Harnaam-Kaur-shaves-beard.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T18:35:12+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "46bb4c5167441910",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1681,6 +1731,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "50576728823ee5b6",
+      "url": "https://indianexpress.com/article/trending/top-10-listing/ai-cities-index-2026-bengaluru-breaks-into-top-15-singapore-and-seoul-lead-10986573/",
+      "title_en": "AI Cities Index 2026: Bengaluru breaks into top 15, Singapore and Seoul lead",
+      "title_zh": null,
+      "summary_en": "Bengaluru enters the top 15 of the Global AI Cities Index 2026, while Singapore and Seoul retain the top two positions, highlighting the growing global AI landscape.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/12/Bengaluru-enters-the-top-15-of-the-Global-AI-Cities-Index-2026-while-Singapore-and-Seoul-retain-the-top-two-positions-highlighting-the-growing-global-AI-landscape.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T18:03:08+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "50576728823ee5b6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "ee83dcf1f3e5b076",
       "url": "https://www.indiatoday.in/trending-news/story/us-man-67-man-runs-7-different-marathons-across-7-continents-in-just-7-days-3051102-2026-12-01",
       "title_en": "At 67, US man runs 7 different marathons across 7 continents in just 7 days",
@@ -1756,6 +1830,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "e742eeada3894b1c",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/crpf-support-5000-km-kanyakumari-karakoram-marathon-run-indian-athlete-10986534/",
+      "title_en": "She ran 5,000 km; they ran beside her: Runner’s CRPF story wins hearts",
+      "title_zh": null,
+      "summary_en": "Indian ultra-runner Sufiya Sufi recalls how CRPF personnel ran alongside her and ensured her safety during her 5,000-km journey from Kanyakumari to Karakoram.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/12/Indian-runner-CRPF-personnel.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-01T17:48:42+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e742eeada3894b1c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "f993b518fdf05092",
       "url": "https://www.timesnownews.com/india/is-having-tea-with-pm-a-crime-supriya-sule-hits-back-at-critics-for-traitor-taunt-article-156593664",
       "title_en": "'Is Having Tea With PM A Crime?’ Supriya Sule Hits Back At Critics For ‘Traitor’ Taunt",
@@ -1802,9 +1901,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "7fef588ad82effe1",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "e36cfaec13255de9",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "0f782125c463e96d",
@@ -1828,8 +1927,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "0f782125c463e96d",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "38d112be445b39b9",
@@ -2202,8 +2301,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "63cc94d2551ac344",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "725ec68831941556",
@@ -2675,6 +2774,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e59a11f119d77ded",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "5abc238e420ce4e3",
+      "url": "https://www.republicworld.com/india/you-re-older-i-don-t-like-you-ahmedabad-woman-dies-by-suicide-after-years-of-alleged-marital-harassment-2026-12-01-142283",
+      "title_en": "'You're Older, I Don't Like You...': Ahmedabad Woman Dies By Suicide After Years Of Alleged Marital Harassment",
+      "title_zh": null,
+      "summary_en": "The woman, identified as Kalpana, allegedly faced repeated remarks from her husband, Nikul Parmar, who reportedly told her, &quot;You are much older than me. I don&#39;t like you anymore.&quot; Her family has also alleged that he was involved in an extramarital relationship and wanted to marry another woman.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/you-re-older-i-don-t-like-you-ahmedabad-woman-dies-by-suicide-after-years-of-alleged-marital-harassment-1796106817964-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T14:33:43+08:00",
+      "fetched_at": "2026-12-04T06:03:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5abc238e420ce4e3",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3666,6 +3790,32 @@
       "cluster_source_count": 2
     },
     {
+      "id": "5d37fe314c7708a0",
+      "url": "https://www.republicworld.com/world-news/6-killed-as-us-military-strikes-suspected-narco-trafficking-vessel-in-caribbean-2026-12-01-142253",
+      "title_en": "6 Killed as US Military Strikes Suspected 'Narco-Trafficking' Vessel in Caribbean",
+      "title_zh": null,
+      "summary_en": "According to the US military, intelligence reports indicated that the vessel was actively involved in narco-trafficking and was travelling along an established drug-smuggling route in the Caribbean. The operation resulted in the deaths of all six people aboard the vessel.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/6-killed-as-us-military-strikes-suspected-narco-trafficking-vessel-in-caribbean-1796090406084-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-01T09:28:53+08:00",
+      "fetched_at": "2026-12-04T06:03:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5d37fe314c7708a0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "dd43f2e8e5714da6",
       "url": "https://www.hindustantimes.com/trending/slopaganda-becomes-oxford-word-of-the-year-2026-meaning-1920s-roots-and-ai-link-101796087147961.html",
       "title_en": "‘Slopaganda’ becomes Oxford Word of the Year 2026: Meaning, 1920s roots and AI link",
@@ -4555,9 +4705,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "c46b50fa4f962430",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_id": "e78e2c733385b21f",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "bbf57366cb3e6a30",

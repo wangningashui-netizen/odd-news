@@ -1,7 +1,7 @@
 {
   "date": "2026-11-10",
   "timezone": "Asia/Shanghai",
-  "count": 191,
+  "count": 193,
   "items": [
     {
       "id": "1f9dae8f7cf1dc51",
@@ -900,7 +900,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -926,7 +926,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 1087,
       "reddit_comments": 53
@@ -1077,8 +1077,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e40e714c95f33cd7",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "a8fcacf69a1528b2",
@@ -1711,7 +1711,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -1814,7 +1814,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -2295,7 +2295,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -2585,6 +2585,31 @@
       "cluster_source_count": 1,
       "reddit_score": 32,
       "reddit_comments": 2
+    },
+    {
+      "id": "8af263ba646cbd42",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/canadian-influencer-on-aizawl-56-aqi-after-diwali-10957680/",
+      "title_en": "‘Didn’t hear a single firecracker’: Canadian influencer on Aizawl’s 56 AQI after Diwali",
+      "title_zh": null,
+      "summary_en": "Amid the debate over firecracker use and deteriorating air quality, a foreigner shared a glimpse of the clear skies in Aizawl, Mizoram.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Aizawls-AQI-Diwali.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-10T18:26:51+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8af263ba646cbd42",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "82ff1b4bf2c95ec8",
@@ -3021,7 +3046,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -3349,7 +3374,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -4288,7 +4313,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -4490,7 +4515,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -4546,6 +4571,31 @@
       "cluster_source_count": 2,
       "reddit_score": 1,
       "reddit_comments": 0
+    },
+    {
+      "id": "c1795f4effc0969f",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/diwali-honeybee-swarm-destroys-rs-2-lakh-worth-of-sweets-in-haryana-10957270/",
+      "title_en": "Diwali nightmare: Honeybee swarm destroys Rs 2 lakh worth of sweets in Haryana",
+      "title_zh": null,
+      "summary_en": "A video of the incident shows hundreds of bees swarming over the sweets and feeding on the sugar syrup. The insects were also seen flying around the stall, creating panic among customers.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Haryana-sweet-shop-bees.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-10T13:24:35+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c1795f4effc0969f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "2a5ecb962d4088d6",
@@ -4720,7 +4770,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 39,
       "reddit_comments": 4
@@ -5135,7 +5185,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 262,
       "reddit_comments": 8
@@ -5346,7 +5396,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -5636,7 +5686,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 0,
       "reddit_comments": 1
@@ -5663,7 +5713,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -5822,7 +5872,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -5876,7 +5926,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 25,
       "reddit_comments": 0

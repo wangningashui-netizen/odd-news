@@ -1,0 +1,32 @@
+{
+  "date": "2026-01-13",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "21e738243a21f2a4",
+      "url": "https://www.news18.com/viral/she-was-eating-5000-calories-a-day-then-gave-up-sugar-and-lost-45-kilos-ws-kl-9827689.html",
+      "title_en": "She Was Eating 5,000 Calories A Day, Then Gave Up Sugar And Lost 45 Kilos!",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-01-13T18:36:21+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "21e738243a21f2a4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

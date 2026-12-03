@@ -1,7 +1,7 @@
 {
   "date": "2026-11-19",
   "timezone": "Asia/Shanghai",
-  "count": 116,
+  "count": 119,
   "items": [
     {
       "id": "5ed340ae2c735758",
@@ -2339,6 +2339,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "7e2a2fbfcbf759db",
+      "url": "https://indianexpress.com/article/trending/trending-globally/gta-6-first-reactions-viral-gameplay-features-10969551/",
+      "title_en": "From petting cats to jet ski rides with dogs: GTA 6 players share viral reactions",
+      "title_zh": null,
+      "summary_en": "The game follows Lucia Caminos and Jason Duval, two small-time criminals whose lives become entangled in a larger criminal conspiracy.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/GTA-6-social-media-reactions.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-19T15:30:11+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7e2a2fbfcbf759db",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "b11f52f2f2253c16",
       "url": "https://www.timesnownews.com/lifestyle/books/5-bestselling-authors-share-their-tips-on-reading-more-books-article-156535618",
       "title_en": "5 Bestselling Authors Share Their Tips on Reading More Books",
@@ -3096,6 +3121,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "9d05443b6c9cb0fc",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/raghav-chadha-gta-6-launch-viral-video-reaction-10969254/",
+      "title_en": "‘India is playing a whole new game’: PM Modi, Raghav Chadha tap into GTA 6 fever",
+      "title_zh": null,
+      "summary_en": "Prime Minister Narendra Modi joined the GTA buzz with an immersive post highlighting India's progress over the years across key sectors.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/PM-Modi-GTA.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-19T12:41:27+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9d05443b6c9cb0fc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "2dab626725aa34aa",
       "url": "https://www.republicworld.com/world-news/im-not-magaif-that-means-sort-of-blind-adherence-elon-musk-regrets-nearly-500-mn-midterm-spending-after-democratic-sweep-2026-11-19-141356",
       "title_en": "'I’m Not MAGA...If That Means Sort of Blind Adherence': Elon Musk Regrets Nearly $ 500 Mn Midterm Spending After Democratic Sweep",
@@ -3218,6 +3268,30 @@
       "cluster_id": "9392904379380c52",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "6cf46f9432174904",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/everybodys-from-the-village-shanaya-trend-viral-phrase-turned-into-social-commentary-10968502/",
+      "title_en": "‘Everybody’s from the village, Shanaya’: How a viral phrase turned into social commentary",
+      "title_zh": null,
+      "summary_en": "The viral ‘Everybody’s from the village, Shanaya’ trend is winning over the internet with a clever mix of humour and social commentary. (instagram divivocalshanayakapoor02)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://indianexpress.com/wp-content/uploads/2026/11/Bingo-Mad-Angles-posted-this-ad-on-instagram-with-caption-_oh-my-gawwwd-Shanaya-🙄._-instagram_-bingomadangles.png?resize=600,338",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-19T11:56:31+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6cf46f9432174904",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "be37115cd6e2d30c",

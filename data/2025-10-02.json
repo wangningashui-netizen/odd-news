@@ -1,0 +1,32 @@
+{
+  "date": "2025-10-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "5d20fe6e12be1a66",
+      "url": "https://www.news18.com/viral/lost-for-500-years-found-by-chance-a-look-at-the-treasure-ship-beneath-namibias-sands-shil-ws-l-9610243.html",
+      "title_en": "Lost For 500 Years, Found By Chance: A Look At The Treasure Ship Beneath Namibia’s Sands",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-10-02T18:50:27+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5d20fe6e12be1a66",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "timezone": "Asia/Shanghai",
-  "count": 104,
+  "count": 108,
   "items": [
     {
       "id": "7bd37f8b3c24490c",
@@ -1650,6 +1650,32 @@
       "cluster_source_count": 1
     },
     {
+      "id": "2ac5a4b1102c4eea",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/mumbai-local-train-pre-wedding-celebration-viral-video-railways-reaction-10983433/",
+      "title_en": "Pre-wedding surprise inside Mumbai local train sparks online row; Railways reacts",
+      "title_zh": null,
+      "summary_en": "They decorated a portion of the coach with flowers, hanging decorations and colourful stickers, creating a festive atmosphere inside the train.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Mumbai-local-train-pre-wedding.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-29T17:20:13+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车",
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2ac5a4b1102c4eea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "54c155f6c406b8ba",
       "url": "https://www.hindustantimes.com/trending/siemens-executive-ujjwal-kumar-slams-silicon-valley-s-narrative-on-ai-driven-job-losses-toxic-and-selfserving-101795942473878.html",
       "title_en": "Siemens executive Ujjwal Kumar slams Silicon Valley’s narrative on AI-driven job losses: ‘Toxic and self-serving’",
@@ -2131,6 +2157,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "fed13f952b848cfd",
+      "url": "https://indianexpress.com/article/trending/trending-globally/shan-shen-bu-creator-revives-1990s-step-on-stage-as-viral-memes-roll-in-10983296/",
+      "title_en": "‘Shan Shen Bu’ creator revives 1990s step on stage as viral memes roll in",
+      "title_zh": null,
+      "summary_en": "The creator of the viral Shan Shen Bu dance trend recreates his iconic move on stage, originally popularised in a 1990s video. (instagram_ asiaonecom and ivan_loves_travel)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/The-creator-of-the-viral-Shan-Shen-Bu-dance-trend-recreates-his-iconic-move-on-stage-originally-popularised-in-a-1990s-video.-instagram_-asiaonecom-and-ivan_loves_travel.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-29T15:37:41+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fed13f952b848cfd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "3af76b8a7d9494ae",
       "url": "https://www.news18.com/viral/harsh-goenka-says-hospital-prison-and-cemetery-can-make-one-understand-life-health-is-the-greatest-wealth-ws-l-10445339.html",
       "title_en": "Harsh Goenka Says Hospital, Prison And Cemetery Can Make One ‘Understand’ Life: ‘Health Is The Greatest Wea",
@@ -2155,6 +2205,54 @@
       "cluster_id": "3af76b8a7d9494ae",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "fbe28c98dece994c",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/mrbeast-lamborghini-challenge-two-wheeler-hits-contestant-luxury-car-in-india-10983298/",
+      "title_en": "MrBeast Lamborghini challenge: Two-wheeler hits contestant’s luxury car in India",
+      "title_zh": null,
+      "summary_en": "MrBeast contestant Lamborghini challenge India",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/MrBeast-contestant-Lamborghini-challenge-India.jpg",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-29T15:23:00+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fbe28c98dece994c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "013779b5572462b9",
+      "url": "https://indianexpress.com/article/trending/trending-globally/honesty-is-best-policy-man-accidentally-records-himself-stealing-ray-ban-meta-glasses-10983275/",
+      "title_en": "‘Honesty is best policy’: Man accidentally records himself stealing Ray-Ban Meta glasses",
+      "title_zh": null,
+      "summary_en": "A man allegedly records himself while attempting to steal Ray-Ban Meta smart glasses, with the video sparking reactions online. (facebook_ south simcoe police)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/A-man-allegedly-records-himself-while-attempting-to-steal-Ray-Ban-Meta-smart-glasses-with-the-video-sparking-reactions-online.-facebook_-south-simcoe-police.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-29T15:12:56+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "013779b5572462b9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "db96590322813130",
@@ -2729,8 +2827,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e2cba73a94996b34",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "1ea4c86d5e07e8ca",
@@ -2853,8 +2951,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e2cba73a94996b34",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "8c75e8f1954b03ad",

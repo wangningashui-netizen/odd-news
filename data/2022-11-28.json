@@ -1,8 +1,33 @@
 {
   "date": "2022-11-28",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "603670058002db2d",
+      "url": "https://www.news18.com/buzz/i-was-the-one-holding-him-justine-musk-after-elon-claims-firstborn-died-in-his-arms-6488899.html",
+      "title_en": "'I Was the One Holding Him': Justine Musk After Elon Claims Firstborn Died in His Arms",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2022-11-28T17:56:20+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "603670058002db2d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "5cbd76f1ab3dc3a7",
       "url": "https://www.news18.com/buzz/ifs-officer-asks-users-to-differentiate-between-jaguar-and-leopard-can-you-identify-the-cats-6488017.html",

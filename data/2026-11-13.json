@@ -1,7 +1,7 @@
 {
   "date": "2026-11-13",
   "timezone": "Asia/Shanghai",
-  "count": 157,
+  "count": 161,
   "items": [
     {
       "id": "b45bb191e7388915",
@@ -559,7 +559,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 26,
       "reddit_comments": 0
@@ -1036,6 +1036,31 @@
       "cluster_source_count": 1,
       "reddit_score": 6,
       "reddit_comments": 3
+    },
+    {
+      "id": "50e82b4a0022e876",
+      "url": "https://indianexpress.com/article/trending/top-10-listing/hurun-global-indians-list-2026-sundar-pichai-tops-list-at-4-2-trillion-beats-satya-nadella-10962051/",
+      "title_en": "Hurun Global Indians List 2026: Sundar Pichai tops list at $4.2 trillion, beats Satya Nadella",
+      "title_zh": null,
+      "summary_en": "Check the HSBC Hurun Global Indians List 2026. See which global companies are led by Indian-origin CEOs and leaders, with names and company details.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Sundar-Pichai-.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-13T21:53:41+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "50e82b4a0022e876",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "27dd561d60a47cb3",
@@ -2122,9 +2147,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "439edab98aa19e9e",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "6de396c509948873",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "73036753975f17fd",
@@ -2352,6 +2377,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "50484b5773d2210d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "9c715ab12264bafe",
+      "url": "https://indianexpress.com/article/trending/trending-globally/wedding-bells-gone-wrong-as-car-loses-control-covering-bride-in-mud-10961520/",
+      "title_en": "Wedding bells gone wrong as car loses control, covering bride in mud",
+      "title_zh": null,
+      "summary_en": "Viral video bride covered in mud after wedding car crashes into field. (instagram_ nonglien1993)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Viral-video-bride-covered-in-mud-after-wedding-car-crashes-into-field.-instagram_-nonglien1993-.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-13T17:59:54+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9c715ab12264bafe",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2792,7 +2842,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 152,
       "reddit_comments": 26
@@ -3077,6 +3127,30 @@
       "cluster_source_count": 1,
       "reddit_score": 17,
       "reddit_comments": 67
+    },
+    {
+      "id": "6de396c509948873",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/monkey-snatches-pensioners-rs-81800-in-shimla-throws-cash-down-a-hill-10961314/",
+      "title_en": "Monkey snatches pensioner’s Rs 81,800 in Shimla, throws cash down a hill",
+      "title_zh": null,
+      "summary_en": "Monkey snatches packet of Rs 81800 from man pocket in Shimla",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Monkey-snatches-packet-of-Rs-81800-from-man-pocket-in-Shimla.png",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-13T15:20:52+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6de396c509948873",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "3131ead45fda43fc",
@@ -3828,6 +3902,31 @@
       "cluster_id": "75548231e25c3fdf",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "e263aef380909e6d",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/want-to-quit-and-start-a-business-this-indian-ceo-is-paying-employees-to-leave-10961248/",
+      "title_en": "Want to quit and start a business? This Indian CEO is paying employees to leave",
+      "title_zh": null,
+      "summary_en": "Employees aspiring to become entrepreneurs will not only receive mentorship but also have an option to return to the company if their plans don’t work out.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Entrepreneur-offering-money-to-leave.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-13T13:06:28+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2e47c44f76e90256",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "35440c2a809e8a6d",
@@ -4758,7 +4857,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 242,
       "reddit_comments": 18

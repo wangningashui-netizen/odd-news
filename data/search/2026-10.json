@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "count": 106,
+  "count": 109,
   "items": [
     {
       "id": "443b27a8eddc7635",
@@ -173,6 +173,28 @@
       "url": "https://indianexpress.com/article/trending/trending-in-india/ambani-grandchildren-viral-videos-jio-platforms-debut-10941599/",
       "translation_status": "fallback",
       "cluster_id": "8780a0d724cf7957",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "212a5b24b42c4a7e",
+      "date": "2026-10-29",
+      "published_at": "2026-10-29T12:37:43+08:00",
+      "title_zh": null,
+      "title_en": "‘When will you heal?’: UAE President offers combat training to flydubai pilot Smit Machchar",
+      "summary_zh": null,
+      "summary_en": "Smit Machchar UAE President Sheikh Mohamed bin Zayed",
+      "image": "https://images.indianexpress.com/2026/10/Smit-Machchar-UAE-President-Sheikh-Mohamed-bin-Zayed.jpg",
+      "source": "Indian Express Trending",
+      "region": "印度",
+      "tags": [
+        "航空出行"
+      ],
+      "url": "https://indianexpress.com/article/trending/trending-globally/uae-president-offers-combat-training-to-flydubai-pilot-smit-machchar-10941445/",
+      "translation_status": "pending",
+      "cluster_id": "212a5b24b42c4a7e",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -393,8 +415,30 @@
       ],
       "url": "https://indianexpress.com/article/trending/very-tiring-bride-walks-18-km-in-lehenga-appeals-to-uttarakhand-cm-for-road-connectivity-10934999/",
       "translation_status": "fallback",
-      "cluster_id": "e908ff4f21090ee0",
-      "cluster_item_count": 1,
+      "cluster_id": "d277149617f6d515",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d277149617f6d515",
+      "date": "2026-10-24",
+      "published_at": "2026-10-24T20:47:19+08:00",
+      "title_zh": null,
+      "title_en": "‘Very tiring’: Bride walks 18 km in lehenga, appeals to Uttarakhand CM for road connectivity",
+      "summary_zh": null,
+      "summary_en": "The video was recorded in Undawa, a remote village in Chakrata, Uttarakhand. (photo credit sarcasmicgaginstagram)",
+      "image": "https://images.indianexpress.com/2026/10/The-video-was-recorded-in-Undawa-a-remote-village-in-Chakrata-Uttarakhand.-photo-credit-sarcasmicgaginstagram.png",
+      "source": "Indian Express Trending",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://indianexpress.com/article/trending/trending-in-india/very-tiring-bride-walks-18-km-in-lehenga-appeals-to-uttarakhand-cm-for-road-connectivity-10934999/",
+      "translation_status": "pending",
+      "cluster_id": "d277149617f6d515",
+      "cluster_item_count": 2,
       "cluster_source_count": 1,
       "reddit_score": null,
       "reddit_comments": null
@@ -992,6 +1036,28 @@
       "url": "https://indianexpress.com/article/trending/trending-globally/meta-officer-alexandr-wang-reveal-mark-zuckerberg-whatsapp-habit-10921277/",
       "translation_status": "fallback",
       "cluster_id": "d643934f888f23c9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3262e6360edb7f9b",
+      "date": "2026-10-14",
+      "published_at": "2026-10-14T17:00:08+08:00",
+      "title_zh": null,
+      "title_en": "Kolkata Cab Driver Lets Passenger’s Dog Ride Along, Internet Thanks Him For Kind Gesture: ‘Never A No’",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/viral/kolkata-cab-driver-lets-passengers-dog-ride-along-internet-thanks-him-for-kind-gesture-never-a-no-ws-l-10381343.html",
+      "translation_status": "pending",
+      "cluster_id": "3262e6360edb7f9b",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

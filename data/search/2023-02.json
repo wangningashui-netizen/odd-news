@@ -1,6 +1,6 @@
 {
   "month": "2023-02",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "8efde09121578e40",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/buzz/ravichandran-ashwins-response-to-boys-only-need-one-thing-trend-has-twitter-talking-7011955.html",
       "translation_status": "fallback",
       "cluster_id": "c98d0f96b3475f98",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0bb73c8d4b2574b2",
+      "date": "2023-02-01",
+      "published_at": "2023-02-01T11:44:54+08:00",
+      "title_zh": null,
+      "title_en": "Why an Indian-American Surgeon is Demanding Rs 62 Lakh Refund From a Wedding Photographer",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/buzz/why-an-indian-american-surgeon-is-demanding-rs-62-lakh-refund-from-a-wedding-photographer-6963373.html",
+      "translation_status": "pending",
+      "cluster_id": "0bb73c8d4b2574b2",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

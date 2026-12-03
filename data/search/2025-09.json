@@ -1,6 +1,6 @@
 {
   "month": "2025-09",
-  "count": 4,
+  "count": 7,
   "items": [
     {
       "id": "7a7bff7912bff74f",
@@ -87,6 +87,72 @@
       "url": "https://www.news18.com/viral/woman-says-ips-ki-maa-hu-after-hitting-car-with-her-scooty-internet-says-aunty-just-wanted-to-flex-aa-ws-l-9575272.html",
       "translation_status": "fallback",
       "cluster_id": "fb7150e412b08891",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f472acb14dd1ee58",
+      "date": "2025-09-14",
+      "published_at": "2025-09-14T12:32:57+08:00",
+      "title_zh": null,
+      "title_en": "When An Indian Man Survived ‘411 Days Without Food’, Irked Docs & Scientists — How? He ‘Ate Sun’",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "科学发现"
+      ],
+      "url": "https://www.news18.com/viral/when-indian-man-survived-411-days-without-food-irked-doctors-eating-sun-secret-aa-ws-l-9570356.html",
+      "translation_status": "pending",
+      "cluster_id": "f472acb14dd1ee58",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "6c6bb86c32cf050a",
+      "date": "2025-09-12",
+      "published_at": "2025-09-12T20:01:36+08:00",
+      "title_zh": null,
+      "title_en": "Hardik Pandya’s Watch Has A Rafael Nadal Connection And Asia Cup Prize Money Is Not Enough To Buy It",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/hardik-pandyas-watch-has-a-rafael-nadal-connection-and-asia-cup-prize-money-is-not-enough-to-buy-it-aa-ws-l-9568133.html",
+      "translation_status": "pending",
+      "cluster_id": "6c6bb86c32cf050a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c570dec2900ddc2f",
+      "date": "2025-09-09",
+      "published_at": "2025-09-09T11:24:58+08:00",
+      "title_zh": null,
+      "title_en": "‘Billionaire vs Being A Dad’: Elon Musk Carrying Son On His Shoulders Has Internet’s Attention | Video",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "商业套路"
+      ],
+      "url": "https://www.news18.com/viral/billionaire-vs-being-a-dad-elon-musk-carrying-son-on-his-shoulders-has-internets-attention-video-9558621.html",
+      "translation_status": "pending",
+      "cluster_id": "c570dec2900ddc2f",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-22",
   "timezone": "Asia/Shanghai",
-  "count": 107,
+  "count": 111,
   "items": [
     {
       "id": "b0dc439e71db287a",
@@ -1296,8 +1296,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "939eaa7b82ce7417",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "a226048032869f7d",
@@ -1445,6 +1445,30 @@
         "angle_source": "inbox"
       },
       "cluster_id": "a226048032869f7d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f5a909bee0f0e5b3",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/three-women-block-two-wheelers-riding-on-footpath-internet-applauds-10973751/",
+      "title_en": "Three women block two-wheelers riding on footpath; internet applauds",
+      "title_zh": null,
+      "summary_en": "Three women refuse to make way for two-wheelers riding on a footpath, drawing applause from social media users for standing up against traffic violations. (instagram_ im_fr_88)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Three-women-refuse-to-make-way-for-two-wheelers-riding-on-a-footpath-drawing-applause-from-social-media-users-for-standing-up-against-traffic-violations.-instagram_-im_fr_88.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-22T20:07:07+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f5a909bee0f0e5b3",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1773,6 +1797,31 @@
       "cluster_id": "90a91354517e9e3a",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "7f0e97b54b2fd6e7",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/how-do-they-crack-upsc-resurfaced-video-of-mp-collector-singing-dilliwaali-girlfriend-sparks-debate-10973739/",
+      "title_en": "‘How do they crack UPSC?’: Video of MP collector singing ‘Dilliwaali Girlfriend’ sparks debate",
+      "title_zh": null,
+      "summary_en": "IAS officer's rendition of Bollywood song 'Dilliwaali Girlfriend' goes viral on social media, drawing praise and reactions from viewers. (instagram_ sheeladahima_ias)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/IAS-officers-rendition-of-Bollywood-song-Dilliwaali-Girlfriend-goes-viral-on-social-media-drawing-praise-and-reactions-from-viewers.-instagram_-sheeladahima_ias.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-22T18:52:53+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "影视神剧",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7f0e97b54b2fd6e7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "1c460a9e8615526b",
@@ -2816,6 +2865,31 @@
       "cluster_source_count": 3
     },
     {
+      "id": "fe7afe1e14f5aeb1",
+      "url": "https://indianexpress.com/article/trending/trending-globally/greece-pm-kyriakos-mitsotakis-gta-6-controversy-10973624/",
+      "title_en": "Greek PM pitches adult-rated GTA 6 as Christmas gift: ‘Grandfathers and grandmothers rarely say no’",
+      "title_zh": null,
+      "summary_en": "In a TikTok video posted Friday, Mitsotakis asked young viewers whether they would ask their grandparents for the highly anticipated game as a Christmas present.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Greek-PM-.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-22T15:39:51+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b259e4083de37f1c",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "e124473302f258a9",
       "url": "https://www.indiatoday.in/trending-news/story/hows-life-like-for-these-gen-zs-who-have-never-used-instagram-in-their-lives-3042270-2026-11-22",
       "title_en": "How's life like for these Gen Zs who have never used Instagram in their lives?",
@@ -2988,6 +3062,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "967847b82effb007",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "719494fc9d55297e",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/indian-mathematician-neena-gupta-cracks-70-year-old-maths-problem-earns-spot-on-time100-next-list-10973465/",
+      "title_en": "Indian mathematician cracks 70-year-old maths problem, earns spot on TIME100 Next List",
+      "title_zh": null,
+      "summary_en": "Indian mathematician Neena Gupta earns a place on the TIME100 Next list after cracking a 70-year-old mathematical problem with her groundbreaking research. (infosys prize)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Indian-mathematician-Neena-Gupta-earns-a-place-on-the-TIME100-Next-list-after-cracking-a-70-year-old-mathematical-problem-with-her-groundbreaking-research.-infosys-prize.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-22T14:40:14+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "719494fc9d55297e",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3578,8 +3676,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b259e4083de37f1c",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "762b86b41faf2893",
@@ -3934,9 +4032,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "1854d2762b2bf3f3",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "6cf46f9432174904",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "c68d1b230d0ea1fc",

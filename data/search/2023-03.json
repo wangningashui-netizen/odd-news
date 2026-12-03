@@ -1,6 +1,6 @@
 {
   "month": "2023-03",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "b449d17ca86fe160",
@@ -151,6 +151,28 @@
       "url": "https://www.news18.com/buzz/kacha-badam-singer-bhuban-badyakar-files-complaint-alleging-copyright-infringement-7215043.html",
       "translation_status": "fallback",
       "cluster_id": "f63e97619d5fe33f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9f924c68c90c4716",
+      "date": "2023-03-03",
+      "published_at": "2023-03-03T18:04:08+08:00",
+      "title_zh": null,
+      "title_en": "Tata, Tea And Bill - When Bill Gates Met Ratan Tata",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/tata-tea-and-bill-when-bill-gates-met-ratan-tata-7210747.html",
+      "translation_status": "pending",
+      "cluster_id": "9f924c68c90c4716",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

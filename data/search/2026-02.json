@@ -1,6 +1,6 @@
 {
   "month": "2026-02",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "d953ed6a81e5ec6c",
@@ -130,6 +130,28 @@
       "url": "https://www.news18.com/viral/punjab-man-on-scooter-ditches-death-falls-on-road-in-overtake-attempt-video-aa-ws-l-9885805.html",
       "translation_status": "fallback",
       "cluster_id": "d9e585d658341e23",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "7dd1647b14b75121",
+      "date": "2026-02-06",
+      "published_at": "2026-02-06T12:47:02+08:00",
+      "title_zh": null,
+      "title_en": "High-Speed Horror: Train Hurls Log At Woman Crossing Tracks, She Crashes Into Wall | Video",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/bihar-woman-injured-by-log-railway-tracks-local-train-accident-video-aa-ws-l-9883332.html",
+      "translation_status": "pending",
+      "cluster_id": "7dd1647b14b75121",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-20",
   "timezone": "Asia/Shanghai",
-  "count": 129,
+  "count": 133,
   "items": [
     {
       "id": "98ddb978a9263d98",
@@ -629,6 +629,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5ca682aacd01cb93",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "91583a8894905847",
+      "url": "https://indianexpress.com/article/trending/top-10-listing/climate-risk-index-2027-dominica-tops-chart-india-ranked-at-no-10-10971637/",
+      "title_en": "Climate Risk Index 2027: Dominica tops chart, India ranked at No 10",
+      "title_zh": null,
+      "summary_en": "Dominica tops Climate Risk Index 2027, India ranks 10th among most affected countries. (unsplash)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Dominica-tops-Climate-Risk-Index-2027-India-ranks-10th-among-most-affected-countries.-unsplash.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-20T21:40:11+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "91583a8894905847",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1768,6 +1792,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a375437437666111",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "151872925e925587",
+      "url": "https://indianexpress.com/article/trending/trending-globally/keep-your-children-away-gta-6s-viral-clip-sparks-debate-over-graphic-content-10971293/",
+      "title_en": "‘Keep your children away’: GTA 6’s viral clip sparks debate over graphic content",
+      "title_zh": null,
+      "summary_en": "GTA 6 Release Buzz Grows as New Details Reveal Its More Violent Side. (instagramrockstargames)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/GTA-6-Release-Buzz-Grows-as-New-Details-Reveal-Its-More-Violent-Side.-instagramrockstargames.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-20T18:04:53+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "151872925e925587",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2999,6 +3047,55 @@
       "cluster_id": "ed460c683e1e6aff",
       "cluster_item_count": 3,
       "cluster_source_count": 3
+    },
+    {
+      "id": "885d26a76343b896",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/from-viral-pose-to-bright-future-2-year-old-gets-education-sponsorship-until-college-10970941/",
+      "title_en": "From viral pose to bright future: 2-year-old gets education sponsorship until college",
+      "title_zh": null,
+      "summary_en": "2-Year-Old's Viral Pose Wins Hearts, Secures Education Sponsorship Till College. (instagram_ bhonduuu_baccha)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/2-Year-Olds-Viral-Pose-Wins-Hearts-Secures-Education-Sponsorship-Till-College.-instagram_-bhonduuu_baccha.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-20T13:48:09+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "885d26a76343b896",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "99e4872aa6ecf3c8",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/punjab-farmer-bought-lottery-tickets-in-secret-for-15-years-finally-wins-rs-12-crore-10970925/",
+      "title_en": "Punjab farmer bought lottery tickets in secret for 15 years, finally wins Rs 12 crore",
+      "title_zh": null,
+      "summary_en": "Baljinder Singh from Mohali's Dera Bassi area, who had been secretly buying festive lottery tickets since 2010, won the Rs 12 crore jackpot in the Punjab State Dear Diwali Bumper with a Rs 500 ticket purchased in Zirakpur.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Punjab-lottery-Rs-12-crore.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-20T13:29:29+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "aaa17286542ab690",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "662c1e469caac0ac",

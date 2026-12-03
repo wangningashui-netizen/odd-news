@@ -1,0 +1,32 @@
+{
+  "date": "2023-08-29",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "1bccac5631dc7574",
+      "url": "https://www.news18.com/viral/the-iconic-windows-xp-bliss-wallpaper-was-actually-the-by-product-of-a-love-story-8555404.html",
+      "title_en": "The Iconic Windows XP Bliss Wallpaper Was Actually The 'By-Product Of A Love Story'",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-08-29T15:28:24+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1bccac5631dc7574",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

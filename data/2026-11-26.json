@@ -1,7 +1,7 @@
 {
   "date": "2026-11-26",
   "timezone": "Asia/Shanghai",
-  "count": 134,
+  "count": 137,
   "items": [
     {
       "id": "d75911d6e2cd2786",
@@ -663,8 +663,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7af6752893f44238",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "7b2417e0a5fcab4f",
@@ -1392,6 +1392,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "adfdc12f7c27e46c",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/spicejet-flight-delay-passenger-fathers-last-rites-viral-video-10979677/",
+      "title_en": "‘My father has died, I want to go’: Passenger breaks down after SpiceJet delay",
+      "title_zh": null,
+      "summary_en": "Passenger breaks down after SpiceJet delay",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Passenger-breaks-down-after-SpiceJet-delay.jpg",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-26T18:54:15+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5c8323c979328933",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "639847dab6ec715e",
       "url": "https://x.com/ndtv/status/2125904751468650556",
       "title_en": "📍Agra: Viral visuals from the Taj Mahal show troops of monkeys roaming the iconic monument, with tourists reportedly facing attacks #TajMahal #monkey https://t.co/lrLFFiDAkF",
@@ -1837,6 +1861,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "357da31c602ad5eb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "0d5ad74f91fe1341",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/anant-singh-daughter-wedding-snake-viral-video-10979547/",
+      "title_en": "Snake slithers into Bihar MLA’s daughter’s wedding; man grabs it by tail",
+      "title_zh": null,
+      "summary_en": "Anant Singh daughter wedding snake video",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Anant-Singh-daughter-wedding-snake-video-.jpg",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-26T17:43:51+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "婚俗宗教",
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0d5ad74f91fe1341",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2411,6 +2460,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "acec0b1dc490ca7d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "612f4565ed917843",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/ludhiana-free-petrol-diesel-langar-guru-nanak-jayanti-video-10979347/",
+      "title_en": "‘Help people who are in need’: Punjab man’s free petrol langar divides the Internet",
+      "title_zh": null,
+      "summary_en": "Free petrol and diesel langar in Ludhiana drew crowds as Pankaj Kumar distributed fuel worth up to Rs 60,000 on Guru Nanak Dev's birth anniversary.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Fuel-langar-in-Ludhiana-.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-26T15:41:23+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "612f4565ed917843",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

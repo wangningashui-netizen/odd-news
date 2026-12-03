@@ -1,7 +1,51 @@
 {
   "month": "2022-11",
-  "count": 2,
+  "count": 4,
   "items": [
+    {
+      "id": "62900f6762276be7",
+      "date": "2022-11-29",
+      "published_at": "2022-11-29T17:31:49+08:00",
+      "title_zh": null,
+      "title_en": "Spanish Man Sets Guinness World Record For Most Watermelons Slapped in a Minute",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/buzz/spanish-man-sets-guinness-world-record-for-most-watermelons-slapped-in-a-minute-6496351.html",
+      "translation_status": "pending",
+      "cluster_id": "62900f6762276be7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "603670058002db2d",
+      "date": "2022-11-28",
+      "published_at": "2022-11-28T17:56:20+08:00",
+      "title_zh": null,
+      "title_en": "'I Was the One Holding Him': Justine Musk After Elon Claims Firstborn Died in His Arms",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/i-was-the-one-holding-him-justine-musk-after-elon-claims-firstborn-died-in-his-arms-6488899.html",
+      "translation_status": "pending",
+      "cluster_id": "603670058002db2d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "5cbd76f1ab3dc3a7",
       "date": "2022-11-28",

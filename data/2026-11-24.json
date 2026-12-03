@@ -1,7 +1,7 @@
 {
   "date": "2026-11-24",
   "timezone": "Asia/Shanghai",
-  "count": 123,
+  "count": 126,
   "items": [
     {
       "id": "aa155ae7498cd5fb",
@@ -1831,6 +1831,30 @@
       "cluster_source_count": 2
     },
     {
+      "id": "a7e26df4867ab547",
+      "url": "https://indianexpress.com/article/trending/top-10-listing/worlds-best-airlines-emirates-tops-list-indigo-6th-among-most-reliable-carriers-10975990/",
+      "title_en": "World’s best airlines: Emirates tops list, IndiGo 6th among most reliable carriers",
+      "title_zh": null,
+      "summary_en": "Emirates has been named the world's best airline for 2027. (unsplash)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Emirates-has-been-named-the-worlds-best-airline-for-2027.-unsplash.png",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-24T18:43:35+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a7e26df4867ab547",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "37b826020217c688",
       "url": "https://www.news18.com/viral/bengaluru-man-shares-frustrating-restaurant-experience-over-qr-codes-dont-make-it-stressful-with-half-baked-tech-ws-l-10438756.html",
       "title_en": "Bengaluru Man Shares Frustrating Restaurant Experience Over QR Codes: ‘Don’t Make It Stressful With Half-Ba",
@@ -2426,6 +2450,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "835fdcfd9ff95021",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "903829cd4b2b6e19",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/anant-singh-daughter-shivangi-wedding-50-lakh-gulab-jamuns-bihar-10976264/",
+      "title_en": "At wedding of Bihar MLA’s daughter: 50 lakh gulab jamuns, helipads, 4 lakh guests",
+      "title_zh": null,
+      "summary_en": "Bihar MLA Anant Singh's daughter Shivangi's wedding features 50 lakh gulab jamuns, helipads, a horse race with a Thar prize and 4 lakh expected guests.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Anant-Singh-daughter-wedding-in-Bihar.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-24T16:00:18+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "903829cd4b2b6e19",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3173,6 +3222,32 @@
         "angle_source": "inbox"
       },
       "cluster_id": "a34e0ade858cac30",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c85ba5feebc4e14b",
+      "url": "https://indianexpress.com/article/trending/trending-globally/india-new-zealand-test-schoolboys-caught-sneaking-out-viral-video-10976094/",
+      "title_en": "From bunking school to ‘rubbish duty ’: The hilarious story behind viral IND vs NZ stadium video",
+      "title_zh": null,
+      "summary_en": "New Zealand schoolchildren went viral after a stadium camera caught them sneaking out to watch the India Test match, earning them rubbish duty at school.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Students-bunk-school-to-watch-cricket.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-24T14:11:27+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "卫生环境",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c85ba5feebc4e14b",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

@@ -1,7 +1,7 @@
 {
   "date": "2026-11-16",
   "timezone": "Asia/Shanghai",
-  "count": 157,
+  "count": 161,
   "items": [
     {
       "id": "4370aac71e5e39d5",
@@ -849,9 +849,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "d5f8d000a7d44515",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_id": "e99d558d207c654c",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "bd484a1f09237b47",
@@ -1518,6 +1518,31 @@
       "reddit_comments": 18
     },
     {
+      "id": "41d2b073671ff480",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/chhath-puja-andaman-nicobar-first-public-holiday-2026-10965383/",
+      "title_en": "Sunrise prayers, hundreds of devotees: Chhath Puja celebrations light up Andaman beach",
+      "title_zh": null,
+      "summary_en": "The celebrations culminated in the Usha Arghya ritual, during which devotees offered prayers to the rising Sun. The ritual was performed at 5.16 am in Sri Vijaya Puram, formerly known as Port Blair.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Chhath-Puja-Andaman-.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-16T19:00:28+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "41d2b073671ff480",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "65c69015a69880d0",
       "url": "https://www.reddit.com/r/IndiaSpeaks/comments/1xxmk7q/i_hope_you_die_former_nvidiq_ceo_jensen_huang/",
       "title_en": "‘I hope you die’: former Nvidiq CEO Jensen Huang abused, threw bottle at Indian-origin company employee, says report",
@@ -1930,9 +1955,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "d5f8d000a7d44515",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_id": "e99d558d207c654c",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "e16b8d40ef90cb46",
@@ -1957,7 +1982,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 16,
       "reddit_comments": 0
@@ -2082,9 +2107,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "e6ac098c71cc3f03",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_id": "c3f623964640d61b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "6f6f58a3dbc37655",
@@ -2417,8 +2442,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "91e2f6e4a9e06741",
-      "cluster_item_count": 4,
-      "cluster_source_count": 2
+      "cluster_item_count": 5,
+      "cluster_source_count": 3
     },
     {
       "id": "0fefd02ac6c4bf3f",
@@ -2568,9 +2593,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "543b5750850e3b37",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "691c0d7dc05d5d58",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "816a487f817449de",
@@ -2856,6 +2881,31 @@
       "cluster_id": "e883616eb3db5be0",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "bb5641f3c62ec53b",
+      "url": "https://indianexpress.com/article/trending/trending-globally/gta-6-gift-girlfriend-boyfriend-contract-viral-10964993/",
+      "title_en": "‘Lucia is not your real girlfriend’: Woman gifts boyfriend GTA with a strict contract",
+      "title_zh": null,
+      "summary_en": "A GTA 6 gift from a girlfriend has gone viral after she gave her boyfriend a playful contract with four rules he must follow while playing.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/GTA-6.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-16T15:18:07+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e6ac098c71cc3f03",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "b7965226ba3a078d",
@@ -3163,6 +3213,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "5e3c582a674e9449",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/gujarat-ambardi-safari-park-lion-chased-motorcycles-viral-video-10964917/",
+      "title_en": "‘Like managing cattle’: Viral video of lion chased on motorcycles sparks outrage",
+      "title_zh": null,
+      "summary_en": "The viral video shows three men riding separate motorcycles and pursuing a lion, apparently chasing it towards an open ground.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Men-chasing-lion-Gujarat-Safari-Park.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-16T14:28:25+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5e3c582a674e9449",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "d5f8d000a7d44515",
       "url": "https://www.news18.com/viral/merchant-navy-captain-celebrates-chhath-puja-miles-away-from-home-on-ship-internet-reacts-hats-off-to-you-ws-l-10427180.html",
       "title_en": "Merchant Navy Captain Celebrates Chhath Puja Miles Away From Home On Ship; Internet Reacts: ‘Hats Off To Yo",
@@ -3184,9 +3259,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "d5f8d000a7d44515",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_id": "e99d558d207c654c",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "f0ea8b9fcca35ae7",
@@ -3286,8 +3361,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "91e2f6e4a9e06741",
-      "cluster_item_count": 4,
-      "cluster_source_count": 2
+      "cluster_item_count": 5,
+      "cluster_source_count": 3
     },
     {
       "id": "4ea7182b16c56dd8",
@@ -3492,6 +3567,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "f0d988154982197a",
+      "url": "https://indianexpress.com/article/trending/trending-globally/pope-leo-xiv-helicopter-ride-peru-viral-video-10964773/",
+      "title_en": "‘Papacopter’: Pope Leo joins Peruvian Air Force pilots in cockpit",
+      "title_zh": null,
+      "summary_en": "Rather than occupying a conventional passenger seat, Leo XIV requested a place in the cockpit, where he spent approximately 45 minutes with pilots Gino Burgos and Javier Rojas.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Pope-Leo-helicopter.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-16T12:23:49+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f0d988154982197a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "6a14bcecdc4558e6",
       "url": "https://www.indiatoday.in/trending-news/story/italian-dj-shares-sour-rapido-experience-after-rs-500-extra-demand-for-airport-ride-3039663-2026-11-16",
       "title_en": "Italian DJ shares 'sour' Rapido experience after Rs 500 extra demand for airport ride",
@@ -3638,8 +3738,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "91e2f6e4a9e06741",
-      "cluster_item_count": 4,
-      "cluster_source_count": 2
+      "cluster_item_count": 5,
+      "cluster_source_count": 3
     },
     {
       "id": "2eef829622305519",
@@ -3983,7 +4083,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {

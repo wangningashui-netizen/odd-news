@@ -1,7 +1,7 @@
 {
   "date": "2026-11-18",
   "timezone": "Asia/Shanghai",
-  "count": 141,
+  "count": 145,
   "items": [
     {
       "id": "a7c473132e8066f6",
@@ -1670,9 +1670,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "d5da7d2c4f5b9e8b",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_id": "50f7a712a3ff0797",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "65bb0399752f27ec",
@@ -2393,9 +2393,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "d5da7d2c4f5b9e8b",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_id": "50f7a712a3ff0797",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "88e69f8798ffbec2",
@@ -3103,6 +3103,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "50f7a712a3ff0797",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/gta-6-on-blinkit-cities-how-to-order-november-19-10968134/",
+      "title_en": "GTA 6 on Blinkit: How to order, delivery cities on November 19 release date",
+      "title_zh": null,
+      "summary_en": "GTA 6 is now available on Blinkit in select areas across 11 Indian cities. Check availability, delivery details and how to order the game.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/GTA-6-on-Blinkit.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-18T16:36:31+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "50f7a712a3ff0797",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
+    },
+    {
       "id": "c10b3972bba5d227",
       "url": "https://www.indiatoday.in/trending-news/story/delhi-man-shares-picture-of-cow-inside-karkardooma-metro-station-dmrc-responds-3041379-2026-11-18",
       "title_en": "Delhi man shares picture of cow inside Karkardooma metro station, DMRC responds",
@@ -3199,6 +3224,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "82b7f435eb6a53a6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "fe36d9976264bbf1",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/up-groom-arrives-on-bulldozer-for-baraat-10968105/",
+      "title_en": "Why this UP groom arrived on bulldozer for his baraat",
+      "title_zh": null,
+      "summary_en": "Kalam, the groom, arrived at the bride’s house aboard a bulldozer instead of a luxury car or a traditional wedding carriage.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Groom-on-bulldozer.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-18T16:14:55+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fe36d9976264bbf1",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3303,6 +3353,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "3591fd4804e363d6",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/deepinder-goyal-temple-wearable-device-bengaluru-techie-recreates-using-laptop-10968050/",
+      "title_en": "Bengaluru techie recreates Deepinder Goyal’s Temple wearable device using a laptop",
+      "title_zh": null,
+      "summary_en": "Deepinder-Goyal-temple-website_20261118074151.jpg",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Deepinder-Goyal-temple-website_20261118074151.jpg",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-18T15:43:04+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "db095540e39653e1",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
+    },
+    {
       "id": "aaa17286542ab690",
       "url": "https://www.news18.com/viral/punjab-farmer-wins-rs-12-crore-bumper-lottery-with-a-rs-500-ticket-ws-l-10430502.html",
       "title_en": "Punjab Farmer Wins Rs 12 Crore Bumper Lottery With A Rs 500 Ticket",
@@ -3324,8 +3398,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "aaa17286542ab690",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e75d65dc7af394e1",
@@ -3350,6 +3424,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e75d65dc7af394e1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "a54a3d16189a68e5",
+      "url": "https://indianexpress.com/article/trending/trending-globally/kim-jong-un-watches-daughter-ski-her-luxury-outfit-sparks-debate-10968003/",
+      "title_en": "Kim Jong-un’s daughter’s luxury ski gear sparks debate: What does it cost?",
+      "title_zh": null,
+      "summary_en": "Kim Jong-un watches daughter Kim Ju-ae ski in luxury European gear. (instagram_ welcome.jpeg)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Kim-Jong-un-watches-daughter-Kim-Ju-ae-ski-in-luxury-European-gear.-instagram_-welcome.jpeg.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-18T15:19:18+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a54a3d16189a68e5",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

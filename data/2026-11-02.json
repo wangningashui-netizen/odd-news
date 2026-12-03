@@ -1,7 +1,7 @@
 {
   "date": "2026-11-02",
   "timezone": "Asia/Shanghai",
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "id": "20e991dcf009c04a",
@@ -78,7 +78,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 824,
       "reddit_comments": 123,
@@ -320,6 +320,31 @@
       "reddit_score": 1295,
       "reddit_comments": 22,
       "reddit_id": "t3_1xlo4rc"
+    },
+    {
+      "id": "85196f8a4861d1c1",
+      "url": "https://indianexpress.com/article/trending/trending-globally/mate-rimac-stolen-bugatti-chiron-porsche-chase-10946700/",
+      "title_en": "Bugatti CEO chases job-seeker who stole his Chiron in a Porsche 911, refuses to press charges",
+      "title_zh": null,
+      "summary_en": "Bugatti CEO Mate Rimac recalls chasing a stolen Chiron in a Porsche 911 and recovering it after a major police operation involving Croatian and Austrian authorities.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Bugatti-CEO-car-stolen.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-02T11:51:15+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "85196f8a4861d1c1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "9c8402955dfae77a",

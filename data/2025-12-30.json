@@ -1,0 +1,32 @@
+{
+  "date": "2025-12-30",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a34f4928775dc68f",
+      "url": "https://www.news18.com/viral/kerala-highway-horror-risky-bus-overtake-sends-truck-into-opposite-lane-aa-ws-l-9800802.html",
+      "title_en": "Kerala Highway Horror: Risky Bus Overtake Sends Truck Into Opposite Lane In Near-Fatal Video",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-12-30T20:15:52+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a34f4928775dc68f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

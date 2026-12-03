@@ -1,7 +1,7 @@
 {
   "date": "2026-11-09",
   "timezone": "Asia/Shanghai",
-  "count": 139,
+  "count": 144,
   "items": [
     {
       "id": "1592f4f96a90bfc9",
@@ -397,7 +397,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -423,7 +423,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 559,
       "reddit_comments": 26
@@ -587,7 +587,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -845,7 +845,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -925,10 +925,35 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 488,
       "reddit_comments": 36
+    },
+    {
+      "id": "9edc034c9ee97efb",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/india-taught-me-what-feels-good-foreigner-farewell-message-10956649/",
+      "title_en": "‘India taught me what feels good’: Foreigner’s farewell message strikes a chord",
+      "title_zh": null,
+      "summary_en": "Sharing one of the biggest lessons he learned during his stay, Lukas said his perspective gradually changed.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/India-Jaipur.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-09T20:10:35+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9edc034c9ee97efb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "21a85f2c5cf263c3",
@@ -1652,7 +1677,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -1677,7 +1702,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -1757,6 +1782,31 @@
       "cluster_source_count": 1,
       "reddit_score": 221,
       "reddit_comments": 6
+    },
+    {
+      "id": "0369f58f5d83cf02",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/delhi-ncr-chokes-as-aqi-nears-severe-mark-on-diwali-residents-share-videos-10956316/",
+      "title_en": "Delhi-NCR chokes as AQI nears ‘severe’ mark on Diwali; residents share videos",
+      "title_zh": null,
+      "summary_en": "The AQI highlighted the growing pollution concerns in Delhi amid the festivities. The national capital recorded its worst Diwali-day air quality since 2021",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Delhi-AQI-.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-09T16:45:55+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a1d443d7dfd90351",
+      "cluster_item_count": 72,
+      "cluster_source_count": 9
     },
     {
       "id": "51de632d72768b34",
@@ -1912,7 +1962,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -1966,7 +2016,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -2761,6 +2811,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "75f102de9e9918da",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/rajat-dalal-pet-dog-ballu-death-intestinal-injuries-10956197/",
+      "title_en": "‘His intestines were completely torn’: Influencer Rajat Dalal mourns pet dog’s death",
+      "title_zh": null,
+      "summary_en": "The influencer also revealed the circumstances that led to Ballu’s death. He wrote that the dog had eaten an entire plant on October 31.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Rajat-Dalal-pet-dog.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-09T15:16:20+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "75f102de9e9918da",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "06598e5a7f3864e7",
       "url": "https://www.timesnownews.com/india/aqi-data-fraud-congress-aap-target-delhi-government-over-missing-pollution-readings-on-diwali-night-article-156484699",
       "title_en": "'AQI Data Fraud': Oppn Targets Delhi Govt Over Missing Pollution Readings On Diwali Night",
@@ -2783,7 +2858,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -3200,7 +3275,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 8,
       "reddit_comments": 27
@@ -3550,6 +3625,31 @@
       "reddit_comments": 1
     },
     {
+      "id": "b70c05cebdfacf16",
+      "url": "https://indianexpress.com/article/trending/trending-globally/zohran-mamdani-diwali-wishes-new-york-video-10955990/",
+      "title_en": "Rangolis, diyas: Zohran Mamdani celebrates Diwali with Indian-American community",
+      "title_zh": null,
+      "summary_en": "The video captures New Yorkers preparing for a traditional Diwali celebration. It opens with a woman dressed in a traditional Indian outfit decorating steps with marigold flowers and candles.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Zohran-Mamdani-Diwali-wishes.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-09T12:38:18+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "62acc29aae926754",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "e168ab70b4aa71cb",
       "url": "https://www.reddit.com/r/india/comments/1xribar/airtels_ragstoriches_story_sounds_completely_fake/",
       "title_en": "Airtel's rags-to-riches story sounds completely fake. Let's talk about it.",
@@ -3655,6 +3755,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "ab2347aadd88394e",
+      "url": "https://indianexpress.com/article/trending/trending-globally/dubais-6-5-kg-gold-rangoli-featuring-jewellery-stuns-visitors-watch-10955936/",
+      "title_en": "Dubai’s 6.5-kg gold rangoli featuring jewellery stuns visitors; watch",
+      "title_zh": null,
+      "summary_en": "The installation offered a luxurious interpretation of the traditional Indian rangoli, which is widely associated with welcoming prosperity, positivity and good fortune during Diwali.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/11/Gold-rangoli-Dubai.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-11-09T11:39:43+08:00",
+      "fetched_at": "2026-12-04T06:03:42+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ab2347aadd88394e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "3a9c48a4b9f942f3",
       "url": "https://www.indiatoday.in/trending-news/story/delhi-entrepreneur-asks-if-diwali-celebrations-come-at-too-high-a-cost-as-aqi-rises-3035056-2026-11-09",
       "title_en": "Delhi entrepreneur asks if Diwali celebrations come at too high a cost as AQI rises",
@@ -3676,7 +3801,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -3828,7 +3953,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 135,
       "reddit_comments": 18,
@@ -3856,7 +3981,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9
     },
     {
@@ -3938,7 +4063,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 8,
       "reddit_comments": 1,
@@ -4077,7 +4202,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a1d443d7dfd90351",
-      "cluster_item_count": 71,
+      "cluster_item_count": 72,
       "cluster_source_count": 9,
       "reddit_score": 879,
       "reddit_comments": 177

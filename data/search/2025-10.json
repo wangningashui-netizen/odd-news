@@ -1,6 +1,6 @@
 {
   "month": "2025-10",
-  "count": 6,
+  "count": 9,
   "items": [
     {
       "id": "bc0c9a7bcd566441",
@@ -91,6 +91,28 @@
       "reddit_comments": null
     },
     {
+      "id": "1219a73c69f92913",
+      "date": "2025-10-17",
+      "published_at": "2025-10-17T17:41:42+08:00",
+      "title_zh": null,
+      "title_en": "Did This Old KBC Ad Predict ‘Badtameez’ Kid’s Rude Behaviour With Amitabh Bachchan 3 Years Ago? | Video",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/kbc-old-ad-predicts-badtameez-kid-rude-behaviour-with-amitabh-bachchan-video-aa-ws-l-9642728.html",
+      "translation_status": "pending",
+      "cluster_id": "1219a73c69f92913",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "a25044395f258cde",
       "date": "2025-10-14",
       "published_at": "2025-10-14T19:35:42+08:00",
@@ -129,6 +151,50 @@
       "url": "https://www.news18.com/viral/matrimonial-app-lets-only-men-earning-rs-50-lakh-join-woman-reacts-9628478.html",
       "translation_status": "fallback",
       "cluster_id": "c35a9f1d2f518d55",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3d707c62b397ba66",
+      "date": "2025-10-04",
+      "published_at": "2025-10-04T15:13:50+08:00",
+      "title_zh": null,
+      "title_en": "Farewell On Tracks: Goddess Durga Carried For Immersion On Darjeeling’s Iconic Toy Train",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/farewell-on-tracks-goddess-durga-carried-for-immersion-on-darjeelings-iconic-toy-train-9613589.html",
+      "translation_status": "pending",
+      "cluster_id": "3d707c62b397ba66",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "5d20fe6e12be1a66",
+      "date": "2025-10-02",
+      "published_at": "2025-10-02T18:50:27+08:00",
+      "title_zh": null,
+      "title_en": "Lost For 500 Years, Found By Chance: A Look At The Treasure Ship Beneath Namibia’s Sands",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/lost-for-500-years-found-by-chance-a-look-at-the-treasure-ship-beneath-namibias-sands-shil-ws-l-9610243.html",
+      "translation_status": "pending",
+      "cluster_id": "5d20fe6e12be1a66",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
