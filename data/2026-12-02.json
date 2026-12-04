@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "timezone": "Asia/Shanghai",
-  "count": 156,
+  "count": 157,
   "items": [
     {
       "id": "538009e4915c1541",
@@ -243,6 +243,31 @@
         "angle_source": "inbox"
       },
       "cluster_id": "fe87bae4e1356540",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "310b068b86d6e23f",
+      "url": "https://www.timesnownews.com/sports/cricket/very-insulting-syed-kirmani-slams-gautam-gambhir-urges-bcci-to-curb-derogatory-remarks-article-156601320",
+      "title_en": "'Very Insulting': Syed Kirmani Slams Gautam Gambhir, Urges BCCI To Curb Derogatory Remarks",
+      "title_zh": null,
+      "summary_en": "Syed Kirmani criticised India’s head coach Gautam Gambhir for derogatory remarks about former cricketers Sunil Gavaskar and Ravi Shastri, and commentator Harsha Bhogle during a post-match press conference. Kirmani found Gambhir's comments insulting and humiliating., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156601556,thumbsize-83036,width-1280,height-720,resizemode-75/156601556.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-02T23:13:42+08:00",
+      "fetched_at": "2026-12-04T19:29:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "310b068b86d6e23f",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1147,7 +1172,7 @@
       "region": "印度",
       "published_at": "2026-12-02T20:27:27+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教"
       ],
@@ -1762,8 +1787,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1b0c9fc221d15311",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "fd08ff9c87128ac8",
@@ -1887,8 +1912,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f6d559905a64d6d7",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "06867b5a6ddc1bc5",
@@ -4697,8 +4722,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "9166e12f397e7f31",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "07f0c36abea3aa3e",

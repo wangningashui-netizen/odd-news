@@ -1,7 +1,7 @@
 {
   "date": "2023-06-16",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "348deb8a946b93bc",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "348deb8a946b93bc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "fd67d54ee84f6891",
+      "url": "https://www.news18.com/viral/this-woman-unknowingly-wore-f-off-t-shirt-in-aadhaar-card-pic-goes-viral-8094583.html",
+      "title_en": "This Woman Unknowingly Wore 'F*** Off' T-shirt in Aadhaar Card, Pic Goes Viral",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-06-16T19:21:24+08:00",
+      "fetched_at": "2026-12-04T19:29:11+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fd67d54ee84f6891",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

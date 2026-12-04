@@ -1,6 +1,6 @@
 {
   "month": "2025-04",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "d133b25275311399",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/viral/all-eyes-on-pahalgam-what-is-this-viral-terror-attack-phrase-origin-explained-9311309.html",
       "translation_status": "pending",
       "cluster_id": "0da7770fcaa41e90",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "b65375c7a92cc8b2",
+      "date": "2025-04-18",
+      "published_at": "2025-04-18T19:04:33+08:00",
+      "title_zh": null,
+      "title_en": "This Prison Gaurd Was Tired Of The Rules And Inmates Hitting On Her... So She Joined OnlyFans",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "犯罪法律"
+      ],
+      "url": "https://www.news18.com/viral/this-prison-gaurd-was-tired-of-the-rules-and-inmates-hitting-on-her-so-she-joined-onlyfans-ws-dkl-9304381.html",
+      "translation_status": "pending",
+      "cluster_id": "b65375c7a92cc8b2",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

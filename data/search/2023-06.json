@@ -1,6 +1,6 @@
 {
   "month": "2023-06",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "b2dba28faa4088de",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/rajasthan-village-witnesses-unique-wedding-between-peepal-and-banyan-tree-8095657.html",
       "translation_status": "fallback",
       "cluster_id": "348deb8a946b93bc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "fd67d54ee84f6891",
+      "date": "2023-06-16",
+      "published_at": "2023-06-16T19:21:24+08:00",
+      "title_zh": null,
+      "title_en": "This Woman Unknowingly Wore 'F*** Off' T-shirt in Aadhaar Card, Pic Goes Viral",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/this-woman-unknowingly-wore-f-off-t-shirt-in-aadhaar-card-pic-goes-viral-8094583.html",
+      "translation_status": "pending",
+      "cluster_id": "fd67d54ee84f6891",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

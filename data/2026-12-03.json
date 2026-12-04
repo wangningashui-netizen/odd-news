@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "count": 130,
+  "count": 137,
   "items": [
     {
       "id": "11e962f3f9622811",
@@ -18,15 +18,15 @@
       "region": "印度",
       "published_at": "2026-12-03T23:35:25+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "11e962f3f9622811",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "577138c9c2c3a5f7",
@@ -502,6 +502,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "fc5d1271e31489bb",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "2dd049532aa99ecf",
+      "url": "https://www.timesnownews.com/business-economy/personal-finance/gold-prices-fall-gold-loan-borrowers-face-margin-calls-lenders-seek-rbi-relief-article-156606588",
+      "title_en": "Gold Prices Fall, Gold Loan Borrowers Face Margin Calls; Lenders Seek RBI Relief",
+      "title_zh": null,
+      "summary_en": "Despite this, demand for gold loans is expected to persist due to immediate liquidity needs and the ease of borrowing against jewellery., Personal Finance, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156606854,thumbsize-55142,width-1280,height-720,resizemode-75/156606854.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T22:46:59+08:00",
+      "fetched_at": "2026-12-04T19:29:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2dd049532aa99ecf",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -739,7 +764,7 @@
       "region": "印度",
       "published_at": "2026-12-03T22:00:08+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "军事政治"
       ],
@@ -813,7 +838,7 @@
       "region": "印度",
       "published_at": "2026-12-03T21:30:37+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -914,7 +939,7 @@
       "region": "印度",
       "published_at": "2026-12-03T21:00:26+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1127,7 +1152,7 @@
       "region": "印度",
       "published_at": "2026-12-03T20:19:57+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "犯罪法律"
       ],
@@ -1452,6 +1477,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "dfc5c0c2fd3fb472",
+      "url": "https://www.republicworld.com/india/a-day-to-remember-forever-pm-modi-hails-nari-shakti-as-parliament-passes-delimitation-women-s-reservation-bills-2026-12-03-142458",
+      "title_en": "'A Day to Remember Forever': PM Modi Hails Nari Shakti as Parliament Passes Delimitation, Women's Reservation Bills",
+      "title_zh": null,
+      "summary_en": "PM Modi hailed Parliament&#39;s passage of the Delimitation and related Bills, saying greater representation for women would strengthen democracy and empower Nari Shakti.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/a-day-to-remember-forever-pm-modi-hails-nari-shakti-after-bills-pass-1796297178754-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T19:26:39+08:00",
+      "fetched_at": "2026-12-04T19:29:27+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0dc5a8646e945b3f",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "e943de97a08de63e",
       "url": "https://www.hindustantimes.com/trending/bakery-worker-says-he-was-chained-held-captive-after-asking-for-leave-due-to-illness-meerut-police-arrests-accused-101796294857322.html",
       "title_en": "Bakery worker says he was chained, held captive after asking for leave due to illness. Meerut police arrests accused",
@@ -1491,7 +1541,7 @@
       "region": "印度",
       "published_at": "2026-12-03T19:19:42+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1568,7 +1618,7 @@
       "region": "印度",
       "published_at": "2026-12-03T19:09:51+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1676,8 +1726,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "0dc5a8646e945b3f",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "34346357dfa09743",
@@ -1728,6 +1778,31 @@
       "cluster_id": "d61d20b4aa06acc1",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "73d0b48208a0a21c",
+      "url": "https://www.republicworld.com/india/answerable-to-my-party-not-to-media-misa-bharti-pushes-back-over-delimitation-bill-cross-voting-row-2026-12-03-142454",
+      "title_en": "'Answerable to My Party, Not to Media': Misa Bharti Pushes Back Over Delimitation Bill Cross-Voting Row",
+      "title_zh": null,
+      "summary_en": "Misa Bharti denied cross-voting and taking money over the Delimitation Bill, saying she is answerable to her party, not the media. She plans to address the row soon.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/rbharatimage/misabharti-171352923184416_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T18:40:46+08:00",
+      "fetched_at": "2026-12-04T19:29:27+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6f68e0a9bce79d18",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "297556e9d129064e",
@@ -1844,7 +1919,7 @@
       "region": "印度",
       "published_at": "2026-12-03T18:16:36+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -1919,7 +1994,7 @@
       "region": "印度",
       "published_at": "2026-12-03T18:13:18+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -2254,7 +2329,7 @@
       "region": "印度",
       "published_at": "2026-12-03T17:34:57+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "卫生环境"
       ],
@@ -2354,7 +2429,7 @@
       "region": "印度",
       "published_at": "2026-12-03T17:24:59+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -2385,6 +2460,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5bda6c93dcc50b14",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "1c3626df336dbe83",
+      "url": "https://www.timesnownews.com/business-economy/companies/tvs-family-feud-madras-hc-suggests-mediation-seeks-response-by-december-10-article-156605189",
+      "title_en": "TVS Family Feud: Madras HC Suggests Mediation, Seeks Response By December 10",
+      "title_zh": null,
+      "summary_en": "The Madras High Court has proposed mediation to resolve a family property dispute involving TVS Group's Venu Srinivasan and his family, initiated by Dr. Lakshmi Venu. , Companies, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156605183,thumbsize-2053082,width-1280,height-720,resizemode-75/156605183.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T17:11:05+08:00",
+      "fetched_at": "2026-12-04T19:29:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1c3626df336dbe83",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2478,7 +2578,7 @@
       "region": "印度",
       "published_at": "2026-12-03T16:45:34+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教"
       ],
@@ -2602,7 +2702,7 @@
       "region": "印度",
       "published_at": "2026-12-03T16:15:36+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2784,8 +2884,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6f68e0a9bce79d18",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "93200e61673da567",
@@ -2802,7 +2902,7 @@
       "region": "印度",
       "published_at": "2026-12-03T15:45:44+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -2851,7 +2951,7 @@
       "region": "印度",
       "published_at": "2026-12-03T15:40:45+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -2901,13 +3001,38 @@
       "region": "印度",
       "published_at": "2026-12-03T15:34:40+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "00ada74cdeefe6d3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c062897ba752549e",
+      "url": "https://www.timesnownews.com/sports/cricket/kids-control-your-emotions-sunil-gavaskar-tears-into-players-who-think-theyre-bigger-than-indian-cricket-article-156604438",
+      "title_en": "'Kids, Control Your Emotions’: Sunil Gavaskar Tears Into Players Who Think They're Bigger Than Indian Cricket'",
+      "title_zh": null,
+      "summary_en": "Sunil Gavaskar said that certain players have started to see themselves as bigger than the game and are damaging the reputation of Indian cricket., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156604528,thumbsize-511455,width-1280,height-720,resizemode-75/156604528.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T15:28:56+08:00",
+      "fetched_at": "2026-12-04T19:29:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c062897ba752549e",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3002,7 +3127,7 @@
       "region": "印度",
       "published_at": "2026-12-03T15:06:46+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3052,7 +3177,7 @@
       "region": "印度",
       "published_at": "2026-12-03T14:45:53+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -3313,7 +3438,7 @@
       "region": "印度",
       "published_at": "2026-12-03T14:14:59+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3413,7 +3538,7 @@
       "region": "印度",
       "published_at": "2026-12-03T13:15:46+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "街头食物",
         "卫生环境",
@@ -3489,7 +3614,7 @@
       "region": "印度",
       "published_at": "2026-12-03T13:03:09+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -3521,6 +3646,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "70144726ca9d0812",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6dcff685b22adb87",
+      "url": "https://www.timesnownews.com/sports/cricket/why-was-there-a-need-for-such-statements-bcci-reacts-to-gautam-gambhirs-outrage-exclusive-article-156603720",
+      "title_en": "‘Why Was There A Need For Such Statements?’: BCCI Source Reacts To Gautam Gambhir’s Outrage",
+      "title_zh": null,
+      "summary_en": "The BCCI is not happy with Gautam Gambhir's remarks on ex-cricketers and commentators and wondered if there was a need for such an outburst., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156603721,thumbsize-397483,width-1280,height-720,resizemode-75/156603721.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T12:58:22+08:00",
+      "fetched_at": "2026-12-04T19:29:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6dcff685b22adb87",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3564,7 +3714,7 @@
       "region": "印度",
       "published_at": "2026-12-03T12:41:41+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3589,7 +3739,7 @@
       "region": "印度",
       "published_at": "2026-12-03T12:30:15+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],
@@ -3663,7 +3813,7 @@
       "region": "印度",
       "published_at": "2026-12-03T12:26:15+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3688,7 +3838,7 @@
       "region": "印度",
       "published_at": "2026-12-03T12:15:15+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3713,7 +3863,7 @@
       "region": "印度",
       "published_at": "2026-12-03T12:06:04+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3788,7 +3938,7 @@
       "region": "印度",
       "published_at": "2026-12-03T11:45:59+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3913,7 +4063,7 @@
       "region": "印度",
       "published_at": "2026-12-03T11:19:38+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3938,7 +4088,7 @@
       "region": "印度",
       "published_at": "2026-12-03T11:15:21+08:00",
       "fetched_at": "2026-12-04T06:03:42+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3970,6 +4120,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7fff093762c0dcf4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "80a33b90b6c5dc6c",
+      "url": "https://www.timesnownews.com/sports/cricket/time-to-appreciate-manvinder-bisla-comes-out-in-support-of-team-india-amid-gambhir-controversy-article-156603087",
+      "title_en": "‘Time To Appreciate’: Manvinder Bisla Comes Out In Support Of Team India Amid Gambhir Controversy",
+      "title_zh": null,
+      "summary_en": "Manvinder Bisla asked the critics to appreciate Team India's performance on the New Zealand tour, where they won the ODI and T20I series and drew the Test series., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156603084,thumbsize-24170,width-1280,height-720,resizemode-75/156603084.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T10:47:22+08:00",
+      "fetched_at": "2026-12-04T19:29:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "80a33b90b6c5dc6c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -4039,7 +4214,7 @@
       "region": "印度",
       "published_at": "2026-12-03T10:18:50+08:00",
       "fetched_at": "2026-12-04T06:03:40+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],

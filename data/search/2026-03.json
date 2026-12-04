@@ -1,6 +1,6 @@
 {
   "month": "2026-03",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "a4a5a06f693ca74c",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/did-they-boil-it-bengaluru-cafes-5-gas-crisis-fee-on-lemonade-sparks-online-debate-ws-l-9963773.html",
       "translation_status": "fallback",
       "cluster_id": "7d93e435c4a3eebf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "bcec2b3663c54307",
+      "date": "2026-03-12",
+      "published_at": "2026-03-12T10:02:20+08:00",
+      "title_zh": null,
+      "title_en": "Can You Sell Your Poop For Rs 1.5 Crore? This Company Thinks It’s Possible",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "商业套路"
+      ],
+      "url": "https://www.news18.com/viral/stool-earns-rs-1-5-crore-this-company-pays-for-your-poop-video-aa-ws-l-9955435.html",
+      "translation_status": "pending",
+      "cluster_id": "bcec2b3663c54307",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
