@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "2558a69cd8d80003",
+      "url": "https://x.com/yadavakhilesh/status/2128902261774717190",
+      "title_en": "प्रिया सरोज और रिंकू सिंह को विवाह की हार्दिक बधाई और हमारा स्नेहिल आशीर्वाद! https://t.co/0lUtHbfDI7",
+      "title_zh": "阿基雷什发帖祝贺议员普丽娅·萨罗吉与板球手林库·辛格成婚",
+      "summary_en": "प्रिया सरोज और रिंकू सिंह को विवाह की हार्दिक बधाई और हमारा स्नेहिल आशीर्वाद! https://t.co/0lUtHbfDI7",
+      "summary_zh": "社会党领袖阿基雷什·亚达夫发帖祝贺议员Priya Saroj与印度板球运动员Rinku Singh结婚，附三张婚礼合影；评论区有人借机喊他去支持UPPSC考生的抗议。",
+      "translation_status": "ai",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/photo-1.jpg",
+      "image_checked": true,
+      "page_fetched": true,
+      "source": "X",
+      "source_id": "x",
+      "region": "印度",
+      "source_region": "印度",
+      "published_at": "2026-12-05T01:20:26+08:00",
+      "fetched_at": "2026-12-05T06:30:45+08:00",
+      "tags": [
+        "婚俗宗教",
+        "军事政治"
+      ],
+      "tag_source": "inbox",
+      "kind": "x",
+      "x": {
+        "post_id": "2128902261774717190",
+        "lang": "hi",
+        "text": "प्रिया सरोज और रिंकू सिंह को विवाह की हार्दिक बधाई और हमारा स्नेहिल आशीर्वाद! https://t.co/0lUtHbfDI7",
+        "author": {
+          "name": "Akhilesh Yadav",
+          "username": "yadavakhilesh",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1364807128683143168/Q2hcCtVT_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/avatar.jpg"
+        },
+        "created_at": "2026-12-04T17:20:26.000Z",
+        "public_metrics": {
+          "reply_count": 119,
+          "repost_count": 633,
+          "like_count": 9619,
+          "quote_count": 32,
+          "bookmark_count": 54,
+          "impression_count": 229959
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/photo-1.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/photo-2.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/photo-3.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/yadavakhilesh/status/2128902261774717190",
+        "ytdlp_command": "yt-dlp https://x.com/yadavakhilesh/status/2128902261774717190",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2128931266037010461",
+            "author": {
+              "name": "Asif Khan",
+              "username": "_asif",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2090727953592442880/MDyoexO0_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/avatars/_asif.jpg"
+            },
+            "text": "@yadavakhilesh 🙏🏾 https://t.co/5v3W070lnP",
+            "created_at": "2026-12-04T19:15:42.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 306
+            },
+            "in_reply_to_id": "2128902261774717190"
+          },
+          {
+            "id": "2128926192837562809",
+            "author": {
+              "name": "Manoj Kumar🇮🇳",
+              "username": "ManojVels",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2114064309169078272/cfDdc65I_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/avatars/ManojVels.jpg"
+            },
+            "text": "@yadavakhilesh @ManojKumarAap1 मैंने तो पहेले ही कहा था ये शादी प्रिया सरोज और रिंकू सिंह का है",
+            "created_at": "2026-12-04T18:55:32.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 173
+            },
+            "in_reply_to_id": "2128902261774717190"
+          },
+          {
+            "id": "2128921182326182388",
+            "author": {
+              "name": "No One",
+              "username": "9whocares99",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2126380890498740224/BtYygnvd_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/avatars/9whocares99.jpg"
+            },
+            "text": "@yadavakhilesh इनका सही है भाई \nउठो\nट्वीट करो \nशादी अटेंड करो \nसो जाओ",
+            "created_at": "2026-12-04T18:35:37.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 68
+            },
+            "in_reply_to_id": "2128902261774717190"
+          },
+          {
+            "id": "2128920340139290719",
+            "author": {
+              "name": "CryptoAddicted",
+              "username": "cryptodicted",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2124475491365322753/8AZBs0Kw_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/avatars/cryptodicted.jpg"
+            },
+            "text": "@yadavakhilesh Congratulations, Rinku Bhai!\n\n@YadavAkhilesh Sir, I sincerely request you to stand with the aspirants of UPPSC and support their demand to postpone the examination until the Commission updates its Office Memorandum.\n\nWe want to see you in Allahabad, You are our last hope!",
+            "created_at": "2026-12-04T18:32:17.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 115
+            },
+            "in_reply_to_id": "2128902261774717190"
+          },
+          {
+            "id": "2128969258478834118",
+            "author": {
+              "name": "Bhole Yadav",
+              "username": "pragatiyad53522",
+              "verified": true,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2082850221571358720/YOzvMqTI_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/avatars/pragatiyad53522.jpg"
+            },
+            "text": "@yadavakhilesh बहुत बहुत शुभकामनाएं",
+            "created_at": "2026-12-04T21:46:40.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2
+            },
+            "in_reply_to_id": "2128902261774717190"
+          },
+          {
+            "id": "2128953445100958021",
+            "author": {
+              "name": "Shilp studio",
+              "username": "StudioShil60634",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1931781390120407040/y0yA169C_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128902261774717190/avatars/StudioShil60634.jpg"
+            },
+            "text": "@yadavakhilesh @yadavakhilesh protest bhi ajao bhaiya",
+            "created_at": "2026-12-04T20:43:50.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 0
+            },
+            "in_reply_to_id": "2128902261774717190"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "699917d6a4456ce81397af0c89cc96855165d58b",
+        "angle": "官方",
+        "angle_source": "inbox"
+      },
+      "cluster_id": "2558a69cd8d80003",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
