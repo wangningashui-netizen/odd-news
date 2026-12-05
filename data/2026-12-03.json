@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "count": 137,
+  "count": 139,
   "items": [
     {
       "id": "11e962f3f9622811",
@@ -3870,7 +3870,32 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d1c0996e06bd6ac9",
-      "cluster_item_count": 2,
+      "cluster_item_count": 3,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "411376411213f41a",
+      "url": "https://www.ndtv.com/offbeat/a-15-minute-beach-stop-gave-this-kerala-man-33-million-views-and-a-prestigious-award-12410277",
+      "title_en": "A 15-Minute Beach Stop Gave This Kerala Man 35 Million Views And A Prestigious Award",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-03T12:06:04+08:00",
+      "fetched_at": "2026-12-05T12:11:25+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d1c0996e06bd6ac9",
+      "cluster_item_count": 3,
       "cluster_source_count": 2
     },
     {
@@ -3895,7 +3920,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "59aaf7a528856344",
-      "cluster_item_count": 2,
+      "cluster_item_count": 3,
       "cluster_source_count": 1
     },
     {
@@ -3970,6 +3995,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5bbb3fa97721f141",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "97f8cdc41f729787",
+      "url": "https://www.republicworld.com/india/kiren-rijiju-accuses-rahul-gandhi-of-opposing-anything-positive-appeals-to-mps-to-support-delimitation-bill-2026-12-03-142420",
+      "title_en": "Kiren Rijiju Accuses Rahul Gandhi of Opposing 'Anything Positive', Appeals to MPs to Support Delimitation Bill",
+      "title_zh": null,
+      "summary_en": "Rijiju criticised Congress leader Rahul Gandhi, alleging that he had not responded positively to the government&#39;s appeal for support for the legislation. &quot;We appealed to Rahul Gandhi, though he didn’t listen to us. We even asked senior Congress MPs to try and reason with him,&quot; Rijiju said.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/08/kiren-rijiju-rahul-gandhi-1786611350028-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T11:41:30+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "97f8cdc41f729787",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -4095,7 +4145,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d1c0996e06bd6ac9",
-      "cluster_item_count": 2,
+      "cluster_item_count": 3,
       "cluster_source_count": 2
     },
     {

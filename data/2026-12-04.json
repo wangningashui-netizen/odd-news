@@ -1,8 +1,33 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "count": 96,
+  "count": 129,
   "items": [
+    {
+      "id": "9d11563d590e164a",
+      "url": "https://www.timesnownews.com/india/lalu-rabris-hearts-are-weeping-mamata-banerjees-betrayer-jibe-at-misa-bharti-over-delimitation-bill-article-156613757",
+      "title_en": "'Lalu-Rabri's Hearts Are Weeping': Mamata Banerjee's 'Betrayer' Jibe At Misa Bharti Over Delimitation Bill",
+      "title_zh": null,
+      "summary_en": "Mamata Banerjee slammed Misa Bharti over her support for the Delimitation Bill, invoking Lalu Prasad Yadav and Rabri Devi's legacy and accusing the younger generation of betrayal., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156613751,thumbsize-23508,width-1280,height-720,resizemode-75/156613751.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T23:48:51+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9d11563d590e164a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "2317478a90fdf46b",
       "url": "https://x.com/narendramodi/status/2128878553085473021",
@@ -249,6 +274,257 @@
       "cluster_source_count": 1
     },
     {
+      "id": "daea9e620bed1b25",
+      "url": "https://www.timesnownews.com/sports/pickleball/judit-castillos-breakthrough-2026-how-the-spanish-is-making-her-mark-in-pro-pickleball-article-156613648",
+      "title_en": "Judit Castillo's Breakthrough 2026: How the Spanish is Making Her Mark in Pro Pickleball",
+      "title_zh": null,
+      "summary_en": "After a breakthrough 2026 season featuring multiple gold medals, Spanish pro Judit Castillo is focused on improving her consistency, strengthening her game and adapting to the evolving demands of singles., Pickleball, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156613657,thumbsize-91729,width-1280,height-720,resizemode-75/156613657.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T23:19:17+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "daea9e620bed1b25",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "0ebe7dd5bd828c49",
+      "url": "https://www.hindustantimes.com/trending/i-got-into-wharton-manhattan-students-full-ride-college-acceptance-video-goes-viral-101796394739013.html",
+      "title_en": "‘I got into Wharton’: Manhattan student's full-ride college acceptance video goes viral",
+      "title_zh": null,
+      "summary_en": "A video captures Prince A. jumping for joy after learning he earned a full-ride scholarship to Wharton.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Untitled_Design_1796395607713_E91G_1796395611122_3Xxn_6891e330-645d-402a-b165-1c70d8c13290_QiwW.png",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2026-12-04T22:57:27+08:00",
+      "fetched_at": "2026-12-05T12:11:25+08:00",
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0ebe7dd5bd828c49",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "0f6b7dcb8dedbcd6",
+      "url": "https://www.ndtv.com/offbeat/cisf-jawan-dances-with-dog-heartwarming-video-goes-viral-12418603",
+      "title_en": "CISF Jawan Dances With Service Dog, Heartwarming Video Goes Viral",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-04T22:52:12+08:00",
+      "fetched_at": "2026-12-05T12:11:25+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "动物",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0f6b7dcb8dedbcd6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "4e431ca23dca1777",
+      "url": "https://www.timesnownews.com/sports/tiger-woods-set-for-competitive-return-at-hero-world-challenge-2026-after-prolonged-break-article-156613347",
+      "title_en": "Tiger Woods Set for Competitive Return at Hero World Challenge 2026 After Prolonged Break",
+      "title_zh": null,
+      "summary_en": "Tiger Woods will return to competitive golf for the first time since 2023 at the Hero World Challenge in the Bahamas, headlining a 20-player field for the tournament's 2026 edition., Sports, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156613394,thumbsize-48358,width-1280,height-720,resizemode-75/156613394.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T22:30:38+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4e431ca23dca1777",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "208df083237dd7df",
+      "url": "https://www.indiatoday.in/trending-news/story/ireland-ambassador-kevin-kelly-travels-in-delhi-metro-shares-his-honest-review-3054093-2026-12-04",
+      "title_en": "Ireland Ambassador Kevin Kelly travels in Delhi Metro, shares his honest review",
+      "title_zh": null,
+      "summary_en": "Ireland's Ambassador to India, Kevin Kelly, explored the Delhi Metro and visited Malviya Nagar station. The embassy praised the network's affordability, connectivity and facilities as social media users responded positively.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/ireland-ambassador-kevin-kelly-travels-in-delhi-metro--shares-his-honest-review-043008626-16x9_0.jpg?VersionId=1Mc8m_C3ueHF5ahzJnHCawT8.CoiY_4C",
+      "image_checked": true,
+      "source": "India Today Trending",
+      "source_id": "india-today-trending",
+      "region": "印度",
+      "published_at": "2026-12-04T22:02:18+08:00",
+      "fetched_at": "2026-12-05T12:11:25+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5776d0a152045ba9",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "cb5b4b8aea7b054b",
+      "url": "https://www.hindustantimes.com/trending/whatsapp-glitch-adds-bengaluru-brokers-to-woman-s-group-chat-kunal-shah-promises-fix-101796389022203.html",
+      "title_en": "WhatsApp glitch adds Bengaluru brokers to woman’s group chat, Kunal Shah promises fix",
+      "title_zh": null,
+      "summary_en": "A WhatsApp user shared how contacting property brokers individually led to them being added to one group chat.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/c_1796390241053_PDaz_1796390244895_IOhg_1df3ba02-a7a1-49d7-9fa9-628d0f26d6fe_DBkb.png",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2026-12-04T21:58:05+08:00",
+      "fetched_at": "2026-12-05T12:11:25+08:00",
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "cb5b4b8aea7b054b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "3b1468b907af1db8",
+      "url": "https://www.timesnownews.com/sports/exclusive-the-girl-who-fought-back-kashish-malik-chases-olympic-history-article-156612807",
+      "title_en": "EXCLUSIVE | The Girl Who Fought Back: Kashish Malik Chases Olympic History",
+      "title_zh": null,
+      "summary_en": "Kashish Malik, initially uninterested in martial arts, transformed her life after a school fight caught the attention of her coach, Vijay Gupta, who recognised her potential in taekwondo. , Sports, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156612841,thumbsize-2102962,width-1280,height-720,resizemode-75/156612841.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T21:49:44+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3b1468b907af1db8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "5f8e348e892bdaae",
+      "url": "https://www.timesnownews.com/india/cbi-files-chargesheet-against-naresh-goyal-in-jet-airways-banking-fraud-case-article-156613158",
+      "title_en": "CBI Files Chargesheet Against Naresh Goyal in Jet Airways Banking Fraud Case",
+      "title_zh": null,
+      "summary_en": "In May 2023, CBI had filed a case against the founder chairman of now defunct Jet Airways, Naresh Goyal. Four months later, Goyal was arrested by ED., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156613371,thumbsize-87892,width-1280,height-720,resizemode-75/156613371.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T21:44:09+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "诈骗骗局"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5f8e348e892bdaae",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "421c88b32c50eb94",
+      "url": "https://www.timesnownews.com/india/pm-modis-big-delimitation-assurance-in-andhra-pradesh-sharp-attack-on-congress-watch-article-156613026",
+      "title_en": "PM Modi's Big Delimitation Assurance In Andhra Pradesh, Sharp Attack On Congress - Watch",
+      "title_zh": null,
+      "summary_en": "PM Modi assured that no state would lose Lok Sabha seats under delimitation, while accusing Congress of obstructing women's reservation and targeting women MPs who backed the bill., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156613036,thumbsize-492530,width-1280,height-720,resizemode-75/156613036.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T21:24:46+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "421c88b32c50eb94",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b93bb98b47dfecd4",
+      "url": "https://www.indiatoday.in/trending-news/story/pune-men-place-bench-sideways-on-moving-scooter-sit-on-it-for-bizarre-road-stunt-3053940-2026-12-04",
+      "title_en": "Pune men place bench sideways on moving scooter, sit on it for bizarre road stunt",
+      "title_zh": null,
+      "summary_en": "Six youths were filmed riding a scooter while sitting on a sideways bench in Pune. Police said strict action would follow, warning that such videos undermine traffic rules.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/pune-men-place-bench-sideways-on-moving-scooter--sit-on-it-for-bizarre-road-stunt-041612473-16x9_0.jpg?VersionId=XARsvEDKTJ2_dDTbUwU_TVi8iOyfkKw5",
+      "image_checked": true,
+      "source": "India Today Trending",
+      "source_id": "india-today-trending",
+      "region": "印度",
+      "published_at": "2026-12-04T20:58:30+08:00",
+      "fetched_at": "2026-12-05T12:11:25+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车",
+        "奇人奇事",
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b93bb98b47dfecd4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "4c4b8bb82c82f9d2",
       "url": "https://x.com/INCIndia/status/2128834443699957881",
       "title_en": "''चीन हमारी जमीनें हथिया रहा है। जैसे नदी धीरे-धीरे मिट्टी काटती है, वैसे ही चीन हमारी जमीनों पर कब्जा करता जा रहा है।'' - ये बात अरुणाचल प्रदेश के आदिवासी समुदाय ने बताई है ⦿ आदिवासी समुदाय के लोगों ने बताया कि पहले वे जिस जमीन पर मवेशी चराया करते थे, वहां चीन की सेना हथियारों के साथ टेंट लगाकर बैठ",
@@ -456,6 +732,154 @@
         "angle_source": "inbox"
       },
       "cluster_id": "4c4b8bb82c82f9d2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b332beab3756393f",
+      "url": "https://www.timesnownews.com/technology-science/sim-binding-rules-explained-what-will-change-for-whatsapp-telegram-and-other-app-users-after-december-31-article-156612709",
+      "title_en": "SIM Binding Rules Explained: What Will Change For WhatsApp, Telegram And Other App Users After December 31",
+      "title_zh": null,
+      "summary_en": "Starting January 1, 2027, new government regulations will require messaging apps like WhatsApp, Telegram, and Signal to enforce SIM-binding rules., Technology & Science, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156612707,thumbsize-3332744,width-1280,height-720,resizemode-75/156612707.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T20:39:00+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b332beab3756393f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "407fead9ef425ddb",
+      "url": "https://www.hindustantimes.com/trending/former-nasa-contractor-pleads-guilty-to-stealing-40-000-lunar-rover-wheel-listing-it-on-facebook-for-2000-101796385660299.html",
+      "title_en": "Former NASA contractor pleads guilty to stealing $40,000 lunar rover wheel, listing it on Facebook for $2,000",
+      "title_zh": null,
+      "summary_en": "Christopher Garcia, 28, pleaded guilty to stealing a wheel from NASA’s VIPER lunar rover programme and listing it on Facebook Marketplace.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/04/1600x900/logo/Untitled_Design_1796387790556_yDM0_1796387794105_RVGw_7a30ca67-15a5-4f30-a7c5-d804e313fccc_iH7v.png",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2026-12-04T20:36:59+08:00",
+      "fetched_at": "2026-12-05T12:11:25+08:00",
+      "tags": [
+        "科学发现"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "619250f2ece83676",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "13973f79a4547845",
+      "url": "https://www.timesnownews.com/sports/cricket/gautam-gambhir-tried-to-ruin-kl-rahul-test-career-kris-srikkanth-big-charge-against-head-coach-article-156612732",
+      "title_en": "Gambhir Tried To Ruin Rahul's Test Career: Kris Srikkanth's Big Charge Against Head Coach",
+      "title_zh": null,
+      "summary_en": "Kris Srikkanth has levelled a big charge against Gautam Gambhir and said that the Indian head coach tried to ruin KL Rahul's Test career. Rahul is India's first-choice opener in Tests., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156612769,thumbsize-67552,width-1280,height-720,resizemode-75/156612769.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T20:34:08+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "13973f79a4547845",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "10dc310f4e56248b",
+      "url": "https://www.news18.com/viral/mechanical-engineer-asked-to-pay-rs-50000-for-company-laptop-damage-seeks-reddit-advice-ws-l-10453220.html",
+      "title_en": "Mechanical Engineer Asked To Pay Rs 50,000 For Company Laptop Damage, Seeks Reddit Advice",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T20:34:07+08:00",
+      "fetched_at": "2026-12-05T12:11:26+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "10dc310f4e56248b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "e11cc121369d2ff9",
+      "url": "https://www.timesnownews.com/sports/badminton/bwf-faces-growing-backlash-as-indonesia-joins-malaysia-to-oppose-thomas-uber-cup-format-change-article-156612672",
+      "title_en": "BWF Faces Growing Backlash as Indonesia Joins Malaysia to Oppose Thomas-Uber Cup Format Change",
+      "title_zh": null,
+      "summary_en": "Indonesia has joined Malaysia in opposing the BWF's plan to reduce Thomas and Uber Cup ties from five matches to three, adding to growing concerns over the governing body's proposed format overhaul ahead of the 2028 New Delhi edition., Badminton, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156612697,thumbsize-34462,width-1280,height-720,resizemode-75/156612697.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T20:25:30+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e11cc121369d2ff9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "de8a911f66913453",
+      "url": "https://indianexpress.com/article/trending/top-10-listing/safest-cities-in-the-world-to-visit-in-2027-montreal-tops-list-european-cities-dominate-10991783/",
+      "title_en": "Safest cities in the world to visit in 2027: Montreal tops list, European cities dominate",
+      "title_zh": null,
+      "summary_en": "_Safest Cities to Visit in 2027_ Montreal takes the top position for its low crime rate, among other factors. (wikimedia commons)",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.indianexpress.com/2026/12/Safest-Cities-to-Visit-in-2027_-Montreal-takes-the-top-position-for-its-low-crime-rate-among-other-factors.-wikimedia-commons.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-04T20:20:04+08:00",
+      "fetched_at": "2026-12-05T12:11:26+08:00",
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "de8a911f66913453",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -677,6 +1101,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "0be4d8671b538322",
+      "url": "https://www.news18.com/viral/startup-employee-quits-after-ceos-response-to-fathers-hospitalisation-left-my-only-source-of-income-because-of-ws-l-10453192.html",
+      "title_en": "Startup Employee Quits After CEO’s Response To Father’s Hospitalisation: ‘Left My Only Source Of Income Bec",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T20:06:19+08:00",
+      "fetched_at": "2026-12-05T12:11:26+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0be4d8671b538322",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a729c8c2e062fa41",
       "url": "https://x.com/Banglar_Tintin/status/2128819709952889227",
       "title_en": "🚨HUGE!!! Andhra CM Chandrababu Naidu Requested PM Modi to bring \"One Nation,One Election Bill\" Next🤯🔥 Modiji Smiles hearing that 💥😈 \"I request the Hon’ble Prime Minister: first, One Nation, One Election so the focus stays purely on administration; second, One Nation, One https://t.co/XAwnG7dAJ5",
@@ -863,6 +1312,107 @@
         "angle_source": "inbox"
       },
       "cluster_id": "a729c8c2e062fa41",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b0a87ab3c458bece",
+      "url": "https://www.republicworld.com/world-news/india-us-hold-counter-terrorism-talks-in-canberra-reaffirm-joint-fight-against-all-forms-of-terror-2026-12-04-142538",
+      "title_en": "India, US Hold Counter-terrorism Talks in Canberra; Reaffirm Joint Fight against all Forms of Terror",
+      "title_zh": null,
+      "summary_en": "The two sides noted that ongoing cooperation in counter-terrorism forms an important element of the India-USA Comprehensive Global Strategic Partnership. Both countries unequivocally condemned terrorism in all its forms and manifestations, including cross-border terrorism.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/10/donald-trump-was-left-gasping-john-bolton-recalls-pm-modis-firm-handshake-with-us-president-1791828416036-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T19:45:19+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b0a87ab3c458bece",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "dd966e7d6a6f397f",
+      "url": "https://www.news18.com/viral/loco-pilot-spots-man-lying-on-railway-tracks-stops-train-just-in-time-to-save-him-wins-praise-ws-l-10453001.html",
+      "title_en": "Loco Pilot Spots Man Lying On Railway Tracks, Stops Train Just In Time To Save Him; Wins Praise",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T19:30:07+08:00",
+      "fetched_at": "2026-12-05T12:11:26+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "交通火车",
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "dd966e7d6a6f397f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "4da4d92e2905c775",
+      "url": "https://www.republicworld.com/world-news/325-recruited-140-granted-early-discharge-9-missing-india-continues-efforts-for-release-of-nationals-in-russian-army-2026-12-04-142535",
+      "title_en": "'325 Recruited; 140 Granted Early Discharge, 9 Missing': India Continues Efforts for Release of Nationals in Russian Army",
+      "title_zh": null,
+      "summary_en": "Reiterating a strong advisory, Ministry of External Affairs (MEA) official spokesperson Randhir Jaiswal said: “We once again urge Indian nationals to stay away from offers to join the Russian Army, as doing so poses a grave risk to their lives.”",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/325-recruited-140-granted-early-discharge-9-missing-india-continues-efforts-for-release-of-nationals-in-russian-army-1796383566646-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T19:26:15+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4da4d92e2905c775",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b322dd3034599bf2",
+      "url": "https://www.republicworld.com/india/only-bjp-can-bring-punjab-back-preneet-kaur-stays-with-bjp-as-amarinder-singh-returns-to-congress-2026-12-04-142534",
+      "title_en": "'Only BJP Can Bring Punjab Back': Preneet Kaur Stays With BJP as Amarinder Singh Returns to Congress",
+      "title_zh": null,
+      "summary_en": "Preneet Kaur will remain with the BJP despite husband Amarinder Singh&#39;s return to Congress. She also welcomed the BJP-SAD understanding ahead of the 2027 Punjab Assembly elections.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/only-bjp-can-bring-punjab-back-preneet-kaur-on-staying-with-bjp-1796382860719-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T19:15:02+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b322dd3034599bf2",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1127,6 +1677,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "dbd9b83f3e65e625",
+      "url": "https://www.republicworld.com/world-news/india-reiterates-myanmar-led-process-for-peace-and-stability-responds-to-comments-attributed-to-matthew-van-dyke-2026-12-04-142533",
+      "title_en": "India Reiterates Myanmar-led Process for Peace and Stability; Responds to Comments Attributed to Matthew Van Dyke",
+      "title_zh": null,
+      "summary_en": "“Myanmar is a neighbouring country, and our view has been that any efforts towards peace, stability, national reconciliation and development in Myanmar should be led by the people of Myanmar themselves. The initiative should come from Myanmar’s side, and it should be a Myanmar-led process,” MEA said",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/mea-spokesperson-randhir-jaiswal-during-the-weekly-media-briefing-1750951574020-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T19:10:20+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "dbd9b83f3e65e625",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "698840f50419c4d5",
       "url": "https://www.news18.com/viral/monk-who-wants-a-ferrari-sikkim-monk-dances-to-rap-song-about-thar-six-pack-abs-and-money-internet-reacts-ws-l-10452932.html",
       "title_en": "‘Monk Who Wants A Ferrari’: Sikkim Monk Dances To Rap Song About Thar, Six-Pack Abs And Money; Internet Rea",
@@ -1141,13 +1716,88 @@
       "region": "印度",
       "published_at": "2026-12-04T19:00:35+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "698840f50419c4d5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b69b61f3faa0b356",
+      "url": "https://www.republicworld.com/india/party-will-decide-amarinder-singh-on-punjab-cm-face-rules-out-contesting-2027-elections-2026-12-04-142532",
+      "title_en": "'Party Will Decide': Amarinder Singh on Punjab CM Face, Rules Out Contesting 2027 Elections",
+      "title_zh": null,
+      "summary_en": "Captain Amarinder Singh returns to Congress after five years, rules out contesting the 2027 Punjab polls but leaves the chief ministerial face decision to the party.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/amarinder-singh-to-rejoin-congress-meet-with-rahul-gandhi-sparks-buzz-1796365886686-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T19:00:00+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b69b61f3faa0b356",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "aafef0d9c4b95fca",
+      "url": "https://www.republicworld.com/world-news/india-rejects-external-blame-for-bangladesh-unrest-reaffirms-constructive-ties-reviews-boundary-and-river-issues-2026-12-04-142531",
+      "title_en": "India Rejects Blame for Bangladesh Unrest, Dismisses Assertions Linking It to Ganga Treaty, Reaffirms Constructive Ties",
+      "title_zh": null,
+      "summary_en": "&quot;We obviously reject these assertions. What I can say is that the developments or the unrest that you see in Bangladesh today owe their origin to internal developments. They are related to internal developments and internal issues in Bangladesh,” MEA spokesperson Randhir Jaiswal said.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/mea-spokesperson-randhir-jaiswal-1748517027896-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T18:55:04+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "aafef0d9c4b95fca",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ac769533a16adb47",
+      "url": "https://www.republicworld.com/initiatives/the-silent-thief-why-inflation-makes-safe-savings-risky-2026-12-04-142528",
+      "title_en": "The Silent Thief: Why Inflation Makes 'Safe' Savings Risky",
+      "title_zh": null,
+      "summary_en": "Inflation can reduce the real value of savings despite rising bank balances. Here&#39;s why investors must look beyond interest rates and plan for long-term financial goals.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/07/why-financial-awareness-is-the-first-investment-every-indian-should-make-1785501632067-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T18:33:44+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ac769533a16adb47",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1166,7 +1816,7 @@
       "region": "印度",
       "published_at": "2026-12-04T18:30:51+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1265,7 +1915,7 @@
       "region": "印度",
       "published_at": "2026-12-04T18:13:04+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "科技发明"
       ],
@@ -1290,7 +1940,7 @@
       "region": "印度",
       "published_at": "2026-12-04T18:00:40+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1365,7 +2015,7 @@
       "region": "印度",
       "published_at": "2026-12-04T17:30:32+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路",
         "科学发现"
@@ -1441,7 +2091,7 @@
       "region": "印度",
       "published_at": "2026-12-04T17:00:12+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -1477,6 +2127,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "159779fb604165df",
+      "url": "https://www.republicworld.com/videos/sports/did-gautam-gambhir-push-virat-kohli-towards-test-retirement-2026-12-04-142522",
+      "title_en": "Did Gautam Gambhir Push Virat Kohli Towards Test Retirement?",
+      "title_zh": null,
+      "summary_en": "Did Gautam Gambhir Push Virat Kohli Towards Test Retirement?",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/virat-kohli-towards-test-retirement-1796374309257-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T16:54:03+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "159779fb604165df",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "d11a5fc749c73975",
       "url": "https://www.news18.com/viral/cashkaro-founder-swati-bhargava-43-says-i-dont-regret-not-having-kids-reveals-why-ws-l-10452762.html",
       "title_en": "CashKaro Founder Swati Bhargava, 43, Says ‘I Don’t Regret Not Having Kids’, Reveals Why",
@@ -1491,7 +2166,7 @@
       "region": "印度",
       "published_at": "2026-12-04T16:46:10+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1516,15 +2191,15 @@
       "region": "印度",
       "published_at": "2026-12-04T16:37:20+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5776d0a152045ba9",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "331ea76d890838c3",
@@ -1566,7 +2241,7 @@
       "region": "印度",
       "published_at": "2026-12-04T16:30:06+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1615,7 +2290,7 @@
       "region": "印度",
       "published_at": "2026-12-04T16:22:12+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "诈骗骗局"
       ],
@@ -1910,6 +2585,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "db6f96c9bfd9e29e",
+      "url": "https://www.republicworld.com/india/bilkis-bano-moves-supreme-court-seeking-hearing-in-bail-appeals-of-2-convicts-2026-12-04-142516",
+      "title_en": "Bilkis Bano Moves Supreme Court Seeking Hearing in Bail Appeals of 2 Convicts",
+      "title_zh": null,
+      "summary_en": "Bano has argued that despite being the complainant and having participated in the proceedings before the courts below, she was not arrayed as a party in the appeals before the Supreme Court. She contended that any order passed in the matter could directly affect her rights and interests.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/04/equality-cannot-be-taken-away-on-grounds-of-sex-supreme-court-stresses-constitutional-rights-under-article-15-1775551367894-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T15:44:47+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "db6f96c9bfd9e29e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "e344cf8cdd4d0347",
       "url": "https://www.hindustantimes.com/trending/beyond-taco-bell-s-butter-chicken-chalupa-here-are-5-other-indian-dishes-that-travelled-the-world-101796368993837.html",
       "title_en": "Beyond Taco Bell’s butter chicken chalupa: Here are 5 other Indian dishes that travelled the world",
@@ -1999,7 +2699,7 @@
       "region": "印度",
       "published_at": "2026-12-04T15:21:56+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2099,7 +2799,7 @@
       "region": "印度",
       "published_at": "2026-12-04T15:00:58+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2149,7 +2849,7 @@
       "region": "印度",
       "published_at": "2026-12-04T14:54:22+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "军事政治"
       ],
@@ -2199,7 +2899,7 @@
       "region": "印度",
       "published_at": "2026-12-04T14:39:28+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2249,7 +2949,7 @@
       "region": "印度",
       "published_at": "2026-12-04T14:23:23+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "动物"
       ],
@@ -2427,7 +3127,7 @@
       "region": "印度",
       "published_at": "2026-12-04T14:00:34+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],
@@ -2577,7 +3277,7 @@
       "region": "印度",
       "published_at": "2026-12-04T13:30:15+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2865,7 +3565,7 @@
       "region": "印度",
       "published_at": "2026-12-04T13:00:07+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2922,6 +3622,32 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "cf287b3da8e442f6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "426aaa0f5dc5d92b",
+      "url": "https://www.timesnownews.com/india/pm-narendra-modi-madurai-visit-december-6-babri-masjid-anniversary-row-article-156609216",
+      "title_en": "December 6, Babri And Deepathoon: Why Modi's Tamil Nadu Visit Is Under Scrutiny",
+      "title_zh": null,
+      "summary_en": "PM Narendra Modi's December 6 visit to the Thiruparankundram temple in Madurai has drawn Opposition criticism as the date marks the Babri Masjid demolition anniversary., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156609349,thumbsize-113397,width-1280,height-720,resizemode-75/156609349.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T12:41:50+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教",
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "426aaa0f5dc5d92b",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3052,7 +3778,7 @@
       "region": "印度",
       "published_at": "2026-12-04T12:30:31+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3101,7 +3827,7 @@
       "region": "印度",
       "published_at": "2026-12-04T12:12:28+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3151,7 +3877,7 @@
       "region": "印度",
       "published_at": "2026-12-04T12:00:47+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教",
         "航空出行",
@@ -3213,6 +3939,56 @@
       "cluster_source_count": 1
     },
     {
+      "id": "e6a32a482ec9b0ea",
+      "url": "https://www.timesnownews.com/india/what-kind-of-loafer-politics-are-you-doing-rahul-gandhi-ktr-lashes-out-after-100-congress-workers-deface-telangana-bhavan-article-156608773",
+      "title_en": "'What Kind Of Loafer Politics Are You Doing Rahul Gandhi?' KTR Lashes Out After 100 Congress Workers Deface Te",
+      "title_zh": null,
+      "summary_en": "KTR accused Congress of engaging in \"loafer politics\" and defended BRS's stance on the delimitation bill. , India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156608862,thumbsize-1372697,width-1280,height-720,resizemode-75/156608862.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T11:54:37+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e6a32a482ec9b0ea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "5464563a5583afb0",
+      "url": "https://www.timesnownews.com/business-economy/markets/stock-market-today-december-4-sensex-nifty-open-flat-ahead-of-rbi-monetary-policy-decision-article-156608519",
+      "title_en": "Stock Market Today (December 4): Sensex, Nifty Open Flat Ahead Of RBI Monetary Policy Decision",
+      "title_zh": null,
+      "summary_en": "Stock markets opened flat on December 4 as investors remained cautious ahead of the RBI's monetary policy decision, tracking cues on interest rates, inflation and liquidity., Markets, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156608529,thumbsize-98376,width-1280,height-720,resizemode-75/156608529.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T11:49:06+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "59aaf7a528856344",
+      "cluster_item_count": 3,
+      "cluster_source_count": 1
+    },
+    {
       "id": "cd93d6ab626d8979",
       "url": "https://www.ndtv.com/offbeat/mcdonalds-staff-would-lend-money-to-warren-buffett-reveals-ex-worker-who-served-the-billionaire-12415283",
       "title_en": "McDonald's Staff Would Lend Money To Warren Buffett, Reveals Ex-Worker",
@@ -3227,7 +4003,7 @@
       "region": "印度",
       "published_at": "2026-12-04T11:35:34+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3252,7 +4028,7 @@
       "region": "印度",
       "published_at": "2026-12-04T11:30:25+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3327,7 +4103,7 @@
       "region": "印度",
       "published_at": "2026-12-04T11:00:41+08:00",
       "fetched_at": "2026-12-04T19:29:11+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教"
       ],
@@ -3452,7 +4228,7 @@
       "region": "印度",
       "published_at": "2026-12-04T10:27:56+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "犯罪法律"
       ],
@@ -3485,6 +4261,56 @@
       "cluster_id": "d164c2262a42dd64",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "8495fb3338cc7c14",
+      "url": "https://www.timesnownews.com/entertainment-news/hollywood/tyler-perry-gets-relief-in-sexual-assault-cases-accusers-end-claims-against-actor-article-156608313",
+      "title_en": "Tyler Perry Gets Relief In Sexual Assault Cases; Accusers End Claims Against Actor",
+      "title_zh": null,
+      "summary_en": "Tyler Perry, a filmmaker and actor, has got relief in a couple of sexual assault cases filed against him by two actors after they requested the court to dismiss the suits with prejudice. Read the full story to know more., Hollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156608314,thumbsize-150462,width-1280,height-720,resizemode-75/156608314.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T10:03:04+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8495fb3338cc7c14",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "9c493481ed0e479f",
+      "url": "https://www.timesnownews.com/india/lalu-yadav-issues-show-cause-notices-to-3-rjd-mps-over-cross-voting-on-delimitation-bills-article-156608237",
+      "title_en": "Lalu Yadav Issues Show-Cause Notices To 3 RJD MPs Over Cross-Voting On Delimitation Bills",
+      "title_zh": null,
+      "summary_en": "Lalu Prasad Yadav, the RJD chief, has issued show-cause notices to his daughter Misa Bharti and two other party MPs for allegedly cross-voting on the Centre's Delimitation Bills. , India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156608255,thumbsize-688736,width-1280,height-720,resizemode-75/156608255.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T09:52:26+08:00",
+      "fetched_at": "2026-12-05T12:11:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9c493481ed0e479f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "702a917f06c54de2",
@@ -3526,7 +4352,7 @@
       "region": "印度",
       "published_at": "2026-12-04T09:30:00+08:00",
       "fetched_at": "2026-12-04T19:29:08+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -3609,8 +4435,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "619250f2ece83676",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "48d8e8d3c8f78ad4",

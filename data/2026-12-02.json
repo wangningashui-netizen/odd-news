@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "timezone": "Asia/Shanghai",
-  "count": 157,
+  "count": 160,
   "items": [
     {
       "id": "538009e4915c1541",
@@ -49,6 +49,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "22d9312f8b724c53",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "511b5514cd781aff",
+      "url": "https://www.republicworld.com/aqi/delhi-aqi-report-today?station_name=",
+      "title_en": "Delhi AQI Today | Live Air Quality & Pollution Updates | Republic World",
+      "title_zh": null,
+      "summary_en": "Delhi AQI today is 271 (Poor). Check real-time Air Quality Index in Delhi, including PM2.5 (298.95µg/m³), PM10 (243.21µg/m³), and live pollution forecast 05 Dec 2026.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/icons/icons/R-Digital.svg",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-02T23:30:00+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "511b5514cd781aff",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2566,6 +2591,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "927cd40a6227203a",
+      "url": "https://www.republicworld.com/cricket/i-love-indian-cricket-sunil-gavaskar-breaks-silence-on-gautam-gambhir-s-nri-commentator-dig-says-have-nothing-to-say-now-2026-12-02-142352",
+      "title_en": "'I Love Indian Cricket': Sunil Gavaskar Breaks Silence On Gautam Gambhir's 'NRI Commentator' Dig, Says 'Have Nothing To Say Now'",
+      "title_zh": null,
+      "summary_en": "Sunil Gavaskar breaks his silence on Gautam Gambhir&#39;s NRI commentator remark, saying he will avoid further controversy and may share his views after the domestic and international season.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/sunil-gavaskar-l-gautam-gambhir-r-1754369866107-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-02T16:06:10+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b1cbd597a82fd727",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "c6e8532ed682c4fd",
       "url": "https://www.news18.com/viral/amazon-layoffs-company-cuts-white-collar-jobs-across-multiple-divisions-after-16000-layoffs-earlier-this-year-ws-l-10449526.html",
       "title_en": "Amazon Layoffs: Company Cuts White-Collar Jobs Across Multiple Divisions After 16,000 Layoffs Earlier This",
@@ -2761,8 +2811,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b1cbd597a82fd727",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "ec5924a6fd2c3965",
@@ -3650,6 +3700,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "1cc35996b74cbaea",
+      "url": "https://www.republicworld.com/business/jensen-huang-revealed-us-vp-vance-called-nvidia-board-to-push-for-his-reinstatement-as-ceo-ro-khanna-2026-12-02-142333",
+      "title_en": "Jensen Huang Revealed US VP Vance Called Nvidia Board to Push for His Reinstatement as CEO: RO Khanna",
+      "title_zh": null,
+      "summary_en": "Following Nvidia CEO Jensen Huang’s marathon closed-door interview with House lawmakers on Tuesday, the company emphasised its commitment to transparency and underscored its role in safeguarding US national security as congressional scrutiny over the chipmaker intensifies.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/11/jensen-huang-built-company-that-powers-ai-now-nvidia-must-find-a-way-forward-without-him-1794547581465-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-02T13:15:40+08:00",
+      "fetched_at": "2026-12-05T12:11:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1cc35996b74cbaea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "62ba75d532ebb1bd",
       "url": "https://www.hindustantimes.com/trending/barack-obama-remembers-warren-buffett-s-grounded-legacy-he-didn-t-wear-fancy-suits-or-drive-fancy-cars-101796187717383.html",
       "title_en": "Barack Obama remembers Warren Buffett’s grounded legacy: ‘He didn’t wear fancy suits or drive fancy cars’",
@@ -3942,7 +4017,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "59aaf7a528856344",
-      "cluster_item_count": 2,
+      "cluster_item_count": 3,
       "cluster_source_count": 1
     },
     {
