@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "count": 129,
+  "count": 133,
   "items": [
     {
       "id": "9d11563d590e164a",
@@ -337,7 +337,7 @@
       "region": "印度",
       "published_at": "2026-12-04T22:52:12+08:00",
       "fetched_at": "2026-12-05T12:11:25+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "动物",
         "奇人奇事"
@@ -419,8 +419,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "cb5b4b8aea7b054b",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "3b1468b907af1db8",
@@ -824,7 +824,7 @@
       "region": "印度",
       "published_at": "2026-12-04T20:34:07+08:00",
       "fetched_at": "2026-12-05T12:11:26+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -1115,7 +1115,7 @@
       "region": "印度",
       "published_at": "2026-12-04T20:06:19+08:00",
       "fetched_at": "2026-12-05T12:11:26+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -1355,7 +1355,7 @@
       "region": "印度",
       "published_at": "2026-12-04T19:30:07+08:00",
       "fetched_at": "2026-12-05T12:11:26+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "交通火车",
         "航空出行"
@@ -2605,9 +2605,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "db6f96c9bfd9e29e",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "f706565edc32e89f",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e344cf8cdd4d0347",
@@ -3109,6 +3109,31 @@
         "angle_source": "inbox"
       },
       "cluster_id": "c19809bff0d12260",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c36f1a5f07e3ee57",
+      "url": "https://www.timesnownews.com/india/india-bloc-crisis-delimitation-bill-congress-rjd-ncp-sp-akhilesh-mamata-article-156610031",
+      "title_en": "Split.Wide.Open: INDIA Bloc",
+      "title_zh": null,
+      "summary_en": "The INDIA bloc is facing a major unity crisis after NCP (SP) and RJD MPs voted in favour of the Delimitation Bill, defying the Congress' stand., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156610449,thumbsize-357770,width-1280,height-720,resizemode-75/156610449.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T14:12:49+08:00",
+      "fetched_at": "2026-12-06T11:46:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c36f1a5f07e3ee57",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3863,6 +3888,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "f706565edc32e89f",
+      "url": "https://www.timesnownews.com/india/bilkis-bano-moves-sc-to-challenge-bail-to-two-convicts-article-156608817",
+      "title_en": "'I Must Be Heard': Bilkis Bano Moves SC Over Bail To Two Convicts",
+      "title_zh": null,
+      "summary_en": "Bilkis Bano has moved Supreme Court seeking to join proceedings challenging bail to two convicts in the 2002 Gujarat gangrape case., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156608982,thumbsize-80338,width-1280,height-720,resizemode-75/156608982.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T12:01:38+08:00",
+      "fetched_at": "2026-12-06T11:46:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f706565edc32e89f",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "959589bcb71ec4da",
       "url": "https://www.news18.com/viral/jharkhand-groom-chooses-helicopter-ride-for-wedding-entry-leaves-with-bride-the-same-way-video-goes-viral-ws-l-10452131.html",
       "title_en": "Jharkhand Groom Chooses Helicopter Ride For Wedding Entry, Leaves With Bride The Same Way; Video Goes Viral",
@@ -4313,6 +4363,32 @@
       "cluster_source_count": 1
     },
     {
+      "id": "95a7696c9c16faf5",
+      "url": "https://www.timesnownews.com/entertainment-news/south/who-is-manju-bhargavi-yogi-babus-wife-released-on-bail-in-fatal-accident-case-early-life-children-personal-details-article-156608196",
+      "title_en": "Who Is Manju Bhargavi? Yogi Babu's Wife Released On Bail In Fatal Accident Case",
+      "title_zh": null,
+      "summary_en": "Manju Bhargavi, wife of Tamil comedian Yogi Babu, has been in the news following a fatal road accident in Chennai. Footage reportedly identified her as the person driving the car, leading to her arrest and later release on bail. Read on to know more about her and her family., South, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156608194,thumbsize-435778,width-1280,height-720,resizemode-75/156608194.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T09:35:13+08:00",
+      "fetched_at": "2026-12-06T11:46:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "95a7696c9c16faf5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "702a917f06c54de2",
       "url": "https://www.republicworld.com/india/no-commercial-flights-spicejet-halts-scheduled-operations-on-dec-3-after-dgca-cuts-daily-cap-by-70-2026-12-04-142484",
       "title_en": "No Commercial Flights? SpiceJet Halts Scheduled Operations on Dec 3 After DGCA Cuts Daily Cap By 70%",
@@ -4560,6 +4636,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d7f2b4ce01ca58be",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "1eb4b8f401497b27",
+      "url": "https://www.timesnownews.com/world/us/us-news/i-think-you-sold-out-your-country-republicans-and-democrats-unite-against-jensen-huang-article-156607889",
+      "title_en": "'I Think You Sold Out Your Country': Republicans and Democrats Unite Against Jensen Huang",
+      "title_zh": null,
+      "summary_en": "Nvidia CEO Jensen Huang was accused by senators from both parties of lying and endangering national security during a tense Senate Banking Committee hearing, with Sen. Ruben Gallego saying he \"sold out\" his country. , US News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156607974,thumbsize-79824,width-1280,height-720,resizemode-75/156607974.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T06:32:25+08:00",
+      "fetched_at": "2026-12-06T11:46:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1eb4b8f401497b27",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

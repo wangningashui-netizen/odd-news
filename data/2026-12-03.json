@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Shanghai",
-  "count": 139,
+  "count": 140,
   "items": [
     {
       "id": "11e962f3f9622811",
@@ -697,8 +697,8 @@
         "angle_source": "inbox"
       },
       "cluster_id": "5bc0c1566754a3e3",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "87939d5be52af417",
@@ -820,6 +820,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "278182f1d22fc7de",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "898a05f96ec355e9",
+      "url": "https://www.timesnownews.com/lifestyle/food/the-food-trends-gen-z-couldnt-get-enough-of-in-2026-article-156606327",
+      "title_en": "The Food Trends Gen Z Couldn't Get Enough Of In 2026",
+      "title_zh": null,
+      "summary_en": "From benne dosa and strawberry matcha to black coffee and flavoured beer, here are all the food and drink trends that captured Gen Z's attention and shaped eating habits in 2026., Food, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156606508,thumbsize-1282608,width-1280,height-720,resizemode-75/156606508.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-03T21:31:20+08:00",
+      "fetched_at": "2026-12-06T11:46:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "898a05f96ec355e9",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3888,7 +3913,7 @@
       "region": "印度",
       "published_at": "2026-12-03T12:06:04+08:00",
       "fetched_at": "2026-12-05T12:11:25+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],

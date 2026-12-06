@@ -1,21 +1,26 @@
 {
   "site": "奇闻日报",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-06T07:47:14+08:00",
+  "updated_at": "2026-12-06T12:13:19+08:00",
   "dates": [
     {
+      "date": "2026-12-06",
+      "count": 12,
+      "file": "data/2026-12-06.json"
+    },
+    {
       "date": "2026-12-05",
-      "count": 25,
+      "count": 97,
       "file": "data/2026-12-05.json"
     },
     {
       "date": "2026-12-04",
-      "count": 129,
+      "count": 133,
       "file": "data/2026-12-04.json"
     },
     {
       "date": "2026-12-03",
-      "count": 139,
+      "count": 140,
       "file": "data/2026-12-03.json"
     },
     {
