@@ -1,7 +1,1411 @@
 {
   "month": "2026-12",
-  "count": 681,
+  "count": 691,
   "items": [
+    {
+      "id": "c98708bdb19634a6",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T03:18:50+08:00",
+      "title_zh": "国大党发言人扒出莫迪拜神现场有“摇臂”：这不是虔诚，是大片制作",
+      "title_en": "This is a Jimmy Jib - the same crane used in TV studios and film sets. This is NOT devotion. But full-scale production. This man is an absolute bluff master! https://t.co/SGyiptVHSb",
+      "summary_zh": "国大党社交媒体负责人苏普丽娅·什里纳特发布一段18秒视频，指出莫迪在泰米尔纳德邦拜神时现场架着影视棚常用的“Jimmy Jib”摄像摇臂，讽刺这“不是虔诚，而是全套影视制作”，称莫迪是“吹牛大师”。评论区有人喊“给他颁奥斯卡”，也有人反驳“有摄像机不代表信仰是假的”。",
+      "summary_en": "This is a Jimmy Jib - the same crane used in TV studios and film sets.\n\nThis is NOT devotion. But full-scale production.\n\nThis man is an absolute bluff master! https://t.co/SGyiptVHSb",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/video-thumb.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "军事政治",
+        "影视神剧"
+      ],
+      "url": "https://x.com/SupriyaShrinate/status/2129656833375932870",
+      "translation_status": "ai",
+      "cluster_id": "c98708bdb19634a6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129656833375932870",
+        "lang": "en",
+        "text": "This is a Jimmy Jib - the same crane used in TV studios and film sets.\n\nThis is NOT devotion. But full-scale production.\n\nThis man is an absolute bluff master! https://t.co/SGyiptVHSb",
+        "author": {
+          "name": "Supriya Shrinate",
+          "username": "SupriyaShrinate",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1743912155081252864/t7b97Co3_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/avatar.jpg"
+        },
+        "created_at": "2026-12-06T19:18:50.000Z",
+        "public_metrics": {
+          "reply_count": 47,
+          "repost_count": 293,
+          "like_count": 1326,
+          "quote_count": 11,
+          "bookmark_count": 56,
+          "impression_count": 28487
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2129600820027289600/vid/avc1/720x1280/mihm_qwPj19i3thU.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-07T06:38:54+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/SupriyaShrinate/status/2129656833375932870",
+        "ytdlp_command": "yt-dlp https://x.com/SupriyaShrinate/status/2129656833375932870",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129666751499743389",
+            "author": {
+              "name": "Ravinder Sachdeva",
+              "username": "ravi0304",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2063960120275709952/giT6dzWw_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/avatars/ravi0304.jpg"
+            },
+            "text": "@SupriyaShrinate What about Chhatron ji goonj? all kinds of tom dick and harry from social media  was flown to different locations, forced to create multiple reels. \n\nWho managed the expense, Adani?",
+            "created_at": "2026-12-06T19:58:15.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 5,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 493
+            },
+            "in_reply_to_id": "2129656833375932870"
+          },
+          {
+            "id": "2129670861930291557",
+            "author": {
+              "name": "Manimaran",
+              "username": "Manimar38760629",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/919849164128653312/jFapkG_Q_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/avatars/Manimar38760629.jpg"
+            },
+            "text": "@SupriyaShrinate Give Oscar for him https://t.co/BBk8nPwITp",
+            "created_at": "2026-12-06T20:14:35.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 3,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 322
+            },
+            "in_reply_to_id": "2129656833375932870"
+          },
+          {
+            "id": "2129665377257075157",
+            "author": {
+              "name": "Aarti Yadav",
+              "username": "AartiYadav2899",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2020599185507323904/f5_M1W4J_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/avatars/AartiYadav2899.jpg"
+            },
+            "text": "@SupriyaShrinate कैमरा लगा हो तो भक्ति नकली नहीं हो जाती। तुम्हारे नेता की हर रैली में भी कैमरा लगता है, तब उसे प्रोडक्शन क्यों नहीं बोलती?\nमोदी मंदिर में दंडवत करे तो तुम्हें जिमी जिब दिखता है, और राहुल विदेश में छुट्टी मनाए तो तुम्हें तपस्या दिखती है। दिक्कत भक्ति से नहीं, मोदी से है।",
+            "created_at": "2026-12-06T19:52:47.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 87
+            },
+            "in_reply_to_id": "2129656833375932870"
+          },
+          {
+            "id": "2129664466979811660",
+            "author": {
+              "name": "Hari",
+              "username": "Harirajm",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/532519704569475073/6iF99PYj_normal.jpeg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129656833375932870/avatars/Harirajm.jpg"
+            },
+            "text": "@SupriyaShrinate You have never seen how the production happens when the Vijay travels for a road show. A roadshow happended 2 days ago, Just watch the YouTube videos, I’m 100% confident, you will appreciate this one.",
+            "created_at": "2026-12-06T19:49:10.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 109
+            },
+            "in_reply_to_id": "2129656833375932870"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "536e0c05449ce19f4415a7bfb2a61c39cc66f54d",
+        "angle": "官方",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "b7d840b68200e615",
+      "date": "2026-12-07",
+      "published_at": "2026-12-07T00:21:45+08:00",
+      "title_zh": "班加罗尔一辆摩托挤上八九个小伙，交警看到网上视频主动立案",
+      "title_en": "Bengaluru Traffic Police Book Two-Wheeler Rider After Viral Video Shows 8–9 Youths Riding Together ​Bengaluru ​The Bengaluru #TrafficPolice have registered a suo motu case against an unidentified two-wheeler rider after a viral social media video showed him riding dangerously with eight to nine yout",
+      "summary_zh": "印度班加罗尔南部一段视频走红：一名骑手不戴头盔，在公共道路上载着八九名年轻人同乘一辆两轮车。事发12月4日晚Banashankari三期BDA公园附近，负责社媒巡查的警员在Instagram上发现视频后报案，交警依据《印度公正法典》第281条及《机动车法》多项条款立案，正在追查骑手。评论区调侃：“车厂白得了一次免费载重测试。”",
+      "summary_en": "Bengaluru Traffic Police Book Two-Wheeler Rider After Viral Video Shows 8–9 Youths Riding Together\n\n​Bengaluru\n\n​The Bengaluru #TrafficPolice have registered a suo motu case against an unidentified two-wheeler rider after a viral social media video showed him riding dangerously with eight to nine youths on a single two-wheeler in South #Bengaluru.\n\n​The incident occurred on Friday, December 4, between 8:30 PM and 8:45 PM near BDA Park in Banashankari 3rd Stage.\n\n​According to the First Information Report (FIR), Police Constable Shivanand Nilajagi, who was assigned to social media monitoring duty, spotted the footage uploaded on Instagram on December 4.\n​In the video, the accused was seen riding a Two-Wheeler without wearing a helmet while carrying around eight to nine youths on a public road.\n\n​Following the complaint filed by Constable Nilajagi on Saturday, December 5, the Banashankari Traffic Police registered a case under Section 281 of the Bharatiya Nyaya Sanhita (BNS), 2023. The rider has also been booked under Section 128(1) read with 194C, and Section 129 read with 194D of the Indian Motor Vehicles Act, 1988.\n\n​Police have launched an investigation to trace and apprehend the rider.\n\n@bsktrfps @IPSHemant @blrcitytraffic @DCPTrSouth",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129612266320617588/video-thumb.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "交通火车",
+        "犯罪法律"
+      ],
+      "url": "https://x.com/path2shah/status/2129612266320617588",
+      "translation_status": "ai",
+      "cluster_id": "b7d840b68200e615",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129612266320617588",
+        "lang": "en",
+        "text": "Bengaluru Traffic Police Book Two-Wheeler Rider After Viral Video Shows 8–9 Youths Riding Together\n\n​Bengaluru\n\n​The Bengaluru #TrafficPolice have registered a suo motu case against an unidentified two-wheeler rider after a viral social media video showed him riding dangerously with eight to nine youths on a single two-wheeler in South #Bengaluru.\n\n​The incident occurred on Friday, December 4, between 8:30 PM and 8:45 PM near BDA Park in Banashankari 3rd Stage.\n\n​According to the First Information Report (FIR), Police Constable Shivanand Nilajagi, who was assigned to social media monitoring duty, spotted the footage uploaded on Instagram on December 4.\n​In the video, the accused was seen riding a Two-Wheeler without wearing a helmet while carrying around eight to nine youths on a public road.\n\n​Following the complaint filed by Constable Nilajagi on Saturday, December 5, the Banashankari Traffic Police registered a case under Section 281 of the Bharatiya Nyaya Sanhita (BNS), 2023. The rider has also been booked under Section 128(1) read with 194C, and Section 129 read with 194D of the Indian Motor Vehicles Act, 1988.\n\n​Police have launched an investigation to trace and apprehend the rider.\n\n@bsktrfps @IPSHemant @blrcitytraffic @DCPTrSouth",
+        "author": {
+          "name": "Yasir Mushtaq",
+          "username": "path2shah",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1117451359458979840/7lgGjhcy_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129612266320617588/avatar.jpg"
+        },
+        "created_at": "2026-12-06T16:21:45.000Z",
+        "public_metrics": {
+          "reply_count": 2,
+          "repost_count": 2,
+          "like_count": 25,
+          "quote_count": 1,
+          "bookmark_count": 5,
+          "impression_count": 2528
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129612266320617588/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2129612182803652608/vid/avc1/1920x1080/oEZXBBZHKuOwxkWT.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-07T06:39:08+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/path2shah/status/2129612266320617588",
+        "ytdlp_command": "yt-dlp https://x.com/path2shah/status/2129612266320617588",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129612266320617588/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129620154950791192",
+            "author": {
+              "name": "*ಆರ್ ಸಿ ಬೆಂಗಳೂರು | RC Bengaluru*",
+              "username": "RCBengaluru",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/717243757221908480/P7-O6kf0_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129612266320617588/avatars/RCBengaluru.jpg"
+            },
+            "text": "@path2shah 👮🏻‍♂️🚔👮🏻‍♂️ https://t.co/rJKFKo2REQ",
+            "created_at": "2026-12-06T16:53:06.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 57
+            },
+            "in_reply_to_id": "2129612266320617588"
+          },
+          {
+            "id": "2129621167367713078",
+            "author": {
+              "name": "⊂⁠(⁠◉⁠‿⁠◉⁠)⁠つ Charming Chowdary",
+              "username": "chowdary5409",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1665911726502707200/5TcJ27Nx_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129612266320617588/avatars/chowdary5409.jpg"
+            },
+            "text": "@path2shah Vehicle brand got free practical load testing done ✅",
+            "created_at": "2026-12-06T16:57:07.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 47
+            },
+            "in_reply_to_id": "2129612266320617588"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "14f7d1ca0d56b6999b0a6242b66674b94419503b",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "071b36154306fe2e",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T23:25:13+08:00",
+      "title_zh": "印度外交部发声明驳斥巴基斯坦：俾路支斯坦袭击“甩锅印度”毫无根据",
+      "title_en": "Our statement on baseless allegations by Pakistan on the attack in Balochistan. 🔗 https://t.co/4Br62anTGm https://t.co/pEKIkzqUyf",
+      "summary_zh": "印度外交部发言人账号发布正式声明图片，驳斥巴基斯坦就俾路支斯坦袭击事件对印度的指控，称其为“毫无根据的指控”。帖子获5365赞、15.7万次浏览；评论区除声援外，还有网友吐槽外交部声明模板“设计感还不如高中联欢会请柬”。",
+      "summary_en": "Our statement on baseless allegations by Pakistan on the attack in Balochistan.\n\n🔗 https://t.co/4Br62anTGm https://t.co/pEKIkzqUyf",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129598039841226889/photo-1.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://x.com/MEAIndia/status/2129598039841226889",
+      "translation_status": "ai",
+      "cluster_id": "071b36154306fe2e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129598039841226889",
+        "lang": "en",
+        "text": "Our statement on baseless allegations by Pakistan on the attack in Balochistan.\n\n🔗 https://t.co/4Br62anTGm https://t.co/pEKIkzqUyf",
+        "author": {
+          "name": "Randhir Jaiswal",
+          "username": "MEAIndia",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2054834605388427265/UT2ObwCt_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129598039841226889/avatar.jpg"
+        },
+        "created_at": "2026-12-06T15:25:13.000Z",
+        "public_metrics": {
+          "reply_count": 397,
+          "repost_count": 914,
+          "like_count": 5365,
+          "quote_count": 93,
+          "bookmark_count": 121,
+          "impression_count": 156699
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129598039841226889/photo-1.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/MEAIndia/status/2129598039841226889",
+        "ytdlp_command": "yt-dlp https://x.com/MEAIndia/status/2129598039841226889",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129598039841226889/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129605351305781366",
+            "author": {
+              "name": "NPC_",
+              "username": "MsControversy11",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1875942200086835200/KlaOdbfv_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129598039841226889/avatars/MsControversy11.jpg"
+            },
+            "text": "@MEAIndia For the love of God change that template, Randhir!!!\n\nHigh-Schooler annual function invitations have a better sense of design & aesthetic than this official communication template of 4th largest economy in the world.",
+            "created_at": "2026-12-06T15:54:16.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 0,
+              "like_count": 4,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 658
+            },
+            "in_reply_to_id": "2129598039841226889"
+          },
+          {
+            "id": "2129605519589388678",
+            "author": {
+              "name": "Helsinki",
+              "username": "ayushth50925387",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2057644800191664130/sDm-Cjci_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129598039841226889/avatars/ayushth50925387.jpg"
+            },
+            "text": "@MEAIndia Pakistan is a failed state and global epicenter of terrorism. whole world is aware about how pak sponser terrorism in its neighbouring country...",
+            "created_at": "2026-12-06T15:54:56.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 68
+            },
+            "in_reply_to_id": "2129598039841226889"
+          },
+          {
+            "id": "2129606474947318202",
+            "author": {
+              "name": "𝖳ejas",
+              "username": "whateverrtejas",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2123484747095826432/LlDmuaKt_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129598039841226889/avatars/whateverrtejas.jpg"
+            },
+            "text": "@MEAIndia The richest province in Pakistan in terms of minerals is actually the poorest. \n\nThis one line says everything about how the Pakistani establishment looks at the Baloch.",
+            "created_at": "2026-12-06T15:58:44.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 299
+            },
+            "in_reply_to_id": "2129598039841226889"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "4d4f09c54b0afbd99a56b42c4f0b2fc5cd4959b8",
+        "angle": "官方",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "2a09b1ac1336f560",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T21:00:42+08:00",
+      "title_zh": "拉胡尔·甘地：“拉达克发声了”，国大党横扫列城、卡吉尔地方选举",
+      "title_en": "Ladakh has spoken. Congress has won big across the Hill Development Councils, Leh Municipal Committee and Kargil Municipal Committee elections. This is the verdict of Ladakh's youth, the Gen Z who stood up for their land, their jobs and their identity, and were met with bullets and jail. PM Modi and",
+      "summary_zh": "国大党领袖拉胡尔·甘地宣布国大党在拉达克山地发展委员会、列城市政委员会和卡吉尔市政委员会选举中大胜，称这是曾“遭遇子弹和监狱”的拉达克Z世代青年的裁决，指责莫迪和BJP未兑现“第六附表”承诺。帖子获2.7万赞，评论区不少人反问：“这次没有‘偷选票’了？”",
+      "summary_en": "Ladakh has spoken.\n\nCongress has won big across the Hill Development Councils, Leh Municipal Committee and Kargil Municipal Committee elections.\n\nThis is the verdict of Ladakh's youth, the Gen Z who stood up for their land, their jobs and their identity, and were met with bullets and jail.\n\nPM Modi and BJP promised Ladakh the Sixth Schedule. They delivered broken promises, no jobs and no voice.\n\nTo every Congress worker and leader in Ladakh who knocked on every door and stood with the people through the hardest days: this victory is yours.\n\nThank you, Ladakh. We will stand with you until every promise is kept.",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/photo-1.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://x.com/RahulGandhi/status/2129561670150402524",
+      "translation_status": "ai",
+      "cluster_id": "2a09b1ac1336f560",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129561670150402524",
+        "lang": "en",
+        "text": "Ladakh has spoken.\n\nCongress has won big across the Hill Development Councils, Leh Municipal Committee and Kargil Municipal Committee elections.\n\nThis is the verdict of Ladakh's youth, the Gen Z who stood up for their land, their jobs and their identity, and were met with bullets and jail.\n\nPM Modi and BJP promised Ladakh the Sixth Schedule. They delivered broken promises, no jobs and no voice.\n\nTo every Congress worker and leader in Ladakh who knocked on every door and stood with the people through the hardest days: this victory is yours.\n\nThank you, Ladakh. We will stand with you until every promise is kept.",
+        "author": {
+          "name": "Rahul Gandhi",
+          "username": "RahulGandhi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2048691685794930688/AEEaltaE_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/avatar.jpg"
+        },
+        "created_at": "2026-12-06T13:00:42.000Z",
+        "public_metrics": {
+          "reply_count": 1461,
+          "repost_count": 6509,
+          "like_count": 26938,
+          "quote_count": 340,
+          "bookmark_count": 359,
+          "impression_count": 740553
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/photo-1.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/RahulGandhi/status/2129561670150402524",
+        "ytdlp_command": "yt-dlp https://x.com/RahulGandhi/status/2129561670150402524",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129567621209321691",
+            "author": {
+              "name": "Rizwan Ahmed",
+              "username": "RizwanahmadIND",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2124761310781214720/-ow74oLW_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/avatars/RizwanahmadIND.jpg"
+            },
+            "text": "@RahulGandhi Congress victory celebration 🔥🖐️ https://t.co/DebdQ9EQQD",
+            "created_at": "2026-12-06T13:24:21.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 8,
+              "like_count": 89,
+              "quote_count": 2,
+              "bookmark_count": 1,
+              "impression_count": 3113
+            },
+            "in_reply_to_id": "2129561670150402524"
+          },
+          {
+            "id": "2129566443482341793",
+            "author": {
+              "name": "𝐒𝐚𝐮𝐫𝐚𝐛𝐡 𝐑𝐚𝐢 • सौरभ राय 🇮🇳",
+              "username": "SaurabhRaii_",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2104311493739286528/hR4xSjjm_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/avatars/SaurabhRaii_.jpg"
+            },
+            "text": "@RahulGandhi Ab bas Congress ✊🏻\naur koi nahi!\n\nIf you want to fight the BJP, choose INC. \nAnything else is a wasting vote.",
+            "created_at": "2026-12-06T13:19:40.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 6,
+              "like_count": 80,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2283
+            },
+            "in_reply_to_id": "2129561670150402524"
+          },
+          {
+            "id": "2129568229437907040",
+            "author": {
+              "name": "Priyank Patel",
+              "username": "PriyanksMB",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2126998186338455552/ghkcL_bi_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/avatars/PriyanksMB.jpg"
+            },
+            "text": "@RahulGandhi Congratulation, this type election you deserve, but as a PM impossible to imagine. We want you stay on LOP.",
+            "created_at": "2026-12-06T13:26:46.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 24,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 1869
+            },
+            "in_reply_to_id": "2129561670150402524"
+          },
+          {
+            "id": "2129566427518779489",
+            "author": {
+              "name": "Garima𝕏",
+              "username": "Garima",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2117373285209968640/LyDTU8KW_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/avatars/Garima.jpg"
+            },
+            "text": "@RahulGandhi @nitesh_gup84386 Vote chori nahi hui because congress has won.",
+            "created_at": "2026-12-06T13:19:36.000Z",
+            "public_metrics": {
+              "reply_count": 2,
+              "repost_count": 1,
+              "like_count": 18,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 156
+            },
+            "in_reply_to_id": "2129561670150402524"
+          },
+          {
+            "id": "2129568282277765341",
+            "author": {
+              "name": "Rizwan Ahmed",
+              "username": "RizwanahmadIND",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2124761310781214720/-ow74oLW_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129561670150402524/avatars/RizwanahmadIND.jpg"
+            },
+            "text": "@RahulGandhi लद्दाख के 08 जिला परिषद के रिजल्ट : \n\nINC : 05\nIND : 02\nBJP : 01 https://t.co/CcxBdOJZL5",
+            "created_at": "2026-12-06T13:26:58.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 3,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 33
+            },
+            "in_reply_to_id": "2129561670150402524"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "45d6f7007d7f38ca8616ddd5b84c8f3b2098f8fd",
+        "angle": "官方",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "c0cdbc4c6af802c1",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T20:00:11+08:00",
+      "title_zh": "莫迪在马杜赖坐直升机“空中参拜”蒂鲁帕兰昆德拉姆山顶神灯柱",
+      "title_en": "A deeply moving and divine experience in Madurai! Had the opportunity to have an aerial Darshan of the sacred Deepathoon atop Thirupparankundram Hill. The spiritual splendour of Thirupparankundram and the boundless devotion of the Tamil people are a source of inspiration for the entire nation. May t",
+      "summary_zh": "印度总理莫迪访问泰米尔纳德邦马杜赖，发帖称乘机从空中“瞻仰”蒂鲁帕兰昆德拉姆山顶的神圣灯柱（Deepathoon），称赞泰米尔人民对穆鲁甘神的虔诚。该灯柱点灯问题近期在当地引发争议，帖子获2.7万赞、74万次浏览，评论区支持与“作秀”批评两极分化。",
+      "summary_en": "A deeply moving and divine experience in Madurai!\n\nHad the opportunity to have an aerial Darshan of the sacred Deepathoon atop Thirupparankundram Hill. \n\nThe spiritual splendour of Thirupparankundram and the boundless devotion of the Tamil people are a source of inspiration for the entire nation.\n\nMay the divine light of Lord Murugan forever illuminate our land!",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/photo-1.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "军事政治",
+        "婚俗宗教"
+      ],
+      "url": "https://x.com/narendramodi/status/2129546440099987695",
+      "translation_status": "ai",
+      "cluster_id": "c0cdbc4c6af802c1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129546440099987695",
+        "lang": "en",
+        "text": "A deeply moving and divine experience in Madurai!\n\nHad the opportunity to have an aerial Darshan of the sacred Deepathoon atop Thirupparankundram Hill. \n\nThe spiritual splendour of Thirupparankundram and the boundless devotion of the Tamil people are a source of inspiration for the entire nation.\n\nMay the divine light of Lord Murugan forever illuminate our land!",
+        "author": {
+          "name": "Narendra Modi",
+          "username": "narendramodi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2090480155240378368/suu43duO_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/avatar.jpg"
+        },
+        "created_at": "2026-12-06T12:00:11.000Z",
+        "public_metrics": {
+          "reply_count": 696,
+          "repost_count": 5108,
+          "like_count": 27076,
+          "quote_count": 191,
+          "bookmark_count": 276,
+          "impression_count": 742944
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/photo-1.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/photo-2.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/photo-3.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/photo-4.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/narendramodi/status/2129546440099987695",
+        "ytdlp_command": "yt-dlp https://x.com/narendramodi/status/2129546440099987695",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129554582665826374",
+            "author": {
+              "name": "Sumita Shrivastava",
+              "username": "Sumita327",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1627619813437870082/0ur33k2y_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/avatars/Sumita327.jpg"
+            },
+            "text": "@narendramodi Image of the Day! Om Murugan! 🙏🚩 https://t.co/wbh4wNJNM0",
+            "created_at": "2026-12-06T12:32:32.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 1,
+              "like_count": 50,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1849
+            },
+            "in_reply_to_id": "2129546440099987695"
+          },
+          {
+            "id": "2129557061314961570",
+            "author": {
+              "name": "Santhosh",
+              "username": "SanthoshNanban",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2049012346941792256/5gQcraEd_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/avatars/SanthoshNanban.jpg"
+            },
+            "text": "@narendramodi Please learn from #ThalapathyVijay on how to respect Tamil Gods.\n\nNo one is above god. \n\nGet ready to face the wrath of God. https://t.co/PmVnZMjUrm",
+            "created_at": "2026-12-06T12:42:23.000Z",
+            "public_metrics": {
+              "reply_count": 2,
+              "repost_count": 5,
+              "like_count": 32,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 1232
+            },
+            "in_reply_to_id": "2129546440099987695"
+          },
+          {
+            "id": "2129558456063652276",
+            "author": {
+              "name": "Anunay Tewari",
+              "username": "anunaytewari7",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2120145238920683520/KGjiUe7K_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/avatars/anunaytewari7.jpg"
+            },
+            "text": "@narendramodi Standing like a true Sanatani 🔥 https://t.co/PaChKPhPrS",
+            "created_at": "2026-12-06T12:47:55.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 26,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 1025
+            },
+            "in_reply_to_id": "2129546440099987695"
+          },
+          {
+            "id": "2129558309321728035",
+            "author": {
+              "name": "Heritage Girl",
+              "username": "HeritageGirl7",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2067781789326950400/MXTeBhyk_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/avatars/HeritageGirl7.jpg"
+            },
+            "text": "@narendramodi Best Pic of the Day ❤️ https://t.co/RatE3Y9edF",
+            "created_at": "2026-12-06T12:47:20.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 18,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 982
+            },
+            "in_reply_to_id": "2129546440099987695"
+          },
+          {
+            "id": "2129555807096484063",
+            "author": {
+              "name": "Truth Never Fails 2",
+              "username": "RealIndian3682",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2033962033688072192/YD0pbiE8_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129546440099987695/avatars/RealIndian3682.jpg"
+            },
+            "text": "@narendramodi #GoBackModi\n\nTotally unfortunate move by PM \n\nPM should be common to 140 cr Indians and not to do dividing politics \n\nCoward spineless #Tvk govt\nIrresponsible CM #Vijay\nBackstabber #Congress \nDeviated #DMK \nSurrendered #ADMK \nFacist #BJP \nUseless alliances\n\nPoor Tamilnadu",
+            "created_at": "2026-12-06T12:37:24.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 3,
+              "like_count": 17,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 1103
+            },
+            "in_reply_to_id": "2129546440099987695"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "261347b8f8e80a3f861287488d8cd0651bfe9653",
+        "angle": "官方",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "f0c7a2560d00d342",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T17:52:42+08:00",
+      "title_zh": "石油部长普里在家办“脱贫5亿人”庆祝会，请来加油工和煤气配送员",
+      "title_en": "बदलती ज़िंदगी, संवरता भारत! 🇮🇳 कल अपने आवास पर आयोजित इस विशेष कार्यक्रम में देश के 50 करोड़ लोगों के गरीबी से बाहर आने की उपलब्धि को उत्सव के रूप में मनाया। प्रधानमंत्री श्री @narendramodi जी की योजनाओं के लाभार्थियों से संवाद बेहद खास रहा। उज्ज्वला योजना की लाभार्थी बहनों से लेकर पेट्रोल पंप पर ईं",
+      "summary_zh": "印度石油与天然气部长哈迪普·辛格·普里发布视频，称在自己官邸举办特别活动，庆祝“5亿印度人脱离贫困”，并与莫迪政府各项计划的受益者交流，包括乌贾瓦拉免费煤气计划的女性受益者、加油站加油员和上门送LPG钢瓶的“能源战士”。评论区大量点赞，也有人反问“油价这么贵怎么脱贫”。",
+      "summary_en": "बदलती ज़िंदगी, संवरता भारत! 🇮🇳\n\nकल अपने आवास पर आयोजित इस विशेष कार्यक्रम में देश के 50 करोड़ लोगों के गरीबी से बाहर आने की उपलब्धि को उत्सव के रूप में मनाया।\n\nप्रधानमंत्री श्री @narendramodi जी की योजनाओं के लाभार्थियों से संवाद बेहद खास रहा। उज्ज्वला योजना की लाभार्थी बहनों से लेकर पेट्रोल पंप पर ईंधन भरने वाले और घर-घर LPG सिलेंडर पहुँचाने वाले #EnergySoldier तक, हर किसी के अनुभव में बदलते भारत की एक नई तस्वीर देखने को मिली।\n@PMOIndia @PetroleumMin @girirajsinghbjp @ianuragthakur @savitrii4bjp @mssirsa @SandhuTaranjitS @LtGovDelhi \n#BadaltiZindagiSanwartaBharat",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/video-thumb.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "军事政治",
+        "商业套路"
+      ],
+      "url": "https://x.com/HardeepSPuri/status/2129514361022783790",
+      "translation_status": "ai",
+      "cluster_id": "f0c7a2560d00d342",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129514361022783790",
+        "lang": "hi",
+        "text": "बदलती ज़िंदगी, संवरता भारत! 🇮🇳\n\nकल अपने आवास पर आयोजित इस विशेष कार्यक्रम में देश के 50 करोड़ लोगों के गरीबी से बाहर आने की उपलब्धि को उत्सव के रूप में मनाया।\n\nप्रधानमंत्री श्री @narendramodi जी की योजनाओं के लाभार्थियों से संवाद बेहद खास रहा। उज्ज्वला योजना की लाभार्थी बहनों से लेकर पेट्रोल पंप पर ईंधन भरने वाले और घर-घर LPG सिलेंडर पहुँचाने वाले #EnergySoldier तक, हर किसी के अनुभव में बदलते भारत की एक नई तस्वीर देखने को मिली।\n@PMOIndia @PetroleumMin @girirajsinghbjp @ianuragthakur @savitrii4bjp @mssirsa @SandhuTaranjitS @LtGovDelhi \n#BadaltiZindagiSanwartaBharat",
+        "author": {
+          "name": "Hardeep Singh Puri",
+          "username": "HardeepSPuri",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2055490616612810752/O51z3wfc_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/avatar.jpg"
+        },
+        "created_at": "2026-12-06T09:52:42.000Z",
+        "public_metrics": {
+          "reply_count": 32,
+          "repost_count": 470,
+          "like_count": 515,
+          "quote_count": 10,
+          "bookmark_count": 9,
+          "impression_count": 15224
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2129510414765731840/vid/avc1/1080x1920/NfXkYT6RraG1kO9p.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-07T06:39:00+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/HardeepSPuri/status/2129514361022783790",
+        "ytdlp_command": "yt-dlp https://x.com/HardeepSPuri/status/2129514361022783790",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129570878191182195",
+            "author": {
+              "name": "Karan Dubey",
+              "username": "dubeykaranji",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1697916712316989440/yJG5NXTP_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/avatars/dubeykaranji.jpg"
+            },
+            "text": "@HardeepSPuri @narendramodi listening directly to citizens instead of sitting in closed rooms sets a great example.jai hind sir",
+            "created_at": "2026-12-06T13:37:17.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 3,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 34
+            },
+            "in_reply_to_id": "2129514361022783790"
+          },
+          {
+            "id": "2129570467602424043",
+            "author": {
+              "name": "Amit Dwivedi",
+              "username": "bjpamitdwivedi",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1084680788027662336/IQVYHoBG_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/avatars/bjpamitdwivedi.jpg"
+            },
+            "text": "@HardeepSPuri @narendramodi while major economies struggled with energy bills indian households stayed protected",
+            "created_at": "2026-12-06T13:35:39.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 3,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 31
+            },
+            "in_reply_to_id": "2129514361022783790"
+          },
+          {
+            "id": "2129573807090540686",
+            "author": {
+              "name": "Nitin Singh",
+              "username": "TheSambit_IND",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1697926721960587264/GKlycBsH_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/avatars/TheSambit_IND.jpg"
+            },
+            "text": "@HardeepSPuri @narendramodi बड़े मंचों पर भाषण तो सब देते हैं पर अपने आवास पर उज्ज्वला लाभार्थी बहनों और पंप कर्मचारियों को बुलाकर उनके अनुभव सुनना बताता है कि प्रधानमंत्री मोदी की योजनाएं सच में जमीन पर जीवन बदल रही हैं",
+            "created_at": "2026-12-06T13:48:55.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 53
+            },
+            "in_reply_to_id": "2129514361022783790"
+          },
+          {
+            "id": "2129553907647123501",
+            "author": {
+              "name": "S!D",
+              "username": "s4sids",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2047714991508488192/d-BGlq2w_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129514361022783790/avatars/s4sids.jpg"
+            },
+            "text": "@HardeepSPuri @narendramodi Itna mehnga petrol hai toh dryout kaise hoga? Aur sahab ne bhi toh kam petrol use karne bola hai. #JaiHind",
+            "created_at": "2026-12-06T12:29:51.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 54
+            },
+            "in_reply_to_id": "2129514361022783790"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "1435dd6146282539d7d52a18db6de76777b10ad5",
+        "angle": "官方",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "dc25a4cd3f1898fa",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T17:47:01+08:00",
+      "title_zh": "莫迪在蒂鲁帕蒂全国警察总监会议划重点：各邦做十年警务现代化路线图",
+      "title_en": "What happens when India’s top police leadership gets together to brainstorm on critical issues of internal security? We have an insightful exchange of ideas and perspectives that will strengthen our internal security apparatus. Here are the highlights of my thoughts at the DGP-IGP Conference in Tiru",
+      "summary_zh": "莫迪在安得拉邦蒂鲁帕蒂举行的全国DGP-IGP（警察总监）会议上提出八点要求：各邦制定十年现代警务路线图、跨邦协同打击诈骗、把追回受害者钱款列为优先、改善机场和火车站人群管理、扩充旅游警察并制定大型演出赛事安全清单、巩固打击毛派成果、及早识别伪造证件、从打击贩毒和保护青少年两头禁毒。",
+      "summary_en": "What happens when India’s top police leadership gets together to brainstorm on critical issues of internal security?   We have an insightful exchange of ideas and perspectives that will strengthen our internal security apparatus. \n\nHere are the highlights of my thoughts at the DGP-IGP Conference in Tirupati:\n\nBuild the police force a Viksit Bharat needs. I urged every state to draw up a ten-year roadmap for modern policing. \n\nWork across state and departmental boundaries. Because fraud crosses state lines. Police coordination must do the same. \n\nMake economic security a policing priority. Train officers to trace digital payments and follow the money. Catching fraudsters is only half the job. Returning victims’ money must be a priority. \n\nKeep pace with how India travels. Improve crowd management at airports and railway stations. \n\nMake tourism and live events safer. Expand trained tourist police units. Draw up a standard safety checklist for major concerts and sporting events. \n\nBuild on the gains against Maoist violence. I saluted the courage and sacrifice of our police personnel and called for continued vigilance. \n\nDetect document fraud early. Look for patterns across cases, share alerts between states and strengthen verification in border and sensitive districts. \n\nFight drugs on two fronts. Act firmly against traffickers and do more to keep children and young people away from drugs.",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/photo-1.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "url": "https://x.com/narendramodi/status/2129512931536884026",
+      "translation_status": "ai",
+      "cluster_id": "dc25a4cd3f1898fa",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129512931536884026",
+        "lang": "en",
+        "text": "What happens when India’s top police leadership gets together to brainstorm on critical issues of internal security?   We have an insightful exchange of ideas and perspectives that will strengthen our internal security apparatus. \n\nHere are the highlights of my thoughts at the DGP-IGP Conference in Tirupati:\n\nBuild the police force a Viksit Bharat needs. I urged every state to draw up a ten-year roadmap for modern policing. \n\nWork across state and departmental boundaries. Because fraud crosses state lines. Police coordination must do the same. \n\nMake economic security a policing priority. Train officers to trace digital payments and follow the money. Catching fraudsters is only half the job. Returning victims’ money must be a priority. \n\nKeep pace with how India travels. Improve crowd management at airports and railway stations. \n\nMake tourism and live events safer. Expand trained tourist police units. Draw up a standard safety checklist for major concerts and sporting events. \n\nBuild on the gains against Maoist violence. I saluted the courage and sacrifice of our police personnel and called for continued vigilance. \n\nDetect document fraud early. Look for patterns across cases, share alerts between states and strengthen verification in border and sensitive districts. \n\nFight drugs on two fronts. Act firmly against traffickers and do more to keep children and young people away from drugs.",
+        "author": {
+          "name": "Narendra Modi",
+          "username": "narendramodi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2090480155240378368/suu43duO_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/avatar.jpg"
+        },
+        "created_at": "2026-12-06T09:47:01.000Z",
+        "public_metrics": {
+          "reply_count": 227,
+          "repost_count": 1439,
+          "like_count": 5974,
+          "quote_count": 33,
+          "bookmark_count": 77,
+          "impression_count": 337611
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/photo-1.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/photo-2.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/photo-3.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/photo-4.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/narendramodi/status/2129512931536884026",
+        "ytdlp_command": "yt-dlp https://x.com/narendramodi/status/2129512931536884026",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129522161862000898",
+            "author": {
+              "name": "Akash Karkala",
+              "username": "Akash100Karkala",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2126750986631094272/ASs0B2qJ_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/avatars/Akash100Karkala.jpg"
+            },
+            "text": "@narendramodi Modernizing policing requires embedding AI & cybersecurity into daily SOPs. Real-time digital money-trail mapping, automated anomaly detection & interoperable state databases with unified cyber-defense workflows will empower forces to preempt threats & solve cases faster.",
+            "created_at": "2026-12-06T10:23:42.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 9
+            },
+            "in_reply_to_id": "2129512931536884026"
+          },
+          {
+            "id": "2129522831449043065",
+            "author": {
+              "name": "KailashGWagh 🇮🇳",
+              "username": "KailashGWagh",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1840813405831380993/4IFOZbaT_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/avatars/KailashGWagh.jpg"
+            },
+            "text": "@narendramodi Excellent vision, Dear PradhanSevak ji. \n\nA 10-year modern policing roadmap, seamless inter-state coordination, treating economic offences with the same seriousness as traditional crime and stronger tourist & crowd management, these are exactly the reforms needed for a secure",
+            "created_at": "2026-12-06T10:26:22.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 91
+            },
+            "in_reply_to_id": "2129512931536884026"
+          },
+          {
+            "id": "2129522220875857935",
+            "author": {
+              "name": "The Young Capitalist",
+              "username": "yngcapitalist_",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2100578296421625856/Xmdya-un_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/avatars/yngcapitalist_.jpg"
+            },
+            "text": "@narendramodi take some rest on sunday modi uncle",
+            "created_at": "2026-12-06T10:23:56.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 57
+            },
+            "in_reply_to_id": "2129512931536884026"
+          },
+          {
+            "id": "2129519595631554604",
+            "author": {
+              "name": "InsomniaLK",
+              "username": "InsomniaLK",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2084263052762095616/3jVOPoXH_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129512931536884026/avatars/InsomniaLK.jpg"
+            },
+            "text": "@narendramodi That’s a heavy lineup. Hope those insightful exchanges actually translate into action on the ground for your folks.",
+            "created_at": "2026-12-06T10:13:30.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 1
+            },
+            "in_reply_to_id": "2129512931536884026"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "ebacafb7030f34d9157ee591c240b736ffaa2e0b",
+        "angle": "官方",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "a67ef58441be1a17",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T17:14:37+08:00",
+      "title_zh": "印度网红博主为流量把爷爷推进水里，镜头还一直没停",
+      "title_en": "Youtuber Saurabh Joshi pushed his grandfather over in his pursuit of content, making him fall into the water. yet he still didn't stop filming. https://t.co/EwkI14L5lp",
+      "summary_zh": "印度知名YouTube博主索拉布·乔希（Saurabh Joshi）一段视频引发众怒：为了拍内容，老人被推倒跌进水中，拍摄却全程没停。据Ghar Ke Kalesh后续帖子，推人的是他弟弟，乔希已道歉但视频仍挂在频道上。原帖获4812赞、32万次浏览，网友质疑“到底谁在看他”。",
+      "summary_en": "Youtuber Saurabh Joshi pushed his grandfather over in his pursuit of content, making him fall into the water.\n\nyet he still didn't stop filming. https://t.co/EwkI14L5lp",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/video-thumb.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://x.com/gharkekalesh/status/2129504777906319867",
+      "translation_status": "ai",
+      "cluster_id": "a67ef58441be1a17",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129504777906319867",
+        "lang": "en",
+        "text": "Youtuber Saurabh Joshi pushed his grandfather over in his pursuit of content, making him fall into the water.\n\nyet he still didn't stop filming. https://t.co/EwkI14L5lp",
+        "author": {
+          "name": "Ghar Ke Kalesh",
+          "username": "gharkekalesh",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/1776530035194945536/7qkAWFEf_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/avatar.jpg"
+        },
+        "created_at": "2026-12-06T09:14:37.000Z",
+        "public_metrics": {
+          "reply_count": 200,
+          "repost_count": 392,
+          "like_count": 4812,
+          "quote_count": 64,
+          "bookmark_count": 445,
+          "impression_count": 324140
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2129446985073881091/vid/avc1/1080x608/1T_1YJhdai3U8q0p.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-07T06:39:03+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/gharkekalesh/status/2129504777906319867",
+        "ytdlp_command": "yt-dlp https://x.com/gharkekalesh/status/2129504777906319867",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129522474186575983",
+            "author": {
+              "name": "Ricky Views",
+              "username": "rickyviews",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2046431043344121856/3MY8d7Mp_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/avatars/rickyviews.jpg"
+            },
+            "text": "@gharkekalesh Still wondering who watches this guy. Heard a lot about him. What exactly he does?",
+            "created_at": "2026-12-06T10:24:57.000Z",
+            "public_metrics": {
+              "reply_count": 2,
+              "repost_count": 0,
+              "like_count": 57,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 6999
+            },
+            "in_reply_to_id": "2129504777906319867"
+          },
+          {
+            "id": "2129520512619757880",
+            "author": {
+              "name": "Kartik 😼 🇮🇳🚩",
+              "username": "_Muffin_Men",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2088922062379417600/DCamgiPd_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/avatars/_Muffin_Men.jpg"
+            },
+            "text": "@gharkekalesh Dada ko maut ke ghar utarne ki tyaari puri thi. 😭🤣🤣🤣🤣",
+            "created_at": "2026-12-06T10:17:09.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 6,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 2270
+            },
+            "in_reply_to_id": "2129504777906319867"
+          },
+          {
+            "id": "2129520478763266344",
+            "author": {
+              "name": "Odysseus",
+              "username": "Odysseusdfk",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2111153185893371904/d-sLfh2f_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/avatars/Odysseusdfk.jpg"
+            },
+            "text": "@gharkekalesh I got this guy ,when he was trying to spread false news against e20 by taking money",
+            "created_at": "2026-12-06T10:17:01.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 6
+            },
+            "in_reply_to_id": "2129504777906319867"
+          },
+          {
+            "id": "2129519161059443027",
+            "author": {
+              "name": "Aman_",
+              "username": "AmanAwasth77335",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1679727462337372161/qo5udBMh_normal.png",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/avatars/AmanAwasth77335.jpg"
+            },
+            "text": "@gharkekalesh This is pathetic",
+            "created_at": "2026-12-06T10:11:47.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 89
+            },
+            "in_reply_to_id": "2129504777906319867"
+          },
+          {
+            "id": "2129523569554235820",
+            "author": {
+              "name": "Krrish 4",
+              "username": "HrithikFans2000",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2113117153838940160/djUF0MdO_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129504777906319867/avatars/HrithikFans2000.jpg"
+            },
+            "text": "@gharkekalesh Galat kiya Sourabh ne, accha hua kuch nahi hua Dadaji ko. Woh kitne acche hai bhai. Yeh video dekhkar pakka maar khayega Sourabh apni mummy se",
+            "created_at": "2026-12-06T10:29:18.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 0,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 60
+            },
+            "in_reply_to_id": "2129504777906319867"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "7c14fe00e94b34c79516a4000bd59d4df0021a98",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "5c785b633184030f",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T14:28:34+08:00",
+      "title_zh": "莫迪学Spotify发“2026年度回顾”：18张图，“单曲循环”只有“印度优先”",
+      "title_en": "2026 Wrapped. The constant track…India First. 🇮🇳 https://t.co/xSpib8gOUk",
+      "summary_zh": "莫迪仿照Spotify年终歌单格式发布“2026 Wrapped”，一次贴出18张图总结全年施政，配文称“循环播放的始终是：印度优先”。帖子获4.2万赞、177万次浏览，评论区有人叫好，也有人吐槽“抄Spotify创意”、建议政府网站也照这个水平设计。",
+      "summary_en": "2026 Wrapped. \n\nThe constant track…India First. 🇮🇳 https://t.co/xSpib8gOUk",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-1.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://x.com/narendramodi/status/2129462987987812717",
+      "translation_status": "ai",
+      "cluster_id": "5c785b633184030f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129462987987812717",
+        "lang": "en",
+        "text": "2026 Wrapped. \n\nThe constant track…India First. 🇮🇳 https://t.co/xSpib8gOUk",
+        "author": {
+          "name": "Narendra Modi",
+          "username": "narendramodi",
+          "verified": true,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2090480155240378368/suu43duO_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/avatar.jpg"
+        },
+        "created_at": "2026-12-06T06:28:34.000Z",
+        "public_metrics": {
+          "reply_count": 842,
+          "repost_count": 7536,
+          "like_count": 42170,
+          "quote_count": 885,
+          "bookmark_count": 2213,
+          "impression_count": 1775942
+        },
+        "photos": [
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-1.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-2.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-3.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-4.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-5.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-6.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-7.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-8.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-9.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-10.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-11.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-12.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-13.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-14.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-15.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-16.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-17.jpg",
+          "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/photo-18.jpg"
+        ],
+        "video_thumbnail": null,
+        "has_video": false,
+        "video_url": null,
+        "video_url_resolved_at": null,
+        "video_url_source": null,
+        "video_url_note": null,
+        "post_url": "https://x.com/narendramodi/status/2129462987987812717",
+        "ytdlp_command": "yt-dlp https://x.com/narendramodi/status/2129462987987812717",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [
+          {
+            "id": "2129478018695414034",
+            "author": {
+              "name": "Gobi",
+              "username": "GobiSago",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2089605530096398336/FHeqDdyV_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/avatars/GobiSago.jpg"
+            },
+            "text": "@narendramodi Communal division first, public welfare later. https://t.co/AVuNC1L86y",
+            "created_at": "2026-12-06T07:28:18.000Z",
+            "public_metrics": {
+              "reply_count": 1,
+              "repost_count": 4,
+              "like_count": 51,
+              "quote_count": 0,
+              "bookmark_count": 2,
+              "impression_count": 2988
+            },
+            "in_reply_to_id": "2129462987987812717"
+          },
+          {
+            "id": "2129478260216250372",
+            "author": {
+              "name": "Ganeshan",
+              "username": "ganeshan_iyer",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/2104130858852745217/Sg35R64R_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/avatars/ganeshan_iyer.jpg"
+            },
+            "text": "@narendramodi Democracy - Defeated through SIR and delimitation bill horse trading.\n\nJustice - Denied. Ankita Bhandari murder accused made Governor.\n\nEconomy - Destroyed. Nifty unable to cross 26k.\n\nTrees & Ecosystem - Demolished for random projects.\n\nSovereignty - Doomed. US makes us dance.",
+            "created_at": "2026-12-06T07:29:15.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 3,
+              "quote_count": 0,
+              "bookmark_count": 1,
+              "impression_count": 87
+            },
+            "in_reply_to_id": "2129462987987812717"
+          },
+          {
+            "id": "2129478445801578705",
+            "author": {
+              "name": "स्वदेश",
+              "username": "Adarshrajputts",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1932904482737987584/3Hdj23zh_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/avatars/Adarshrajputts.jpg"
+            },
+            "text": "@narendramodi Sir ji govt websites bhi aise hi design krdo...",
+            "created_at": "2026-12-06T07:29:59.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 2,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 20
+            },
+            "in_reply_to_id": "2129462987987812717"
+          },
+          {
+            "id": "2129477919273627757",
+            "author": {
+              "name": "nikhilkhatri19",
+              "username": "nikskhatri19",
+              "verified": false,
+              "avatar_source_url": "https://pbs.twimg.com/profile_images/1925262245702909952/QZZs-B4h_normal.jpg",
+              "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129462987987812717/avatars/nikskhatri19.jpg"
+            },
+            "text": "@narendramodi Spotify Wrapped shows your top artist. This one shows the top priority, and it's the same answer 12 years running. Meanwhile the Opposition's 2026 Wrapped: 'EVM, EVM, delimitation, EVM.' #2026Wrapped #IndiaFirst",
+            "created_at": "2026-12-06T07:27:54.000Z",
+            "public_metrics": {
+              "reply_count": 0,
+              "repost_count": 0,
+              "like_count": 1,
+              "quote_count": 0,
+              "bookmark_count": 0,
+              "impression_count": 4
+            },
+            "in_reply_to_id": "2129462987987812717"
+          }
+        ],
+        "replies_omitted": 0,
+        "content_sha": "09fae88addf04d201e5e1c9fed1ff7e0357daa5e",
+        "angle": "官方",
+        "angle_source": "inbox"
+      }
+    },
+    {
+      "id": "0e56de329344751b",
+      "date": "2026-12-06",
+      "published_at": "2026-12-06T13:49:09+08:00",
+      "title_zh": "比哈尔20多名乘客挤进火车头反锁车门，连司机都进不去",
+      "title_en": "A shocking incident has come to light at a railway station in Bihar, where 20 to 30 passengers entered the train's engine and locked the gate from inside. Surprisingly, the passengers also did not let the locomotive pilot enter the engine. https://t.co/d1N6ZOjXHu",
+      "summary_zh": "比哈尔邦一座火车站发生离奇一幕：二三十名乘客挤进列车机车驾驶室，从里面把门反锁，连火车司机都被挡在外面进不去。据多家印度媒体报道，乘客是因车厢没座才钻进机车，后被铁路警察逐个带离。视频约51秒。",
+      "summary_en": "A shocking incident has come to light at a railway station in Bihar, where 20 to 30 passengers entered the train's engine and locked the gate from inside. Surprisingly, the passengers also did not let the locomotive pilot enter the engine. https://t.co/d1N6ZOjXHu",
+      "image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129453069104759279/video-thumb.jpg",
+      "source": "X",
+      "region": "印度",
+      "tags": [
+        "交通火车",
+        "奇人奇事"
+      ],
+      "url": "https://x.com/BeenuKumari5/status/2129453069104759279",
+      "translation_status": "ai",
+      "cluster_id": "0e56de329344751b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null,
+      "kind": "x",
+      "x": {
+        "post_id": "2129453069104759279",
+        "lang": "en",
+        "text": "A shocking incident has come to light at a railway station in Bihar, where 20 to 30 passengers entered the train's engine and locked the gate from inside. Surprisingly, the passengers also did not let the locomotive pilot enter the engine. https://t.co/d1N6ZOjXHu",
+        "author": {
+          "name": "Beenu",
+          "username": "BeenuKumari5",
+          "verified": false,
+          "avatar_source_url": "https://pbs.twimg.com/profile_images/2126871061635756032/G0hcsqJe_normal.jpg",
+          "avatar_url": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129453069104759279/avatar.jpg"
+        },
+        "created_at": "2026-12-06T05:49:09.000Z",
+        "public_metrics": {
+          "reply_count": 1,
+          "repost_count": 2,
+          "like_count": 5,
+          "quote_count": 0,
+          "bookmark_count": 0,
+          "impression_count": 195
+        },
+        "photos": [],
+        "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129453069104759279/video-thumb.jpg",
+        "has_video": true,
+        "video_url": "https://video.twimg.com/amplify_video/2129452868289904640/vid/avc1/720x900/ELZtqeq47Lp4koXi.mp4?tag=29",
+        "video_url_resolved_at": "2026-12-07T06:39:05+08:00",
+        "video_url_source": "yt-dlp",
+        "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
+        "post_url": "https://x.com/BeenuKumari5/status/2129453069104759279",
+        "ytdlp_command": "yt-dlp https://x.com/BeenuKumari5/status/2129453069104759279",
+        "comments_image": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129453069104759279/comments.png",
+        "comments_image_note": "根据真实回复渲染的评论区，不是 X 的截图。",
+        "replies": [],
+        "replies_omitted": 0,
+        "content_sha": "d99521e34f39a0683d8060b9d898650f8ee36cc5",
+        "angle": "离谱",
+        "angle_source": "inbox"
+      }
+    },
     {
       "id": "60dafef46aedbfef",
       "date": "2026-12-06",
@@ -512,7 +1916,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129210557865898289/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129210448700706817/vid/avc1/1280x720/WJkF9olvhGFUZww3.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:59+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:31+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/kharge/status/2129210557865898289",
@@ -681,7 +2085,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129205840800604343/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129205791697829888/vid/avc1/576x1024/V9BtAhyAvzlFoKgM.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:51+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:29+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/SupriyaShrinate/status/2129205840800604343",
@@ -914,7 +2318,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129200137050451977/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129200081937346561/vid/avc1/720x1280/a02rPlgWUr6FfGtF.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:41:09+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:33+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/mandate2049/status/2129200137050451977",
@@ -996,7 +2400,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129193801533247777/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129187277347921920/vid/avc1/1920x1080/94oEIRUGvuQNDvBU.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:41+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:26+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/RahulGandhi/status/2129193801533247777",
@@ -1227,7 +2631,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129184025550237845/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129166853171744768/vid/avc1/720x1280/V5wa1Hz1Lutj6Gkk.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:41:03+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:32+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/Rainmaker1973/status/2129184025550237845",
@@ -1809,7 +3213,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129147323649601932/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129147245081853952/vid/avc1/1080x1920/h_oq1JAJ3zasC-b9.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:48+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:28+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/AshwiniVaishnaw/status/2129147323649601932",
@@ -2281,7 +3685,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129122350767456559/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129106711613222912/vid/avc1/720x1280/CPEmaH0iTKIaMINK.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:41:06+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:33+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/Indian_Analyzer/status/2129122350767456559",
@@ -2470,7 +3874,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129118538803917133/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129118467773325312/vid/avc1/1280x720/I3wZmapTxrqVo7IR.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:54+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:29+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/PiyushGoyal/status/2129118538803917133",
@@ -3119,7 +4523,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129074946001580411/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129074877642776576/vid/avc1/1080x1012/eNFo2DA6oLCfmJiV.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:45+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:27+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/KirenRijiju/status/2129074946001580411",
@@ -3459,7 +4863,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2129055852296307067/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2129055779823185920/vid/avc1/946x1080/glfms14BHstZnDfA.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:57+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:30+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/KirenRijiju/status/2129055852296307067",
@@ -4679,7 +6083,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128834443699957881/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128824464171491328/vid/avc1/1920x1080/V98nNc4JSy26oMSL.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:26+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:24+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/INCIndia/status/2128834443699957881",
@@ -5255,7 +6659,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128819709952889227/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128819502137946112/vid/avc1/1078x588/IrL9D1eXdT_sQI-n.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:27+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:25+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/Banglar_Tintin/status/2128819709952889227",
@@ -6965,7 +8369,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128736377911283765/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128735168492134400/vid/avc1/1920x1080/uPPIsm870kCcFBh9.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:28+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:26+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/republic/status/2128736377911283765",
@@ -8491,7 +9895,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128580920630480989/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128580340545679360/vid/avc1/2124x3840/tnV6rwupgubyfRk0.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:26+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:24+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/KaptanHindustan/status/2128580920630480989",
@@ -8573,7 +9977,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128567330615812365/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127734303882940416/vid/avc1/464x832/AXObCjBLYF2C720P.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:22+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:20+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/KirenRijiju/status/2128567330615812365",
@@ -8825,7 +10229,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128527243257458892/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128527025631789056/vid/avc1/1920x1080/h7totDRaPieMYzC7.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:21+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:19+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/AmitShah/status/2128527243257458892",
@@ -9335,7 +10739,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128511572427559214/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128497597568688128/vid/avc1/1920x1080/EesqSX0ZjQsTg-dT.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:20+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:19+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/RahulGandhi/status/2128511572427559214",
@@ -9611,7 +11015,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128497887361536456/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128497713469927424/vid/avc1/1080x1920/KpRuZ_lE4D9cINad.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:24+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:22+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/_whatsinthenews/status/2128497887361536456",
@@ -10065,7 +11469,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128469157939397054/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128468967861997568/vid/avc1/1080x1920/EugCBeMwq3v0QhGJ.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:25+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:23+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/TheHWChannel/status/2128469157939397054",
@@ -11046,7 +12450,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128424655858098639/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128424601474805760/vid/avc1/2340x1080/dsHAXZifLtisaljH.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:23+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:21+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/Shehzad_Ind/status/2128424655858098639",
@@ -12071,7 +13475,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128377514548687130/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128377492201484288/vid/avc1/1180x676/5kE2xEFyyLjJkImZ.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:23+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:21+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/NewsAlgebraIND/status/2128377514548687130",
@@ -13188,7 +14592,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128185540055122249/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128182516079292416/vid/avc1/576x1024/df8vdjX9d9eMnyF4.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:18+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:15+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/yadavakhilesh/status/2128185540055122249",
@@ -13462,7 +14866,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128163010925805803/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128161294209761280/vid/avc1/1920x1080/IB_N2N4jqOl4giH2.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:17+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:15+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/AmitShah/status/2128163010925805803",
@@ -13780,7 +15184,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128146170908471332/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128088171342962688/vid/avc1/720x1280/pnyffPJGdgp8D0UZ.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:16+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:14+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/SupriyaShrinate/status/2128146170908471332",
@@ -14366,7 +15770,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128112272040132926/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128112243305066496/vid/avc1/720x912/3_HEsgX2HxUMEygZ.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:18+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:16+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/VijayStrongIn/status/2128112272040132926",
@@ -14838,7 +16242,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128098694247670042/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127979573887528960/vid/avc1/1280x720/NWd6ZUJpH3upt-GA.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:14+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:12+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/RahulGandhi/status/2128098694247670042",
@@ -15575,7 +16979,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128063493723111599/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128061621142491136/vid/avc1/1080x1920/9Fx0yqqoNPnq1q_q.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:19+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:17+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/GDNonline/status/2128063493723111599",
@@ -15746,7 +17150,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2128055320534483080/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2128046613549527040/vid/avc1/1080x1350/ig0WR2T9L-IM8pQW.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:20+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:18+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/alestiklalen/status/2128055320534483080",
@@ -17644,7 +19048,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127945848332107982/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127936183414173696/vid/avc1/1920x1080/3adLsAhcDcdlww8A.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:15+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:13+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/narendramodi/status/2127945848332107982",
@@ -17854,7 +19258,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127935782773985665/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127881244222611456/vid/avc1/1080x1920/BiC5exTV2RLHb77S.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:15+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:12+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/mkstalin/status/2127935782773985665",
@@ -18129,7 +19533,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127823277431353532/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127823221663907840/vid/avc1/1280x720/fWgPDfe5OQQlIfdJ.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:11+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:09+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/MahuaMoitra/status/2127823277431353532",
@@ -18360,7 +19764,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127814825959108796/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127814480885317632/vid/avc1/1920x1080/d3h-aHJwMc-W5GRD.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:08+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:06+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/RahulGandhi/status/2127814825959108796",
@@ -18526,7 +19930,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127806231750566111/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127806051341017088/vid/avc1/1080x1920/7joigjTwyNDvkeKL.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:08+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:05+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/narendramodi/status/2127806231750566111",
@@ -18736,7 +20140,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127803839613177918/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127803772298792962/vid/avc1/720x1280/rIg-frCWocCTbwJk.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:10+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:07+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/yadavakhilesh/status/2127803839613177918",
@@ -19099,7 +20503,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127769976593609088/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127769899963670528/vid/avc1/1024x576/st3nTqbF6dgx32UC.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:09+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:07+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/kharge/status/2127769976593609088",
@@ -19436,7 +20840,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127763815370789210/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127763508930793472/vid/avc1/1920x1080/ePLuPHNbpDkM98jj.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:11+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:08+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/AmitShah/status/2127763815370789210",
@@ -20002,7 +21406,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127719370239692823/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127656746349166592/vid/avc1/720x1280/feSDD3YE5c1v38XK.mp4?tag=14",
-        "video_url_resolved_at": "2026-12-06T06:40:13+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:10+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/IndiaLiveIN/status/2127719370239692823",
@@ -20174,7 +21578,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127712375252144498/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127712347536199680/vid/avc1/480x864/Hq84vG-6606cjGhI.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:12+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:09+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/dpkBopanna/status/2127712375252144498",
@@ -20450,7 +21854,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127708849541120149/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127708680309329920/vid/avc1/720x1280/TnOYuvjtJ-p6hhay.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:13+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:11+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/ndtv/status/2127708849541120149",
@@ -22514,7 +23918,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127491823056871537/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127487679378153472/vid/avc1/1916x1080/Kye2RzFKOWEU432P.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:05+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:02+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/INCIndia/status/2127491823056871537",
@@ -22743,7 +24147,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127486033180995748/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127485233536901121/vid/avc1/1920x1080/yh3gAwZfKSsUUsLt.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:03+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:00+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/MahuaMoitra/status/2127486033180995748",
@@ -22994,7 +24398,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127468603415138791/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127468460368367616/vid/avc1/1920x1080/EBKnxhoI0WSQMX96.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:02+08:00",
+        "video_url_resolved_at": "2026-12-07T06:37:59+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/INCIndia/status/2127468603415138791",
@@ -23267,7 +24671,7 @@
         "video_thumbnail": "https://wangningashui-netizen.github.io/odd-news/assets/x/2127448910071517228/video-thumb.jpg",
         "has_video": true,
         "video_url": "https://video.twimg.com/amplify_video/2127448187812352000/vid/avc1/1080x904/aFiEqm43H8zJ1Pae.mp4?tag=29",
-        "video_url_resolved_at": "2026-12-06T06:40:03+08:00",
+        "video_url_resolved_at": "2026-12-07T06:38:01+08:00",
         "video_url_source": "yt-dlp",
         "video_url_note": "直链会过期。过期后用 ytdlp_command 重新解析，不要把视频文件放进仓库。",
         "post_url": "https://x.com/KirenRijiju/status/2127448910071517228",
