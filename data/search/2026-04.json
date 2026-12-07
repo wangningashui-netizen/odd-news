@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 13,
+  "count": 14,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -263,6 +263,28 @@
       "url": "https://www.news18.com/viral/poor-kid-got-exhausted-viral-school-video-shows-student-switching-hands-to-fan-busy-teacher-10023233.html",
       "translation_status": "fallback",
       "cluster_id": "30019af90fdc08cd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f5243505aaf8b716",
+      "date": "2026-04-05",
+      "published_at": "2026-04-05T19:48:33+08:00",
+      "title_zh": null,
+      "title_en": "Bengaluru AQI Today | Live Air Quality & Pollution Updates | Republic World",
+      "summary_zh": null,
+      "summary_en": "Bengaluru AQI today is 79 (Satisfactory). Check real-time Air Quality Index in Bengaluru, including PM2.5 (94µg/m³), PM10 (103.57µg/m³), and live pollution forecast 07 Dec 2026.",
+      "image": "https://img.republicworld.com/icons/icons/R-Digital.svg",
+      "source": "Republic World Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.republicworld.com/aqi/bengaluru-aqi-report-today?station_name=",
+      "translation_status": "pending",
+      "cluster_id": "f5243505aaf8b716",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

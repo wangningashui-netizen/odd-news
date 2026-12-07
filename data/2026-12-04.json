@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "timezone": "Asia/Shanghai",
-  "count": 133,
+  "count": 135,
   "items": [
     {
       "id": "9d11563d590e164a",
@@ -270,6 +270,31 @@
         "angle_source": "inbox"
       },
       "cluster_id": "2317478a90fdf46b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "aad9be4617b27161",
+      "url": "https://www.timesnownews.com/india/mamata-banerjee-backs-india-bloc-vows-action-against-mps-who-cross-voted-on-delimitation-bill-article-156613617",
+      "title_en": "Mamata Banerjee Backs INDIA Bloc, Vows Action Against MPs Who Cross-Voted On Delimitation Bill",
+      "title_zh": null,
+      "summary_en": "Mamata Banerjee, flanked by Abhishek Banerjee and other party leaders, Banerjee said \"sorry\" to the people with folded hands for the \"betrayal\" of some of her parliamentarians who either voted in favour of the bill or stayed away from the House. , India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156613664,thumbsize-528370,width-1280,height-720,resizemode-75/156613664.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T23:25:42+08:00",
+      "fetched_at": "2026-12-07T12:08:12+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "aad9be4617b27161",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -856,7 +881,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e11cc121369d2ff9",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -2224,6 +2249,31 @@
       "source_region": "印度",
       "cluster_id": "331ea76d890838c3",
       "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "db9500bad7fbf52e",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/salman-khans-maatrubhumi-makers-seek-time-for-changes-after-high-court-questions-madirapan-song-article-156611205",
+      "title_en": "Salman Khan's Maatrubhumi Makers Seek Time For Changes After High Court Questions Madirapan Song",
+      "title_zh": null,
+      "summary_en": "According to Live Law's latest report, the Punjab and Haryana High Court on Friday watched Maatrubhumi's song Madirapan in court and heard detailed arguments on the PIL., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156611306,thumbsize-350530,width-1280,height-720,resizemode-75/156611306.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-04T16:31:06+08:00",
+      "fetched_at": "2026-12-07T12:08:12+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "db9500bad7fbf52e",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {

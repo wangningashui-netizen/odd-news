@@ -1,0 +1,32 @@
+{
+  "date": "2026-04-05",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "f5243505aaf8b716",
+      "url": "https://www.republicworld.com/aqi/bengaluru-aqi-report-today?station_name=",
+      "title_en": "Bengaluru AQI Today | Live Air Quality & Pollution Updates | Republic World",
+      "title_zh": null,
+      "summary_en": "Bengaluru AQI today is 79 (Satisfactory). Check real-time Air Quality Index in Bengaluru, including PM2.5 (94µg/m³), PM10 (103.57µg/m³), and live pollution forecast 07 Dec 2026.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/icons/icons/R-Digital.svg",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-04-05T19:48:33+08:00",
+      "fetched_at": "2026-12-07T12:08:20+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f5243505aaf8b716",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
