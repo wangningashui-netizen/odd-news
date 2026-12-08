@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "Asia/Shanghai",
-  "count": 102,
+  "count": 104,
   "items": [
     {
       "id": "6988962c99d58b72",
@@ -176,8 +176,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "8b704b71a1bfe376",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "9ba3d49908365999",
@@ -280,6 +280,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "4555ec71f04a1bb0",
+      "url": "https://www.republicworld.com/india/kolkata-to-host-19th-pravasi-bharatiya-divas-convention-in-january-2027-2026-12-05-142606",
+      "title_en": "Kolkata to Host 19th Pravasi Bharatiya Divas Convention in January 2027",
+      "title_zh": null,
+      "summary_en": "The Ministry of External Affairs, in partnership with the Government of West Bengal, will organise the 19th Pravasi Bharatiya Divas (PBD) Convention from 7–9 January 2027 at Biswa Bangla Mela Prangan (Milan Mela), Kolkata.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/ministry-of-external-affairs-rejects-report-published-in-the-new-york-times-1743424297764-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-05T21:52:26+08:00",
+      "fetched_at": "2026-12-08T16:06:10+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4555ec71f04a1bb0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "2e0ab80c2878aabe",
       "url": "https://www.ndtv.com/offbeat/youtube-cracks-down-on-ai-music-excludes-fully-ai-tracks-from-payouts-12422384",
       "title_en": "YouTube Excludes Fully AI Music From Subscription Payouts To Back Artists",
@@ -294,7 +319,7 @@
       "region": "印度",
       "published_at": "2026-12-05T21:49:23+08:00",
       "fetched_at": "2026-12-07T12:08:07+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2106,7 +2131,7 @@
       "region": "印度",
       "published_at": "2026-12-05T16:44:09+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -2164,6 +2189,31 @@
       "cluster_id": "3de85557371b9673",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "fb42401608051f6e",
+      "url": "https://www.ndtv.com/offbeat/gujaratisation-of-the-world-harsh-goenka-on-nairobi-vendors-speaking-gujarati-12421150",
+      "title_en": "\"Gujaratisation Of The World\": Harsh Goenka On Nairobi Vendors Speaking Gujarati",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-05T16:21:45+08:00",
+      "fetched_at": "2026-12-08T16:06:01+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fb42401608051f6e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "0aecb1315e24d4bd",

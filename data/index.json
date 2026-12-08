@@ -1,26 +1,26 @@
 {
   "site": "奇闻日报",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-08T06:50:11+08:00",
+  "updated_at": "2026-12-08T16:34:44+08:00",
   "dates": [
     {
       "date": "2026-12-08",
-      "count": 4,
+      "count": 45,
       "file": "data/2026-12-08.json"
     },
     {
       "date": "2026-12-07",
-      "count": 29,
+      "count": 118,
       "file": "data/2026-12-07.json"
     },
     {
       "date": "2026-12-06",
-      "count": 85,
+      "count": 93,
       "file": "data/2026-12-06.json"
     },
     {
       "date": "2026-12-05",
-      "count": 102,
+      "count": 104,
       "file": "data/2026-12-05.json"
     },
     {
@@ -684,6 +684,11 @@
       "file": "data/2026-02-04.json"
     },
     {
+      "date": "2026-01-28",
+      "count": 1,
+      "file": "data/2026-01-28.json"
+    },
+    {
       "date": "2026-01-27",
       "count": 1,
       "file": "data/2026-01-27.json"
@@ -1014,6 +1019,11 @@
       "file": "data/2025-02-08.json"
     },
     {
+      "date": "2025-01-22",
+      "count": 1,
+      "file": "data/2025-01-22.json"
+    },
+    {
       "date": "2025-01-21",
       "count": 1,
       "file": "data/2025-01-21.json"
@@ -1032,6 +1042,11 @@
       "date": "2024-11-29",
       "count": 1,
       "file": "data/2024-11-29.json"
+    },
+    {
+      "date": "2024-11-02",
+      "count": 1,
+      "file": "data/2024-11-02.json"
     },
     {
       "date": "2024-10-30",
@@ -1512,6 +1527,11 @@
       "date": "2023-01-06",
       "count": 1,
       "file": "data/2023-01-06.json"
+    },
+    {
+      "date": "2023-01-03",
+      "count": 1,
+      "file": "data/2023-01-03.json"
     },
     {
       "date": "2022-12-26",

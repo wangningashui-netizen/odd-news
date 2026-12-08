@@ -1,6 +1,6 @@
 {
   "month": "2024-11",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "7d6b77fd9867d236",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/onlyfans-star-sophie-rain-earns-over-rs-367-crore-a-year-thats-rs-99-lakh-a-day-9139647.html",
       "translation_status": "fallback",
       "cluster_id": "7d6b77fd9867d236",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "781f5a76f7df4955",
+      "date": "2024-11-02",
+      "published_at": "2024-11-02T13:35:08+08:00",
+      "title_zh": null,
+      "title_en": "Inside Warangal's Taj Mahal Exhibition, A Tribute To India’s Iconic Monument",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/inside-warangals-taj-mahal-exhibition-a-tribute-to-indias-iconic-monument-9106734.html",
+      "translation_status": "pending",
+      "cluster_id": "781f5a76f7df4955",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

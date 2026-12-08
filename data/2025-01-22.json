@@ -1,0 +1,32 @@
+{
+  "date": "2025-01-22",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "bcca1e97a6566a35",
+      "url": "https://www.news18.com/viral/did-online-backlash-make-narayana-murthy-lt-boss-take-u-turn-on-long-work-hours-9197241.html",
+      "title_en": "Did Online Backlash Make Narayana Murthy, L&T Boss Take U-Turn On Long Work Hours?",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-01-22T11:34:19+08:00",
+      "fetched_at": "2026-12-08T16:06:03+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "bcca1e97a6566a35",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

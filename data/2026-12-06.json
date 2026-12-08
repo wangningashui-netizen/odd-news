@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "Asia/Shanghai",
-  "count": 85,
+  "count": 93,
   "items": [
     {
       "id": "facfa8e39d500a6f",
@@ -328,8 +328,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6722c9a922ed9077",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "039283cfbb589f4e",
@@ -566,7 +566,7 @@
       "region": "印度",
       "published_at": "2026-12-06T20:59:57+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "卫生环境"
       ],
@@ -598,6 +598,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "33a8fbd3654ebe22",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "4ebaba8367ef9109",
+      "url": "https://www.timesnownews.com/sports/khelo-india-youth-games-telangana-puts-menstrual-health-on-the-sporting-agenda-article-156623400",
+      "title_en": "Khelo India Youth Games: Telangana Puts Menstrual Health on the Sporting Agenda",
+      "title_zh": null,
+      "summary_en": "Conceptualised by the Sports Authority of Telangana, the initiative will see sanitary napkin vending machines installed across 20 venues and 3,000 menstrual care kits distributed, alongside measures to strengthen athlete healthcare and safeguarding., Sports, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156623477,thumbsize-670669,width-1280,height-720,resizemode-75/156623477.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-06T20:46:51+08:00",
+      "fetched_at": "2026-12-08T16:06:05+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4ebaba8367ef9109",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -641,7 +666,7 @@
       "region": "印度",
       "published_at": "2026-12-06T20:36:51+08:00",
       "fetched_at": "2026-12-07T12:08:07+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -666,7 +691,7 @@
       "region": "印度",
       "published_at": "2026-12-06T20:32:19+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -716,7 +741,7 @@
       "region": "印度",
       "published_at": "2026-12-06T20:06:38+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -748,8 +773,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "25b270b20a5fa3e0",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "c0cdbc4c6af802c1",
@@ -1022,8 +1047,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b1ac2725263de661",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "f9515d7a0f3c15cd",
@@ -1047,6 +1072,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f9515d7a0f3c15cd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c5908b6aea51eea7",
+      "url": "https://www.timesnownews.com/sports/cricket/i-feel-helpless-ricky-ponting-breaks-silence-on-sandpaper-gate-fallout-article-156623229",
+      "title_en": "I Feel Helpless: Ricky Ponting Breaks Silence On Sandpaper Gate Fallout",
+      "title_zh": null,
+      "summary_en": "Ricky Ponting has broken his silence on the sandpaper gate fallout. Recently, Usman Khawaja claimed that every played in the team knew about Cameron Bancroft using sandpaper during the Newlands Test., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156623253,thumbsize-1473778,width-1280,height-720,resizemode-75/156623253.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-06T19:37:56+08:00",
+      "fetched_at": "2026-12-08T16:06:05+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c5908b6aea51eea7",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1076,6 +1126,32 @@
       "cluster_source_count": 2
     },
     {
+      "id": "939bac1d7b503fb9",
+      "url": "https://www.republicworld.com/india/vanakkam-madurai-vanakkam-tamil-nadu-pm-modi-greets-people-ahead-of-visit-to-thiruparankundram-temple-2026-12-06-142648",
+      "title_en": "'Vanakkam Madurai': PM Modi Greets Tamil Nadu Ahead of Thiruparankundram Temple Visit Amid Karthigai Deepam Row",
+      "title_zh": null,
+      "summary_en": "PM Modi greets Madurai and Tamil Nadu ahead of his Thiruparankundram temple visit, amid the Karthigai Deepam controversy and heightened security arrangements.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/vanakkam-madurai-pm-modi-to-visit-thiruparankundram-temple-today-1796555629311-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-06T19:14:42+08:00",
+      "fetched_at": "2026-12-08T16:06:10+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教",
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "939bac1d7b503fb9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "8ec038784416fdc7",
       "url": "https://www.timesnownews.com/entertainment-news/bollywood/shah-rukh-khans-king-song-daddy-cool-plays-during-barcelona-vs-celta-vigo-kareena-kapoor-calls-it-worldwide-takeover-article-156623000",
       "title_en": "King's Daddy Cool Plays During Barcelona vs Celta Vigo At Camp Nou, Kareena Kapoor Calls It 'Worldwide Takeove",
@@ -1099,6 +1175,31 @@
       "cluster_id": "8ec038784416fdc7",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "a4edb49e4b24ba37",
+      "url": "https://www.ndtv.com/offbeat/cisf-helps-passenger-recover-iphone-left-in-taxi-at-goa-airport-before-flight-12425072",
+      "title_en": "CISF Helps Passenger Recover iPhone Left In Taxi At Goa Airport Before Flight",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-06T18:44:51+08:00",
+      "fetched_at": "2026-12-08T16:06:01+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a4edb49e4b24ba37",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "bcec9acb8dd79e0c",
@@ -1165,7 +1266,7 @@
       "region": "印度",
       "published_at": "2026-12-06T18:29:17+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1198,8 +1299,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e2926cfb5c1bdc14",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "af29a0310c1ae730",
@@ -1544,7 +1645,7 @@
       "region": "印度",
       "published_at": "2026-12-06T17:43:40+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1813,7 +1914,7 @@
       "region": "印度",
       "published_at": "2026-12-06T16:29:19+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "卫生环境"
       ],
@@ -1887,7 +1988,7 @@
       "region": "印度",
       "published_at": "2026-12-06T16:05:05+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -1987,7 +2088,7 @@
       "region": "印度",
       "published_at": "2026-12-06T15:34:40+08:00",
       "fetched_at": "2026-12-07T12:08:07+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教"
       ],
@@ -2012,7 +2113,7 @@
       "region": "印度",
       "published_at": "2026-12-06T15:30:41+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2037,7 +2138,7 @@
       "region": "印度",
       "published_at": "2026-12-06T15:26:00+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2112,7 +2213,7 @@
       "region": "印度",
       "published_at": "2026-12-06T15:00:12+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2137,7 +2238,7 @@
       "region": "印度",
       "published_at": "2026-12-06T14:43:33+08:00",
       "fetched_at": "2026-12-07T12:08:07+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2168,6 +2269,32 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e01ae59a8f4a6000",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b8d8d853174ab3c6",
+      "url": "https://www.timesnownews.com/entertainment-news/south/who-is-mohammed-absar-enge-brahmanans-ashok-goes-viral-after-17-years-personal-details-wife-children-article-156621602",
+      "title_en": "Who Is Mohamed Absar? Enge Brahmanan's Ashok Goes Viral After 17 Years; Know All About Him",
+      "title_zh": null,
+      "summary_en": "Viral clips and memes featuring Ashok from Enge Brahmanan have brought Mohamed Absar back into the spotlight. The actor has spoken about his wife Indraja, their interfaith marriage, daughter and the family support behind his career., South, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156621670,thumbsize-404529,width-1280,height-720,resizemode-75/156621670.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-06T14:34:10+08:00",
+      "fetched_at": "2026-12-08T16:06:05+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b8d8d853174ab3c6",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2389,6 +2516,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "9ace97071efcc8d3",
+      "url": "https://www.timesnownews.com/health/do-night-shifts-increase-breast-cancer-risk-article-156621528",
+      "title_en": "Do Night Shifts Increase Breast Cancer Risk? What A 13-Year Study Found",
+      "title_zh": null,
+      "summary_en": "A 13-year study involving 55,250 female nurses found no association between night-shift work and increased breast cancer risk, offering reassuring findings about long-standing concerns surrounding disrupted sleep patterns., Health, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156621616,thumbsize-925656,width-1280,height-720,resizemode-75/156621616.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-06T14:02:00+08:00",
+      "fetched_at": "2026-12-08T16:06:05+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9ace97071efcc8d3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "88abdab60c6a551d",
       "url": "https://www.news18.com/viral/im-not-a-guarantor-entrepreneur-alleges-70-calls-from-loan-recovery-agents-over-employees-debt-ws-el-10454873.html",
       "title_en": "'I'm Not A Guarantor': Entrepreneur Alleges 70+ Calls From Loan Recovery Agents Over Employee's Debt",
@@ -2403,7 +2555,7 @@
       "region": "印度",
       "published_at": "2026-12-06T13:51:37+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2570,7 +2722,7 @@
       "region": "印度",
       "published_at": "2026-12-06T13:22:29+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2693,7 +2845,7 @@
       "region": "印度",
       "published_at": "2026-12-06T12:47:47+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2718,7 +2870,7 @@
       "region": "印度",
       "published_at": "2026-12-06T12:12:36+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -2743,13 +2895,38 @@
       "region": "印度",
       "published_at": "2026-12-06T11:45:28+08:00",
       "fetched_at": "2026-12-07T12:08:09+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e166cfb97ce94a8e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6b76469e118e1959",
+      "url": "https://www.republicworld.com/india/pm-modi-pays-tribute-to-dr-br-ambedkar-on-71st-mahaparinirvan-diwas-recalls-his-ideals-2026-12-06-142628",
+      "title_en": "PM Modi Pays Tribute To Dr BR Ambedkar On 71st Mahaparinirvan Diwas, Recalls His Ideals",
+      "title_zh": null,
+      "summary_en": "PM Modi and Om Birla pay tribute to Dr BR Ambedkar, recalling his legacy of equality and social justice.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/11/victory-to-lord-murugan-pm-modi-ahead-of-karthigai-deepam-lighting-at-thiruparankundram-after-sc-order-1795846661598-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-06T11:33:43+08:00",
+      "fetched_at": "2026-12-08T16:06:10+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6b76469e118e1959",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2926,6 +3103,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "9b83c3a9b5ac5d4e",
+      "url": "https://www.timesnownews.com/india/retired-allahabad-hc-judge-bludgeoned-to-death-with-hammer-by-son-in-lucknow-accused-arrested-article-156620501",
+      "title_en": "Retired Allahabad HC Judge Bludgeoned To Death With Hammer By Son In Lucknow, Accused Arrested",
+      "title_zh": null,
+      "summary_en": "A retired judge of the Allahabad High Court was reportedly murdered by his son in Lucknow using a hammer. The accused, Brijesh Singhal, 30, was apprehended at the scene, with initial reports indicating he was dealing with drug addiction., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156620519,thumbsize-121891,width-1280,height-720,resizemode-75/156620519.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-06T09:27:02+08:00",
+      "fetched_at": "2026-12-08T16:06:05+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9b83c3a9b5ac5d4e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "5ef83cf7294dce2b",
       "url": "https://www.hindustantimes.com/trending/perplexity-ceo-aravind-srinivas-reacts-as-man-builds-his-own-ai-physiotherapy-assistant-after-back-surgery-101796518681350.html",
       "title_en": "Perplexity CEO Aravind Srinivas reacts as man builds his own AI physiotherapy assistant after back surgery",
@@ -3088,7 +3290,7 @@
       "region": "印度",
       "published_at": "2026-12-06T00:01:14+08:00",
       "fetched_at": "2026-12-07T12:08:07+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],

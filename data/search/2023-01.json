@@ -1,6 +1,6 @@
 {
   "month": "2023-01",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "305d2cda4c9ad703",
@@ -152,6 +152,28 @@
       "url": "https://www.news18.com/buzz/shark-tank-season-2-memes-are-what-this-twitter-thread-is-all-about-6769777.html",
       "translation_status": "fallback",
       "cluster_id": "68521eddcec5a312",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "75968b084ec08717",
+      "date": "2023-01-03",
+      "published_at": "2023-01-03T18:23:03+08:00",
+      "title_zh": null,
+      "title_en": "Tamil Nadu Engineer Who Conserved 100 Indigenous Dog Breeds Bags Award",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/buzz/tamil-nadu-engineer-who-conserved-100-indigenous-dog-breeds-bags-award-6748915.html",
+      "translation_status": "pending",
+      "cluster_id": "75968b084ec08717",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
