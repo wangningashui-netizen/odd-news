@@ -1,7 +1,7 @@
 {
   "date": "2026-02-07",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "d9e585d658341e23",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d9e585d658341e23",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "953f47bae4defe48",
+      "url": "https://www.news18.com/viral/bengaluru-auto-driver-a-sanjay-dutt-fan-says-love-is-not-fake-lovers-are-video-aa-ws-l-9885211.html",
+      "title_en": "Bengaluru Auto Driver, A Sanjay Dutt Fan, Says ‘Love Is Not Fake, Lovers Are:’ ‘Anna Ne Dil Jeet Liya’",
+      "title_zh": "班加罗尔汽车司机、桑杰·杜特 (Sanjay Dutt) 粉丝表示，“爱情不是假的，恋人才是”：“Anna Ne Dil Jeet Liya”",
+      "summary_en": "",
+      "summary_zh": "班加罗尔汽车司机、桑杰·杜特 (Sanjay Dutt) 粉丝表示，“爱情不是假的，恋人才是”：“Anna Ne Dil Jeet Liya”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-02-07T09:32:37+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "953f47bae4defe48",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

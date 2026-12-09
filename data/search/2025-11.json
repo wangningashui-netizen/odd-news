@@ -1,6 +1,6 @@
 {
   "month": "2025-11",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "098e8dd2a8a9a399",
@@ -91,6 +91,28 @@
       "reddit_comments": null
     },
     {
+      "id": "005ea3749cb365b5",
+      "date": "2025-11-23",
+      "published_at": "2025-11-23T14:10:25+08:00",
+      "title_zh": "新纪录片声称美国前总统乔治·H·W·布什知道 1964 年遭遇外星人",
+      "title_en": "New Documentary Claims Ex-US President George HW Bush Knew Of 1964 Alien Encounter",
+      "summary_zh": "新纪录片声称美国前总统乔治·H·W·布什知道 1964 年遭遇外星人",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/new-documentary-claims-ex-us-president-george-hw-bush-knew-of-1964-alien-encounter-ws-l-9726011.html",
+      "translation_status": "fallback",
+      "cluster_id": "005ea3749cb365b5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "121f462468485ba7",
       "date": "2025-11-23",
       "published_at": "2025-11-23T02:21:21+08:00",
@@ -116,9 +138,9 @@
       "id": "b537f42213081286",
       "date": "2025-11-18",
       "published_at": "2025-11-18T15:51:27+08:00",
-      "title_zh": null,
+      "title_zh": "伊甸花园内不允许携带行李吗？加尔各答男子收取 50 卢比以确保板球迷的物品安全：“在 Wankhe”",
       "title_en": "No Bags Allowed Inside Eden Gardens? Kolkata Man Charges Rs 50 To Keep Cricket Fans’ Stuff Safe: ‘In Wankhe",
-      "summary_zh": null,
+      "summary_zh": "伊甸花园内不允许携带行李吗？加尔各答男子收取 50 卢比以确保板球迷的物品安全：“在 Wankhe”",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -127,7 +149,7 @@
         "其他"
       ],
       "url": "https://www.news18.com/viral/mumbai-wankhede-stadium-kolkata-man-keeps-cricket-fans-bag-safe-eden-gardens-video-9715373.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "b537f42213081286",
       "cluster_item_count": 1,
       "cluster_source_count": 1,

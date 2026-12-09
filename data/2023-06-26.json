@@ -1,0 +1,32 @@
+{
+  "date": "2023-06-26",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "0beff870a68a993b",
+      "url": "https://www.news18.com/viral/3-hours-of-fighting-this-6-year-olds-time-table-is-simply-adorable-8174551.html",
+      "title_en": "'3 Hours Of Fighting': This 6-Year-Old's Time Table Is Simply Adorable",
+      "title_zh": "《激战3小时》：6岁孩子的时间表简直太可爱了",
+      "summary_en": "",
+      "summary_zh": "《激战3小时》：6岁孩子的时间表简直太可爱了",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-06-26T16:01:49+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0beff870a68a993b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

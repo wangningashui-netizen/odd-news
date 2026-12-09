@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 53,
+  "count": 55,
   "items": [
     {
       "id": "2b5839571a333b4e",
@@ -889,9 +889,9 @@
       "id": "6b24edf49406165d",
       "date": "2026-09-23",
       "published_at": "2026-09-23T18:15:05+08:00",
-      "title_zh": null,
+      "title_zh": "“我们不会雇用”：班加罗尔首席执行官点名 4 个州，列举员工不当行为；互联网问题移动",
       "title_en": "'We Will Not Hire': Bengaluru CEO Names 4 States, Cites Employee Misconduct; Internet Questions Move",
-      "summary_zh": null,
+      "summary_zh": "“我们不会雇用”：班加罗尔首席执行官点名 4 个州，列举员工不当行为；互联网问题移动",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -900,7 +900,7 @@
         "其他"
       ],
       "url": "https://www.news18.com/viral/we-will-not-hire-bengaluru-ceo-names-4-states-cites-employee-misconduct-internet-questions-move-ws-l-10348386.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "6b24edf49406165d",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
@@ -974,6 +974,28 @@
       "reddit_comments": null
     },
     {
+      "id": "599a68f98e7e074d",
+      "date": "2026-09-22",
+      "published_at": "2026-09-22T12:57:51+08:00",
+      "title_zh": "“我告诉我们的工程师使用人工智能，但是……”：Zoho 创始人 Sridhar Vembu 对 Viral X 关于人工智能编码的帖子做出反应",
+      "title_en": "'I Tell Our Engineers To Use AI, But...': Zoho Founder Sridhar Vembu Reacts To Viral X Post On AI Coding",
+      "summary_zh": "“我告诉我们的工程师使用人工智能，但是……”：Zoho 创始人 Sridhar Vembu 对 Viral X 关于人工智能编码的帖子做出反应",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/i-tell-our-engineers-to-use-ai-but-zoho-founder-sridhar-vembu-reacts-to-viral-x-post-on-ai-coding-ws-l-10345198.html",
+      "translation_status": "fallback",
+      "cluster_id": "599a68f98e7e074d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "79a69c28b5d147d3",
       "date": "2026-09-17",
       "published_at": "2026-09-17T16:31:29+08:00",
@@ -1012,6 +1034,28 @@
       "url": "https://www.news18.com/viral/remember-president-murmus-adc-major-rishabh-singh-sambyal-his-rs-180-instagram-subscription-has-sparked-a-downfall-debate-heres-why-ws-l-10330258.html",
       "translation_status": "fallback",
       "cluster_id": "b90fec06f596330d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "416629944b98ce77",
+      "date": "2026-09-12",
+      "published_at": "2026-09-12T14:42:53+08:00",
+      "title_zh": "爱尔兰男子问格罗克是否应该搬到印度，埃隆·马斯克的两个字回答走红",
+      "title_en": "Irish Man Asks Grok If He Should Move To India, Elon Musk’s Two-Word Reply Goes Viral",
+      "summary_zh": "爱尔兰男子问格罗克是否应该搬到印度，埃隆·马斯克的两个字回答走红",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/irish-man-asks-grok-if-he-should-move-to-india-elon-musks-two-word-reply-goes-viral-ws-l-10324792.html",
+      "translation_status": "fallback",
+      "cluster_id": "416629944b98ce77",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -1153,9 +1197,9 @@
       "id": "44f8315c7bd08e90",
       "date": "2026-09-01",
       "published_at": "2026-09-01T19:52:39+08:00",
-      "title_zh": null,
+      "title_zh": "Zerodha 兄弟 Nithin 和 Nikhil 将照片混乱变成有趣的兄弟戏谑",
       "title_en": "Zerodha Brothers Nithin And Nikhil Turn Photo Confusion Into A Funny Sibling Banter",
-      "summary_zh": null,
+      "summary_zh": "Zerodha 兄弟 Nithin 和 Nikhil 将照片混乱变成有趣的兄弟戏谑",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -1164,7 +1208,7 @@
         "其他"
       ],
       "url": "https://www.news18.com/viral/zerodha-brothers-nithin-and-nikhil-turn-photo-confusion-into-a-funny-sibling-banter-ws-l-10304412.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "44f8315c7bd08e90",
       "cluster_item_count": 1,
       "cluster_source_count": 1,

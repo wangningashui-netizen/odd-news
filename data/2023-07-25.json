@@ -1,0 +1,32 @@
+{
+  "date": "2023-07-25",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "6840dbdfbc41534e",
+      "url": "https://www.news18.com/viral/irctc-down-twitter-does-tatkal-booking-with-memes-as-railways-website-comes-to-halt-8418769.html",
+      "title_en": "IRCTC Down: Twitter Does 'Tatkal' Booking With Memes As Railways Website Comes to Halt",
+      "title_zh": "IRCTC Down：随着铁路网站停止，Twitter 通过 Meme 进行“Tatkal”预订",
+      "summary_en": "",
+      "summary_zh": "IRCTC Down：随着铁路网站停止，Twitter 通过 Meme 进行“Tatkal”预订",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-07-25T15:24:17+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6840dbdfbc41534e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,8 +1,33 @@
 {
   "date": "2026-02-08",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "f273e1dba1d2bcd8",
+      "url": "https://www.news18.com/viral/woman-catches-son-with-his-girlfriend-at-metro-station-arranges-roka-on-spot-video-9887898.html",
+      "title_en": "Woman Catches Son With His Girlfriend At Metro Station, Arranges Roka On Spot | Video",
+      "title_zh": "女子在地铁站抓到儿子和女友，现场安排罗卡视频",
+      "summary_en": "",
+      "summary_zh": "女子在地铁站抓到儿子和女友，现场安排罗卡视频",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-02-08T15:50:04+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f273e1dba1d2bcd8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "a488600fcb44e7ed",
       "url": "https://www.news18.com/viral/pregnant-indian-woman-stopped-at-thailand-airport-travel-rules-to-know-aa-ws-l-9886748.html",

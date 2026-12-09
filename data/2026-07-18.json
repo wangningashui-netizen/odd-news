@@ -1,7 +1,7 @@
 {
   "date": "2026-07-18",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "ec9cd3d5db257200",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "ec9cd3d5db257200",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "647ddf5e734be573",
+      "url": "https://www.news18.com/viral/woman-says-army-jawan-pushed-her-car-after-it-ran-out-of-battery-ensured-she-reached-safely-he-stayed-until-i-was-safe-ws-l-10219611.html",
+      "title_en": "Woman Says Army Jawan Pushed Her Car After It Ran Out Of Battery, Ensured She Reached Safely: ‘He Stayed Un",
+      "title_zh": "女人说陆军贾万在她的车没电后推了她，确保她安全到达：“他没有受伤”",
+      "summary_en": "",
+      "summary_zh": "女人说陆军贾万在她的车没电后推了她，确保她安全到达：“他没有受伤”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-18T13:45:29+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "647ddf5e734be573",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

@@ -1,0 +1,32 @@
+{
+  "date": "2023-05-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "553da3b7b9099f6d",
+      "url": "https://www.news18.com/buzz/worlds-oldest-tree-able-to-reveal-planets-secrets-7696507.html",
+      "title_en": "World's 'Oldest' Tree Able to Reveal Planet's Secrets",
+      "title_zh": "世界上“最古老”的树能够揭示地球的秘密",
+      "summary_en": "",
+      "summary_zh": "世界上“最古老”的树能够揭示地球的秘密",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-05-02T12:14:46+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "553da3b7b9099f6d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

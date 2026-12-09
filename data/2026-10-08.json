@@ -1,7 +1,7 @@
 {
   "date": "2026-10-08",
   "timezone": "Asia/Shanghai",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "befeb04c30aba107",
@@ -24,6 +24,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "befeb04c30aba107",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "8be5af35d35a2f66",
+      "url": "https://www.news18.com/viral/woman-creator-steps-out-alone-to-test-ahmedabads-safety-result-surprises-her-aaj-pata-chal-hi-gaya-hai-ws-l-10373232.html",
+      "title_en": "Woman Creator Steps Out Alone To Test Ahmedabad’s Safety, Result Surprises Her: ‘Aaj Pata Chal Hi Gaya Hai’",
+      "title_zh": "女创作者独自出去测试艾哈迈达巴德的安全，结果令她惊讶：“Aaj Pata Chal Hi Gaya Hai”",
+      "summary_en": "",
+      "summary_zh": "女创作者独自出去测试艾哈迈达巴德的安全，结果令她惊讶：“Aaj Pata Chal Hi Gaya Hai”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-08T20:52:35+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8be5af35d35a2f66",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

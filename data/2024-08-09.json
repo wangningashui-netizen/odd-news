@@ -1,0 +1,32 @@
+{
+  "date": "2024-08-09",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "8eb9dc30b44d7b4b",
+      "url": "https://www.news18.com/viral/when-68-freedom-fighters-broke-free-from-mps-mandleshwar-jail-during-quit-india-movement-9009030.html",
+      "title_en": "When 68 Freedom Fighters Broke Free From MP’s Mandleshwar Jail During Quit India Movement",
+      "title_zh": "当 68 名自由战士在退出印度运动期间从国会议员曼德尔什瓦尔监狱中挣脱出来时",
+      "summary_en": "",
+      "summary_zh": "当 68 名自由战士在退出印度运动期间从国会议员曼德尔什瓦尔监狱中挣脱出来时",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-08-09T13:45:57+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8eb9dc30b44d7b4b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

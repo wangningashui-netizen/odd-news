@@ -1,0 +1,32 @@
+{
+  "date": "2024-10-16",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "b79f8e3ef167ee5e",
+      "url": "https://www.news18.com/viral/heavy-rain-in-bengaluru-biker-falls-in-flooded-panathur-railway-underpass-watch-dramatic-video-9087234.html",
+      "title_en": "Bengaluru Rain: Biker Struggles To Cross Flooded Panathur Underpass, Then Falls | Watch Dramatic Video",
+      "title_zh": "班加罗尔雨：骑自行车的人努力穿过被水淹没的帕纳图尔地下通道，然后摔倒了观看戏剧视频",
+      "summary_en": "",
+      "summary_zh": "班加罗尔雨：骑自行车的人努力穿过被水淹没的帕纳图尔地下通道，然后摔倒了观看戏剧视频",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-10-16T01:03:34+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b79f8e3ef167ee5e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

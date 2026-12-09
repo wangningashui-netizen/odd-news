@@ -1,7 +1,7 @@
 {
   "date": "2026-09-22",
   "timezone": "Asia/Shanghai",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "ba88cd54615a82cb",
@@ -48,6 +48,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1a69ff381c862019",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "599a68f98e7e074d",
+      "url": "https://www.news18.com/viral/i-tell-our-engineers-to-use-ai-but-zoho-founder-sridhar-vembu-reacts-to-viral-x-post-on-ai-coding-ws-l-10345198.html",
+      "title_en": "'I Tell Our Engineers To Use AI, But...': Zoho Founder Sridhar Vembu Reacts To Viral X Post On AI Coding",
+      "title_zh": "“我告诉我们的工程师使用人工智能，但是……”：Zoho 创始人 Sridhar Vembu 对 Viral X 关于人工智能编码的帖子做出反应",
+      "summary_en": "",
+      "summary_zh": "“我告诉我们的工程师使用人工智能，但是……”：Zoho 创始人 Sridhar Vembu 对 Viral X 关于人工智能编码的帖子做出反应",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-09-22T12:57:51+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "599a68f98e7e074d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

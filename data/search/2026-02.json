@@ -1,6 +1,6 @@
 {
   "month": "2026-02",
-  "count": 8,
+  "count": 10,
   "items": [
     {
       "id": "d953ed6a81e5ec6c",
@@ -73,9 +73,9 @@
       "id": "995ed39241636334",
       "date": "2026-02-10",
       "published_at": "2026-02-10T11:18:36+08:00",
-      "title_zh": null,
+      "title_zh": "“这是讽刺吗？”网红苏拉吉·查万被称为“印度的贾斯汀·比伯”，网友反应",
       "title_en": "'Is This Sarcasm?' Influencer Suraj Chavan Dubbed 'India's Justin Bieber', Netizens React",
-      "summary_zh": null,
+      "summary_zh": "“这是讽刺吗？”网红苏拉吉·查万被称为“印度的贾斯汀·比伯”，网友反应",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -84,8 +84,30 @@
         "其他"
       ],
       "url": "https://www.news18.com/viral/is-this-sarcasm-influencer-suraj-chavan-dubbed-indias-justin-bieber-netizens-react-ws-l-9891271.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "995ed39241636334",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f273e1dba1d2bcd8",
+      "date": "2026-02-08",
+      "published_at": "2026-02-08T15:50:04+08:00",
+      "title_zh": "女子在地铁站抓到儿子和女友，现场安排罗卡视频",
+      "title_en": "Woman Catches Son With His Girlfriend At Metro Station, Arranges Roka On Spot | Video",
+      "summary_zh": "女子在地铁站抓到儿子和女友，现场安排罗卡视频",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/woman-catches-son-with-his-girlfriend-at-metro-station-arranges-roka-on-spot-video-9887898.html",
+      "translation_status": "fallback",
+      "cluster_id": "f273e1dba1d2bcd8",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -136,12 +158,34 @@
       "reddit_comments": null
     },
     {
+      "id": "953f47bae4defe48",
+      "date": "2026-02-07",
+      "published_at": "2026-02-07T09:32:37+08:00",
+      "title_zh": "班加罗尔汽车司机、桑杰·杜特 (Sanjay Dutt) 粉丝表示，“爱情不是假的，恋人才是”：“Anna Ne Dil Jeet Liya”",
+      "title_en": "Bengaluru Auto Driver, A Sanjay Dutt Fan, Says ‘Love Is Not Fake, Lovers Are:’ ‘Anna Ne Dil Jeet Liya’",
+      "summary_zh": "班加罗尔汽车司机、桑杰·杜特 (Sanjay Dutt) 粉丝表示，“爱情不是假的，恋人才是”：“Anna Ne Dil Jeet Liya”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/bengaluru-auto-driver-a-sanjay-dutt-fan-says-love-is-not-fake-lovers-are-video-aa-ws-l-9885211.html",
+      "translation_status": "fallback",
+      "cluster_id": "953f47bae4defe48",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "7dd1647b14b75121",
       "date": "2026-02-06",
       "published_at": "2026-02-06T12:47:02+08:00",
-      "title_zh": null,
+      "title_zh": "高速恐怖：火车向穿越铁轨的女子扔木头，她撞到墙上视频",
       "title_en": "High-Speed Horror: Train Hurls Log At Woman Crossing Tracks, She Crashes Into Wall | Video",
-      "summary_zh": null,
+      "summary_zh": "高速恐怖：火车向穿越铁轨的女子扔木头，她撞到墙上视频",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -150,7 +194,7 @@
         "交通火车"
       ],
       "url": "https://www.news18.com/viral/bihar-woman-injured-by-log-railway-tracks-local-train-accident-video-aa-ws-l-9883332.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "7dd1647b14b75121",
       "cluster_item_count": 1,
       "cluster_source_count": 1,

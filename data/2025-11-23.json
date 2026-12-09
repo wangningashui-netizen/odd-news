@@ -1,8 +1,33 @@
 {
   "date": "2025-11-23",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "005ea3749cb365b5",
+      "url": "https://www.news18.com/viral/new-documentary-claims-ex-us-president-george-hw-bush-knew-of-1964-alien-encounter-ws-l-9726011.html",
+      "title_en": "New Documentary Claims Ex-US President George HW Bush Knew Of 1964 Alien Encounter",
+      "title_zh": "新纪录片声称美国前总统乔治·H·W·布什知道 1964 年遭遇外星人",
+      "summary_en": "",
+      "summary_zh": "新纪录片声称美国前总统乔治·H·W·布什知道 1964 年遭遇外星人",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-11-23T14:10:25+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "005ea3749cb365b5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "121f462468485ba7",
       "url": "https://www.news18.com/viral/leaving-city-tomorrow-startup-founder-cuts-delhi-visit-short-says-he-could-smell-pollution-ws-l-9725671.html",

@@ -1,6 +1,6 @@
 {
   "month": "2023-07",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "d364d0bb5ea068af",
@@ -47,12 +47,34 @@
       "reddit_comments": null
     },
     {
+      "id": "6840dbdfbc41534e",
+      "date": "2023-07-25",
+      "published_at": "2023-07-25T15:24:17+08:00",
+      "title_zh": "IRCTC Down：随着铁路网站停止，Twitter 通过 Meme 进行“Tatkal”预订",
+      "title_en": "IRCTC Down: Twitter Does 'Tatkal' Booking With Memes As Railways Website Comes to Halt",
+      "summary_zh": "IRCTC Down：随着铁路网站停止，Twitter 通过 Meme 进行“Tatkal”预订",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/irctc-down-twitter-does-tatkal-booking-with-memes-as-railways-website-comes-to-halt-8418769.html",
+      "translation_status": "fallback",
+      "cluster_id": "6840dbdfbc41534e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "a2b0d01c4a3f77e3",
       "date": "2023-07-17",
       "published_at": "2023-07-17T15:16:10+08:00",
-      "title_zh": null,
+      "title_zh": "大学允许学生在毕业典礼那天穿“任何衣服”，他们却像这样出现",
       "title_en": "University Allowed Students To Wear 'Anything' On Graduation Day And They Turned Up Like This",
-      "summary_zh": null,
+      "summary_zh": "大学允许学生在毕业典礼那天穿“任何衣服”，他们却像这样出现",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -61,7 +83,7 @@
         "其他"
       ],
       "url": "https://www.news18.com/viral/university-allowed-students-to-wear-anything-on-graduation-day-and-they-turned-up-like-this-8354455.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "a2b0d01c4a3f77e3",
       "cluster_item_count": 1,
       "cluster_source_count": 1,

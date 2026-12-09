@@ -1,0 +1,32 @@
+{
+  "date": "2026-09-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "416629944b98ce77",
+      "url": "https://www.news18.com/viral/irish-man-asks-grok-if-he-should-move-to-india-elon-musks-two-word-reply-goes-viral-ws-l-10324792.html",
+      "title_en": "Irish Man Asks Grok If He Should Move To India, Elon Musk’s Two-Word Reply Goes Viral",
+      "title_zh": "爱尔兰男子问格罗克是否应该搬到印度，埃隆·马斯克的两个字回答走红",
+      "summary_en": "",
+      "summary_zh": "爱尔兰男子问格罗克是否应该搬到印度，埃隆·马斯克的两个字回答走红",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-09-12T14:42:53+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "416629944b98ce77",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

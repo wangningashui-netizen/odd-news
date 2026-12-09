@@ -7,10 +7,10 @@
       "id": "781f5a76f7df4955",
       "url": "https://www.news18.com/viral/inside-warangals-taj-mahal-exhibition-a-tribute-to-indias-iconic-monument-9106734.html",
       "title_en": "Inside Warangal's Taj Mahal Exhibition, A Tribute To India’s Iconic Monument",
-      "title_zh": null,
+      "title_zh": "瓦朗加尔泰姬陵展览内部，向印度标志性纪念碑致敬",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "瓦朗加尔泰姬陵展览内部，向印度标志性纪念碑致敬",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -18,7 +18,7 @@
       "region": "印度",
       "published_at": "2024-11-02T13:35:08+08:00",
       "fetched_at": "2026-12-08T16:06:03+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],

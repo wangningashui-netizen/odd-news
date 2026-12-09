@@ -1,7 +1,7 @@
 {
   "date": "2026-10-31",
   "timezone": "Asia/Shanghai",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "443b27a8eddc7635",
@@ -24,6 +24,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "443b27a8eddc7635",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c1896e0a886ed319",
+      "url": "https://www.news18.com/viral/are-you-importing-groceries-internet-reacts-after-hyderabad-man-says-he-spends-rs-60000-to-rs-80000-on-food-ws-l-10406600.html",
+      "title_en": "‘Are You Importing Groceries?’: Internet Reacts After Hyderabad Man Says He Spends Rs 60,000 To Rs 80,000 O",
+      "title_zh": "“你在进口杂货吗？”：海得拉巴男子说他花了 60,000 卢比至 80,000 卢比后，互联网做出反应",
+      "summary_en": "",
+      "summary_zh": "“你在进口杂货吗？”：海得拉巴男子说他花了 60,000 卢比至 80,000 卢比后，互联网做出反应",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-31T18:32:21+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c1896e0a886ed319",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

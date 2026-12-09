@@ -1,0 +1,32 @@
+{
+  "date": "2023-09-01",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "68f66d9690ac2731",
+      "url": "https://www.news18.com/viral/hauz-khas-metro-station-crowded-post-raksha-bandhan-has-delhiites-going-back-home-8559214.html",
+      "title_en": "Hauz Khas Metro Station Crowded Post Raksha Bandhan Has Delhiites Going Back Home",
+      "title_zh": "Hauz Khas 地铁站挤满了 Raksha Bandhan 德里人回家",
+      "summary_en": "",
+      "summary_zh": "Hauz Khas 地铁站挤满了 Raksha Bandhan 德里人回家",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-01T11:40:13+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "68f66d9690ac2731",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

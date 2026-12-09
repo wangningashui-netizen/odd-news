@@ -1,6 +1,6 @@
 {
   "month": "2023-09",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "a6045cd2475bfffe",
@@ -94,9 +94,9 @@
       "id": "f6872acf0f881f69",
       "date": "2023-09-23",
       "published_at": "2023-09-23T05:51:43+08:00",
-      "title_zh": null,
+      "title_zh": "为什么伊丽莎白女王选择浅蓝色服装作为她的官方肖像",
       "title_en": "Why Queen Elizabeth Chose Light Blue Outfit for Her Official Portrait",
-      "summary_zh": null,
+      "summary_zh": "为什么伊丽莎白女王选择浅蓝色服装作为她的官方肖像",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -105,7 +105,7 @@
         "其他"
       ],
       "url": "https://www.news18.com/buzz/why-queen-elizabeth-chose-light-blue-outfit-for-her-official-portrait-5301427.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "f6872acf0f881f69",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
@@ -116,9 +116,9 @@
       "id": "9967f8c45ddd3182",
       "date": "2023-09-22",
       "published_at": "2023-09-22T17:21:08+08:00",
-      "title_zh": null,
+      "title_zh": "《Panchayat 2》的悲剧高潮打破了“Mard Ko Dard Nahi Hota”刻板印象",
       "title_en": "Tragic Climax of 'Panchayat 2' Shatters 'Mard Ko Dard Nahi Hota' Stereotype",
-      "summary_zh": null,
+      "summary_zh": "《Panchayat 2》的悲剧高潮打破了“Mard Ko Dard Nahi Hota”刻板印象",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -127,7 +127,7 @@
         "其他"
       ],
       "url": "https://www.news18.com/buzz/tragic-climax-of-panchayat-2-shatters-mard-ko-dard-nahi-hota-stereotype-5235199.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "9967f8c45ddd3182",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
@@ -173,6 +173,28 @@
       "url": "https://www.news18.com/viral/this-poem-by-kaccha-kela-will-make-you-rewind-the-iconic-episode-of-sarabhai-vs-sarabhai-8574612.html",
       "translation_status": "fallback",
       "cluster_id": "0581184b975c1bf7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "68f66d9690ac2731",
+      "date": "2023-09-01",
+      "published_at": "2023-09-01T11:40:13+08:00",
+      "title_zh": "Hauz Khas 地铁站挤满了 Raksha Bandhan 德里人回家",
+      "title_en": "Hauz Khas Metro Station Crowded Post Raksha Bandhan Has Delhiites Going Back Home",
+      "summary_zh": "Hauz Khas 地铁站挤满了 Raksha Bandhan 德里人回家",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/hauz-khas-metro-station-crowded-post-raksha-bandhan-has-delhiites-going-back-home-8559214.html",
+      "translation_status": "fallback",
+      "cluster_id": "68f66d9690ac2731",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-11",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "ffc8891f10e4d15e",
+      "url": "https://www.news18.com/viral/the-internet-cant-handle-this-couples-extreme-height-gap-ws-adkl-9564650.html",
+      "title_en": "The Internet Can't Handle This Couple's Extreme Height Gap!",
+      "title_zh": "互联网无法承受这对夫妻的极端身高差距！",
+      "summary_en": "",
+      "summary_zh": "互联网无法承受这对夫妻的极端身高差距！",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-11T16:22:28+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ffc8891f10e4d15e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

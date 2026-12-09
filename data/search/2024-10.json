@@ -1,6 +1,6 @@
 {
   "month": "2024-10",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "2e82e0ce00b19d84",
@@ -47,12 +47,34 @@
       "reddit_comments": null
     },
     {
+      "id": "b79f8e3ef167ee5e",
+      "date": "2024-10-16",
+      "published_at": "2024-10-16T01:03:34+08:00",
+      "title_zh": "班加罗尔雨：骑自行车的人努力穿过被水淹没的帕纳图尔地下通道，然后摔倒了观看戏剧视频",
+      "title_en": "Bengaluru Rain: Biker Struggles To Cross Flooded Panathur Underpass, Then Falls | Watch Dramatic Video",
+      "summary_zh": "班加罗尔雨：骑自行车的人努力穿过被水淹没的帕纳图尔地下通道，然后摔倒了观看戏剧视频",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/heavy-rain-in-bengaluru-biker-falls-in-flooded-panathur-railway-underpass-watch-dramatic-video-9087234.html",
+      "translation_status": "fallback",
+      "cluster_id": "b79f8e3ef167ee5e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "fdd4ecc378015d36",
       "date": "2024-10-03",
       "published_at": "2024-10-03T14:36:05+08:00",
-      "title_zh": null,
+      "title_zh": "圣雄甘地的照片如何在印度货币上占有一席之地",
       "title_en": "How Mahatma Gandhi’s Photo Made Its Place On The Indian Currency",
-      "summary_zh": null,
+      "summary_zh": "圣雄甘地的照片如何在印度货币上占有一席之地",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -61,7 +83,7 @@
         "其他"
       ],
       "url": "https://www.news18.com/viral/how-mahatma-gandhis-photo-made-its-place-on-the-indian-currency-9071920.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "fdd4ecc378015d36",
       "cluster_item_count": 1,
       "cluster_source_count": 1,

@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-26",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "fae7e504919f0e67",
+      "url": "https://www.news18.com/viral/20-hours-of-delay-air-india-passengers-slam-airline-over-delhi-melbourne-flight-chaos-internet-reacts-ws-l-10234009.html",
+      "title_en": "‘20+ Hours Of Delay...’: Air India Passengers Slam Airline Over Delhi-Melbourne Flight Chaos; Internet Reac",
+      "title_zh": "“延误20多个小时……”：印度航空乘客因德里-墨尔本航班混乱而批评该航空公司；互联网反应",
+      "summary_en": "",
+      "summary_zh": "“延误20多个小时……”：印度航空乘客因德里-墨尔本航班混乱而批评该航空公司；互联网反应",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-26T14:02:21+08:00",
+      "fetched_at": "2026-12-09T15:35:23+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fae7e504919f0e67",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
