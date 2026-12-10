@@ -1,6 +1,6 @@
 {
   "month": "2023-01",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "305d2cda4c9ad703",
@@ -152,6 +152,28 @@
       "url": "https://www.news18.com/buzz/shark-tank-season-2-memes-are-what-this-twitter-thread-is-all-about-6769777.html",
       "translation_status": "fallback",
       "cluster_id": "68521eddcec5a312",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3c214322c60ab4b5",
+      "date": "2023-01-05",
+      "published_at": "2023-01-05T14:31:35+08:00",
+      "title_zh": null,
+      "title_en": "Do You Know Why Snake And Mongoose Are Arch Enemies? Read To Find Out",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/buzz/do-you-know-why-snake-and-mongoose-are-arch-enemies-read-to-find-out-6762445.html",
+      "translation_status": "pending",
+      "cluster_id": "3c214322c60ab4b5",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

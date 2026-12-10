@@ -1,0 +1,32 @@
+{
+  "date": "2023-11-09",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "1bbeff6c20b8690a",
+      "url": "https://www.news18.com/buzz/pan-masala-to-milkshake-these-bizarre-maggi-recipes-are-ruining-our-favourite-snack-5374333.html",
+      "title_en": "Pan Masala to Milkshake: These Bizarre Maggi Recipes are Ruining Our Favourite Snack",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-11-09T05:19:33+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1bbeff6c20b8690a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

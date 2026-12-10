@@ -1,6 +1,6 @@
 {
   "month": "2023-11",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "e71b1067bc9f99ae",
@@ -85,6 +85,28 @@
       "url": "https://timesofindia.indiatimes.com/viral-news/at-least-theyll-not-lose-to-india-in-semis-memes-erupt-with-pakistan-all-but-out-of-world-cup/articleshow/105122539.cms",
       "translation_status": "fallback",
       "cluster_id": "cafe902341643932",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1bbeff6c20b8690a",
+      "date": "2023-11-09",
+      "published_at": "2023-11-09T05:19:33+08:00",
+      "title_zh": null,
+      "title_en": "Pan Masala to Milkshake: These Bizarre Maggi Recipes are Ruining Our Favourite Snack",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/buzz/pan-masala-to-milkshake-these-bizarre-maggi-recipes-are-ruining-our-favourite-snack-5374333.html",
+      "translation_status": "pending",
+      "cluster_id": "1bbeff6c20b8690a",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

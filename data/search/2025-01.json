@@ -1,7 +1,29 @@
 {
   "month": "2025-01",
-  "count": 3,
+  "count": 5,
   "items": [
+    {
+      "id": "17f2a7c4579e8505",
+      "date": "2025-01-31",
+      "published_at": "2025-01-31T18:00:11+08:00",
+      "title_zh": null,
+      "title_en": "20-Year-Old Model’s Dream To Walk The Runway For Sabyasachi Becomes Reality",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "航空出行"
+      ],
+      "url": "https://www.news18.com/viral/20-year-old-models-dream-to-walk-the-runway-for-sabyasachi-becomes-reality-aa-9209562.html",
+      "translation_status": "pending",
+      "cluster_id": "17f2a7c4579e8505",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "bcca1e97a6566a35",
       "date": "2025-01-22",
@@ -63,6 +85,28 @@
       "url": "https://www.news18.com/viral/indian-origin-ceo-supports-bryan-johnsons-decision-to-stop-anti-ageing-drug-keep-going-aa-9189232.html",
       "translation_status": "fallback",
       "cluster_id": "5824d34fc91780fc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f38dc87b90f7cadf",
+      "date": "2025-01-09",
+      "published_at": "2025-01-09T14:32:44+08:00",
+      "title_zh": null,
+      "title_en": "Watch: MS Dhoni, Daughter Ziva Are Busy Pampering Their Dog. Isn't It 'Paw'dorable?",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/viral/watch-ms-dhoni-daughter-ziva-are-busy-pampering-their-dog-isnt-it-pawdorable-aa-9182748.html",
+      "translation_status": "pending",
+      "cluster_id": "f38dc87b90f7cadf",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

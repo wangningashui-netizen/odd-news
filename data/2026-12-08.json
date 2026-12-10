@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Shanghai",
-  "count": 124,
+  "count": 125,
   "items": [
     {
       "id": "58efc77dca7c451c",
@@ -68,7 +68,7 @@
       "region": "印度",
       "published_at": "2026-12-08T23:30:00+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -118,7 +118,7 @@
       "region": "印度",
       "published_at": "2026-12-08T23:00:01+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -192,7 +192,7 @@
       "region": "印度",
       "published_at": "2026-12-08T22:48:06+08:00",
       "fetched_at": "2026-12-09T15:35:20+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -217,7 +217,7 @@
       "region": "印度",
       "published_at": "2026-12-08T22:30:28+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "卫生环境"
       ],
@@ -442,7 +442,7 @@
       "region": "印度",
       "published_at": "2026-12-08T21:30:34+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -592,7 +592,7 @@
       "region": "印度",
       "published_at": "2026-12-08T20:45:27+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -617,7 +617,7 @@
       "region": "印度",
       "published_at": "2026-12-08T20:30:53+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -691,7 +691,7 @@
       "region": "印度",
       "published_at": "2026-12-08T19:45:55+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -716,7 +716,7 @@
       "region": "印度",
       "published_at": "2026-12-08T19:30:06+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -741,7 +741,7 @@
       "region": "印度",
       "published_at": "2026-12-08T19:25:27+08:00",
       "fetched_at": "2026-12-09T15:35:20+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -816,7 +816,7 @@
       "region": "印度",
       "published_at": "2026-12-08T19:15:09+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "健康医疗"
       ],
@@ -918,7 +918,7 @@
       "region": "印度",
       "published_at": "2026-12-08T18:30:52+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "商业套路"
       ],
@@ -968,7 +968,7 @@
       "region": "印度",
       "published_at": "2026-12-08T18:26:31+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "犯罪法律",
         "奇人奇事"
@@ -1094,7 +1094,7 @@
       "region": "印度",
       "published_at": "2026-12-08T18:00:23+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1220,7 +1220,7 @@
       "region": "印度",
       "published_at": "2026-12-08T17:24:46+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1319,7 +1319,7 @@
       "region": "印度",
       "published_at": "2026-12-08T17:11:30+08:00",
       "fetched_at": "2026-12-09T15:35:20+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1370,7 +1370,7 @@
       "region": "印度",
       "published_at": "2026-12-08T17:00:34+08:00",
       "fetched_at": "2026-12-09T15:35:20+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1395,7 +1395,7 @@
       "region": "印度",
       "published_at": "2026-12-08T17:00:22+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1420,7 +1420,7 @@
       "region": "印度",
       "published_at": "2026-12-08T16:58:15+08:00",
       "fetched_at": "2026-12-09T15:35:20+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1445,7 +1445,7 @@
       "region": "印度",
       "published_at": "2026-12-08T16:41:48+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1470,7 +1470,7 @@
       "region": "印度",
       "published_at": "2026-12-08T16:30:57+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -1545,7 +1545,7 @@
       "region": "印度",
       "published_at": "2026-12-08T16:00:41+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行",
         "交通火车"
@@ -1670,7 +1670,7 @@
       "region": "印度",
       "published_at": "2026-12-08T15:30:16+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2069,7 +2069,7 @@
       "region": "印度",
       "published_at": "2026-12-08T14:30:51+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
@@ -2319,7 +2319,7 @@
       "region": "印度",
       "published_at": "2026-12-08T13:00:47+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行",
         "奇人奇事"
@@ -2506,6 +2506,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "376326b8027c1499",
+      "url": "https://www.timesnownews.com/india/amid-shipping-attacks-india-joins-20-plus-nations-to-safeguard-freedom-of-navigation-article-156632458",
+      "title_en": "Amid Shipping Attacks, India Joins 20-Plus Nations To Safeguard Freedom Of Navigation",
+      "title_zh": null,
+      "summary_en": "India has joined over 20 nations in a Bahrain-Greece-led UN initiative to strengthen maritime security, safeguard freedom of navigation and protect global shipping routes., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156632488,thumbsize-108148,width-1280,height-720,resizemode-75/156632488.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-08T11:44:27+08:00",
+      "fetched_at": "2026-12-10T19:12:03+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "376326b8027c1499",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "cc31935d28de3e44",
       "url": "https://www.hindustantimes.com/trending/chatgpt-2026-wrapped-prompt-make-a-retro-80s-yearbook-poster-of-your-chat-habits-101796700804908.html",
       "title_en": "ChatGPT 2026 ‘Wrapped’ prompt: Make a retro ’80s yearbook poster of your chat habits",
@@ -2619,7 +2644,7 @@
       "region": "印度",
       "published_at": "2026-12-08T11:30:44+08:00",
       "fetched_at": "2026-12-09T15:35:23+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],

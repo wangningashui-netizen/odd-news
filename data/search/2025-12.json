@@ -1,6 +1,6 @@
 {
   "month": "2025-12",
-  "count": 9,
+  "count": 11,
   "items": [
     {
       "id": "a34f4928775dc68f",
@@ -25,6 +25,28 @@
       "reddit_comments": null
     },
     {
+      "id": "cdd0cef07ac1efab",
+      "date": "2025-12-30",
+      "published_at": "2025-12-30T14:23:10+08:00",
+      "title_zh": null,
+      "title_en": "He Died, Returned To Life The Next Day — And Then Died Again 15 Days Later!",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/he-died-returned-to-life-the-next-day-and-then-died-again-15-days-later-ws-kl-9799610.html",
+      "translation_status": "pending",
+      "cluster_id": "cdd0cef07ac1efab",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "0e559f12dab4e5ea",
       "date": "2025-12-26",
       "published_at": "2025-12-26T18:12:05+08:00",
@@ -42,6 +64,28 @@
       "url": "https://www.news18.com/viral/elephant-performs-seva-for-lord-krishna-radha-rani-at-vrindavan-temple-video-aa-ws-l-9793343.html",
       "translation_status": "fallback",
       "cluster_id": "0e559f12dab4e5ea",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "728fb61062994812",
+      "date": "2025-12-24",
+      "published_at": "2025-12-24T17:43:08+08:00",
+      "title_zh": null,
+      "title_en": "10-Foot Lord Rama Idol Sculpted In 2,800 Hours: How A Bengaluru Artist Is Reviving Thanjavur Art",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/10-foot-lord-rama-idol-sculpted-in-2800-hours-how-a-bengaluru-artist-is-reviving-thanjavur-art-tyd-ws-l-9789895.html",
+      "translation_status": "pending",
+      "cluster_id": "728fb61062994812",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

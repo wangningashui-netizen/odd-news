@@ -1,0 +1,32 @@
+{
+  "date": "2025-11-01",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "2ae3a7a9fb146deb",
+      "url": "https://www.news18.com/viral/mumbai-enrique-iglesias-concert-woman-meets-him-in-traffic-shares-surprise-video-9672996.html",
+      "title_en": "Remember The Fan Enrique Iglesias Spotted In Mumbai Traffic? She Just Shared What Really Happened: ‘Kisi Ch",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-11-01T12:24:23+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2ae3a7a9fb146deb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

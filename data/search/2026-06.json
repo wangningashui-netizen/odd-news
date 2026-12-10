@@ -1,6 +1,6 @@
 {
   "month": "2026-06",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "0be638800a1b4406",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/iit-delhi-graduate-rejected-35-lpa-job-offer-from-japanese-firm-to-chase-ips-dream-internet-calls-it-inspirational-ws-l-10178123.html",
       "translation_status": "fallback",
       "cluster_id": "0be638800a1b4406",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "af8dbe3d884875eb",
+      "date": "2026-06-25",
+      "published_at": "2026-06-25T15:34:01+08:00",
+      "title_zh": null,
+      "title_en": "What Happened When An Entire Village Decided To Save Every Drop Of Water?",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/what-happened-when-an-entire-village-decided-to-save-every-drop-of-water-ws-l-10168899.html",
+      "translation_status": "pending",
+      "cluster_id": "af8dbe3d884875eb",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

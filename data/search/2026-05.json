@@ -1,6 +1,6 @@
 {
   "month": "2026-05",
-  "count": 6,
+  "count": 8,
   "items": [
     {
       "id": "da6ddfd32e681d13",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/rs-1200-food-with-rs-40-order-viral-post-claims-zomato-loophole-lets-users-avoid-platform-fees-ws-l-10115418.html",
       "translation_status": "fallback",
       "cluster_id": "da6ddfd32e681d13",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1908a6133c06831c",
+      "date": "2026-05-24",
+      "published_at": "2026-05-24T16:34:28+08:00",
+      "title_zh": null,
+      "title_en": "Delhi’s Lajpat Market Introduces 'Shopping Assistant' Service For Rs 149 An Hour; Internet Says 'Husbands'",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/delhis-lajpat-market-introduces-shopping-assistant-service-for-rs-149-an-hour-internet-jokes-husbands-have-done-it-for-free-ws-l-10109303.html",
+      "translation_status": "pending",
+      "cluster_id": "1908a6133c06831c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -85,6 +107,29 @@
       "url": "https://www.news18.com/viral/how-a-simple-measurement-mistake-destroyed-a-125-million-nasa-mars-mission-ws-l-10091115.html",
       "translation_status": "fallback",
       "cluster_id": "9a931515b0761442",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "28da1d379847a7c1",
+      "date": "2026-05-13",
+      "published_at": "2026-05-13T15:35:28+08:00",
+      "title_zh": null,
+      "title_en": "Tamil Nadu Temple Goes Viral For Giving 'Money' As Prasad Instead Of Taking Donations; Internet Says 'Shut",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/tamil-nadu-temple-goes-viral-for-giving-money-as-prasad-instead-of-taking-donations-internet-says-shut-this-all-down-ws-l-10088571.html",
+      "translation_status": "pending",
+      "cluster_id": "28da1d379847a7c1",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

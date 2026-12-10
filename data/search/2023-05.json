@@ -1,6 +1,6 @@
 {
   "month": "2023-05",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "8f63259ea3917fd9",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/ms-dhoni-wears-black-kurta-pajama-during-csk-team-dinner-and-fans-cant-stop-gushing-about-it-7752469.html",
       "translation_status": "fallback",
       "cluster_id": "141966a32f01bef2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "fc2617ec8c2dbe3a",
+      "date": "2023-05-04",
+      "published_at": "2023-05-04T16:00:49+08:00",
+      "title_zh": null,
+      "title_en": "Man Marries Daughter-In-Law After Son’s Death; Here’s What Really Happened",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/man-marries-daughter-in-law-after-sons-death-heres-what-really-happened-7719139.html",
+      "translation_status": "pending",
+      "cluster_id": "fc2617ec8c2dbe3a",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

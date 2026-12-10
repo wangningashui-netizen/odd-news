@@ -1,7 +1,7 @@
 {
   "date": "2024-11-29",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "7d6b77fd9867d236",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7d6b77fd9867d236",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "38ddd521832f766e",
+      "url": "https://www.news18.com/viral/lucknow-bride-in-a-banarasi-bikini-heres-the-truth-behind-the-viral-claim-9139164.html",
+      "title_en": "Lucknow Bride In A Banarasi Bikini? Here’s The Truth Behind The Viral Claim",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-11-29T15:43:02+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "38ddd521832f766e",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

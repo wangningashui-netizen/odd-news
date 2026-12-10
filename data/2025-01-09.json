@@ -1,0 +1,32 @@
+{
+  "date": "2025-01-09",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "f38dc87b90f7cadf",
+      "url": "https://www.news18.com/viral/watch-ms-dhoni-daughter-ziva-are-busy-pampering-their-dog-isnt-it-pawdorable-aa-9182748.html",
+      "title_en": "Watch: MS Dhoni, Daughter Ziva Are Busy Pampering Their Dog. Isn't It 'Paw'dorable?",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-01-09T14:32:44+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f38dc87b90f7cadf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

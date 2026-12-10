@@ -1,0 +1,32 @@
+{
+  "date": "2024-07-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "733a4f7c01cf2eeb",
+      "url": "https://www.news18.com/viral/inside-uttar-pradeshs-gahmar-the-largest-village-in-india-8962817.html",
+      "title_en": "Inside Uttar Pradesh’s Gahmar, The Largest Village In India",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-07-12T14:29:25+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "733a4f7c01cf2eeb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

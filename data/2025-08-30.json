@@ -1,8 +1,33 @@
 {
   "date": "2025-08-30",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "83c97c3a7a2e0ef4",
+      "url": "https://www.news18.com/viral/a-us-woman-ripped-out-her-own-eyes-the-reason-will-leave-you-stunned-ws-akl-9537869.html",
+      "title_en": "A US Woman Ripped Out Her Own Eyes. The Reason Will Leave You Stunned",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-08-30T15:26:46+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "83c97c3a7a2e0ef4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "ac652fbe15156170",
       "url": "https://www.news18.com/viral/when-delhi-content-creators-bumped-into-actor-amit-sadh-video-near-colocal-ws-l-9536697.html",

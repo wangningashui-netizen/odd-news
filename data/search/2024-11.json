@@ -1,6 +1,6 @@
 {
   "month": "2024-11",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "7d6b77fd9867d236",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/onlyfans-star-sophie-rain-earns-over-rs-367-crore-a-year-thats-rs-99-lakh-a-day-9139647.html",
       "translation_status": "fallback",
       "cluster_id": "7d6b77fd9867d236",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "38ddd521832f766e",
+      "date": "2024-11-29",
+      "published_at": "2024-11-29T15:43:02+08:00",
+      "title_zh": null,
+      "title_en": "Lucknow Bride In A Banarasi Bikini? Here’s The Truth Behind The Viral Claim",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/viral/lucknow-bride-in-a-banarasi-bikini-heres-the-truth-behind-the-viral-claim-9139164.html",
+      "translation_status": "pending",
+      "cluster_id": "38ddd521832f766e",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

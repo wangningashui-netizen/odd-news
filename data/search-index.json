@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:07:15+08:00",
+  "updated_at": "2026-12-10T19:44:37+08:00",
   "tags": [
     "街头食物",
     "卫生环境",
@@ -22,12 +22,12 @@
   "months": [
     {
       "month": "2026-12",
-      "count": 1075,
+      "count": 1240,
       "file": "data/search/2026-12.json"
     },
     {
       "month": "2026-11",
-      "count": 3657,
+      "count": 3658,
       "file": "data/search/2026-11.json"
     },
     {
@@ -37,12 +37,12 @@
     },
     {
       "month": "2026-09",
-      "count": 55,
+      "count": 56,
       "file": "data/search/2026-09.json"
     },
     {
       "month": "2026-08",
-      "count": 8,
+      "count": 9,
       "file": "data/search/2026-08.json"
     },
     {
@@ -52,22 +52,22 @@
     },
     {
       "month": "2026-06",
-      "count": 8,
+      "count": 9,
       "file": "data/search/2026-06.json"
     },
     {
       "month": "2026-05",
-      "count": 6,
+      "count": 8,
       "file": "data/search/2026-05.json"
     },
     {
       "month": "2026-04",
-      "count": 14,
+      "count": 15,
       "file": "data/search/2026-04.json"
     },
     {
       "month": "2026-03",
-      "count": 6,
+      "count": 8,
       "file": "data/search/2026-03.json"
     },
     {
@@ -82,12 +82,12 @@
     },
     {
       "month": "2025-12",
-      "count": 9,
+      "count": 11,
       "file": "data/search/2025-12.json"
     },
     {
       "month": "2025-11",
-      "count": 10,
+      "count": 11,
       "file": "data/search/2025-11.json"
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "month": "2025-08",
-      "count": 4,
+      "count": 5,
       "file": "data/search/2025-08.json"
     },
     {
@@ -122,7 +122,7 @@
     },
     {
       "month": "2025-04",
-      "count": 3,
+      "count": 4,
       "file": "data/search/2025-04.json"
     },
     {
@@ -137,17 +137,17 @@
     },
     {
       "month": "2025-01",
-      "count": 3,
+      "count": 5,
       "file": "data/search/2025-01.json"
     },
     {
       "month": "2024-12",
-      "count": 2,
+      "count": 3,
       "file": "data/search/2024-12.json"
     },
     {
       "month": "2024-11",
-      "count": 2,
+      "count": 3,
       "file": "data/search/2024-11.json"
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "month": "2024-07",
-      "count": 2,
+      "count": 3,
       "file": "data/search/2024-07.json"
     },
     {
@@ -177,7 +177,7 @@
     },
     {
       "month": "2024-05",
-      "count": 3,
+      "count": 4,
       "file": "data/search/2024-05.json"
     },
     {
@@ -207,7 +207,7 @@
     },
     {
       "month": "2023-11",
-      "count": 7,
+      "count": 8,
       "file": "data/search/2023-11.json"
     },
     {
@@ -237,7 +237,7 @@
     },
     {
       "month": "2023-05",
-      "count": 5,
+      "count": 6,
       "file": "data/search/2023-05.json"
     },
     {
@@ -257,7 +257,7 @@
     },
     {
       "month": "2023-01",
-      "count": 8,
+      "count": 9,
       "file": "data/search/2023-01.json"
     },
     {

@@ -1,0 +1,32 @@
+{
+  "date": "2024-12-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "080a30981ef9a3fd",
+      "url": "https://www.news18.com/viral/korean-man-takes-on-indian-wifes-hindi-challenge-internet-says-bro-got-100-out-of-10-aa-9141926.html",
+      "title_en": "Korean Man Takes On Indian Wife’s Hindi Challenge, Internet Says 'Bro Got 100 Out Of 10'",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-12-02T12:47:13+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "080a30981ef9a3fd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

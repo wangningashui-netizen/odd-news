@@ -1,0 +1,32 @@
+{
+  "date": "2026-04-17",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "90117984bd0bb675",
+      "url": "https://www.news18.com/viral/india-safer-than-london-viral-video-gets-people-arguing-about-what-safety-really-looks-like-ws-el-10040099.html",
+      "title_en": "‘India Safer Than London?’ Viral Video Gets People Arguing About What Safety Really Looks Like",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-04-17T18:41:46+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "90117984bd0bb675",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

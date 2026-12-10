@@ -1,0 +1,32 @@
+{
+  "date": "2025-01-31",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "17f2a7c4579e8505",
+      "url": "https://www.news18.com/viral/20-year-old-models-dream-to-walk-the-runway-for-sabyasachi-becomes-reality-aa-9209562.html",
+      "title_en": "20-Year-Old Model’s Dream To Walk The Runway For Sabyasachi Becomes Reality",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-01-31T18:00:11+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "17f2a7c4579e8505",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 55,
+  "count": 56,
   "items": [
     {
       "id": "2b5839571a333b4e",
@@ -1056,6 +1056,28 @@
       "url": "https://www.news18.com/viral/irish-man-asks-grok-if-he-should-move-to-india-elon-musks-two-word-reply-goes-viral-ws-l-10324792.html",
       "translation_status": "fallback",
       "cluster_id": "416629944b98ce77",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "76c025913fffd068",
+      "date": "2026-09-11",
+      "published_at": "2026-09-11T13:14:30+08:00",
+      "title_zh": null,
+      "title_en": "‘Why Scan Our Passports?’ US-Based Couple Questions Delhi Airport Duty-Free Practice, Authorities Respond",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "航空出行"
+      ],
+      "url": "https://www.news18.com/viral/why-scan-our-passports-us-based-couple-questions-delhi-airport-duty-free-practice-authorities-respond-ws-l-10322659.html",
+      "translation_status": "pending",
+      "cluster_id": "76c025913fffd068",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

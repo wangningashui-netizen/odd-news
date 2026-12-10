@@ -1,7 +1,7 @@
 {
   "date": "2025-12-30",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "a34f4928775dc68f",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a34f4928775dc68f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "cdd0cef07ac1efab",
+      "url": "https://www.news18.com/viral/he-died-returned-to-life-the-next-day-and-then-died-again-15-days-later-ws-kl-9799610.html",
+      "title_en": "He Died, Returned To Life The Next Day — And Then Died Again 15 Days Later!",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-12-30T14:23:10+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "cdd0cef07ac1efab",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

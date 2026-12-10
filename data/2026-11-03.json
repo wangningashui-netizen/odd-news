@@ -1,7 +1,7 @@
 {
   "date": "2026-11-03",
   "timezone": "Asia/Shanghai",
-  "count": 15,
+  "count": 16,
   "items": [
     {
       "id": "ab177dd8c3ffd233",
@@ -166,6 +166,31 @@
       "reddit_score": 972,
       "reddit_comments": 58,
       "reddit_id": "t3_1xmmt8d"
+    },
+    {
+      "id": "b5d690bd31f9a98d",
+      "url": "https://www.news18.com/viral/how-do-i-tactfully-decline-employee-seeks-reddit-advice-on-refusing-to-work-past-5-pm-without-upsetting-team-ws-l-10410282.html",
+      "title_en": "‘How Do I Tactfully Decline?’ Employee Seeks Reddit Advice On Refusing To Work Past 5 PM Without Upsetting",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-11-03T15:17:27+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b5d690bd31f9a98d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "9a0b324cc3f176ca",

@@ -1,0 +1,32 @@
+{
+  "date": "2026-06-25",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "af8dbe3d884875eb",
+      "url": "https://www.news18.com/viral/what-happened-when-an-entire-village-decided-to-save-every-drop-of-water-ws-l-10168899.html",
+      "title_en": "What Happened When An Entire Village Decided To Save Every Drop Of Water?",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-06-25T15:34:01+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "af8dbe3d884875eb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

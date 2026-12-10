@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -153,6 +153,28 @@
       "url": "https://www.news18.com/viral/this-is-a-hindu-nation-bjp-leader-storms-lenskart-store-applies-tilak-to-staff-video-ws-l-10046539.html",
       "translation_status": "fallback",
       "cluster_id": "f0145f023365a12b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "90117984bd0bb675",
+      "date": "2026-04-17",
+      "published_at": "2026-04-17T18:41:46+08:00",
+      "title_zh": null,
+      "title_en": "‘India Safer Than London?’ Viral Video Gets People Arguing About What Safety Really Looks Like",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/india-safer-than-london-viral-video-gets-people-arguing-about-what-safety-really-looks-like-ws-el-10040099.html",
+      "translation_status": "pending",
+      "cluster_id": "90117984bd0bb675",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

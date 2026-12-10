@@ -1,0 +1,32 @@
+{
+  "date": "2023-01-05",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "3c214322c60ab4b5",
+      "url": "https://www.news18.com/buzz/do-you-know-why-snake-and-mongoose-are-arch-enemies-read-to-find-out-6762445.html",
+      "title_en": "Do You Know Why Snake And Mongoose Are Arch Enemies? Read To Find Out",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-01-05T14:31:35+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3c214322c60ab4b5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

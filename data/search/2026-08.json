@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "8cadb489b5bd6482",
@@ -131,6 +131,28 @@
       "url": "https://www.news18.com/viral/kolkata-dance-group-artist-apologise-after-goddess-kali-performance-sparks-backlash-over-costume-10273552.html",
       "translation_status": "fallback",
       "cluster_id": "65dda621e09877c7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3f7e3fccceced186",
+      "date": "2026-08-11",
+      "published_at": "2026-08-11T17:29:38+08:00",
+      "title_zh": null,
+      "title_en": "₹26 LPA Salary, 4.5 Years Experience, Still No Calls: Laid-Off Techie Says 'Job Applications Are Going Into",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/26-lpa-salary-4-5-years-experience-still-no-calls-laid-off-techie-says-job-applications-are-going-straight-into-a-black-hole-ws-l-10266212.html",
+      "translation_status": "pending",
+      "cluster_id": "3f7e3fccceced186",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

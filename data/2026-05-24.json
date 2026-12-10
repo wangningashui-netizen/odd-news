@@ -1,0 +1,32 @@
+{
+  "date": "2026-05-24",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "1908a6133c06831c",
+      "url": "https://www.news18.com/viral/delhis-lajpat-market-introduces-shopping-assistant-service-for-rs-149-an-hour-internet-jokes-husbands-have-done-it-for-free-ws-l-10109303.html",
+      "title_en": "Delhi’s Lajpat Market Introduces 'Shopping Assistant' Service For Rs 149 An Hour; Internet Says 'Husbands'",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-05-24T16:34:28+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1908a6133c06831c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

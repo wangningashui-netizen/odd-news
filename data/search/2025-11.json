@@ -1,6 +1,6 @@
 {
   "month": "2025-11",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "id": "098e8dd2a8a9a399",
@@ -218,6 +218,28 @@
       "url": "https://www.news18.com/viral/vedant-birla-tejal-kulkarnis-fairytale-wedding-is-setting-a-benchmark-for-the-shaadi-season-aa-ws-l-9679853.html",
       "translation_status": "fallback",
       "cluster_id": "2c9d5bcb9c052753",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "2ae3a7a9fb146deb",
+      "date": "2025-11-01",
+      "published_at": "2025-11-01T12:24:23+08:00",
+      "title_zh": null,
+      "title_en": "Remember The Fan Enrique Iglesias Spotted In Mumbai Traffic? She Just Shared What Really Happened: ‘Kisi Ch",
+      "summary_zh": null,
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/mumbai-enrique-iglesias-concert-woman-meets-him-in-traffic-shares-surprise-video-9672996.html",
+      "translation_status": "pending",
+      "cluster_id": "2ae3a7a9fb146deb",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

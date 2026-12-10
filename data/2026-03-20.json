@@ -1,0 +1,32 @@
+{
+  "date": "2026-03-20",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "b8f2da13f347b588",
+      "url": "https://www.news18.com/viral/in-india-we-get-these-bags-for-free-balenciagas-1-5-lakh-trash-bag-goes-viral-yet-again-9987771.html",
+      "title_en": "\"In India We Get These Bags For Free\": Balenciaga’s ₹1.5 Lakh ‘Trash Bag’ Goes Viral Yet Again",
+      "title_zh": null,
+      "summary_en": "",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-03-20T14:01:19+08:00",
+      "fetched_at": "2026-12-10T19:12:00+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b8f2da13f347b588",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
