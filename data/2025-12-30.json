@@ -32,10 +32,10 @@
       "id": "cdd0cef07ac1efab",
       "url": "https://www.news18.com/viral/he-died-returned-to-life-the-next-day-and-then-died-again-15-days-later-ws-kl-9799610.html",
       "title_en": "He Died, Returned To Life The Next Day — And Then Died Again 15 Days Later!",
-      "title_zh": null,
+      "title_zh": "他死了，第二天复活了——15天后又死了！",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "他死了，第二天复活了——15天后又死了！",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -43,7 +43,7 @@
       "region": "印度",
       "published_at": "2025-12-30T14:23:10+08:00",
       "fetched_at": "2026-12-10T19:12:00+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],

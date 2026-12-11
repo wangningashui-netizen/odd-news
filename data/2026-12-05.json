@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "timezone": "Asia/Shanghai",
-  "count": 104,
+  "count": 105,
   "items": [
     {
       "id": "6988962c99d58b72",
@@ -2723,6 +2723,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6242b2199b9e7228",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "267345c16f8dbea8",
+      "url": "https://indianexpress.com/article/trending/trending-globally/youve-made-it-this-long-internet-wishes-jonathan-the-tortoise-on-194th-birthday-10992743/",
+      "title_en": "‘You’ve made it this long’: Internet wishes Jonathan the tortoise on 194th birthday",
+      "title_zh": "“你已经坚持了这么久”：互联网祝愿乌龟乔纳森 194 岁生日",
+      "summary_en": "Jonathan the tortoise, believed to be the world's oldest living land animal, celebrates his 194th birthday, drawing warm wishes from social media users. (wikipedia)",
+      "summary_zh": "陆龟乔纳森被认为是世界上最古老的陆地动物，它庆祝了自己的 194 岁生日，引起了社交媒体用户的热烈祝福。 （维基百科）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Jonathan-the-tortoise-believed-to-be-the-worlds-oldest-living-land-animal-celebrates-his-194th-birthday-drawing-warm-wishes-from-social-media-users.-wikipedia.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-05T15:31:15+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "267345c16f8dbea8",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

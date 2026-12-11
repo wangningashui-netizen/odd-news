@@ -7,10 +7,10 @@
       "id": "b1600e6ed80e3b8c",
       "url": "https://www.news18.com/viral/who-is-ben-azelart-sidemen-inside-clip-goes-viral-over-his-1-2-million-youtube-claim-ws-l-9999265.html",
       "title_en": "Who Is Ben Azelart? Sidemen Inside Clip Goes Viral Over His $1.2 Million YouTube Claim",
-      "title_zh": null,
+      "title_zh": "本·阿泽拉特是谁？ Sidemen Inside 视频因其 120 万美元的 YouTube 收入而在网上疯传",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "本·阿泽拉特是谁？ Sidemen Inside 视频因在 YouTube 上声称获得 120 万美元而在网上疯传",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -18,7 +18,7 @@
       "region": "印度",
       "published_at": "2026-03-27T01:28:35+08:00",
       "fetched_at": "2026-12-10T19:12:00+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "奇人奇事"
       ],

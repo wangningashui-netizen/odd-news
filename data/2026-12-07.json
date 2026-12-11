@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "timezone": "Asia/Shanghai",
-  "count": 131,
+  "count": 133,
   "items": [
     {
       "id": "85d6b8bf8af41bb2",
@@ -1545,6 +1545,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "35737fe6d0ee34e9",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/how-anupamaas-gen-z-slang-class-turned-into-a-mumbai-police-anti-drug-post-10994945/",
+      "title_en": "How Anupamaa’s Gen Z slang class turned into a Mumbai Police anti-drug post",
+      "title_zh": "Anupamaa 的 Z 世代俚语课程如何变成孟买警察禁毒哨所",
+      "summary_en": "Rupali Ganguly's 'Aura farming' promo from Anupamaa has gone viral with Mumbai Police also getting inspired by it.",
+      "summary_zh": "阿努帕玛 (Anupamaa) 的鲁帕利·甘古利 (Rupali Ganguly) 的“光环农业”宣传片在网上疯传，孟买警方也受到了启发。",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Anupamaa-Gen-Z.jpg",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-07T18:59:17+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "35737fe6d0ee34e9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "de32cf4642295f95",
       "url": "https://www.timesnownews.com/sports/cricket/gambhirs-2019-vice-captaincy-argument-returns-to-spotlight-after-kl-rahul-replaces-iyer-article-156628849",
       "title_en": "Gambhir's 2019 Vice-Captaincy Argument Returns To Spotlight After KL Rahul Replaces Iyer",
@@ -1640,9 +1665,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "7046cd7e1ce97ebc",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_id": "96d1974666a4c80d",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "1c46f73584c58edd",
@@ -2392,8 +2417,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7046cd7e1ce97ebc",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "9587a41f70c51ecf",
@@ -2720,8 +2745,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7046cd7e1ce97ebc",
-      "cluster_item_count": 3,
-      "cluster_source_count": 3
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "6788bc6d99b00555",
@@ -3323,6 +3348,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "846aba3d5e5a3be0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "4cc54b366c6d47fc",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/youtuber-sourav-joshis-brother-pushes-their-grandfather-into-pool-for-views-10994095/",
+      "title_en": "YouTuber Sourav Joshi’s brother pushes their grandfather into pool ‘for views’",
+      "title_zh": "YouTuber Sourav Joshi 的兄弟将祖父推入泳池“为了观看”",
+      "summary_en": "A still from Sourav Joshi's viral vlog shows the moment his younger brother Kunali pushes their grandfather into an inflatable pool, drawing criticism from viewers online. (youtube_sourav joshi)",
+      "summary_zh": "苏拉夫·乔希 (Sourav Joshi) 广为人知的视频博客中的一张剧照显示，他的弟弟库纳利 (Kunali) 将祖父推入充气泳池的那一刻，引起了网上观众的批评。 （youtube_sourav 乔希）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/A-still-from-Sourav-Joshis-viral-vlog-shows-the-moment-his-younger-brother-Kunali-pushes-their-grandfather-into-an-inflatable-pool-drawing-criticism-from-viewers-online.-youtube_sourav-joshi.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-07T11:30:08+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4cc54b366c6d47fc",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -3930,9 +3979,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "c274553cf3bece6d",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "5913e3d7ed1443ce",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "773cce2783fdf7be",

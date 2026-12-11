@@ -262,6 +262,26 @@
       "source": "India Today Trending"
     },
     {
+      "id": "74670cbb4689ff52",
+      "title_en": "‘Grooming factory’: Rajasthan Class 1 boy distributes Kurkure to become monitor",
+      "summary_en": "A Class 1 student in Rajasthan distributes packets of Kurkure to his classmates in an apparent attempt to win the class monitor's position. (x_UroojK31351)",
+      "title_zh": "“美容工厂”：拉贾斯坦邦一年级男孩分发库尔库尔当班长",
+      "summary_zh": "拉贾斯坦邦的一名一年级学生向他的同学分发一包库尔库雷，显然是想赢得班长的职位。 (x_UroojK31351)",
+      "translation_status": "fallback",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/grooming-factory-rajasthan-class-1-boy-distributes-kurkure-to-become-monitor-10997068/",
+      "source": "Indian Express Trending"
+    },
+    {
+      "id": "ccb8ff569c0a292c",
+      "title_en": "Nose, smile and CCTV cameras: Banksy’s Michael Caine tribute sparks mixed reactions",
+      "summary_en": "Banksy's latest artwork pays tribute to legendary actor Michael Caine, drawing reactions from social media users. (instagram_banksy)",
+      "title_zh": "鼻子、微笑和闭路电视摄像机：班克斯向迈克尔·凯恩致敬引发不同反应",
+      "summary_zh": "班克斯的最新艺术作品向传奇演员迈克尔·凯恩致敬，引起了社交媒体用户的反应。 （Instagram_班克斯）",
+      "translation_status": "fallback",
+      "url": "https://indianexpress.com/article/trending/trending-globally/nose-smile-and-cctv-cameras-banksys-michael-caine-tribute-sparks-mixed-reactions-10996468/",
+      "source": "Indian Express Trending"
+    },
+    {
       "id": "0d638972906e031a",
       "title_en": "19 Contestants Still Standing As Bihar Mall's 'Touch The Car' Challenge Hits Day 4",
       "summary_en": "",
@@ -845,9 +865,9 @@
       "id": "376326b8027c1499",
       "title_en": "Amid Shipping Attacks, India Joins 20-Plus Nations To Safeguard Freedom Of Navigation",
       "summary_en": "India has joined over 20 nations in a Bahrain-Greece-led UN initiative to strengthen maritime security, safeguard freedom of navigation and protect global shipping routes., India News, Times Now",
-      "title_zh": "",
-      "summary_zh": "",
-      "translation_status": "pending",
+      "title_zh": "面对航运袭击，印度与 20 多个国家一起捍卫航行自由",
+      "summary_zh": "印度已与 20 多个国家一起加入巴林和希腊主导的联合国倡议，以加强海上安全、保障航行自由和保护全球航线。, 印度新闻, Times Now",
+      "translation_status": "fallback",
       "url": "https://www.timesnownews.com/india/amid-shipping-attacks-india-joins-20-plus-nations-to-safeguard-freedom-of-navigation-article-156632458",
       "source": "Times Now Viral"
     },

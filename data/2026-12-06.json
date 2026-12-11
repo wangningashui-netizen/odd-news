@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "timezone": "Asia/Shanghai",
-  "count": 94,
+  "count": 97,
   "items": [
     {
       "id": "facfa8e39d500a6f",
@@ -1303,6 +1303,30 @@
       "cluster_source_count": 2
     },
     {
+      "id": "96d1974666a4c80d",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/dancing-and-jamming-inside-atal-tunnel-viral-clips-show-tourists-unfazed-by-snow-gridlock-10993967/",
+      "title_en": "Dancing and jamming inside Atal Tunnel: Viral clips show tourists unfazed by snow gridlock",
+      "title_zh": "阿塔尔隧道内的舞蹈和即兴表演：视频疯传，游客们并未受到雪堵的困扰",
+      "summary_en": "Tourists dance and celebrate amid heavy snowfall near the Atal Tunnel in Himachal Pradesh as snow blocks the route. (instagram_X)",
+      "summary_zh": "喜马偕尔邦阿塔尔隧道附近的大雪阻碍了路线，游客们在大雪中跳舞庆祝。 （Instagram_X）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Tourists-dance-and-celebrate-amid-heavy-snowfall-near-the-Atal-Tunnel-in-Himachal-Pradesh-as-snow-blocks-the-route.-instagram_X.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-06T18:11:41+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "96d1974666a4c80d",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "af29a0310c1ae730",
       "url": "https://www.timesnownews.com/sports/football/exclusive-aiff-chief-kalyan-chaubey-admits-asian-cup-failure-defends-brazil-uruguay-friendlies-no-excuses-article-156622945",
       "title_en": "EXCLUSIVE | AIFF Chief Kalyan Chaubey Admits Asian Cup Failure; Defends Brazil, Uruguay Friendlies: 'No Excuses'",
@@ -1875,6 +1899,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "5913e3d7ed1443ce",
+      "url": "https://indianexpress.com/article/trending/trending-globally/charles-orear-photographer-behind-windows-xps-iconic-bliss-wallpaper-dies-at-84-10993891/",
+      "title_en": "Charles O’Rear, photographer behind Windows XP’s iconic Bliss wallpaper, dies at 84",
+      "title_zh": "Windows XP 标志性 Bliss 壁纸背后的摄影师 Charles O'Rear 去世，享年 84 岁",
+      "summary_en": "Charles O'Rear's photograph 'Bliss', featuring a green hill beneath a blue sky, became the default desktop wallpaper for Microsoft's Windows XP operating system. (wikipedia)",
+      "summary_zh": "Charles O'Rear 的照片“Bliss”以蓝天下的绿色山丘为特色，成为微软 Windows XP 操作系统的默认桌面壁纸。 （维基百科）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Charles-ORears-photograph-Bliss-featuring-a-green-hill-beneath-a-blue-sky-became-the-default-desktop-wallpaper-for-Microsofts-Windows-XP-operating-system.-wikipedia.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-06T16:59:11+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5913e3d7ed1443ce",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "af971c8a73ab2bcb",
       "url": "https://www.timesnownews.com/sports/cricket/dinesh-karthik-reveals-likely-reason-behind-shreyas-iyer-losing-vice-captaincy-article-156622564",
       "title_en": "Dinesh Karthik Reveals Likely Reason Behind Shreyas Iyer Losing Vice-Captaincy",
@@ -2272,6 +2320,32 @@
       "cluster_id": "bf88d80c2910a3bf",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "e115e994aa32b554",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/trash-box-hits-man-from-moving-train-in-viral-video-indian-railways-reacts-10993654/",
+      "title_en": "Trash box hits man from moving train in viral video; Indian Railways reacts",
+      "title_zh": "视频中，垃圾箱撞到行驶中的火车上的男子；印度铁路公司做出反应",
+      "summary_en": "A viral video allegedly shows railway staff throwing garbage out of a moving train, prompting criticism and calls for better waste management. (X_IndianGems_)",
+      "summary_zh": "据称，一段广为流传的视频显示，铁路工作人员从行驶中的火车上扔垃圾，引发批评并呼吁加强废物管理。 (X_印度宝石_)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/A-viral-video-allegedly-shows-railway-staff-throwing-garbage-out-of-a-moving-train-prompting-criticism-and-calls-for-better-waste-management.-X_IndianGems_.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-06T14:40:02+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "tags": [
+        "交通火车",
+        "卫生环境",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e115e994aa32b554",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "e01ae59a8f4a6000",

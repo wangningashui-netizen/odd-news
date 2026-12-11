@@ -7,10 +7,10 @@
       "id": "3c214322c60ab4b5",
       "url": "https://www.news18.com/buzz/do-you-know-why-snake-and-mongoose-are-arch-enemies-read-to-find-out-6762445.html",
       "title_en": "Do You Know Why Snake And Mongoose Are Arch Enemies? Read To Find Out",
-      "title_zh": null,
+      "title_zh": "你知道为什么蛇和猫鼬是宿敌吗？阅读以找出答案",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "你知道为什么蛇和猫鼬是宿敌吗？阅读以找出答案",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -18,7 +18,7 @@
       "region": "印度",
       "published_at": "2023-01-05T14:31:35+08:00",
       "fetched_at": "2026-12-10T19:12:00+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "动物"
       ],

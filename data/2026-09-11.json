@@ -7,10 +7,10 @@
       "id": "76c025913fffd068",
       "url": "https://www.news18.com/viral/why-scan-our-passports-us-based-couple-questions-delhi-airport-duty-free-practice-authorities-respond-ws-l-10322659.html",
       "title_en": "‘Why Scan Our Passports?’ US-Based Couple Questions Delhi Airport Duty-Free Practice, Authorities Respond",
-      "title_zh": null,
+      "title_zh": "“为什么要扫描我们的护照？”美国夫妇质疑德里机场免税做法，当局回应",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "“为什么要扫描我们的护照？”美国夫妇质疑德里机场免税做法，当局回应",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -18,7 +18,7 @@
       "region": "印度",
       "published_at": "2026-09-11T13:14:30+08:00",
       "fetched_at": "2026-12-10T19:12:00+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "航空出行"
       ],

@@ -171,10 +171,10 @@
       "id": "b5d690bd31f9a98d",
       "url": "https://www.news18.com/viral/how-do-i-tactfully-decline-employee-seeks-reddit-advice-on-refusing-to-work-past-5-pm-without-upsetting-team-ws-l-10410282.html",
       "title_en": "‘How Do I Tactfully Decline?’ Employee Seeks Reddit Advice On Refusing To Work Past 5 PM Without Upsetting",
-      "title_zh": null,
+      "title_zh": "“我如何巧妙地拒绝？”员工在 Reddit 上寻求建议，拒绝下午 5 点后工作而不会让他们感到不安",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "“我如何巧妙地拒绝？”员工在 Reddit 上寻求建议，拒绝下午 5 点后工作而不会让他们感到不安",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -182,7 +182,7 @@
       "region": "印度",
       "published_at": "2026-11-03T15:17:27+08:00",
       "fetched_at": "2026-12-10T19:12:00+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],

@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 15,
+  "count": 16,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -92,6 +92,28 @@
       "reddit_comments": null
     },
     {
+      "id": "5553d41580a759ad",
+      "date": "2026-04-29",
+      "published_at": "2026-04-29T16:04:06+08:00",
+      "title_zh": "男子称他使用人工智能自动向妻子发送浪漫信息，互联网分裂：“别以为他真的爱他”",
+      "title_en": "Man Says He Automated Romantic Messages To Wife Using AI, Internet Divided: 'Don’t Think He Really Loves He",
+      "summary_zh": "男子称他使用人工智能自动向妻子发送浪漫信息，互联网分裂：“别以为他真的爱他”",
+      "summary_en": "",
+      "image": null,
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/man-says-he-automated-romantic-messages-to-wife-using-ai-internet-divided-dont-think-he-really-loves-her-ws-l-10063841.html",
+      "translation_status": "fallback",
+      "cluster_id": "5553d41580a759ad",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "1188751e57161940",
       "date": "2026-04-25",
       "published_at": "2026-04-25T16:54:34+08:00",
@@ -162,9 +184,9 @@
       "id": "90117984bd0bb675",
       "date": "2026-04-17",
       "published_at": "2026-04-17T18:41:46+08:00",
-      "title_zh": null,
+      "title_zh": "“印度比伦敦更安全？”病毒视频让人们争论安全到底是什么样的",
       "title_en": "‘India Safer Than London?’ Viral Video Gets People Arguing About What Safety Really Looks Like",
-      "summary_zh": null,
+      "summary_zh": "“印度比伦敦更安全？”病毒视频让人们争论安全到底是什么样的",
       "summary_en": "",
       "image": null,
       "source": "News18 Viral",
@@ -173,7 +195,7 @@
         "奇人奇事"
       ],
       "url": "https://www.news18.com/viral/india-safer-than-london-viral-video-gets-people-arguing-about-what-safety-really-looks-like-ws-el-10040099.html",
-      "translation_status": "pending",
+      "translation_status": "fallback",
       "cluster_id": "90117984bd0bb675",
       "cluster_item_count": 1,
       "cluster_source_count": 1,

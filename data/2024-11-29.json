@@ -32,10 +32,10 @@
       "id": "38ddd521832f766e",
       "url": "https://www.news18.com/viral/lucknow-bride-in-a-banarasi-bikini-heres-the-truth-behind-the-viral-claim-9139164.html",
       "title_en": "Lucknow Bride In A Banarasi Bikini? Here’s The Truth Behind The Viral Claim",
-      "title_zh": null,
+      "title_zh": "勒克瑙新娘穿着 Banarasi 比基尼？这是病毒式传播背后的真相",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "勒克瑙新娘穿着 Banarasi 比基尼？这是病毒式传播背后的真相",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -43,7 +43,7 @@
       "region": "印度",
       "published_at": "2024-11-29T15:43:02+08:00",
       "fetched_at": "2026-12-10T19:12:00+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "婚俗宗教"
       ],

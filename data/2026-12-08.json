@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "timezone": "Asia/Shanghai",
-  "count": 125,
+  "count": 127,
   "items": [
     {
       "id": "58efc77dca7c451c",
@@ -374,6 +374,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "bcad56c6c3d71404",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "74670cbb4689ff52",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/grooming-factory-rajasthan-class-1-boy-distributes-kurkure-to-become-monitor-10997068/",
+      "title_en": "‘Grooming factory’: Rajasthan Class 1 boy distributes Kurkure to become monitor",
+      "title_zh": "“美容工厂”：拉贾斯坦邦一年级男孩分发库尔库尔当班长",
+      "summary_en": "A Class 1 student in Rajasthan distributes packets of Kurkure to his classmates in an apparent attempt to win the class monitor's position. (x_UroojK31351)",
+      "summary_zh": "拉贾斯坦邦的一名一年级学生向他的同学分发一包库尔库雷，显然是想赢得班长的职位。 (x_UroojK31351)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/A-Class-1-student-in-Rajasthan-distributes-packets-of-Kurkure-to-his-classmates-in-an-apparent-attempt-to-win-the-class-monitors-position.-x_UroojK31351.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-08T21:49:32+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "74670cbb4689ff52",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1075,9 +1099,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "6c657b424ac40e7f",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "ccb8ff569c0a292c",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "1d4a4a6f0bf81823",
@@ -1729,6 +1753,30 @@
       "cluster_id": "9e0f0d1bb3eb7623",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "ccb8ff569c0a292c",
+      "url": "https://indianexpress.com/article/trending/trending-globally/nose-smile-and-cctv-cameras-banksys-michael-caine-tribute-sparks-mixed-reactions-10996468/",
+      "title_en": "Nose, smile and CCTV cameras: Banksy’s Michael Caine tribute sparks mixed reactions",
+      "title_zh": "鼻子、微笑和闭路电视摄像机：班克斯向迈克尔·凯恩致敬引发不同反应",
+      "summary_en": "Banksy's latest artwork pays tribute to legendary actor Michael Caine, drawing reactions from social media users. (instagram_banksy)",
+      "summary_zh": "班克斯的最新艺术作品向传奇演员迈克尔·凯恩致敬，引起了社交媒体用户的反应。 （Instagram_班克斯）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Banksys-latest-artwork-pays-tribute-to-legendary-actor-Michael-Caine-drawing-reactions-from-social-media-users.-instagram_banksy.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-08T15:15:36+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ccb8ff569c0a292c",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "98fa08985659b72e",
@@ -2509,10 +2557,10 @@
       "id": "376326b8027c1499",
       "url": "https://www.timesnownews.com/india/amid-shipping-attacks-india-joins-20-plus-nations-to-safeguard-freedom-of-navigation-article-156632458",
       "title_en": "Amid Shipping Attacks, India Joins 20-Plus Nations To Safeguard Freedom Of Navigation",
-      "title_zh": null,
+      "title_zh": "面对航运袭击，印度与 20 多个国家一起捍卫航行自由",
       "summary_en": "India has joined over 20 nations in a Bahrain-Greece-led UN initiative to strengthen maritime security, safeguard freedom of navigation and protect global shipping routes., India News, Times Now",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "印度已与 20 多个国家一起加入巴林和希腊主导的联合国倡议，以加强海上安全、保障航行自由和保护全球航线。, 印度新闻, Times Now",
+      "translation_status": "fallback",
       "image": "https://images.timesnownews.com/thumb/msid-156632488,thumbsize-108148,width-1280,height-720,resizemode-75/156632488.jpg",
       "image_checked": true,
       "source": "Times Now Viral",
@@ -2849,8 +2897,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4ffc21afc51f9dfe",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "155cf3371904932b",

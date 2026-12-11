@@ -1,7 +1,7 @@
 {
   "date": "2026-04-29",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "a057bfc1769ab565",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a057bfc1769ab565",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "5553d41580a759ad",
+      "url": "https://www.news18.com/viral/man-says-he-automated-romantic-messages-to-wife-using-ai-internet-divided-dont-think-he-really-loves-her-ws-l-10063841.html",
+      "title_en": "Man Says He Automated Romantic Messages To Wife Using AI, Internet Divided: 'Don’t Think He Really Loves He",
+      "title_zh": "男子称他使用人工智能自动向妻子发送浪漫信息，互联网分裂：“别以为他真的爱他”",
+      "summary_en": "",
+      "summary_zh": "男子称他使用人工智能自动向妻子发送浪漫信息，互联网分裂：“别以为他真的爱他”",
+      "translation_status": "fallback",
+      "image": null,
+      "image_checked": false,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-04-29T16:04:06+08:00",
+      "fetched_at": "2026-12-11T19:58:39+08:00",
+      "page_attempts": 1,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5553d41580a759ad",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

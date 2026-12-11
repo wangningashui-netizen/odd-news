@@ -7,10 +7,10 @@
       "id": "080a30981ef9a3fd",
       "url": "https://www.news18.com/viral/korean-man-takes-on-indian-wifes-hindi-challenge-internet-says-bro-got-100-out-of-10-aa-9141926.html",
       "title_en": "Korean Man Takes On Indian Wife’s Hindi Challenge, Internet Says 'Bro Got 100 Out Of 10'",
-      "title_zh": null,
+      "title_zh": "韩国男子接受印度妻子的印地语挑战，互联网称“兄弟得到了10分中的100分”",
       "summary_en": "",
-      "summary_zh": null,
-      "translation_status": "pending",
+      "summary_zh": "韩国男子接受印度妻子的印地语挑战，互联网称“兄弟得到了10分中的100分”",
+      "translation_status": "fallback",
       "image": null,
       "image_checked": false,
       "source": "News18 Viral",
@@ -18,7 +18,7 @@
       "region": "印度",
       "published_at": "2024-12-02T12:47:13+08:00",
       "fetched_at": "2026-12-10T19:12:00+08:00",
-      "page_attempts": 1,
+      "page_attempts": 2,
       "tags": [
         "其他"
       ],
