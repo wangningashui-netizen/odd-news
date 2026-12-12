@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "id": "fae7e504919f0e67",
@@ -239,6 +239,29 @@
       "url": "https://www.news18.com/viral/restaurant-was-shut-for-hours-woman-says-swiggy-fined-delivery-executive-850-despite-proof-internet-furious-10192397.html",
       "translation_status": "fallback",
       "cluster_id": "f54b83a63b516f9c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "b43dad8644e578ce",
+      "date": "2026-07-02",
+      "published_at": "2026-07-02T19:49:37+08:00",
+      "title_zh": null,
+      "title_en": "'I Will Only Marry A Virgin Man': Woman's Marriage Checklist Goes Viral, Internet Says 'You're Asking For A",
+      "summary_zh": null,
+      "summary_en": "An X post by a woman listing her ideal husband's qualities, including being a virgin, earning ₹2 lakh a month and more, has gone viral, triggering mixed reactions",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/Time-travellers-chilling-claim-will-leave-you-shocked-2026-07-16a7b0387876c9cc346a906b44afa831-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/i-will-only-marry-a-virgin-man-womans-marriage-checklist-goes-viral-internet-says-youre-asking-for-an-alien-ws-l-10187092.html",
+      "translation_status": "pending",
+      "cluster_id": "b43dad8644e578ce",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

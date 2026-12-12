@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:22:33+08:00",
+  "updated_at": "2026-12-12T20:37:46+08:00",
   "tags": [
     "街头食物",
     "卫生环境",
@@ -22,7 +22,7 @@
   "months": [
     {
       "month": "2026-12",
-      "count": 1388,
+      "count": 1508,
       "file": "data/search/2026-12.json"
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "month": "2026-10",
-      "count": 111,
+      "count": 112,
       "file": "data/search/2026-10.json"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "month": "2026-07",
-      "count": 11,
+      "count": 12,
       "file": "data/search/2026-07.json"
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "month": "2023-06",
-      "count": 8,
+      "count": 9,
       "file": "data/search/2023-06.json"
     },
     {

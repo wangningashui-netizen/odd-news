@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "timezone": "Asia/Shanghai",
-  "count": 138,
+  "count": 139,
   "items": [
     {
       "id": "0768f75498afb139",
@@ -26,6 +26,31 @@
       "source_region": "印度",
       "cluster_id": "0768f75498afb139",
       "cluster_item_count": 3,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "54a5e9c472ec62ea",
+      "url": "https://www.timesnownews.com/entertainment-news/web-series/jo-bachay-hain-sang-samait-lo-andhra-pradesh-high-court-disposes-of-pil-after-netflix-refuses-india-release-article-156643814",
+      "title_en": "Jo Bachay Hain Sang Samait Lo: Andhra Pradesh High Court Disposes Of PIL After Netflix Refuses India Release",
+      "title_zh": null,
+      "summary_en": "The Andhra Pradesh High Court has disposed of a PIL seeking a ban on the India streaming of Fawad Khan and Mahira Khan's Pakistani series Jo Bachay Hain Sang Samait Lo after Netflix informed the Centre that it would not make the show available in India., OTT, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156643854,thumbsize-100136,width-1280,height-720,resizemode-75/156643854.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-09T23:56:42+08:00",
+      "fetched_at": "2026-12-12T20:15:53+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "54a5e9c472ec62ea",
+      "cluster_item_count": 1,
       "cluster_source_count": 1
     },
     {
@@ -559,11 +584,11 @@
       "url": "https://www.news18.com/viral/laid-off-employee-accepts-job-despite-poor-reviews-regrets-decision-within-a-week-meetings-were-unprofessional-ws-lt-10459950.html",
       "title_en": "Laid-Off Employee Accepts Job Despite Poor Reviews, Regrets Decision Within A Week: ‘Meetings Were Unprofes",
       "title_zh": "尽管评价不佳，下岗员工还是接受了工作，一周内就后悔自己的决定：“会议不专业”",
-      "summary_en": "",
-      "summary_zh": "尽管评价不佳，下岗员工还是接受了工作，一周内就后悔自己的决定：“会议不专业”",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "After being laid off, a Reddit user rushed into a short-term job despite poor company reviews, only to face long hours and troubling demands almost immediately within days of hire.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-2026-12-09T173116.070-2026-12-85d7a713b7c5b216bc423fc6eb943e95-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -571,13 +596,14 @@
       "fetched_at": "2026-12-11T19:58:39+08:00",
       "page_attempts": 1,
       "tags": [
-        "其他"
+        "商业套路"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b83a190f433292c3",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "a6ce4f6da64c7b6b",
@@ -609,11 +635,11 @@
       "url": "https://www.ndtv.com/offbeat/man-poses-as-relative-eats-dances-at-up-wedding-before-stealing-jewellery-bag-12440225",
       "title_en": "Man Poses As Relative, Eats, Dances At UP Wedding Before Stealing Jewellery Bag",
       "title_zh": "男子在UP婚礼上假扮亲戚、吃饭、跳舞，然后偷走珠宝袋",
-      "summary_en": "",
-      "summary_zh": "男子在UP婚礼上假扮亲戚、吃饭、跳舞，然后偷走珠宝袋",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "The theft triggered panic at the wedding venue. Police subsequently examined the CCTV footage and spotted the accused moving around among the guests and dancing.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://c.ndtvimg.com/2026-12/ancspf5x9_up-wedding-thief_625x300_09_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "image_checked": true,
       "source": "NDTV Offbeat",
       "source_id": "ndtv-offbeat",
       "region": "印度",
@@ -621,13 +647,15 @@
       "fetched_at": "2026-12-11T19:58:38+08:00",
       "page_attempts": 1,
       "tags": [
+        "犯罪法律",
         "婚俗宗教"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "eb276ef4ecd84f70",
       "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_source_count": 2,
+      "page_fetched": true
     },
     {
       "id": "ced89285e93cb578",
@@ -975,7 +1003,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7cb141893ecebdab",
-      "cluster_item_count": 4,
+      "cluster_item_count": 5,
       "cluster_source_count": 3
     },
     {

@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "count": 111,
+  "count": 112,
   "items": [
     {
       "id": "443b27a8eddc7635",
@@ -2027,6 +2027,28 @@
       "url": "https://indianexpress.com/article/trending/trending-in-india/70s-ai-photo-trend-6-gemini-prompts-to-give-your-photos-a-retro-indian-look-10908746/",
       "translation_status": "fallback",
       "cluster_id": "f98b08e00a204385",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "24249e04927bd399",
+      "date": "2026-10-06",
+      "published_at": "2026-10-06T15:11:52+08:00",
+      "title_zh": null,
+      "title_en": "Google Employee Reveals Company’s Best Perk, Says It’s Not Free Food Or Fancy Offices",
+      "summary_zh": null,
+      "summary_en": "A Google employee has shared what she considers the company’s biggest perk, saying it has little to do with free food, fancy offices or other workplace benefits.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/10/Untitled-design-3-2026-10-f53a09b9ad0ab399d98de848dcc694cb-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "商业套路"
+      ],
+      "url": "https://www.news18.com/viral/google-employee-reveals-companys-best-perk-says-its-not-free-food-or-fancy-offices-ws-l-10369014.html",
+      "translation_status": "pending",
+      "cluster_id": "24249e04927bd399",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

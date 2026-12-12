@@ -1,6 +1,6 @@
 {
   "month": "2023-06",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "b2dba28faa4088de",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/youtuber-who-walked-12500-steps-a-day-surprises-everyone-with-his-transformation-8216239.html",
       "translation_status": "fallback",
       "cluster_id": "b2dba28faa4088de",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "dbe54bc75cc199fd",
+      "date": "2023-06-30",
+      "published_at": "2023-06-30T10:36:03+08:00",
+      "title_zh": null,
+      "title_en": "Bengaluru Neighbour's Polite 'Do Not Park Here' Note on Car Has Desis Realising, 'Never in Delhi'",
+      "summary_zh": null,
+      "summary_en": "Peak Bengaluru: Twitter impressed with polite note left by a neigbour who wanted the car owner to not invade his parking space.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/06/untitled-2023-06-30t075105.286-168809229416x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/bengaluru-neighbours-polite-do-not-park-here-note-on-car-has-desis-realising-never-in-delhi-8210755.html",
+      "translation_status": "pending",
+      "cluster_id": "dbe54bc75cc199fd",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -424,10 +424,10 @@
     {
       "id": "eb276ef4ecd84f70",
       "title_en": "Man Poses As Relative, Eats, Dances At UP Wedding Before Stealing Jewellery Bag",
-      "summary_en": "",
+      "summary_en": "The theft triggered panic at the wedding venue. Police subsequently examined the CCTV footage and spotted the accused moving around among the guests and dancing.",
       "title_zh": "男子在UP婚礼上假扮亲戚、吃饭、跳舞，然后偷走珠宝袋",
-      "summary_zh": "男子在UP婚礼上假扮亲戚、吃饭、跳舞，然后偷走珠宝袋",
-      "translation_status": "fallback",
+      "summary_zh": "",
+      "translation_status": "pending",
       "url": "https://www.ndtv.com/offbeat/man-poses-as-relative-eats-dances-at-up-wedding-before-stealing-jewellery-bag-12440225",
       "source": "NDTV Offbeat"
     },
@@ -574,10 +574,10 @@
     {
       "id": "b83a190f433292c3",
       "title_en": "Laid-Off Employee Accepts Job Despite Poor Reviews, Regrets Decision Within A Week: ‘Meetings Were Unprofes",
-      "summary_en": "",
+      "summary_en": "After being laid off, a Reddit user rushed into a short-term job despite poor company reviews, only to face long hours and troubling demands almost immediately within days of hire.",
       "title_zh": "尽管评价不佳，下岗员工还是接受了工作，一周内就后悔自己的决定：“会议不专业”",
-      "summary_zh": "尽管评价不佳，下岗员工还是接受了工作，一周内就后悔自己的决定：“会议不专业”",
-      "translation_status": "fallback",
+      "summary_zh": "",
+      "translation_status": "pending",
       "url": "https://www.news18.com/viral/laid-off-employee-accepts-job-despite-poor-reviews-regrets-decision-within-a-week-meetings-were-unprofessional-ws-lt-10459950.html",
       "source": "News18 Viral"
     },
@@ -1129,6 +1129,16 @@
       "summary_zh": "长时间暴露在空气污染中会损害角膜表面，引发炎症并加重干眼症。眼科医生解释了保护眼睛健康的风险、警告信号和方法。, Health, Times Now",
       "translation_status": "fallback",
       "url": "https://www.timesnownews.com/health/can-air-pollution-affect-the-cornea-opthamologists-explain-article-156637249",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "54a5e9c472ec62ea",
+      "title_en": "Jo Bachay Hain Sang Samait Lo: Andhra Pradesh High Court Disposes Of PIL After Netflix Refuses India Release",
+      "summary_en": "The Andhra Pradesh High Court has disposed of a PIL seeking a ban on the India streaming of Fawad Khan and Mahira Khan's Pakistani series Jo Bachay Hain Sang Samait Lo after Netflix informed the Centre that it would not make the show available in India., OTT, Times Now",
+      "title_zh": "",
+      "summary_zh": "",
+      "translation_status": "pending",
+      "url": "https://www.timesnownews.com/entertainment-news/web-series/jo-bachay-hain-sang-samait-lo-andhra-pradesh-high-court-disposes-of-pil-after-netflix-refuses-india-release-article-156643814",
       "source": "Times Now Viral"
     },
     {

@@ -1,7 +1,7 @@
 {
   "date": "2023-06-30",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "b2dba28faa4088de",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b2dba28faa4088de",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "dbe54bc75cc199fd",
+      "url": "https://www.news18.com/viral/bengaluru-neighbours-polite-do-not-park-here-note-on-car-has-desis-realising-never-in-delhi-8210755.html",
+      "title_en": "Bengaluru Neighbour's Polite 'Do Not Park Here' Note on Car Has Desis Realising, 'Never in Delhi'",
+      "title_zh": null,
+      "summary_en": "Peak Bengaluru: Twitter impressed with polite note left by a neigbour who wanted the car owner to not invade his parking space.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/06/untitled-2023-06-30t075105.286-168809229416x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-06-30T10:36:03+08:00",
+      "fetched_at": "2026-12-12T20:15:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "dbe54bc75cc199fd",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

@@ -1,18 +1,18 @@
 {
   "date": "2026-12-10",
   "timezone": "Asia/Shanghai",
-  "count": 119,
+  "count": 121,
   "items": [
     {
       "id": "50883637d4755c68",
       "url": "https://www.news18.com/viral/bride-disagrees-with-priest-over-visiting-parents-without-husbands-permission-i-will-inform-you-not-ask-ws-lt-10461752.html",
       "title_en": "Bride Disagrees With Priest Over Visiting Parents Without Husband’s Permission: ‘I Will Inform You, Not Ask",
       "title_zh": "新娘与神父不同意未经丈夫允许就探望父母：“我会通知你，而不是询问”",
-      "summary_en": "",
-      "summary_zh": "新娘与神父不同意未经丈夫允许就探望父母：“我会通知你，而不是询问”",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "A bride’s response to a priest's remark during her wedding has sparked a debate about women's freedom after marriage and whether they should seek permission to visit their parents.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-2026-12-10T200808.320-2026-12-6c8b8ebfd66aac70a799d055864a01a6-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -24,9 +24,10 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "50883637d4755c68",
+      "cluster_id": "b48214ffe14d36bb",
       "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_source_count": 2,
+      "page_fetched": true
     },
     {
       "id": "e2ba4483b6580752",
@@ -103,15 +104,42 @@
       "cluster_source_count": 1
     },
     {
+      "id": "de465fc1a12b043d",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/gauri-khan-torii-restaurant-fda-licence-suspended-over-hygiene-food-safety-violations-article-156649769",
+      "title_en": "After KJo, Malaika Arora, Gauri Khan's Restaurant TORII's Licence Suspended By FDA Over Hygienic, Safety Viola",
+      "title_zh": null,
+      "summary_en": "The Maharashtra FDA has suspended the licence of Gauri Khan’s Torii and 24 other Mumbai food establishments over hygiene and food safety violations., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156649859,thumbsize-741218,width-1280,height-720,resizemode-75/156649859.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-10T22:51:44+08:00",
+      "fetched_at": "2026-12-12T20:15:53+08:00",
+      "page_fetched": true,
+      "tags": [
+        "街头食物",
+        "影视神剧",
+        "卫生环境"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "de465fc1a12b043d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "b4bdac4c4c225260",
       "url": "https://www.news18.com/viral/i-feel-so-disrespected-boss-reacts-ugh-to-employees-raise-request-internet-asks-them-to-find-new-job-ws-l-10461451.html",
       "title_en": "‘I Feel So Disrespected’: Boss Reacts ‘UGH’ To Employee’s Raise Request; Internet Asks Them To Find New Job",
       "title_zh": "“我感觉很不受尊重”：老板对员工的加薪要求反应“呃”；互联网要求他们寻找新工作",
-      "summary_en": "",
-      "summary_zh": "“我感觉很不受尊重”：老板对员工的加薪要求反应“呃”；互联网要求他们寻找新工作",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "The employee shared that they gathered the courage to message their boss on Slack to ask for some time to discuss their raise but were disappointed by the reaction",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/News18-7-2026-12-377fc7ddd1bdfc80fb2a75345b47e5af-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -125,18 +153,19 @@
       "source_region": "印度",
       "cluster_id": "b4bdac4c4c225260",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "8639a413fea2eb03",
       "url": "https://www.news18.com/viral/man-struggles-to-find-work-at-52-gets-more-calls-after-making-one-resume-change-ws-lt-10461541.html",
       "title_en": "Man Struggles To Find Work At 52, Gets More Calls After Making One Resume Change",
       "title_zh": "52岁男子努力寻找工作，修改一份简历后接到更多电话",
-      "summary_en": "",
-      "summary_zh": "52岁男子努力寻找工作，修改一份简历后接到更多电话",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "A 52-year-old project manager changed two details on his resume after months of job rejections, and the results made him question how employers view older candidates.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-2026-12-10T180928.773-2026-12-5ee4ec8c23b4db8728f8ef8fb07e36c0-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -150,7 +179,8 @@
       "source_region": "印度",
       "cluster_id": "8639a413fea2eb03",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "0168d34aacfb07b4",
@@ -206,11 +236,11 @@
       "url": "https://www.news18.com/viral/foreign-traveller-impressed-by-hyderabads-modern-cityscape-i-feel-like-im-back-in-canary-wharf-ws-l-10461443.html",
       "title_en": "Foreign Traveller Impressed by Hyderabad’s Modern Cityscape: ‘I Feel Like I’m Back in Canary Wharf'",
       "title_zh": "海得拉巴的现代城市景观给外国游客留下了深刻的印象：“我感觉自己回到了金丝雀码头”",
-      "summary_en": "",
-      "summary_zh": "海得拉巴的现代城市景观给外国游客留下了深刻的印象：“我感觉自己回到了金丝雀码头”",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "Amazed by the modern infrastructure and availability of international brands, the foreigner shared that India is not all about dirty and dangerous places but also such nicer ones",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/News18-6-2026-12-b45e887fe847b1852513d46fd92a5895-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -224,7 +254,8 @@
       "source_region": "印度",
       "cluster_id": "4145b83d40f13fc7",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "3665ce52d571305a",
@@ -282,11 +313,11 @@
       "url": "https://www.news18.com/viral/indian-creator-highlights-3-things-india-does-better-than-south-korea-they-never-force-anyone-to-order-ws-l-10461339.html",
       "title_en": "Indian Creator Highlights 3 Things India Does Better Than South Korea: ‘They Never Force Anyone To Order’",
       "title_zh": "印度创作者强调印度比韩国做得更好的三件事：“他们从不强迫任何人点餐”",
-      "summary_en": "",
-      "summary_zh": "印度创作者强调印度比韩国做得更好的三件事：“他们从不强迫任何人点餐”",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "She highlighted the differences in restaurant dining, payment practices and access to basic facilities, arguing that Indian hospitality deserves greater appreciation",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/News18-5-2026-12-d83889ea0fe6a2048d384a9f3964a8f1-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -294,13 +325,14 @@
       "fetched_at": "2026-12-11T19:58:39+08:00",
       "page_attempts": 1,
       "tags": [
-        "其他"
+        "街头食物"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c0bc25b83bd0952b",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "fe00cb5f2ccbf53b",
@@ -331,11 +363,11 @@
       "url": "https://www.news18.com/viral/hinge-ceo-reveals-why-one-in-five-users-abandon-dating-app-before-setting-up-profiles-ws-l-10461365.html",
       "title_en": "Hinge CEO Says Gen Z Struggles to Complete Dating Profiles",
       "title_zh": "Hinge 首席执行官表示 Z 世代难以完成约会资料",
-      "summary_en": "",
-      "summary_zh": "Hinge 首席执行官表示 Z 世代难以完成约会资料",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "Hinge CEO Jackie Jantos has revealed that many users leave the dating app before completing their profiles, with Gen Z users finding it hard to put in the effort.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-2026-12-10T163149.760-2026-12-4551a2d63952758f07957ba3a7884cba-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -343,13 +375,14 @@
       "fetched_at": "2026-12-11T19:58:39+08:00",
       "page_attempts": 1,
       "tags": [
-        "其他"
+        "科技发明"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5fc8c1f42e8e241f",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "b48214ffe14d36bb",
@@ -374,8 +407,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b48214ffe14d36bb",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "18536ae3676472f8",
@@ -457,11 +490,11 @@
       "url": "https://www.news18.com/viral/lionel-messi-gets-hogwarts-letter-in-new-harry-potter-promo-fans-react-to-surprise-appearance-ws-lt-10461260.html",
       "title_en": "Lionel Messi Gets Hogwarts Letter In New Harry Potter Promo, Fans React To Surprise Appearance",
       "title_zh": "莱昂内尔·梅西在新的《哈利·波特》宣传片中收到霍格沃茨的信，粉丝们对惊喜的出现做出反应",
-      "summary_en": "",
-      "summary_zh": "莱昂内尔·梅西在新的《哈利·波特》宣传片中收到霍格沃茨的信，粉丝们对惊喜的出现做出反应",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "Messi has surprised Harry Potter fans with a special appearance in HBO’s promotional video for its series, sharing screen space with the young actor playing the famous wizard.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-2026-12-10T153726.917-2026-12-4e2f3174da3c1f9e5d21279e08b3d063-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -469,13 +502,14 @@
       "fetched_at": "2026-12-11T19:58:39+08:00",
       "page_attempts": 1,
       "tags": [
-        "其他"
+        "影视神剧"
       ],
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d5daf774c8840be3",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "65d9f7f4956d9ec2",
@@ -507,11 +541,11 @@
       "url": "https://www.news18.com/viral/woman-claims-7-drunk-men-stared-at-her-passed-comments-and-threatened-her-on-bengaluru-metro-this-is-trauma-ws-l-10461336.html",
       "title_en": "Woman Claims 7 ‘Drunk Men’ Stared At Her, Passed Comments And Threatened Her On Bengaluru Metro: ‘This Is T",
       "title_zh": "女子声称班加罗尔地铁上有 7 名“醉酒男子”盯着她、发表评论并威胁她：“这是 T",
-      "summary_en": "",
-      "summary_zh": "女子声称班加罗尔地铁上有 7 名“醉酒男子”盯着她、发表评论并威胁她：“这是 T",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "The woman shared that she was headed towards Srirampura when she encountered a group of six to seven men who appeared to be drunk who stared at her and then threatened her",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/News18-4-2026-12-00afeff4aba98ecd6a128bc5a9e18ea7-1200x675.png",
+      "image_checked": true,
       "source": "News18 Viral",
       "source_id": "news18-viral",
       "region": "印度",
@@ -525,7 +559,8 @@
       "source_region": "印度",
       "cluster_id": "7e1bb33a502e0125",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "3d00d843ba689397",
@@ -556,11 +591,11 @@
       "url": "https://www.ndtv.com/offbeat/rs-1-5-crore-cash-petrol-pump-210-bighas-of-land-rajasthan-weddings-lavish-mayra-ceremony-stuns-internet-12444794",
       "title_en": "Rs 1.5 Crore Cash, Petrol Pump, 210 Bighas Of Land: Rajasthan Wedding's Lavish Mayra Ceremony Stuns Internet",
       "title_zh": "1.5 亿卢比现金、汽油泵、210 块土地：拉贾斯坦邦婚礼的奢华 Mayra 仪式震惊互联网",
-      "summary_en": "",
-      "summary_zh": "1.5 亿卢比现金、汽油泵、210 块土地：拉贾斯坦邦婚礼的奢华 Mayra 仪式震惊互联网",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "According to reports, the gifts included a petrol pump, 210 bighas of agricultural land, a residential plot, Rs 1.51 crore in cash and silver. While the quantity of silver varies across reports, it is said to range from 1 kg to 3 kg.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://c.ndtvimg.com/2025-05/ocdj9ack_mayra_625x300_07_May_25.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "image_checked": true,
       "source": "NDTV Offbeat",
       "source_id": "ndtv-offbeat",
       "region": "印度",
@@ -574,7 +609,8 @@
       "source_region": "印度",
       "cluster_id": "994ffdf3731fc4c2",
       "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "468d466b4d976227",
@@ -846,8 +882,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "653e237d4c3380b6",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "2046d6a3e80db89a",
@@ -1954,11 +1990,11 @@
       "url": "https://www.ndtv.com/offbeat/hold-a-bulb-stand-in-12-inch-box-touching-a-car-bihar-contest-gets-tougher-12443245",
       "title_en": "Hold A Bulb, Stand In 12-Inch Box Touching A Car: Bihar Contest Gets Tougher",
       "title_zh": "拿着灯泡，站在 12 英寸盒子里触摸汽车：比哈尔邦竞赛变得更加激烈",
-      "summary_en": "",
-      "summary_zh": "拿着灯泡，站在 12 英寸盒子里触摸汽车：比哈尔邦竞赛变得更加激烈",
-      "translation_status": "fallback",
-      "image": null,
-      "image_checked": false,
+      "summary_en": "Four more participants dropped out on Wednesday, bringing the number of contestants still in the race down from 19 to 15.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://c.ndtvimg.com/2026-12/3icoeb672_muzaffarpur-car-contest-touch-the-car-challenge-muzaffarpur-unique-competition_625x300_08_December_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "image_checked": true,
       "source": "NDTV Offbeat",
       "source_id": "ndtv-offbeat",
       "region": "印度",
@@ -1972,7 +2008,8 @@
       "source_region": "印度",
       "cluster_id": "08e9477d15a32924",
       "cluster_item_count": 2,
-      "cluster_source_count": 1
+      "cluster_source_count": 1,
+      "page_fetched": true
     },
     {
       "id": "50327493014f0af7",
@@ -2196,7 +2233,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7cb141893ecebdab",
-      "cluster_item_count": 4,
+      "cluster_item_count": 5,
       "cluster_source_count": 3
     },
     {
@@ -2375,6 +2412,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "ea2d8f64188e8f27",
+      "url": "https://www.timesnownews.com/delhi/delhi-aqi-data-gap-over-3500-hours-of-pm2-5-readings-missing-across-59-stations-in-oct-nov-article-156645546",
+      "title_en": "Delhi AQI Data Gap: Over 3,500 Hours Of PM2.5 Readings Missing Across 59 Stations In Oct-Nov",
+      "title_zh": null,
+      "summary_en": "Over 3,500 hours of PM2.5 readings reportedly went unrecorded across Delhi's 59 air quality monitoring stations between October and November. Lodhi Road reported the biggest gap, missing more than 21 days of data., Delhi News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156645675,thumbsize-16150,width-1280,height-720,resizemode-75/156645675.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-10T11:42:41+08:00",
+      "fetched_at": "2026-12-12T20:15:53+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "511b5514cd781aff",
+      "cluster_item_count": 4,
+      "cluster_source_count": 3
+    },
+    {
       "id": "05e333e0c08251be",
       "url": "https://www.hindustantimes.com/trending/bihar-mall-s-16-lakh-car-touch-challenge-rules-tighten-standing-11-hours-a-day-balancing-ball-on-spoon-101796872608603.html",
       "title_en": "Bihar mall’s ₹16 lakh ‘car touch’ challenge rules tighten: Standing 11 hours a day, balancing ball on spoon",
@@ -2395,7 +2457,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7cb141893ecebdab",
-      "cluster_item_count": 4,
+      "cluster_item_count": 5,
       "cluster_source_count": 3
     },
     {
@@ -2696,8 +2758,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "511b5514cd781aff",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 4,
+      "cluster_source_count": 3
     },
     {
       "id": "fca9e385db75ba51",

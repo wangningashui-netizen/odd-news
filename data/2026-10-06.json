@@ -1,7 +1,7 @@
 {
   "date": "2026-10-06",
   "timezone": "Asia/Shanghai",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "98a4b9a4acdee9fe",
@@ -97,6 +97,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f98b08e00a204385",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "24249e04927bd399",
+      "url": "https://www.news18.com/viral/google-employee-reveals-companys-best-perk-says-its-not-free-food-or-fancy-offices-ws-l-10369014.html",
+      "title_en": "Google Employee Reveals Company’s Best Perk, Says It’s Not Free Food Or Fancy Offices",
+      "title_zh": null,
+      "summary_en": "A Google employee has shared what she considers the company’s biggest perk, saying it has little to do with free food, fancy offices or other workplace benefits.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/10/Untitled-design-3-2026-10-f53a09b9ad0ab399d98de848dcc694cb-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-06T15:11:52+08:00",
+      "fetched_at": "2026-12-12T20:15:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "24249e04927bd399",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
