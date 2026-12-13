@@ -1,8 +1,33 @@
 {
   "date": "2026-12-11",
   "timezone": "Asia/Shanghai",
-  "count": 119,
+  "count": 123,
   "items": [
+    {
+      "id": "0fbfb3ee4ddbf3b6",
+      "url": "https://www.timesnownews.com/sports/vinesh-phogat-moves-delhi-high-court-seeks-stay-on-wfi-suspension-article-156656219",
+      "title_en": "Vinesh Phogat Moves Delhi High Court, Seeks Stay On WFI Suspension",
+      "title_zh": null,
+      "summary_en": "Vinesh has challenged the WFI's six-month suspension, arguing that the federation acted beyond the deadline set by the Delhi High Court, with her return to competition hanging in the balance., Sports, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156656230,thumbsize-32280,width-1280,height-720,resizemode-75/156656230.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-11T23:18:13+08:00",
+      "fetched_at": "2026-12-13T17:57:35+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0fbfb3ee4ddbf3b6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "ccb1664928743307",
       "url": "https://www.timesnownews.com/entertainment-news/bollywood/sanya-malhotra-reacts-to-sundar-poonam-being-compared-to-shah-rukh-khans-baazigar-i-do-understand-why-exclusive-article-156656222",
@@ -51,7 +76,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "0c9cad26dc5b64ca",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -126,7 +151,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "382d31449295a6df",
-      "cluster_item_count": 2,
+      "cluster_item_count": 3,
       "cluster_source_count": 2
     },
     {
@@ -301,7 +326,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5689d965b1bc7392",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -631,7 +656,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "382d31449295a6df",
-      "cluster_item_count": 2,
+      "cluster_item_count": 3,
       "cluster_source_count": 2
     },
     {
@@ -1266,6 +1291,31 @@
       "page_fetched": true
     },
     {
+      "id": "76f35b03bbb75a04",
+      "url": "https://www.timesnownews.com/health/sarah-chihaya-author-of-bibliophobia-dies-at-44-is-bibliophobia-a-real-condition-article-156654255",
+      "title_en": "Sarah Chihaya, Author Of 'Bibliophobia', Dies At 44: Is Bibliophobia A Real Condition?",
+      "title_zh": null,
+      "summary_en": "Sarah Chihaya, a Pulitzer Prize finalist, died at 44 through medical assistance in dying, after being diagnosed with multiple system atrophy, a rare neurodegenerative disorder. Her memoir, Bibliophobia, shares its name with a real condition: the fear of books., Health, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156654323,thumbsize-59961,width-1280,height-720,resizemode-75/156654323.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-11T17:25:33+08:00",
+      "fetched_at": "2026-12-13T17:57:35+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "76f35b03bbb75a04",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "55e560de6d97e872",
       "url": "https://www.timesnownews.com/sports/this-is-nothing-but-mental-harassment-vinesh-phogats-husband-somvir-rathee-hits-out-at-wfi-article-156654166",
       "title_en": "'This is Nothing But Mental Harassment': Vinesh Phogat's Husband Hits Out at WFI",
@@ -1815,6 +1865,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a903ea2cf91340d1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ded281d61a2bb91c",
+      "url": "https://www.timesnownews.com/technology-science/microsoft-releases-urgent-security-update-after-hackers-find-a-way-into-windows-servers-article-156653453",
+      "title_en": "Microsoft Releases Urgent Security Update After Hackers Find A Way Into Windows Servers",
+      "title_zh": null,
+      "summary_en": "Microsoft has issued an urgent security update due to a significant vulnerability in its Windows server software, affecting Internet Information Services (IIS). , Technology & Science, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156653455,thumbsize-105592,width-1280,height-720,resizemode-75/156653455.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-11T15:27:06+08:00",
+      "fetched_at": "2026-12-13T17:57:35+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ded281d61a2bb91c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2499,6 +2574,32 @@
       "cluster_id": "8d74e5935c83fda3",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "8759deb994cfc678",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/shruti-haasan-calls-nagaland-beautiful-country-at-hornbill-music-festival-faces-public-wrath-article-156652145",
+      "title_en": "Shruti Haasan Calls Nagaland ‘Beautiful Country’ At Hornbill Music Festival; Faces Public Wrath",
+      "title_zh": null,
+      "summary_en": "Shruti Haasan is currently facing backlash from X users after she called Nagaland 'beautiful country' at the Hornbill Music Festival. The actress will next be seen in Call Me Bae Season 2., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156652171,thumbsize-41254,width-1280,height-720,resizemode-75/156652171.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-11T12:14:10+08:00",
+      "fetched_at": "2026-12-13T17:57:35+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧",
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8759deb994cfc678",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "890b7ba98954babb",
