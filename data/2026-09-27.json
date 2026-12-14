@@ -1,7 +1,7 @@
 {
   "date": "2026-09-27",
   "timezone": "Asia/Shanghai",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "4506d836b4e2b3e5",
@@ -48,6 +48,31 @@
       "tag_source": "rules",
       "source_region": "全球",
       "cluster_id": "f53399620f5c9eb3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "9573a0f8504ff15e",
+      "url": "https://www.news18.com/viral/woman-compares-life-in-mumbai-with-dubai-after-15-days-visit-dubai-gives-silence-mumbai-gives-ws-l-10355701.html",
+      "title_en": "Woman Compares Life In Mumbai With Dubai After 15 Days Visit: ‘Dubai Gives Silence, Mumbai Gives...’",
+      "title_zh": null,
+      "summary_en": "She shared that at first glance Mumbai and Dubai would appear similar because of their high-rise buildings, metro networks and fast-paced urban lifestyles but there are differences",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/09/News18-5-2026-09-85177582dacc5660d64f664f8e039603-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-09-27T20:11:59+08:00",
+      "fetched_at": "2026-12-14T18:37:15+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9573a0f8504ff15e",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

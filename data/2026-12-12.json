@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "timezone": "Asia/Shanghai",
-  "count": 121,
+  "count": 128,
   "items": [
     {
       "id": "657389cf6dfaec45",
@@ -150,6 +150,31 @@
       "source_region": "印度",
       "cluster_id": "e20d5643e5145f07",
       "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "489a8f5fe5a610f6",
+      "url": "https://www.timesnownews.com/entertainment-news/web-series/aicwa-not-afraid-mishi-khan-netflix-pakistani-series-ban-jo-bachay-hain-sang-samait-lo-article-156660824",
+      "title_en": "AICWA Slams Mishi Khan For Criticising India's Ban On Netflix Show Jo Bachay Hain Sang Samait: Not Afraid Of Y",
+      "title_zh": null,
+      "summary_en": "Mishi Khan questions AICWA’s demand to ban Netflix’s Jo Bachay Hain Sang Samait Lo in India. The cine body responds, saying it is not afraid of criticism., OTT, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156661016,thumbsize-876417,width-1280,height-720,resizemode-75/156661016.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-12T22:23:01+08:00",
+      "fetched_at": "2026-12-14T18:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "54a5e9c472ec62ea",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -453,6 +478,32 @@
       "cluster_source_count": 1
     },
     {
+      "id": "b053a8b8d18875c3",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/dia-mirza-religious-identity-bmc-anti-firecracker-campaign-anti-hindu-row-i-am-not-muslim-article-156660431",
+      "title_en": "Dia Mirza Says She's 'NOT Muslim'; REACTS To 'Anti-Hindu' Tag After BMC Diwali Anti-Cracker Campaign Row",
+      "title_zh": null,
+      "summary_en": "Dia Mirza addresses religious labelling after the BMC anti-firecracker campaign controversy, clarifying her faith and explaining why she speaks about air pollution., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156660603,thumbsize-459266,width-1280,height-720,resizemode-75/156660603.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-12T20:19:27+08:00",
+      "fetched_at": "2026-12-14T18:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧",
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b053a8b8d18875c3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "041719e3dcebfcf4",
       "url": "https://www.news18.com/viral/this-78-billion-ai-startup-keeps-a-list-of-people-who-turned-down-its-job-offers-heres-why-ws-lt-10464130.html",
       "title_en": "This $78 Billion AI Startup Keeps A List Of People Who Turned Down Its Job Offers; Here’s Why",
@@ -598,8 +649,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "9a186dcf94a30490",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "1229ca5cd7d89792",
@@ -696,6 +747,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "55335ccc6a50f153",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "1a36161619d3905b",
+      "url": "https://www.republicworld.com/cricket/ind-vs-sl-from-rohit-s-264-to-virat-s-hobart-master-class-a-look-at-best-ro-ko-moments-against-sri-lanka-in-odis-2026-12-12-143130",
+      "title_en": "IND vs SL: From Rohit's 264 to Virat's Hobart Master Class, a Look at Best 'Ro-Ko' Moments Against Sri Lanka in ODIs",
+      "title_zh": null,
+      "summary_en": "From Rohit Sharma&#39;s record 264 to Virat Kohli&#39;s stunning Hobart 133*, revisit the greatest &#39;Ro-Ko&#39; performances against Sri Lanka ahead of the India vs Sri Lanka ODI series.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/07/icc-odi-rankings-shubman-gill-virat-kohli-rohit-sharma-1784722992088-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-12T18:43:18+08:00",
+      "fetched_at": "2026-12-14T18:37:22+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1a36161619d3905b",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1499,6 +1575,56 @@
       "cluster_source_count": 1
     },
     {
+      "id": "1a14084fb3503e55",
+      "url": "https://www.republicworld.com/india/sunte-ho-na-vinod-kaam-bolta-hai-kiren-rijiju-takes-jibe-at-rahul-gandhi-over-mathura-rally-remarks-2026-12-12-143111",
+      "title_en": "'Sunte Ho Na Vinod, Kaam Bolta Hai': Kiren Rijiju Takes Jibe at Rahul Gandhi Over Mathura Rally Remarks",
+      "title_zh": null,
+      "summary_en": "Taking to the social media platform X, Rijiju quoted Gandhi&#39;s remarks from the Mathura rally and used a popular series dialogue in reference to push back against the Congress leader&#39;s claims.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/10/kiren-rijiju-eci-rahul-gandhi-gyanesh-kumar-1791285680241-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-12T15:18:57+08:00",
+      "fetched_at": "2026-12-14T18:37:22+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1a14084fb3503e55",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "aa26c335216ec49e",
+      "url": "https://www.timesnownews.com/sports/cricket/shreyas-iyer-to-be-dropped-india-send-strong-signal-at-nets-before-1st-odi-vs-sri-lanka-article-156658952",
+      "title_en": "Shreyas Iyer To Be Dropped? India Send Strong Signal at Nets Before 1st ODI vs Sri Lanka",
+      "title_zh": null,
+      "summary_en": "Shreyas Iyer is likely to get dropped from the playing XI following a change in the batting order during India's net session before the first ODI against Sri Lanka., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156658956,thumbsize-1262119,width-1280,height-720,resizemode-75/156658956.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-12T15:11:43+08:00",
+      "fetched_at": "2026-12-14T18:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "aa26c335216ec49e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "b7263b625e4f337e",
       "url": "https://www.timesnownews.com/india/two-held-for-conspiracy-in-calangute-casino-firing-case-main-accused-absconding-article-156658805",
       "title_en": "Goa, Gangs & Great Crackdown: Goa Police Chases Gangsters In Rajasthan",
@@ -1545,6 +1671,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5dbbc509c77c907b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ec45248584138ef9",
+      "url": "https://www.republicworld.com/shows/the-debate-with-arnab/debate-with-arnab-pakistans-khwaja-asif-resorts-to-nuke-threat-against-india-on-indus-waters-2026-12-12-143106",
+      "title_en": "Debate With Arnab: Pakistan’s Khwaja Asif Resorts To Nuke Threat Against India On Indus Waters",
+      "title_zh": null,
+      "summary_en": "Debate With Arnab: Pakistan’s Khwaja Asif Resorts To Nuke Threat Against India On Indus Waters",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/debate-with-arnab-1797057245020-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-12T14:35:16+08:00",
+      "fetched_at": "2026-12-14T18:37:22+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ec45248584138ef9",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1769,6 +1920,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "11f96e74732fe4db",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "21b1cf27689380d3",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/eetha-actor-siddharth-jadhav-on-gaining-15-kg-for-shraddha-kapoor-film-effort-taken-to-be-authentic-exclusive-article-156658384",
+      "title_en": "Eetha Actor Siddharth Jadhav On Gaining 15 Kg For Shraddha Kapoor Film: Effort Taken To Be Authentic - EXCL",
+      "title_zh": null,
+      "summary_en": "In an exclusive interview with Zoom, Siddharth praised director Laxman for recreating Vithabai’s era with utmost authenticity and honesty., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156658481,thumbsize-495530,width-1280,height-720,resizemode-75/156658481.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-12T13:49:14+08:00",
+      "fetched_at": "2026-12-14T18:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "21b1cf27689380d3",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

@@ -1,8 +1,33 @@
 {
   "date": "2026-12-11",
   "timezone": "Asia/Shanghai",
-  "count": 123,
+  "count": 125,
   "items": [
+    {
+      "id": "667e72157b4c2556",
+      "url": "https://www.timesnownews.com/sports/cricket/vaibhav-sooryavanshi-would-not-have-even-played-ranji-10-years-ago-deepak-chahar-alleges-big-state-bias-in-selection-article-156656117",
+      "title_en": "Sooryavanshi Would Not Have Even Played Ranji 10 Years Ago: Chahar Alleges Big State Bias In Selection",
+      "title_zh": null,
+      "summary_en": "Deepak Chahar alleged that players who play for big states are at an advantage in Indian cricket and claimed that being from Rajasthan hurt his case for making the Indian team. , Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156656274,thumbsize-673323,width-1280,height-720,resizemode-75/156656274.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-11T23:30:39+08:00",
+      "fetched_at": "2026-12-14T18:37:18+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "667e72157b4c2556",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "0fbfb3ee4ddbf3b6",
       "url": "https://www.timesnownews.com/sports/vinesh-phogat-moves-delhi-high-court-seeks-stay-on-wfi-suspension-article-156656219",
@@ -76,7 +101,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "0c9cad26dc5b64ca",
-      "cluster_item_count": 2,
+      "cluster_item_count": 3,
       "cluster_source_count": 1
     },
     {
@@ -225,6 +250,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c906e0f0f6808bcc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "0ddccabaf0c4390f",
+      "url": "https://www.republicworld.com/world-news/ebola-outbreak-in-congo-crosses-13000-confirmed-cases-as-violence-hampers-containment-efforts-2026-12-11-143063",
+      "title_en": "Ebola Outbreak in Congo Crosses 13,000 Confirmed Cases as Violence Hampers Containment Efforts",
+      "title_zh": null,
+      "summary_en": "Congo&#39;s Ebola outbreak has crossed 13,000 confirmed cases, with nearly half the infected dead. Ongoing violence is obstructing efforts to contain the epidemic.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/09/congo-faces-growing-health-worker-shortage-as-ebola-cases-surge-73-1790232445502-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-11T21:15:03+08:00",
+      "fetched_at": "2026-12-14T18:37:22+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0ddccabaf0c4390f",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2014,7 +2064,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f4fcb08ac2ce1ccb",
-      "cluster_item_count": 1,
+      "cluster_item_count": 5,
       "cluster_source_count": 1
     },
     {

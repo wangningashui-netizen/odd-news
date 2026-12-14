@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 56,
+  "count": 57,
   "items": [
     {
       "id": "2b5839571a333b4e",
@@ -351,6 +351,28 @@
       "url": "https://allthatsinteresting.com/rusty-spotted-cat",
       "translation_status": "fallback",
       "cluster_id": "f53399620f5c9eb3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9573a0f8504ff15e",
+      "date": "2026-09-27",
+      "published_at": "2026-09-27T20:11:59+08:00",
+      "title_zh": null,
+      "title_en": "Woman Compares Life In Mumbai With Dubai After 15 Days Visit: ‘Dubai Gives Silence, Mumbai Gives...’",
+      "summary_zh": null,
+      "summary_en": "She shared that at first glance Mumbai and Dubai would appear similar because of their high-rise buildings, metro networks and fast-paced urban lifestyles but there are differences",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/09/News18-5-2026-09-85177582dacc5660d64f664f8e039603-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/woman-compares-life-in-mumbai-with-dubai-after-15-days-visit-dubai-gives-silence-mumbai-gives-ws-l-10355701.html",
+      "translation_status": "pending",
+      "cluster_id": "9573a0f8504ff15e",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
