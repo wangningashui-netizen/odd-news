@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "8cadb489b5bd6482",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/how-do-you-guys-manage-life-kolkata-techie-with-1-2-lpa-salary-seeks-advice-reddit-responds-ws-l-10300232.html",
       "translation_status": "fallback",
       "cluster_id": "8cadb489b5bd6482",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "6e7bbf0cf5758275",
+      "date": "2026-08-29",
+      "published_at": "2026-08-29T16:03:30+08:00",
+      "title_zh": null,
+      "title_en": "Gujarat Earthquake To Nepal Floods: Why Are So Many Disasters Happening On The 26th? Internet Says ‘Remove",
+      "summary_zh": null,
+      "summary_en": "Several major disasters have occurred on the 26th, from the Gujarat earthquake and Indian Ocean tsunami to the latest Nepal floods, making people wonder if the date is unlucky.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-2026-08-29T132703.481-2026-08-2f6af4b83555ca4b5aa452ffbc0baba1-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/gujarat-earthquake-to-nepal-floods-why-are-so-many-disasters-happening-on-the-26th-internet-says-remove-26th-from-calendar-ws-l-10299370.html",
+      "translation_status": "pending",
+      "cluster_id": "6e7bbf0cf5758275",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

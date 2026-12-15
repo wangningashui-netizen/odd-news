@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "count": 106,
+  "count": 113,
   "items": [
     {
       "id": "bc250ad3056002a7",
@@ -228,6 +228,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "b5c5f3674c221ad4",
+      "url": "https://www.timesnownews.com/sports/cricket/ipl-chairman-breaks-silence-on-marco-jansen-mitchell-marsh-retirements-need-to-find-solution-article-156667076",
+      "title_en": "IPL Chairman Breaks Silence on Marco Jansen, Mitchell Marsh Retirements - 'Need To Find Solution'",
+      "title_zh": null,
+      "summary_en": "The Indian Premier League (IPL) chairman reacted to Marco Jansen and Mitchell Marsh's decision to retire from the IPL despite being retained by PBKS and LSG, respectively. , Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156667305,thumbsize-782209,width-1280,height-720,resizemode-75/156667305.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T21:58:54+08:00",
+      "fetched_at": "2026-12-16T00:36:46+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b5c5f3674c221ad4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "c1c800b8a4d62ada",
       "url": "https://www.hindustantimes.com/trending/us/us-coffee-chain-gets-7-8-lakh-applications-for-19-000-jobs-ceo-reveals-workplace-perks-attracting-gen-z-101797169125281.html",
       "title_en": "US coffee chain gets 7.8 lakh applications for 19,000 jobs, CEO reveals workplace perks attracting Gen Z",
@@ -323,7 +348,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f4fcb08ac2ce1ccb",
-      "cluster_item_count": 5,
+      "cluster_item_count": 7,
       "cluster_source_count": 1
     },
     {
@@ -928,6 +953,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "522794f595ba7a4d",
+      "url": "https://www.republicworld.com/india/pakistan-s-drones-were-like-phuljhari-cm-yogi-recalls-operation-sindoor-says-lucknow-made-brahmos-forced-islamabad-to-accept-defeat-2026-12-13-143193",
+      "title_en": "'Pakistan's Drones Were Like Phuljhari': CM Yogi Recalls Operation Sindoor, Says Lucknow-Made BrahMos Forced Islamabad to Accept Defeat",
+      "title_zh": null,
+      "summary_en": "CM Yogi Adityanath recalls Operation Sindoor, says Pakistan&#39;s drones were like &#39;phuljhari&#39; against India&#39;s precision strikes and credits Lucknow-made BrahMos missiles with forcing Pakistan to accept defeat.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/cm-yogi-1797057496265-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T16:55:21+08:00",
+      "fetched_at": "2026-12-16T00:36:49+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "522794f595ba7a4d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "f5d2e8ca11e59c04",
       "url": "https://www.news18.com/viral/man-calls-out-managers-for-expecting-gen-z-to-treat-work-like-family-actual-family-doesnt-demand-ws-lt-10464869.html",
       "title_en": "Man Calls Out Managers For Expecting Gen Z To Treat Work Like Family: ‘Actual Family Doesn't Demand…’",
@@ -974,6 +1024,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "72edccb562302c7e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f37f37ee6f09e5d9",
+      "url": "https://www.republicworld.com/sports/how-asmita-prodigy-14-year-old-manipur-fencer-piyanganbi-won-maiden-khelo-india-youth-games-medal-2026-12-13-143192",
+      "title_en": "How ASMITA Prodigy 14-Year-Old Manipur Fencer Piyanganbi Won Maiden Khelo India Youth Games Medal",
+      "title_zh": null,
+      "summary_en": "14-year-old Manipur fencer Piyanganbi Naoroibam wins her maiden Khelo India Youth Games medal, drawing inspiration from her uncle and childhood coach.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/how-asmita-prodigy-14-year-old-manipur-fencer-piyanganbi-won-maiden-khelo-india-youth-games-medal-1797150460523-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T16:27:53+08:00",
+      "fetched_at": "2026-12-16T00:36:49+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f37f37ee6f09e5d9",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1299,6 +1374,31 @@
       "cluster_id": "1229ca5cd7d89792",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "308bb0e04949990d",
+      "url": "https://www.republicworld.com/india/mercury-crashes-to-103c-shimla-temperature-dips-below-normal-how-cold-is-himachal-as-winter-intensifies-2026-12-13-143189",
+      "title_en": "Mercury Crashes To -10.3°C? Shimla Temperature Dips Below Normal: How Cold Is Himachal As Winter Intensifies?",
+      "title_zh": null,
+      "summary_en": "Rainfall activity was recorded at several locations, with Sarahan in Shimla district receiving the highest precipitation at 28.6 mm, followed by Gohar in Mandi at 15 mm. Sangla in Kinnaur recorded 4.2 mm, Rampur in Shimla 2.2 mm, while Nahan and Jot received 1.8 mm each.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/mercury-crashes-to-103c-shimla-temperature-dips-below-normal-how-cold-is-himachal-as-winter-intensifies-1797145737092-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T15:09:06+08:00",
+      "fetched_at": "2026-12-16T00:36:49+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "308bb0e04949990d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "c8d2904f8d01e3a2",
@@ -1697,6 +1797,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "0922d7aac91b6a7d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "00a0de5bd2929022",
+      "url": "https://www.timesnownews.com/city/ahmedabad/gujarat-pg-business-rivalry-sparks-violent-neighbourhood-clash-watch-lathi-attack-screams-and-chaos-viral-video-article-156663909",
+      "title_en": "Lathi Attack, Screams & Chaos: Gujarat PG Business Rivalry Sparks Violent Neighbourhood Clash– WATCH",
+      "title_zh": null,
+      "summary_en": "The incident took place in Ahmedabad, Gujarat, on December 06, whereas the accused was arrested on Friday, December 11, following which police made him apologise publicly., Ahmedabad News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156663896,thumbsize-926582,width-1280,height-720,resizemode-75/156663896.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T13:33:03+08:00",
+      "fetched_at": "2026-12-16T00:36:46+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "00a0de5bd2929022",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2269,8 +2394,8 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "9bcfff84322b62f5",
-      "cluster_item_count": 1,
+      "cluster_id": "93472aff8ec310c5",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -2371,6 +2496,57 @@
       "source_region": "印度",
       "cluster_id": "1d403f7c73951c0b",
       "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c9bbc6b579f6e783",
+      "url": "https://www.republicworld.com/india/chennai-breathes-again-as-escaped-vandalur-tiger-is-safely-recaptured-after-8-days-2026-12-13-143161",
+      "title_en": "Chennai Breathes Again As Escaped Vandalur Tiger Is Recaptured Alive After 9 Days",
+      "title_zh": null,
+      "summary_en": "After a 9-day search, the 12-year-old tiger T-37 that escaped Vandalur Zoo on December 5 has been safely recaptured alive, Tamil Nadu Forest Minister Ranjith Kumar said, with public safety and animal welfare ensured.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/chennai-breathes-again-as-escaped-vandalur-tiger-is-recaptured-alive-after-9-days-1797129613574-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T08:33:51+08:00",
+      "fetched_at": "2026-12-16T00:36:49+08:00",
+      "page_fetched": true,
+      "tags": [
+        "动物",
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c9bbc6b579f6e783",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "93472aff8ec310c5",
+      "url": "https://www.republicworld.com/global-news/ramta-ram-akela-in-ottawa-pm-modi-gets-musical-welcome-ahead-of-carney-talks-2026-12-13-143157",
+      "title_en": "Ramta Ram Akela In Ottawa: PM Modi Gets Musical Welcome Ahead Of Carney Talks",
+      "title_zh": null,
+      "summary_en": "PM Modi got a musical welcome in Ottawa with his own Gujarati poem Ramta Ram Akela, as the diaspora called his first bilateral visit in 11 years historic ahead of CEPA talks with PM Carney on USD 50 billion trade.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/pm-modi-welcomed-in-ottawa-with-his-own-poem-ramta-ram-akela-1797121095327-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T08:18:21+08:00",
+      "fetched_at": "2026-12-16T00:36:49+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "93472aff8ec310c5",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {

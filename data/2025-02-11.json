@@ -1,0 +1,33 @@
+{
+  "date": "2025-02-11",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "8d7679eea3e898b1",
+      "url": "https://www.news18.com/viral/bull-fight-outside-pilibhit-police-station-traps-cops-inside-for-hours-ws-ab-9223281.html",
+      "title_en": "Bull Fight Outside Pilibhit Police Station Traps Cops Inside For Hours",
+      "title_zh": null,
+      "summary_en": "As the bull fight escalated, the police hurriedly closed the station's gates. The bulls continued their clash for hours before officers managed to disperse them using water",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/02/Bull-Fight-In-Pilibhit-2025-02-9cab0175afba0ca17f35c483e8305054-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-02-11T17:34:37+08:00",
+      "fetched_at": "2026-12-16T00:36:44+08:00",
+      "page_fetched": true,
+      "tags": [
+        "动物",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8d7679eea3e898b1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

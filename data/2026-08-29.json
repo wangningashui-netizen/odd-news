@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-29",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "6e7bbf0cf5758275",
+      "url": "https://www.news18.com/viral/gujarat-earthquake-to-nepal-floods-why-are-so-many-disasters-happening-on-the-26th-internet-says-remove-26th-from-calendar-ws-l-10299370.html",
+      "title_en": "Gujarat Earthquake To Nepal Floods: Why Are So Many Disasters Happening On The 26th? Internet Says ‘Remove",
+      "title_zh": null,
+      "summary_en": "Several major disasters have occurred on the 26th, from the Gujarat earthquake and Indian Ocean tsunami to the latest Nepal floods, making people wonder if the date is unlucky.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-2026-08-29T132703.481-2026-08-2f6af4b83555ca4b5aa452ffbc0baba1-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-29T16:03:30+08:00",
+      "fetched_at": "2026-12-16T00:36:44+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6e7bbf0cf5758275",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
