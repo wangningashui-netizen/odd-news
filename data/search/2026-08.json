@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "id": "8cadb489b5bd6482",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/woman-captures-rare-rainbow-clouds-in-ladakh-internet-wonders-if-pics-are-ai-ws-l-10294244.html",
       "translation_status": "fallback",
       "cluster_id": "12ce5fa95061a5c9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "61a895463380564a",
+      "date": "2026-08-26",
+      "published_at": "2026-08-26T12:45:40+08:00",
+      "title_zh": null,
+      "title_en": "‘8.5 Crore Ka Scam’: Instagram Page Promises Shocking August 25 Reveal, Makes Crores Through Rs 500 Link",
+      "summary_zh": null,
+      "summary_en": "An Instagram page built suspense around August 25 and promised followers a shocking reveal, but accessing the secret came with a Rs 500 price tag.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-2026-08-26T095600.384-2026-08-b78de76af654f5df2bc84ae65058b469-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "诈骗骗局"
+      ],
+      "url": "https://www.news18.com/viral/8-5-crore-ka-scam-instagram-page-promises-shocking-august-25-reveal-makes-crores-through-rs-500-link-ws-l-10293781.html",
+      "translation_status": "pending",
+      "cluster_id": "61a895463380564a",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

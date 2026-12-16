@@ -1,0 +1,32 @@
+{
+  "date": "2026-03-30",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "c9ff7cc33296e996",
+      "url": "https://www.news18.com/viral/april-fools-this-indian-fitness-brand-launched-a-protein-condom-the-internet-has-questions-ws-l-10004302.html",
+      "title_en": "'April Fool's?' This Indian Fitness Brand Launched A 'Protein Condom' & The Internet Has Questions",
+      "title_zh": null,
+      "summary_en": "The announcement, made via Instagram with a cheeky pitch promising to “upgrade your night performance”, soon went viral, largely because no one could quite tell if it was serious",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/03/condom-2026-03-35588332014537948b57a9b225924178-1200x675.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-03-30T11:40:17+08:00",
+      "fetched_at": "2026-12-16T18:08:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c9ff7cc33296e996",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

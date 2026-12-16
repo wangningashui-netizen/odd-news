@@ -1,0 +1,32 @@
+{
+  "date": "2023-04-01",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "7d2e89327080ade3",
+      "url": "https://www.news18.com/buzz/this-twitter-thread-on-bengalurus-ramzan-food-festival-screams-delicious-7442419.html",
+      "title_en": "This Twitter Thread On Bengaluru's Ramzan Food Festival Screams Delicious",
+      "title_zh": null,
+      "summary_en": "The account's food tour did not go unnoticed, with many Twitter users making their own plans to visit the location.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/news18-11-168035483116x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-04-01T21:22:39+08:00",
+      "fetched_at": "2026-12-16T18:08:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7d2e89327080ade3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

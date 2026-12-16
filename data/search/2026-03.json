@@ -1,7 +1,29 @@
 {
   "month": "2026-03",
-  "count": 8,
+  "count": 9,
   "items": [
+    {
+      "id": "c9ff7cc33296e996",
+      "date": "2026-03-30",
+      "published_at": "2026-03-30T11:40:17+08:00",
+      "title_zh": null,
+      "title_en": "'April Fool's?' This Indian Fitness Brand Launched A 'Protein Condom' & The Internet Has Questions",
+      "summary_zh": null,
+      "summary_en": "The announcement, made via Instagram with a cheeky pitch promising to “upgrade your night performance”, soon went viral, largely because no one could quite tell if it was serious",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/03/condom-2026-03-35588332014537948b57a9b225924178-1200x675.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/april-fools-this-indian-fitness-brand-launched-a-protein-condom-the-internet-has-questions-ws-l-10004302.html",
+      "translation_status": "pending",
+      "cluster_id": "c9ff7cc33296e996",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "b1600e6ed80e3b8c",
       "date": "2026-03-27",

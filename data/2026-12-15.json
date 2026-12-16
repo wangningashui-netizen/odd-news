@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "timezone": "Asia/Shanghai",
-  "count": 99,
+  "count": 105,
   "items": [
     {
       "id": "5286895ae2bda9e8",
@@ -148,6 +148,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a028c82248780767",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "fe934b81d38fed11",
+      "url": "https://www.timesnownews.com/india/data-becomes-new-flashpoint-as-oppn-takes-on-govt-on-india-us-trade-deal-article-156679220",
+      "title_en": "Data Becomes New Flashpoint As Oppn Takes On Govt on India-US Trade Deal",
+      "title_zh": null,
+      "summary_en": "The Congress party strongly criticised Union Minister Piyush Goyal for allegedly misleading the public regarding the inclusion of data in the interim India-US trade agreement., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156679255,thumbsize-914627,width-1280,height-720,resizemode-75/156679255.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-15T21:55:18+08:00",
+      "fetched_at": "2026-12-16T18:08:59+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fe934b81d38fed11",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -277,6 +302,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "2649060f44c9c8bc",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/saif-ali-khan-clarifies-orry-picture-amid-sara-ibrahim-feud-alia-bhatt-ranveer-singh-koffee-with-karan-9-article-156678813",
+      "title_en": "Saif Ali Khan Clarifies Photo With Orry; REACTS To Alia Bhatt Remark On KWK 9 - 'Sara, Ibrahim Handled It Well",
+      "title_zh": null,
+      "summary_en": "Saif Ali Khan says his picture with Orry was just a fan interaction. He also reacts to Sara and Ibrahim’s Koffee With Karan episode and the Alia Bhatt-Ranveer Singh gag., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156679084,thumbsize-802333,width-1280,height-720,resizemode-75/156679084.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-15T21:22:50+08:00",
+      "fetched_at": "2026-12-16T18:08:59+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2649060f44c9c8bc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "621e03e985d128b9",
       "url": "https://www.republicworld.com/info/milind-soman-becomes-brand-ambassador-for-rudrakart-premium-rudraksha-platform-launched-2026-12-15-143375",
       "title_en": "Milind Soman Becomes Brand Ambassador for Rudrakart, Premium Rudraksha Platform Launched",
@@ -323,8 +373,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b4bb6c4ff9313ccc",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "4714fb0e7eb79fa6",
@@ -347,6 +397,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4714fb0e7eb79fa6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d322fe91849af844",
+      "url": "https://www.timesnownews.com/sports/football/kerala-blasters-takeover-deal-with-uae-consortium-al-fursan-collapses-over-payment-defaults-article-156678911",
+      "title_en": "Kerala Blasters' Takeover Deal With UAE Consortium Al Fursan Collapses Over Payment Defaults",
+      "title_zh": null,
+      "summary_en": "UAE-based Al Fursan has walked away from the proposed takeover after failing to meet payment commitments, leaving Kerala Blasters under the ownership of Magnum Sports., Football, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156678940,thumbsize-92380,width-1280,height-720,resizemode-75/156678940.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-15T21:00:01+08:00",
+      "fetched_at": "2026-12-16T18:08:59+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d322fe91849af844",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -396,8 +471,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "587eb28294ca77aa",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "a6f2bc8c18a85b59",
@@ -471,8 +546,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7d9621568faaf39d",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "2c641a6737692415",
@@ -871,6 +946,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "1649ec4ff46fd22c",
+      "url": "https://www.timesnownews.com/opinion/world/exclusive-india-at-the-hinge-article-156677667",
+      "title_en": "EXCLUSIVE | India At The Hinge",
+      "title_zh": null,
+      "summary_en": "Former Australian PM Scott Morrison says India's next decade will determine its economic future, identifying four priorities including reforms, skills, infrastructure and reducing dependence on China., Opinion - World, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156677724,thumbsize-1832950,width-1280,height-720,resizemode-75/156677724.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-15T17:28:30+08:00",
+      "fetched_at": "2026-12-16T18:08:59+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1649ec4ff46fd22c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "720304f628b512d9",
       "url": "https://www.timesnownews.com/india/what-does-he-think-of-himself-sc-pulls-up-madurai-collector-in-deepathoon-row-article-156677606",
       "title_en": "'What Does He Think Of Himself?' SC Pulls Up Madurai Collector In Deepathoon Row",
@@ -1018,6 +1118,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "939c36a58523cf49",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "58a576b5d926c91d",
+      "url": "https://www.timesnownews.com/sports/cricket/mitchell-marsh-overtakes-virat-kohli-after-psl-deal-only-behind-shreyas-iyer-article-156677404",
+      "title_en": "Mitchell Marsh Overtakes Virat Kohli After PSL Deal, Only Behind Shreyas Iyer",
+      "title_zh": null,
+      "summary_en": "Mitchell Marsh has overtaken Virat Kohli after signing up with PSL franchise Hyderabad Kingsmen. Marsh has now retired from the Indian Premier League., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156677414,thumbsize-1141580,width-1280,height-720,resizemode-75/156677414.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-15T16:48:34+08:00",
+      "fetched_at": "2026-12-16T18:08:59+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "58a576b5d926c91d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1240,8 +1365,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b4bb6c4ff9313ccc",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "000451122ff59ab5",
@@ -1392,8 +1517,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "053a943af431f839",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "7b15511bd7debf7d",
@@ -1843,8 +1968,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "587eb28294ca77aa",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "684c34f44952998a",
@@ -2117,8 +2242,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7d9621568faaf39d",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "d9a1cee86dee7129",
@@ -2371,6 +2496,31 @@
       "source_region": "印度",
       "cluster_id": "e23879226803af89",
       "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6d6dfa63824d3145",
+      "url": "https://www.republicworld.com/entertainment/the-lord-of-the-rings-the-hunt-for-gollum-teaser-out-andy-serkis-returns-as-gollum-film-gets-release-date-2026-12-14-143307",
+      "title_en": "The Lord Of The Rings: The Hunt For Gollum Teaser Out! Andy Serkis Returns As Gollum, Film Gets Release Date",
+      "title_zh": null,
+      "summary_en": "The Lord of the Rings: The Hunt for Gollum teaser is out, bringing Andy Serkis back as Gollum. Starring Ian McKellen, Kate Winslet and Elijah Wood, the film releases on December 17, 2027.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/the-lord-of-the-rings-the-hunt-for-gollum-teaser-out-andy-serkis-returns-as-gollum-film-gets-release-date-1797271005184-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-15T01:56:52+08:00",
+      "fetched_at": "2026-12-16T18:09:03+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6d6dfa63824d3145",
+      "cluster_item_count": 1,
       "cluster_source_count": 1
     },
     {

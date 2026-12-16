@@ -1,7 +1,7 @@
 {
   "date": "2026-08-26",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "12ce5fa95061a5c9",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "12ce5fa95061a5c9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "61a895463380564a",
+      "url": "https://www.news18.com/viral/8-5-crore-ka-scam-instagram-page-promises-shocking-august-25-reveal-makes-crores-through-rs-500-link-ws-l-10293781.html",
+      "title_en": "‘8.5 Crore Ka Scam’: Instagram Page Promises Shocking August 25 Reveal, Makes Crores Through Rs 500 Link",
+      "title_zh": null,
+      "summary_en": "An Instagram page built suspense around August 25 and promised followers a shocking reveal, but accessing the secret came with a Rs 500 price tag.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-2026-08-26T095600.384-2026-08-b78de76af654f5df2bc84ae65058b469-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-26T12:45:40+08:00",
+      "fetched_at": "2026-12-16T18:08:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "诈骗骗局"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "61a895463380564a",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

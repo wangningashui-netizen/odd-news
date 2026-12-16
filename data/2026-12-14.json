@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "timezone": "Asia/Shanghai",
-  "count": 137,
+  "count": 139,
   "items": [
     {
       "id": "47833a30a1915a15",
@@ -305,6 +305,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "4cecaa7170b28ab3",
+      "url": "https://www.republicworld.com/business/india-us-likely-to-sign-bilateral-trade-deal-during-pm-modi-trump-meeting-at-g20-summit-in-miami-2026-12-14-143291",
+      "title_en": "India, US Likely to Sign Trade Deal During PM Modi-Trump Bilateral Meeting at G20 Summit in Miami Tonight",
+      "title_zh": null,
+      "summary_en": "India and the US are likely to sign a Bilateral Trade Deal during PM Modi&#39;s meeting with Donald Trump on the sidelines of the G20 Summit in Miami.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/06/india-took-advantage-of-us-for-years-us-president-donald-trump-signals-trade-deal-calls-pm-modi-a-good-friend-1780624324366-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-14T22:06:17+08:00",
+      "fetched_at": "2026-12-16T18:09:03+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c2b9fe8095464c5b",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
       "id": "4de3b41e02bfb61a",
       "url": "https://www.timesnownews.com/technology-science/microsoft-users-in-india-get-two-fresh-govt-security-alerts-in-5-days-amid-another-global-outage-article-156673493",
       "title_en": "Microsoft Users In India Get Two Fresh Govt Security Alerts In 5 Days Amid Another Global Outage",
@@ -376,6 +401,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6628be01ff6bd91f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "eae9d74d729baf46",
+      "url": "https://www.republicworld.com/india/asansol-mine-blast-fir-against-7-police-official-director-arrested-search-on-for-5-accused-2026-12-14-143290",
+      "title_en": "Asansol Mine Blast: FIR Against 7, Police Official, Director Arrested; Search On For 5 Accused",
+      "title_zh": null,
+      "summary_en": "Two accused, including a police official and company director, have been arrested in the Asansol mine blast case. Search continues for five others as rescue operations remain underway.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/asansol-coal-mine-blast-1797218077450-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-14T22:01:02+08:00",
+      "fetched_at": "2026-12-16T18:09:03+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "eae9d74d729baf46",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -452,8 +502,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "58c11182aa560eef",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e21d1278b7d67547",
@@ -2152,7 +2202,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b7f3cd9287463510",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -2977,8 +3027,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "17664437e6427e14",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e2f21e5289cea426",
@@ -3152,7 +3202,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c2b9fe8095464c5b",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {

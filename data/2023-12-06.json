@@ -1,0 +1,32 @@
+{
+  "date": "2023-12-06",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "b4157c75c7b546b0",
+      "url": "https://www.news18.com/viral/trending-you-will-love-this-mawa-tambaku-paan-masala-mixer-trust-us-8693076.html",
+      "title_en": "Trending: You Will Love This ‘Mawa-Tambaku' Paan Masala Mixer, Trust Us",
+      "title_zh": null,
+      "summary_en": "Mawa is a chewing tobacco product. Traditionally it is served in paan shops where it is handmade.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/12/untitled-design-2023-12-06t134223.481-2023-12-56206f98d7796922386a78e6ec9b3cc7-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-12-06T16:13:57+08:00",
+      "fetched_at": "2026-12-16T18:08:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b4157c75c7b546b0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

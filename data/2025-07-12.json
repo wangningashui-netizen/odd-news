@@ -1,0 +1,32 @@
+{
+  "date": "2025-07-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "21c12ded81e98aff",
+      "url": "https://www.news18.com/viral/100-ft-doomsday-tsunami-wipe-out-us-part-whats-cascadia-subduction-zone-explain-ws-l-aa-aa-aa-9435771.html",
+      "title_en": "100-Ft ‘Doomsday’ Tsunami Could ‘Wipe Out’ Part Of US ‘Any Moment’ | What's This ‘Cascadia Threat’?",
+      "title_zh": null,
+      "summary_en": "The Cascadia Subduction Zone has stayed calm for 300 years. When it finally breaks, it could trigger a huge earthquake followed by a tsunami with waves as high as 100 feet.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/07/Scientists-Are-Warning-The-World-2025-07-b1a6f5ce40de8f20475b7e5e95a09633-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-07-12T14:03:47+08:00",
+      "fetched_at": "2026-12-16T18:08:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "21c12ded81e98aff",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

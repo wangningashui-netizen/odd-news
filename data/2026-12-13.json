@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "count": 113,
+  "count": 114,
   "items": [
     {
       "id": "bc250ad3056002a7",
@@ -598,6 +598,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "43dd92102e0d5e24",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "27d41b06e77386dc",
+      "url": "https://www.timesnownews.com/entertainment-news/hollywood/avengers-doomsday-how-avengers-xmen-fantastic-four-are-connected-doctor-doom-incursions-multiverse-article-156662137",
+      "title_en": "How Are The Avengers, X-Men And Fantastic Four Connected In Avengers Doomsday? The Multiverse Explained",
+      "title_zh": null,
+      "summary_en": "How are the Avengers, X-Men and Fantastic Four connected in Avengers: Doomsday? Decoding Marvel's multiverse, incursions, Doctor Doom and the three universes., Hollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156666399,thumbsize-2268071,width-1280,height-720,resizemode-75/156666399.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-13T18:54:25+08:00",
+      "fetched_at": "2026-12-16T18:08:59+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "27d41b06e77386dc",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

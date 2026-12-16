@@ -1,6 +1,6 @@
 {
   "month": "2023-04",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "1cde4a777ca79372",
@@ -107,6 +107,28 @@
       "url": "https://www.news18.com/viral/ai-generated-pics-of-work-in-progress-taj-mahal-will-leave-you-awestruck-7518361.html",
       "translation_status": "fallback",
       "cluster_id": "20fb9d1e36738f79",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "7d2e89327080ade3",
+      "date": "2023-04-01",
+      "published_at": "2023-04-01T21:22:39+08:00",
+      "title_zh": null,
+      "title_en": "This Twitter Thread On Bengaluru's Ramzan Food Festival Screams Delicious",
+      "summary_zh": null,
+      "summary_en": "The account's food tour did not go unnoticed, with many Twitter users making their own plans to visit the location.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/news18-11-168035483116x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/buzz/this-twitter-thread-on-bengalurus-ramzan-food-festival-screams-delicious-7442419.html",
+      "translation_status": "pending",
+      "cluster_id": "7d2e89327080ade3",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
