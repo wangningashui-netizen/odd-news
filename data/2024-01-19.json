@@ -1,0 +1,32 @@
+{
+  "date": "2024-01-19",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9aaae6b6d9e89bd6",
+      "url": "https://www.news18.com/viral/rbi-to-issue-rs-500-notes-with-lord-ram-and-ram-mandir-images-heres-the-truth-8746156.html",
+      "title_en": "RBI To Issue Rs 500 Notes With Lord Ram And Ram Mandir Images? Here's The Truth",
+      "title_zh": null,
+      "summary_en": "There are no news reports or press releases about any new Rs 500 banknotes.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/01/untitled-design-7-2024-01-3efc0bb7bb4d016b3b6f82590278bd14-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-01-19T15:01:28+08:00",
+      "fetched_at": "2026-12-17T11:08:30+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9aaae6b6d9e89bd6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

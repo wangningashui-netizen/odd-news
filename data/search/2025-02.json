@@ -1,6 +1,6 @@
 {
   "month": "2025-02",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "f2c6c9cbd5836992",
@@ -108,6 +108,28 @@
       "url": "https://www.news18.com/viral/this-wedding-invite-lists-deceased-relatives-netizens-amused-ws-ab-9219248.html",
       "translation_status": "fallback",
       "cluster_id": "55134e7305d82cf7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9c642844e8324b18",
+      "date": "2025-02-05",
+      "published_at": "2025-02-05T12:59:42+08:00",
+      "title_zh": null,
+      "title_en": "Cattle Class-y: This Cow Just Sold For An Eye-Popping Rs 33 Crore In Brazil!",
+      "summary_zh": null,
+      "summary_en": "In Brazil, a Nelore cow called ‘Viatina-19’ was sold for $4 million (roughly Rs 33 crore). What is the reason behind this cow's high price and what makes this cow unique?",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/02/Nelore-Cow-2025-02-9d2717c3b26c207e2e711f5aa2f6c93f-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/viral/cattle-class-y-this-cow-just-sold-for-an-eye-popping-rs-33-crore-in-brazil-ws-ab-9214273.html",
+      "translation_status": "pending",
+      "cluster_id": "9c642844e8324b18",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

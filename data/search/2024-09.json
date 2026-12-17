@@ -1,6 +1,6 @@
 {
   "month": "2024-09",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "a8f07e5a72d4a673",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/viral/watch-haryana-woman-in-ghoonghat-dancing-to-traditional-tunes-leaves-internet-stunned-9058412.html",
       "translation_status": "fallback",
       "cluster_id": "7156a77b84314908",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1b2147b064a8702a",
+      "date": "2024-09-17",
+      "published_at": "2024-09-17T14:35:21+08:00",
+      "title_zh": null,
+      "title_en": "Watch: Man Injures Leg Attempting To Lift 5-tonne Tractor",
+      "summary_zh": null,
+      "summary_en": "While he successfully seems to lift the tractor, he forgets to keep his legs slightly bent on the knees and it ends up bending on the opposite side.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/09/img-2-2024-09-17t120349.256-2024-09-3a6d1db27cb36c8f70b0f062405e6cca-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/watch-man-injures-leg-attempting-to-lift-5-tonne-tractor-9053650.html",
+      "translation_status": "pending",
+      "cluster_id": "1b2147b064a8702a",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

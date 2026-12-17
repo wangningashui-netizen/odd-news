@@ -1,0 +1,32 @@
+{
+  "date": "2025-02-05",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9c642844e8324b18",
+      "url": "https://www.news18.com/viral/cattle-class-y-this-cow-just-sold-for-an-eye-popping-rs-33-crore-in-brazil-ws-ab-9214273.html",
+      "title_en": "Cattle Class-y: This Cow Just Sold For An Eye-Popping Rs 33 Crore In Brazil!",
+      "title_zh": null,
+      "summary_en": "In Brazil, a Nelore cow called ‘Viatina-19’ was sold for $4 million (roughly Rs 33 crore). What is the reason behind this cow's high price and what makes this cow unique?",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/02/Nelore-Cow-2025-02-9d2717c3b26c207e2e711f5aa2f6c93f-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-02-05T12:59:42+08:00",
+      "fetched_at": "2026-12-17T11:08:30+08:00",
+      "page_fetched": true,
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9c642844e8324b18",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "timezone": "Asia/Shanghai",
-  "count": 105,
+  "count": 106,
   "items": [
     {
       "id": "5286895ae2bda9e8",
@@ -375,6 +375,31 @@
       "cluster_id": "b4bb6c4ff9313ccc",
       "cluster_item_count": 3,
       "cluster_source_count": 3
+    },
+    {
+      "id": "76abb20e11c4c11e",
+      "url": "https://www.timesnownews.com/india/supreme-court-vijay-government-stone-silence-deepathoon-row-article-156678858",
+      "title_en": "Vijay Govt's 'Stone Silence' On Deepathoon Row Draws SC's Ire",
+      "title_zh": null,
+      "summary_en": "The Supreme Court rebuked Vijay-led Tamil Nadu government over its 'stone silence' in the Deepathoon row., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156678947,thumbsize-120874,width-1280,height-720,resizemode-75/156678947.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-15T21:01:34+08:00",
+      "fetched_at": "2026-12-17T11:08:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "76abb20e11c4c11e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "4714fb0e7eb79fa6",
@@ -1568,7 +1593,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d11fe066019119c6",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {

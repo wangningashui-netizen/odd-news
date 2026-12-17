@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-13",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a4a45657782f0e81",
+      "url": "https://www.news18.com/viral/indian-photographers-equipment-of-rs-40-lakh-gets-stolen-in-italy-police-refuse-help-because-of-sunday-most-frustrating-ws-l-10271576.html",
+      "title_en": "Indian Photographers’ Equipment Of Rs 40 Lakh Gets Stolen In Italy, Police Refuse Help Because Of Sunday: ‘",
+      "title_zh": null,
+      "summary_en": "The photographers shared that the theft took place when they had parked their rental car at the free parking area of McArthurGlen Designer Outlet in Noventa di Piave",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/News18-2026-08-412e0f0c0343d6544f767480e76cf586-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-13T21:32:25+08:00",
+      "fetched_at": "2026-12-17T11:08:30+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a4a45657782f0e81",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

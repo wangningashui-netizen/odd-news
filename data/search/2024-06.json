@@ -1,7 +1,30 @@
 {
   "month": "2024-06",
-  "count": 2,
+  "count": 3,
   "items": [
+    {
+      "id": "9180aa3617b57bd4",
+      "date": "2024-06-19",
+      "published_at": "2024-06-19T13:57:47+08:00",
+      "title_zh": null,
+      "title_en": "Ancient To Modern, Sulabh International Museum Of Toilets Traces 'Sanitation Evolution'",
+      "summary_zh": null,
+      "summary_en": "The Sulabh International Museum of Toilet was built by a social activist in 1992.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/06/img-2-2024-06-19t112548.577-2024-06-5d8330eff2ad0aff758d233bc6db0d68-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "卫生环境",
+        "历史考古"
+      ],
+      "url": "https://www.news18.com/viral/ancient-to-modern-sulabh-international-museum-of-toilets-traces-sanitation-evolution-8937186.html",
+      "translation_status": "pending",
+      "cluster_id": "9180aa3617b57bd4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "acb6b2a72bbf70e8",
       "date": "2024-06-15",

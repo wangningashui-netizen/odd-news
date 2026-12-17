@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "id": "8cadb489b5bd6482",
@@ -175,6 +175,28 @@
       "url": "https://www.news18.com/viral/kolkata-dance-group-artist-apologise-after-goddess-kali-performance-sparks-backlash-over-costume-10273552.html",
       "translation_status": "fallback",
       "cluster_id": "65dda621e09877c7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a4a45657782f0e81",
+      "date": "2026-08-13",
+      "published_at": "2026-08-13T21:32:25+08:00",
+      "title_zh": null,
+      "title_en": "Indian Photographers’ Equipment Of Rs 40 Lakh Gets Stolen In Italy, Police Refuse Help Because Of Sunday: ‘",
+      "summary_zh": null,
+      "summary_en": "The photographers shared that the theft took place when they had parked their rental car at the free parking area of McArthurGlen Designer Outlet in Noventa di Piave",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/News18-2026-08-412e0f0c0343d6544f767480e76cf586-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "犯罪法律"
+      ],
+      "url": "https://www.news18.com/viral/indian-photographers-equipment-of-rs-40-lakh-gets-stolen-in-italy-police-refuse-help-because-of-sunday-most-frustrating-ws-l-10271576.html",
+      "translation_status": "pending",
+      "cluster_id": "a4a45657782f0e81",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

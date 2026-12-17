@@ -1,8 +1,33 @@
 {
   "date": "2026-07-17",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "7cd16e317cadbd5c",
+      "url": "https://www.news18.com/viral/heartbreaking-to-see-indian-woman-in-singapore-shows-kurkure-packet-floating-in-clean-water-body-divides-internet-ws-l-10218339.html",
+      "title_en": "‘Heartbreaking To See’: Indian Woman In Singapore Shows Kurkure Packet Floating In Clean Water Body; Divide",
+      "title_zh": null,
+      "summary_en": "The woman showed that the water body near the Apple store was mostly clean except for a few branches and petals, where the Kurkure packet stood out the most.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/News18-2026-07-96986dac0014f58943c733a8ece3fa8c-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-17T17:44:41+08:00",
+      "fetched_at": "2026-12-17T11:08:30+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7cd16e317cadbd5c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "f2166371eb234e1f",
       "url": "https://www.news18.com/viral/pune-cab-driver-asks-women-to-either-adjust-for-his-friend-or-book-another-ride-they-refuse-were-paying-for-it-ws-l-10215891.html",

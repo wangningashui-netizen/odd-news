@@ -1,6 +1,6 @@
 {
   "month": "2023-01",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "305d2cda4c9ad703",
@@ -107,6 +107,28 @@
       "url": "https://www.news18.com/buzz/sonam-bajwa-dismisses-rumours-of-dating-shubhman-gill-with-a-sara-tweet-6870697.html",
       "translation_status": "fallback",
       "cluster_id": "f7937cfa1d0576c0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a415af3fbf1c3870",
+      "date": "2023-01-10",
+      "published_at": "2023-01-10T16:42:10+08:00",
+      "title_zh": null,
+      "title_en": "Atlantic Bluefin Tuna, The World’s Most Expensive Fish",
+      "summary_zh": null,
+      "summary_en": "The fish can weigh up to 250 kg and grow up to 3 metres long, according to researchers.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/01/pakistans-forex-reserves-14-167334000016x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "科学发现"
+      ],
+      "url": "https://www.news18.com/buzz/atlantic-bluefin-tuna-the-worlds-most-expensive-fish-6799183.html",
+      "translation_status": "pending",
+      "cluster_id": "a415af3fbf1c3870",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
