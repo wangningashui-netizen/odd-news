@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "timezone": "Asia/Shanghai",
-  "count": 130,
+  "count": 134,
   "items": [
     {
       "id": "b3ba316baf120e60",
@@ -24,6 +24,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b3ba316baf120e60",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "542434664b6c5dd5",
+      "url": "https://www.timesnownews.com/business-economy/economy/india-eu-fta-from-olive-oil-chocolates-to-cars-what-changes-for-indian-buyers-article-156685089",
+      "title_en": "India-EU FTA: From Olive Oil, Chocolates To Cars, What Changes for Indian Buyers",
+      "title_zh": null,
+      "summary_en": "The EU plans to eliminate tariffs on over 90% of tariff lines, while India will do so on 86%. This agreement, which aims to liberalize trade, will enhance bilateral trade., Economy, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156685097,thumbsize-2404239,width-1280,height-720,resizemode-75/156685097.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-16T23:46:59+08:00",
+      "fetched_at": "2026-12-18T10:01:00+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "542434664b6c5dd5",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -53,6 +78,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "fb109c5246129e57",
+      "url": "https://www.timesnownews.com/sports/cricket/siddharth-joon-coach-uday-bhan-exclusive-how-wet-tennis-balls-helped-shape-his-batting-article-156684805",
+      "title_en": "Siddharth Joon's Coach Uday Bhan Exclusive: How Wet Tennis Balls Helped Shape His Batting",
+      "title_zh": null,
+      "summary_en": "Uday Bhan, the childhood coach of Siddharth Joon, revealed how practising with wet tennis balls shaped his batting. Siddharth created history at the IPL 2027 mini-auction by joining Lucknow Super Giants for Rs 19.75 crore., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156684977,thumbsize-1837687,width-1280,height-720,resizemode-75/156684977.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-16T23:31:00+08:00",
+      "fetched_at": "2026-12-18T10:01:00+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fb109c5246129e57",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a6d37ce6e8a49bca",
       "url": "https://www.news18.com/viral/bengaluru-founder-calls-hr-most-thankless-job-in-corporate-india-shares-why-his-hr-quit-after-building-startup-ws-lt-10470384.html",
       "title_en": "Bengaluru Founder Calls HR ‘Most Thankless Job In Corporate India’, Shares Why His HR Quit After Building S",
@@ -74,8 +124,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a6d37ce6e8a49bca",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "f39f3ed3dcb14331",
@@ -99,8 +149,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f39f3ed3dcb14331",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "c16ccf6df9f9cd38",
@@ -498,6 +548,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "abc8cf7cde96eb8d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c8d36d62d58e6246",
+      "url": "https://www.timesnownews.com/sports/olympic-champion-imane-khelif-wins-on-return-to-ring-the-controversy-is-behind-me-article-156684331",
+      "title_en": "Olympic Champion Imane Khelif Wins On Return To Ring: 'The Controversy Is Behind Me'",
+      "title_zh": null,
+      "summary_en": "Imane Khelif marked her return to boxing with a notable victory, securing a technical knockout against Elsa Hemat in her professional debut., Sports, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156684333,thumbsize-80808,width-1280,height-720,resizemode-75/156684333.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-16T21:25:22+08:00",
+      "fetched_at": "2026-12-18T10:01:00+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c8d36d62d58e6246",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1391,8 +1466,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "952ade049f2f71b6",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "6399a2fb99819dd7",
@@ -3041,6 +3116,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "9bb0a7fa15ce2ff7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d41a6ed9714a356c",
+      "url": "https://www.timesnownews.com/entertainment-news/hollywood/avengers-endgame-to-doomsday-mcu-marvel-timeline-explained-in-500-words-article-156680200",
+      "title_en": "24 Hours To Avengers Doomsday: MCU Recap Post Endgame In 500 Words",
+      "title_zh": null,
+      "summary_en": "From Loki and Kang to Doctor Doom, the New Avengers and Fantastic Four, here's everything that happened in the MCU after Avengers: Endgame before Doomsday in 500 words., Hollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156680229,thumbsize-720922,width-1280,height-720,resizemode-75/156680229.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-16T05:41:32+08:00",
+      "fetched_at": "2026-12-18T10:01:00+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d41a6ed9714a356c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

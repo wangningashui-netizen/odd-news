@@ -1,7 +1,7 @@
 {
   "date": "2025-07-24",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "49b855011a8ebf7e",
@@ -25,6 +25,31 @@
       "page_fetched": true,
       "source_region": "印度",
       "cluster_id": "49b855011a8ebf7e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "91671ddd4486361a",
+      "url": "https://www.news18.com/viral/social-media-influencer-dances-on-bonnet-of-moving-car-for-reel-booked-watch-ws-l-9460758.html",
+      "title_en": "Social Media Influencer Dances On Bonnet Of Moving Car For Reel; Booked | Watch",
+      "title_zh": null,
+      "summary_en": "Nazmeen Sulde and Al-fesh Shaikh were detained for making a viral reel of Sulde dancing on a moving luxury car. Police tracked the car via CCTV. They face multiple charges.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/07/Untitled-design-2025-07-24T150522.663-2025-07-ad23635ff22773f3151765aaa15a6569-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-07-24T17:37:57+08:00",
+      "fetched_at": "2026-12-18T10:00:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "91671ddd4486361a",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

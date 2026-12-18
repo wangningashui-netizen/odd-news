@@ -1,0 +1,32 @@
+{
+  "date": "2023-06-07",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "eb6362e0c92cfa4d",
+      "url": "https://www.news18.com/viral/did-you-know-spider-man-across-the-spider-verse-has-a-kalaripayattu-connection-8019019.html",
+      "title_en": "Did You Know Spider-Man: Across The Spider-Verse Has A Kalaripayattu Connection?",
+      "title_zh": null,
+      "summary_en": "The character’s unique motion takes inspiration from one of the oldest martial arts forms, Kalaripayattu, which originated in Kerala.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/06/untitled-design-2023-06-07t115502.625-168611912316x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-06-07T14:28:19+08:00",
+      "fetched_at": "2026-12-18T10:00:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "eb6362e0c92cfa4d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

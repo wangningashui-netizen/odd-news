@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-04",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "c653bc3c7ea76958",
+      "url": "https://www.news18.com/viral/no-emojis-call-seniors-sir-maam-iit-seniors-lay-down-rules-for-freshers-on-whatsapp-internet-reacts-ws-l-10190259.html",
+      "title_en": "‘No Emojis, Call Seniors Sir/Maam': IIT Seniors Lay Down Rules For Freshers On WhatsApp; Internet Reacts",
+      "title_zh": null,
+      "summary_en": "Viral screenshots of IIT Dhanbad seniors laying down WhatsApp etiquette for freshers have sparked a wider debate online about hierarchy and campus culture.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/News18-3-2026-07-61987b226fcbe8a162a7185f196db3f3-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-04T17:51:55+08:00",
+      "fetched_at": "2026-12-18T10:00:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c653bc3c7ea76958",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

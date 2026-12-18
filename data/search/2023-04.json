@@ -1,6 +1,6 @@
 {
   "month": "2023-04",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "1cde4a777ca79372",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/viral/youtube-stars-mrbeast-pewdiepie-finally-met-and-fans-are-awaiting-collab-of-the-century-7662517.html",
       "translation_status": "fallback",
       "cluster_id": "cdff87cd0ed32956",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "32164c683c350102",
+      "date": "2023-04-26",
+      "published_at": "2023-04-26T15:56:06+08:00",
+      "title_zh": null,
+      "title_en": "Timothée Chalamet's Gen Z-style 'Period' to Martin Scorsese Has Twitter Relating Hard",
+      "summary_zh": null,
+      "summary_en": "Timothée Chalamet, during a shoot with Martin Scorsese, was casually heard saying 'period' all Gen Z-style.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/timothee-chalamet-martin-scorsese-168249568516x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/timothee-chalamets-gen-z-style-period-to-martin-scorsese-has-twitter-relating-hard-7642465.html",
+      "translation_status": "pending",
+      "cluster_id": "32164c683c350102",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

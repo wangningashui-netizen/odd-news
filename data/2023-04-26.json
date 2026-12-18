@@ -1,0 +1,32 @@
+{
+  "date": "2023-04-26",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "32164c683c350102",
+      "url": "https://www.news18.com/viral/timothee-chalamets-gen-z-style-period-to-martin-scorsese-has-twitter-relating-hard-7642465.html",
+      "title_en": "Timothée Chalamet's Gen Z-style 'Period' to Martin Scorsese Has Twitter Relating Hard",
+      "title_zh": null,
+      "summary_en": "Timothée Chalamet, during a shoot with Martin Scorsese, was casually heard saying 'period' all Gen Z-style.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/timothee-chalamet-martin-scorsese-168249568516x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-04-26T15:56:06+08:00",
+      "fetched_at": "2026-12-18T10:00:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "32164c683c350102",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

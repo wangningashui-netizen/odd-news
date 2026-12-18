@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "count": 13,
+  "count": 14,
   "items": [
     {
       "id": "fae7e504919f0e67",
@@ -261,6 +261,28 @@
       "url": "https://www.news18.com/viral/restaurant-was-shut-for-hours-woman-says-swiggy-fined-delivery-executive-850-despite-proof-internet-furious-10192397.html",
       "translation_status": "fallback",
       "cluster_id": "f54b83a63b516f9c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c653bc3c7ea76958",
+      "date": "2026-07-04",
+      "published_at": "2026-07-04T17:51:55+08:00",
+      "title_zh": null,
+      "title_en": "‘No Emojis, Call Seniors Sir/Maam': IIT Seniors Lay Down Rules For Freshers On WhatsApp; Internet Reacts",
+      "summary_zh": null,
+      "summary_en": "Viral screenshots of IIT Dhanbad seniors laying down WhatsApp etiquette for freshers have sparked a wider debate online about hierarchy and campus culture.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/News18-3-2026-07-61987b226fcbe8a162a7185f196db3f3-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "科技发明"
+      ],
+      "url": "https://www.news18.com/viral/no-emojis-call-seniors-sir-maam-iit-seniors-lay-down-rules-for-freshers-on-whatsapp-internet-reacts-ws-l-10190259.html",
+      "translation_status": "pending",
+      "cluster_id": "c653bc3c7ea76958",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

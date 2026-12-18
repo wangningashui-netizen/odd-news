@@ -1,8 +1,33 @@
 {
   "date": "2022-11-28",
   "timezone": "Asia/Shanghai",
-  "count": 2,
+  "count": 3,
   "items": [
+    {
+      "id": "4600a2840f7ce345",
+      "url": "https://www.news18.com/buzz/model-and-youtuber-linsey-donovan-owns-7-luxurious-houses-at-23-6491323.html",
+      "title_en": "Model and YouTuber Linsey Donovan owns 7 luxurious houses at 23",
+      "title_zh": null,
+      "summary_en": "Linsey Donovan, in just five years, has become a renowned content creator and an owner of a multi-million dollar real estate portfolio.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2022/11/untitled-1-315-166964155216x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2022-11-28T21:21:27+08:00",
+      "fetched_at": "2026-12-18T10:00:57+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4600a2840f7ce345",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "603670058002db2d",
       "url": "https://www.news18.com/buzz/i-was-the-one-holding-him-justine-musk-after-elon-claims-firstborn-died-in-his-arms-6488899.html",

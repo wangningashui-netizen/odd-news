@@ -1,6 +1,6 @@
 {
   "month": "2023-12",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "ba608df969465cb1",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/how-halt-stations-of-indian-railways-differ-from-junctions-8720218.html",
       "translation_status": "fallback",
       "cluster_id": "ba608df969465cb1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c209dea5c4c0e92c",
+      "date": "2023-12-25",
+      "published_at": "2023-12-25T12:41:40+08:00",
+      "title_zh": null,
+      "title_en": "Actor Dalip Tahil Shows His Hilarious Side On Instagram Reels And We Love It",
+      "summary_zh": null,
+      "summary_en": "Dalip Tahil has been uploading some hilarious videos on Instagram and hopping on all possible Gen Z trends while accepting that he is too old to do this. Here are some of the funniest videos from his Instagram account.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/12/news18-bl-zb-2023-12-308ac2ad90c9d79ed5c7a546af2313e2-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.news18.com/viral/actor-dalip-tahil-shows-his-hilarious-side-on-instagram-reels-and-we-love-it-8715633.html",
+      "translation_status": "pending",
+      "cluster_id": "c209dea5c4c0e92c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
