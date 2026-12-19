@@ -1,0 +1,32 @@
+{
+  "date": "2024-11-20",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "366fe97bf41e32cf",
+      "url": "https://www.news18.com/viral/meet-appalamma-a-70-year-old-woman-who-mimics-dialogues-and-actions-of-telugu-actors-9126251.html",
+      "title_en": "Meet Appalamma, A 70-Year Old Woman Who Mimics Dialogues And Actions Of Telugu Actors",
+      "title_zh": null,
+      "summary_en": "Appalamma hails from a small village called Pedda Karri Vani in Kaviti Mandal.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/11/img-2-2024-11-20t103505.834-2024-11-e10d28037ae78f7ca9e8461c38283244-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-11-20T13:07:49+08:00",
+      "fetched_at": "2026-12-19T09:58:26+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "366fe97bf41e32cf",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

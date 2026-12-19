@@ -1,7 +1,7 @@
 {
   "date": "2025-10-25",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "55cb1b47960a0111",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "55cb1b47960a0111",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "0ec9b4cbb7ef8abd",
+      "url": "https://www.news18.com/viral/dangerous-hai-desi-mom-hires-a-band-to-wake-up-her-sleeping-kids-in-hillarious-video-aa-ws-l-9657492.html",
+      "title_en": "‘Dangerous Hai’: Desi Mom Hires A Band To Wake Up Her Sleeping Kids In Hillarious Video",
+      "title_zh": null,
+      "summary_en": "Apparently, the girls had been sleeping late every morning, and their mother, determined not to let them do so, decided to pull off the most hilarious prank.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/10/Untitled-design-2025-10-25T102539.378-2025-10-04cac47a10ce9987e27b9e928aed4cd7-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-10-25T12:58:38+08:00",
+      "fetched_at": "2026-12-19T09:58:26+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0ec9b4cbb7ef8abd",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

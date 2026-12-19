@@ -1,0 +1,32 @@
+{
+  "date": "2025-06-24",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "7413eba731dacdb0",
+      "url": "https://www.news18.com/viral/how-the-power-of-chess-helped-a-kerala-village-break-free-from-addiction-ws-l-aa-9401842.html",
+      "title_en": "How The Power Of Chess Helped A Kerala Village Break Free From Addiction",
+      "title_zh": null,
+      "summary_en": "Marottichal resident, Charaliyil Unnikrishnan, affectionately known as the \"Chess Man,\" led this quiet revolution.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/06/Untitled-design-2025-06-24T172809.461-2025-06-9610b62b0703aa604716b1fc230e99a5-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-06-24T20:00:45+08:00",
+      "fetched_at": "2026-12-19T09:58:26+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7413eba731dacdb0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "timezone": "Asia/Shanghai",
-  "count": 96,
+  "count": 113,
   "items": [
     {
       "id": "4ba9e7be7a2237df",
@@ -26,6 +26,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4ba9e7be7a2237df",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "e47e4c560c7c181d",
+      "url": "https://www.timesnownews.com/entertainment-news/tv/scout-op-legal-trouble-ahead-of-bigg-boss-20-finale-fir-filed-over-alleged-casteist-remark-against-yung-dsa-article-156690001",
+      "title_en": "Scout OP In Legal Trouble Ahead Of Bigg Boss 20 Finale, FIR Filed Over Alleged 'Chori Chamari' Remark Against",
+      "title_zh": null,
+      "summary_en": "Scout OP has been booked in an FIR over an alleged casteist remark against Yung DSA on Bigg Boss 20. The development comes days before the December 20 finale., TV, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156690060,thumbsize-63323,width-1280,height-720,resizemode-75/156690060.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T23:39:28+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e47e4c560c7c181d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -125,8 +150,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "887ba7bd0fcadfe4",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "0108d0c33ad668a2",
@@ -277,6 +302,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b2a561d4ac0778cc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "aaba7333d2c57ebe",
+      "url": "https://www.timesnownews.com/sports/cricket/exclusive-ddca-director-shyam-sharma-upset-with-delhi-capitals-over-aaryavir-sehwag-ipl-snub-article-156689390",
+      "title_en": "EXCLUSIVE: DDCA Director Shyam Sharma Upset With DC Over Aaryavir Sehwag's IPL Snub",
+      "title_zh": null,
+      "summary_en": "Aaryavir Sehwag surprisingly went unsold in the IPL 2027 mini-auction despite being the highest run-scorer in the 2026 U19 Asia Cup. DDCA director Shyam Sunder Sharma criticised Delhi Capitals for not making a bid for Aaryavir despite his recent performances., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156689504,thumbsize-140758,width-1280,height-720,resizemode-75/156689504.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T21:14:35+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "aaba7333d2c57ebe",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -455,6 +505,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "ed29cad2fb1a76a6",
+      "url": "https://www.news18.com/viral/bengaluru-delhi-and-hyderabad-turn-into-game-of-thrones-kingdoms-in-ai-generated-videos-watch-ws-l-10471836.html",
+      "title_en": "Bengaluru, Delhi And Hyderabad Turn Into Game Of Thrones Kingdoms In AI-Generated Videos | Watch",
+      "title_zh": null,
+      "summary_en": "Indian cities are getting a fantasy makeover as X users turn Hyderabad, Bengaluru and Delhi into Game of Thrones-style worlds using OpenAI’s latest AI model in clips shared online.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-Design-2026-12-17T165618.766-2026-12-74e6b316a826ef4fcad91e90292a8b79-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T19:34:14+08:00",
+      "fetched_at": "2026-12-19T09:58:26+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a020f3ee10f3d9f3",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "46dda074f479ec64",
       "url": "https://www.news18.com/viral/robots-dance-to-tamannaah-bhatias-aaj-ki-raat-at-iit-bombay-fails-to-impress-internet-yeh-khaenge-hamari-jobs-ws-l-10471809.html",
       "title_en": "Robot’s Dance To Tamannaah Bhatia’s ‘Aaj Ki Raat’ At IIT Bombay Fails To Impress Internet: ‘Yeh Khaenge Ham",
@@ -475,9 +550,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "46dda074f479ec64",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "83ea140f30c49f25",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "3e28c0a0822050b9",
@@ -501,6 +576,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "3e28c0a0822050b9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "5a75ad23990d1546",
+      "url": "https://www.timesnownews.com/sports/cricket/wont-even-take-matheesha-pathirana-for-free-kris-srikkanth-on-mi-28-crore-signee-article-156688972",
+      "title_en": "Won't Even Take Matheesha Pathirana For Free: Kris Srikkanth On MI's 28 Crore Signing",
+      "title_zh": null,
+      "summary_en": "Kris Srikkanth slammed Matheesha Pathirana after he joined Mumbai Indians for Rs 28 crore and said that he won't take the Sri Lankan pacer even for free., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156689004,thumbsize-1354965,width-1280,height-720,resizemode-75/156689004.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T19:27:46+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5a75ad23990d1546",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -601,8 +701,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "877d2acacef25f74",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "19de99118d49f92b",
@@ -725,6 +825,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "df636e4e7b381a3f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "8559ccf7a67d08f1",
+      "url": "https://www.timesnownews.com/technology-science/microsoft-hit-by-third-outage-this-week-heres-what-the-company-said-article-156688778",
+      "title_en": "Microsoft Hit By Third Outage This Week: Here's What The Company Said",
+      "title_zh": null,
+      "summary_en": "Microsoft services are once again down. Notably, this is the third outage this week, with several applications experiencing sign-in and accessibility problems on December 17, 2026., Technology & Science, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156688776,thumbsize-1442456,width-1280,height-720,resizemode-75/156688776.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T18:37:29+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8559ccf7a67d08f1",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -925,6 +1050,56 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b255a171cfbda672",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "c824d7101b4d39ed",
+      "url": "https://www.ndtv.com/offbeat/man-takes-mumbai-auto-driver-to-karan-aujla-concert-singer-reacts-to-viral-video-12477358",
+      "title_en": "Man Takes Mumbai Auto Driver To Karan Aujla Concert, Singer Reacts To Viral Video",
+      "title_zh": null,
+      "summary_en": "Social media users flooded the comments praising the creator for giving the driver a memory he will never forget.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://c.ndtvimg.com/2026-12/9eaytt3ke_karan-aujla-concert_625x300_17_December_26.jpeg",
+      "image_checked": true,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-17T17:20:55+08:00",
+      "fetched_at": "2026-12-19T09:58:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "bbf3d031731a3dda",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
+    },
+    {
+      "id": "9e00aa8cadae62cf",
+      "url": "https://www.republicworld.com/entertainment/ott/koffee-with-karan-9-tara-sutaria-takes-a-cheeky-dig-at-janhvi-kapoor-says-bhai-apna-dekh-le-2026-12-17-143540",
+      "title_en": "Koffee With Karan 9: Tara Sutaria Takes A Cheeky Dig At Janhvi Kapoor, Says 'Bhai Apna Dekh Le'",
+      "title_zh": null,
+      "summary_en": "Koffee With Karan 9: During the rapid-fire round, special guest Nora Fatehi asked Tara Sutaria to share a piece of advice for a few celebrities. But when Janhvi Kapoor’s name came up, Tara couldn’t resist a cheeky dig, responding with “Bhai, apna dekh le.”",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/tara-sutaria-hits-back-at-janhvi-kapoor-on-koffee-with-karan-9-1797499207020-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T17:20:15+08:00",
+      "fetched_at": "2026-12-19T09:58:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9e00aa8cadae62cf",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1152,6 +1327,56 @@
       "cluster_source_count": 1
     },
     {
+      "id": "0e057ff618085bc8",
+      "url": "https://www.republicworld.com/global-news/what-happened-to-belgium-pm-s-chocolate-india-gate-gift-for-pm-modi-the-long-awaited-surprise-finally-arrives-2026-12-17-143532",
+      "title_en": "What Happened To Belgium PM's Chocolate India Gate Gift For PM Modi? The Long-Awaited Surprise Finally Arrives",
+      "title_zh": null,
+      "summary_en": "Belgian PM Bart De Wever finally delivers a chocolate replica of India Gate to PM Modi in Brussels, months after the original sculpture broke during transit in September.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/what-happened-to-belgium-pm-s-chocolate-india-gate-gift-for-pm-modi-the-long-awaited-surprise-finally-arrives-1797494408119-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T16:00:16+08:00",
+      "fetched_at": "2026-12-19T09:58:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0e057ff618085bc8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "eae9287eb1414678",
+      "url": "https://www.timesnownews.com/technology-science/adobe-photoshop-and-lightroom-users-can-now-disable-generative-ai-features-here-is-how-article-156687716",
+      "title_en": "Adobe Photoshop And Lightroom Users Can Now Disable Generative AI Features, Here Is How",
+      "title_zh": null,
+      "summary_en": "Adobe is enhancing user control over artificial intelligence in its applications by introducing a feature that allows creators to disable generative AI in Photoshop and Lightroom., Technology & Science, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156687704,thumbsize-341752,width-1280,height-720,resizemode-75/156687704.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T15:59:00+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "eae9287eb1414678",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "cc0aa9315749cccb",
       "url": "https://www.ndtv.com/offbeat/most-thankless-job-bengaluru-based-startup-founders-post-on-hr-sparks-debate-12476997",
       "title_en": "'Most Thankless Job': Bengaluru-Based Startup Founder's Post On HR Sparks Debate",
@@ -1197,8 +1422,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a020f3ee10f3d9f3",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "a0d20f124e8fadbb",
@@ -1248,6 +1473,32 @@
       "cluster_id": "bd2fdd824977e31d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "8942c78f5cf22e80",
+      "url": "https://www.news18.com/viral/karan-aujla-reacts-to-viral-video-of-mumbai-auto-driver-attending-first-ever-concert-without-knowing-him-ws-lt-10471099.html",
+      "title_en": "Karan Aujla Reacts To Viral Video Of Mumbai Auto Driver Attending First-Ever Concert Without Knowing Him",
+      "title_zh": null,
+      "summary_en": "The Gurugram-based creator asked the auto driver if he wanted to attend Karan Aujla’s performance at the Rolling Loud India 2026 festival and he agreed after asking if its possible",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/News18-2-2026-12-8ee7dbc9a128507f04042d1fa619f128-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T15:18:17+08:00",
+      "fetched_at": "2026-12-19T09:58:26+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "bbf3d031731a3dda",
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "c082acb90fa6c9db",
@@ -1372,6 +1623,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6e94aa0370392ceb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "77c5724e1191c932",
+      "url": "https://www.timesnownews.com/technology-science/amid-rising-cyberattacks-govt-conducts-major-security-drill-for-banking-sector-against-ai-and-quantum-threats-article-156687232",
+      "title_en": "Amid Rising AI Cyberattacks, Govt Conducts Major Security Drill For Banking Sector",
+      "title_zh": null,
+      "summary_en": "India's cybersecurity agency, CERT-In, conducted a significant security drill dubbed Cyber NidhiNetra-2026 to evaluate the preparedness of the banking sector against these threats., Technology & Science, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156687233,thumbsize-55092,width-1280,height-720,resizemode-75/156687233.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T14:20:31+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "77c5724e1191c932",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1525,6 +1801,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "07b0f6df947ec5bf",
+      "url": "https://www.republicworld.com/global-news/gulf-of-aden-shipwreck-2-indians-among-4-missing-after-chinese-flagged-cargo-ship-sinks-off-djibouti-2026-12-17-143518",
+      "title_en": "Gulf Of Aden Shipwreck: 2 Indians Among 4 Missing After Chinese-Flagged Cargo Ship Sinks Off Djibouti",
+      "title_zh": null,
+      "summary_en": "Two Indians are among four missing crew members after Chinese-flagged bulk carrier MV LILAC sank following a projectile strike in the Gulf of Aden. Nineteen crew members were rescued, while search operations continue.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/rbharatimage/NewProject22-170556777137316_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T13:12:15+08:00",
+      "fetched_at": "2026-12-19T09:58:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "30a3d82f8c02fee5",
+      "cluster_item_count": 3,
+      "cluster_source_count": 2
+    },
+    {
       "id": "08567e8ff01c0a9e",
       "url": "https://www.timesnownews.com/technology-science/google-launches-gemini-titanium-to-take-on-gpt-astra-and-claude-how-the-new-ai-finds-software-bugs-article-156686768",
       "title_en": "Google Launches Gemini Titanium To Take On GPT Astra And Claude: How The New AI Finds Software Bugs",
@@ -1575,6 +1876,57 @@
       "cluster_source_count": 1
     },
     {
+      "id": "493fa7f33d6cf26b",
+      "url": "https://www.timesnownews.com/business-economy/economy/india-eu-investment-pact-soon-to-protect-investors-against-arbitrary-govt-actions-goyal-article-156686667",
+      "title_en": "India-EU Investment Pact Soon; To Protect Investors Against Arbitrary Govt Actions: Goyal",
+      "title_zh": null,
+      "summary_en": "Goyal also highlighted India's commitment to a Geographical Indication agreement with the EU, noting that adjustments to Indian laws are needed to strengthen the pact. Both discussions are progressing positively., Economy, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156686674,thumbsize-3775268,width-1280,height-720,resizemode-75/156686674.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T12:49:46+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "493fa7f33d6cf26b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "abe0a35c6facd91c",
+      "url": "https://www.timesnownews.com/technology-science/can-ai-guess-your-phone-password-just-by-watching-you-type-gpt-6-3-astra-viral-video-raises-privacy-concerns-article-156686512",
+      "title_en": "Can AI Guess Your Phone Password Just By Watching You Type? GPT-6.3 Astra Viral Video Raises Privacy Concerns",
+      "title_zh": null,
+      "summary_en": "OpenAI's GPT-6.3 Astra has reportedly identified smartphone PINs by analysing videos of finger movements and typing sounds, raising fresh concerns about AI-powered surveillance and digital privacy. Here's how the experiment worked, what the results reveal and whether AI can really guess your phone password without seeing the screen., Technology & Science, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156686564,thumbsize-2197545,width-1280,height-720,resizemode-75/156686564.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T12:36:24+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事",
+        "科学发现"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "abe0a35c6facd91c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "30a3d82f8c02fee5",
       "url": "https://www.timesnownews.com/india/chinese-ship-sinks-off-djibouti-2-indians-among-4-crew-members-missing-article-156686551",
       "title_en": "Chinese Ship Sinks Off Djibouti, 2 Indians Among 4 Crew Members Missing",
@@ -1596,8 +1948,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "30a3d82f8c02fee5",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 3,
+      "cluster_source_count": 2
     },
     {
       "id": "9ff4a8fecdbbf6ab",
@@ -1651,6 +2003,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "817087930f3379ed",
+      "url": "https://www.timesnownews.com/health/2026-mystery-illness-could-adenovirus-be-behind-the-persistent-cough-fever-and-body-aches-article-156686242",
+      "title_en": "2026 Mystery Illness: Could Adenovirus Be Behind The Persistent Cough, Fever And Body Aches?",
+      "title_zh": null,
+      "summary_en": "Adenovirus activity has drawn attention amid concerns about the 2026 mystery illness. Know its symptoms, transmission, complications, treatment options and who faces a higher risk of severe infection., Health, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156686263,thumbsize-734545,width-1280,height-720,resizemode-75/156686263.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T11:55:46+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "817087930f3379ed",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "d851984257d99754",
       "url": "https://www.timesnownews.com/business-economy/markets/india-eu-deal-no-cheer-on-d-street-sensex-down-by-over-300-pts-article-156686201",
       "title_en": "India-EU Deal, No Cheer On D-Street: Sensex Down By Over 300 Pts",
@@ -1674,6 +2051,31 @@
       "cluster_id": "d851984257d99754",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "83ea140f30c49f25",
+      "url": "https://www.ndtv.com/offbeat/iit-bombay-robot-copies-tamannaah-bhatias-aaj-ki-raat-dance-moves-internet-reacts-12475896",
+      "title_en": "IIT Bombay Robot Copies Tamannaah Bhatia's 'Aaj Ki Raat' Dance Moves, Internet Reacts",
+      "title_zh": null,
+      "summary_en": "A robot bearing the KIET name recreated Tamannaah Bhatia's dance moves from 'Aaj Ki Raat' at IIT Bombay's Techfest.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://c.ndtvimg.com/2026-12/z85px293d_iit-bombay-robot-copies-tamannaah-bhatias-iaaj-ki-raati-dance-moves-internet-reacts_625x300_17_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "image_checked": true,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-17T11:46:39+08:00",
+      "fetched_at": "2026-12-19T09:58:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "83ea140f30c49f25",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "d1f6f4e018da06be",
@@ -1746,8 +2148,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "bbf3d031731a3dda",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "0fb9462f8fc98687",
@@ -1796,8 +2198,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "bbf3d031731a3dda",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 4,
+      "cluster_source_count": 4
     },
     {
       "id": "c684d9afb7e5b4f9",
@@ -2021,6 +2423,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "79bb8da662799216",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "3a11fc8701cc4c94",
+      "url": "https://www.timesnownews.com/entertainment-news/south/suriya-jyotika-issue-caution-notice-against-financial-fraud-warn-against-name-misuse-article-156685746",
+      "title_en": "Suriya, Jyotika Issue Caution Notice Against Financial Fraud; Warn Against Name Misuse",
+      "title_zh": null,
+      "summary_en": "Suriya and Jyotika have issued a warning against people misusing their names and organisations to seek financial assistance. The couple has denied responsibility for such transactions and cautioned fans. Read on to now more about it., South, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156685752,thumbsize-272425,width-1280,height-720,resizemode-75/156685752.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-17T09:13:41+08:00",
+      "fetched_at": "2026-12-19T09:58:28+08:00",
+      "page_fetched": true,
+      "tags": [
+        "诈骗骗局"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3a11fc8701cc4c94",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

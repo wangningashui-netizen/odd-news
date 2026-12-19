@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "timezone": "Asia/Shanghai",
-  "count": 134,
+  "count": 135,
   "items": [
     {
       "id": "b3ba316baf120e60",
@@ -674,6 +674,31 @@
       "cluster_id": "28d8127000d8d112",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "751dd19bc2bcff3b",
+      "url": "https://www.republicworld.com/science/space/former-drdo-chief-g-satheesh-reddy-elected-fellow-of-us-aerospace-body-aiaa-for-defence-contributions-2026-12-16-143484",
+      "title_en": "India’s Defence Excellence Gets Global Recognition: NSAB Member & Former DRDO Chief Dr G Satheesh Reddy Elected Fellow Of Prestigious US Aerospace Body",
+      "title_zh": null,
+      "summary_en": "Former DRDO Chief Dr G Satheesh Reddy has been elected a Fellow of the American Institute of Aeronautics and Astronautics (AIAA) for his 4 decades of leadership in defence and aerospace research, including Mission Shakti and hypersonic technology.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://img.republicworld.com/all_images/2026/12/nsab-member-and-former-drdo-chief-g-satheesh-reddy-elected-fellow-of-us-aerospace-body-1797462322091-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-16T20:51:22+08:00",
+      "fetched_at": "2026-12-19T09:58:32+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "751dd19bc2bcff3b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "6d73edacd8b72165",

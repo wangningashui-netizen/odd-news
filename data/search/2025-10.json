@@ -1,6 +1,6 @@
 {
   "month": "2025-10",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "bc0c9a7bcd566441",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/who-is-raja-yadav-the-bihari-tarzan-running-on-patna-road-with-the-police-isko-olympic-mein-bhejo-video-aa-9658155.html",
       "translation_status": "fallback",
       "cluster_id": "55cb1b47960a0111",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "0ec9b4cbb7ef8abd",
+      "date": "2025-10-25",
+      "published_at": "2025-10-25T12:58:38+08:00",
+      "title_zh": null,
+      "title_en": "‘Dangerous Hai’: Desi Mom Hires A Band To Wake Up Her Sleeping Kids In Hillarious Video",
+      "summary_zh": null,
+      "summary_en": "Apparently, the girls had been sleeping late every morning, and their mother, determined not to let them do so, decided to pull off the most hilarious prank.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/10/Untitled-design-2025-10-25T102539.378-2025-10-04cac47a10ce9987e27b9e928aed4cd7-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/dangerous-hai-desi-mom-hires-a-band-to-wake-up-her-sleeping-kids-in-hillarious-video-aa-ws-l-9657492.html",
+      "translation_status": "pending",
+      "cluster_id": "0ec9b4cbb7ef8abd",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
