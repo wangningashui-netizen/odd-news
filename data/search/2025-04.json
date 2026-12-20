@@ -1,6 +1,6 @@
 {
   "month": "2025-04",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "d133b25275311399",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/viral/all-eyes-on-pahalgam-what-is-this-viral-terror-attack-phrase-origin-explained-9311309.html",
       "translation_status": "fallback",
       "cluster_id": "0da7770fcaa41e90",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "06ccce488915b5d0",
+      "date": "2025-04-23",
+      "published_at": "2025-04-23T19:07:13+08:00",
+      "title_zh": "维扎格学院学生殴打讲师没收手机和互联网，要求采取严厉行动",
+      "title_en": "Student Assaults Lecturer In Vizag College For Confiscating Phone, Internet Demands Strict Action",
+      "summary_zh": "当这名学生脱掉鞋子并当着其他学生的面殴打讲师时，情况变得更糟。",
+      "summary_en": "The situation worsened when the student removed her footwear and hit the lecturer in front of other students.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/04/Untitled-design-2025-04-23T163445.891-2025-04-730e62c39c94cbffa3e64f04d4d181ca-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/student-assaults-lecturer-in-vizag-college-for-confiscating-phone-internet-demands-strict-action-aa-9310555.html",
+      "translation_status": "fallback",
+      "cluster_id": "06ccce488915b5d0",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

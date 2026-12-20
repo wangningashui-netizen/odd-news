@@ -1,6 +1,6 @@
 {
   "month": "2023-07",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "d364d0bb5ea068af",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/university-allowed-students-to-wear-anything-on-graduation-day-and-they-turned-up-like-this-8354455.html",
       "translation_status": "fallback",
       "cluster_id": "a2b0d01c4a3f77e3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "54a008c992a38a31",
+      "date": "2023-07-12",
+      "published_at": "2023-07-12T13:29:34+08:00",
+      "title_zh": "沙鲁克·汗 (Shah Rukh Khan) 的 Metro Dance In Jawan 预告片融入“Zara Hatke”风格",
+      "title_en": "Shah Rukh Khan’s Metro Dance In Jawan Teaser Gets ‘Zara Hatke’ Twist",
+      "summary_zh": "在剪辑后的视频中，沙鲁克·汗的舞蹈与 Vicky Kaushal 的歌曲《Tere Vaaste》以及萨拉·阿里·汗的电影《Zara Hatke Zara Bachke》完美同步。",
+      "summary_en": "In the edited video, Shah Rukh Khan's dance perfectly syncs with the song Tere Vaaste from Vicky Kaushal and Sara Ali Khan's film Zara Hatke Zara Bachke.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/shah-rukh-khans-metro-dance-in-jawan-teaser-gets-zara-hatke-twist-168913959516x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/shah-rukh-khans-metro-dance-in-jawan-teaser-gets-zara-hatke-twist-8313391.html",
+      "translation_status": "fallback",
+      "cluster_id": "54a008c992a38a31",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
