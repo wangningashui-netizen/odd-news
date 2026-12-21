@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "Asia/Shanghai",
-  "count": 104,
+  "count": 106,
   "items": [
     {
       "id": "24001f9b7096bd49",
@@ -1251,6 +1251,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "3fb55db26722f562",
+      "url": "https://www.timesnownews.com/india/kachori-jalebi-in-sir-bowls-akhilesh-yadav-takes-scrap-jibe-at-bjp-over-varanasi-video-article-156693373",
+      "title_en": "'Kachori-Jalebi In SIR Bowls': Akhilesh Yadav Takes 'Scrap' Jibe At BJP Over Varanasi Video",
+      "title_zh": null,
+      "summary_en": "Akhilesh Yadav and Congress leader Rajendra Pal Gautam criticised the BJP over SIR forms allegedly used as disposable plates in Varanasi, prompting the administration to issue notices to three election officials., India News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156693371,thumbsize-1200887,width-1280,height-720,resizemode-75/156693371.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-18T15:53:29+08:00",
+      "fetched_at": "2026-12-21T09:56:48+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3fb55db26722f562",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "5a84c4c5b1baae2f",
       "url": "https://www.hindustantimes.com/trending/indians-humiliated-after-starbucks-ireland-barista-writes-india-on-cups-instead-of-their-names-101797579704112.html",
       "title_en": "Indian customers accuse Starbucks Ireland barista of discrimination",
@@ -2244,6 +2269,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "9eec7f2d13542879",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "2f3be69bef3593b8",
+      "url": "https://www.timesnownews.com/sports/cricket/kashmir-missing-from-india-map-rr-targeted-over-archer-hyderabad-kingsmens-psl-antics-go-too-far-article-156691076",
+      "title_en": "Kashmir Missing From India Map, RR Targeted Over Archer: Hyderabad Kingsmen's PSL Antics Go Too Far",
+      "title_zh": null,
+      "summary_en": "Rajasthan Royals took a dig at PSL franchises over IPL player poaching, but Hyderabad Kingsmen responded with a cheeky Jofra Archer post, reigniting the social media banter between teams., Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156691116,thumbsize-404683,width-1280,height-720,resizemode-75/156691116.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-18T11:18:12+08:00",
+      "fetched_at": "2026-12-21T09:56:48+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2f3be69bef3593b8",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
