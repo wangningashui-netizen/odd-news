@@ -1,6 +1,6 @@
 {
   "month": "2023-07",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "d364d0bb5ea068af",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/university-allowed-students-to-wear-anything-on-graduation-day-and-they-turned-up-like-this-8354455.html",
       "translation_status": "fallback",
       "cluster_id": "a2b0d01c4a3f77e3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "036bd600b5501f4c",
+      "date": "2023-07-12",
+      "published_at": "2023-07-12T16:00:57+08:00",
+      "title_zh": null,
+      "title_en": "Seen This Kid? His 'Innocently Mischievous' Video Has Now Become Everyone's Relatable Meme",
+      "summary_zh": null,
+      "summary_en": "Viral memes: This innocent child's face has become Desis' way to express their relatable situations with hidden mischief!",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/untitled-65-168914856916x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/seen-this-kid-his-innocently-mischievous-video-has-now-become-everyones-relatable-meme-8314987.html",
+      "translation_status": "pending",
+      "cluster_id": "036bd600b5501f4c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

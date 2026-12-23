@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "timezone": "Asia/Shanghai",
-  "count": 110,
+  "count": 115,
   "items": [
     {
       "id": "12cca68a9ee1f22f",
@@ -251,6 +251,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d570cbe8bc9c0995",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "252595c889fd1cda",
+      "url": "https://www.timesnownews.com/sports/cricket/anvay-dravid-make-professional-cricket-debut-for-same-team-father-rahul-did-35-year-ago-article-156708364",
+      "title_en": "Anvay Dravid Make Professional Cricket Debut For Same Team Father Rahul Did 35 Year Ago",
+      "title_zh": null,
+      "summary_en": "Rahul Dravid's younger son Anvay,a made his professional debut for the same side as his father did 35 years ago. The 17-year-old is a part of the India U19 Youth ODI side and is a wicketkeeper-batter. , Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156708551,thumbsize-577351,width-1280,height-720,resizemode-75/156708551.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-21T21:27:01+08:00",
+      "fetched_at": "2026-12-23T11:13:38+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "252595c889fd1cda",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -276,8 +301,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5eccc8ee538b7a2c",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "8da4b88b64839011",
@@ -352,6 +377,56 @@
       "cluster_id": "b3290201e0c12cfb",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "12abffca33b85ed0",
+      "url": "https://www.timesnownews.com/technology-science/year-ender-2026-top-10-apps-that-became-a-part-of-your-every-day-life-this-yea-article-156708015",
+      "title_en": "Year-Ender 2026: Top 10 Apps That Became A Part Of Your Every Day Life This Year",
+      "title_zh": null,
+      "summary_en": "Discover 10 apps that defined India's digital habits in 2026. From ChatGPT and Instagram to WhatsApp, and Blinkit, here are apps that have been most used this year., Technology & Science, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156708031,thumbsize-2499081,width-1280,height-720,resizemode-75/156708031.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-21T20:30:00+08:00",
+      "fetched_at": "2026-12-23T11:13:38+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "12abffca33b85ed0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "0678c5128dbf5d9d",
+      "url": "https://www.timesnownews.com/sports/cricket/shreyas-iyer-lashes-out-at-reporter-over-odi-playing-xi-snub-you-have-not-done-your-homework-article-156708282",
+      "title_en": "Shreyas Iyer Lashes Out At Reporter Over ODI Playing XI Snub - 'You Have Not Done Your Homework'",
+      "title_zh": null,
+      "summary_en": "Shreyas Iyer lashed out at a reporter and claimed he was not dropped from the playing XI of the ODI team by Team India. The Indian T20I skipper was stripped of the vice-captaincy in the ODI format and did not make the playing XI in any of the three games against Sri Lanka. , Cricket, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156708338,thumbsize-604019,width-1280,height-720,resizemode-75/156708338.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-21T20:22:56+08:00",
+      "fetched_at": "2026-12-23T11:13:38+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0678c5128dbf5d9d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "ae864c146f0f6a4a",
@@ -475,8 +550,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6b485b285721ff3b",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "66163ebf67de41fc",
@@ -926,6 +1001,33 @@
       "cluster_source_count": 1
     },
     {
+      "id": "84d17f667c6c40b8",
+      "url": "https://www.timesnownews.com/city/noida/thar-driver-slaps-e-rickshaw-passenger-8-times-in-viral-video-noida-police-respond-article-156707185",
+      "title_en": "Thar Driver Slaps E-Rickshaw Passenger 8 Times In Viral Video, Noida Police Respond",
+      "title_zh": null,
+      "summary_en": "A Mahindra Thar driver allegedly slapped an e-rickshaw passenger eight times following a road altercation in Noida's Sector 44. Police have launched an investigation after the assault video went viral., Noida News, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156707444,thumbsize-77124,width-1280,height-720,resizemode-75/156707444.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-21T17:16:34+08:00",
+      "fetched_at": "2026-12-23T11:13:38+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事",
+        "交通火车",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "26152905f3dd95ce",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
       "id": "26152905f3dd95ce",
       "url": "https://www.timesnownews.com/viral/thar-driver-slaps-e-rickshaw-passenger-8-times-in-viral-video-noida-police-respond-article-156707481",
       "title_en": "Thar Driver Slaps E-Rickshaw Passenger 8 Times In Viral Video, Noida Police Respond",
@@ -949,7 +1051,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "26152905f3dd95ce",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -1023,8 +1125,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5eccc8ee538b7a2c",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "00cc3a00903fd7d6",
@@ -1574,6 +1676,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f4ff6d07305d8691",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "918762dac42bdb6c",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/seema-pahwa-accepts-mistake-amid-backlash-for-associating-feminism-with-smoking-drinking-article-156706469",
+      "title_en": "Seema Pahwa 'Accepts Mistake' Amid Backlash For Associating Feminism With 'Smoking, Drinking'",
+      "title_zh": null,
+      "summary_en": "Seema Pahwa's perspective on feminism sparked a massive debate on the internet., Bollywood, Times Now",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://images.timesnownews.com/thumb/msid-156706486,thumbsize-217299,width-1280,height-720,resizemode-75/156706486.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-21T15:18:56+08:00",
+      "fetched_at": "2026-12-23T11:13:38+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "918762dac42bdb6c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
