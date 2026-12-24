@@ -1,6 +1,6 @@
 {
   "month": "2023-09",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "a6045cd2475bfffe",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/bobby-deol-as-lord-bobby-in-animal-someone-changed-his-name-on-wikipedia-with-hilarious-meme-8593786.html",
       "translation_status": "fallback",
       "cluster_id": "ab73e8ca73c4a982",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "beece33dddb84005",
+      "date": "2023-09-25",
+      "published_at": "2023-09-25T00:58:50+08:00",
+      "title_zh": "为什么 DTH 天线总是处于特定角度",
+      "title_en": "Why DTH Antennas Are Always at a Particular Angle",
+      "summary_zh": "家庭中看到的卫星天线是“接收器”，这意味着它们位于信号的接收端。",
+      "summary_en": "The satellite dishes seen in homes are \"receivers,\" meaning they are at the receiving end of signals.",
+      "image": "https://images.news18.com/ibnlive/uploads/2022/05/untitled-design-1-106-165389227416x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "科技发明"
+      ],
+      "url": "https://www.news18.com/buzz/why-dth-antennas-are-always-at-a-particular-angle-5273629.html",
+      "translation_status": "fallback",
+      "cluster_id": "beece33dddb84005",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

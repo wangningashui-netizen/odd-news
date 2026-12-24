@@ -1,0 +1,32 @@
+{
+  "date": "2023-09-25",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "beece33dddb84005",
+      "url": "https://www.news18.com/buzz/why-dth-antennas-are-always-at-a-particular-angle-5273629.html",
+      "title_en": "Why DTH Antennas Are Always at a Particular Angle",
+      "title_zh": "为什么 DTH 天线总是处于特定角度",
+      "summary_en": "The satellite dishes seen in homes are \"receivers,\" meaning they are at the receiving end of signals.",
+      "summary_zh": "家庭中看到的卫星天线是“接收器”，这意味着它们位于信号的接收端。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2022/05/untitled-design-1-106-165389227416x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-25T00:58:50+08:00",
+      "fetched_at": "2026-12-24T11:06:30+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "beece33dddb84005",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
