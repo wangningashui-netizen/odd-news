@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-18",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "6dc6245e81f956a6",
+      "url": "https://www.news18.com/viral/come-plane-shopping-with-me-american-creator-says-her-parents-decided-to-buy-a-plane-on-anniversary-ws-l-10279684.html",
+      "title_en": "‘Come Plane Shopping With Me’: American Creator Says Her Parents Decided To Buy A Plane On Anniversary",
+      "title_zh": "“跟我一起买飞机”：美国创作者说她的父母决定在周年纪念日买一架飞机",
+      "summary_en": "The creator shared that the family reached an airport tarmac where several private jets were parked for them to check out and see before they finalised the plane they wanted to buy",
+      "summary_zh": "创作者分享说，一家人到达了机场停机坪，那里停着几架私人飞机，供他们查看，然后再决定要购买的飞机。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/News18-2026-08-fb9aa14632579e22b1a69627a36de805-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-18T17:44:27+08:00",
+      "fetched_at": "2026-12-25T10:57:36+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6dc6245e81f956a6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

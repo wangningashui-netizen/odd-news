@@ -1,8 +1,33 @@
 {
   "date": "2026-04-25",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "c28ead142a8f6c2a",
+      "url": "https://www.news18.com/viral/indian-villages-that-are-more-advanced-than-most-global-smart-cities-ws-l-10056667.html",
+      "title_en": "Indian Villages That Are More Advanced Than Most Global Smart Cities",
+      "title_zh": "印度村庄比大多数全球智慧城市更先进",
+      "summary_en": "From digital payments and solar power to seamless governance, these Indian villages are quietly redefining what “smart living” actually looks like in everyday life.",
+      "summary_zh": "从数字支付和太阳能到无缝治理，这些印度村庄正在悄然重新定义日常生活中的“智能生活”。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/TV_5831627_village1_1-1200x675.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-04-25T23:44:17+08:00",
+      "fetched_at": "2026-12-25T10:57:36+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c28ead142a8f6c2a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "1188751e57161940",
       "url": "https://www.news18.com/viral/vaishno-devi-500-crore-silver-scam-5-simple-tests-to-check-if-your-silver-is-real-before-you-spend-a-rupee-ws-e-10056988.html",

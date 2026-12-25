@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-01",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "eca37a90bb13d78a",
+      "url": "https://www.news18.com/viral/it-is-my-duty-to-tell-you-woman-quits-job-shares-corporate-survival-tips-to-avoid-burnout-ws-l-10184815.html",
+      "title_en": "‘It Is My Duty To Tell You’: Woman Quits Job, Shares Corporate Survival Tips To Avoid Burnout",
+      "title_zh": "“我有责任告诉你”：女性辞职，分享避免精疲力竭的企业生存秘诀",
+      "summary_en": "A woman who quit her corporate job shared the workplace habits she believes helped her avoid burnout, from using every leave to handling office criticism wisely",
+      "summary_zh": "一位辞去公司工作的女性分享了她认为有助于避免倦怠的职场习惯，从利用每次休假到明智地处理办公室批评",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/Untitled-design-2026-07-01T175321.786-2026-07-cec7501b89e1f624be06ee678714ff7d-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-01T20:29:18+08:00",
+      "fetched_at": "2026-12-25T10:57:36+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "eca37a90bb13d78a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

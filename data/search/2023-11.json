@@ -1,6 +1,6 @@
 {
   "month": "2023-11",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "e71b1067bc9f99ae",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/students-fight-brutally-thrash-each-other-at-coaching-institute-over-seating-issue-video-goes-viral-8668032.html",
       "translation_status": "fallback",
       "cluster_id": "2881870be65820a5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "38e294cb0e9cea9c",
+      "date": "2023-11-16",
+      "published_at": "2023-11-16T15:03:24+08:00",
+      "title_zh": "当 BCCI 弄错穆罕默德·沙米的名字时：世界杯冠军之旅的耻辱开始",
+      "title_en": "When BCCI Got Mohammed Shami's Name Wrong: The Humbling Start to World Cup Champ's Journey",
+      "summary_zh": "从沙米·艾哈迈德到穆罕默德·沙米，这位印度速度选手已经走过了漫长的道路。",
+      "summary_en": "From Shami Ahmed to Mohammed Shami, the Indian speedster has come a long way.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/11/untitled-2023-11-16t121635.607-2023-11-f62bd51b068e67893f7b977d54e68035-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/when-bcci-got-mohammed-shamis-name-wrong-the-humbling-start-to-world-cup-champs-journey-8664114.html",
+      "translation_status": "fallback",
+      "cluster_id": "38e294cb0e9cea9c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

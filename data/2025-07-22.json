@@ -1,0 +1,32 @@
+{
+  "date": "2025-07-22",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "cc3635e6843a21b0",
+      "url": "https://www.news18.com/viral/why-are-wells-always-round-and-not-square-heres-the-science-behind-it-ws-adkl-9453480.html",
+      "title_en": "Why Are Wells Always Round And Not Square? Here's The Science Behind It",
+      "title_zh": "为什么井总是圆的而不是方的？这是其背后的科学原理",
+      "summary_en": "For centuries, wells have been round, not just for tradition, but because the circular shape evenly distributes pressure, making them stronger and more durable",
+      "summary_zh": "几个世纪以来，井一直是圆形的，不仅是出于传统，而且是因为圆形可以均匀分布压力，使其更坚固、更耐用",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/07/Why-Are-Wells-Always-Round-2025-07-d0337e4e5ef1322a9695988d1611075a-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-07-22T11:37:36+08:00",
+      "fetched_at": "2026-12-25T10:57:36+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "cc3635e6843a21b0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

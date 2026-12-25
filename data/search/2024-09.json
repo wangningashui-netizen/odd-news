@@ -1,6 +1,6 @@
 {
   "month": "2024-09",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "a8f07e5a72d4a673",
@@ -130,6 +130,29 @@
       "url": "https://www.news18.com/viral/bengaluru-auto-driver-slaps-woman-after-she-cancels-ola-ride-internet-calls-for-his-arrest-9039980.html",
       "translation_status": "fallback",
       "cluster_id": "bb4ab5d1bc586825",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c49693b878b39e0e",
+      "date": "2024-09-03",
+      "published_at": "2024-09-03T14:23:01+08:00",
+      "title_zh": "新娘和新郎骑子弹头自行车进入婚礼场地的视频在网上疯传",
+      "title_en": "Video Of Bride And Groom Entering Wedding Venue On Bullet Bikes Viral",
+      "summary_zh": "在这段疯传的视频中，新娘和新郎骑着两辆子弹头自行车进入大门，围观者鼓掌。歌曲“Main Toh Haari Re”在背景中播放。",
+      "summary_en": "In the viral video, the bride and groom entered the gate riding two Bullet bikes while the onlookers clapped. The song, ‘Main Toh Haari Re’ played in the background.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/09/img-2-2024-09-03t115032.369-2024-09-6ead4ebfcd50a77463586c226e478a75-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/video-of-bride-and-groom-entering-wedding-venue-on-bullet-bikes-viral-9037059.html",
+      "translation_status": "fallback",
+      "cluster_id": "c49693b878b39e0e",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

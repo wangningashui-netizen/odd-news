@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "timezone": "Asia/Shanghai",
-  "count": 129,
+  "count": 140,
   "items": [
     {
       "id": "ec031716c2327733",
@@ -406,6 +406,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "8e806471fa5e3eda",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/shah-rukh-khan-king-eyes-ramayana-day-1-overseas-record-is-the-film-worth-your-money-experts-opine-exclusive-article-156717253",
+      "title_en": "Shah Rukh Khan’s King Eyes Ramayana’s Day 1 Overseas Record: Is The Film Worth Your Money? – Experts Opine | E",
+      "title_zh": "沙鲁克汗《王眼罗摩衍那》第一天海外票房纪录：这部电影值得你花钱吗？ – 专家意见|乙",
+      "summary_en": "Shah Rukh Khan's King is ready to hit the screens on December 24. The action-drama is expected to break Ramayana's opening day record in the overseas market. Experts exclusively shared their views with Zoom about film's box office performance., Bollywood, Times Now",
+      "summary_zh": "《沙鲁克汗之王》将于12月24日上映。这部动作片预计将打破《罗摩衍那》在海外市场的首映日纪录。专家与Zoom独家分享电影票房表现的看法。、宝莱坞、Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156717303,thumbsize-277900,width-1280,height-720,resizemode-75/156717303.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T21:52:37+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8e806471fa5e3eda",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "92b262d5165a7e0e",
       "url": "https://www.republicworld.com/world-news/need-to-take-pluralism-further-for-peace-harmony-nsa-doval-says-india-has-much-to-learn-from-muslim-world-league-chiefs-vision-2026-12-23-143986",
       "title_en": "'Need To Take Pluralism Further for Peace & Harmony': NSA Doval Says There's Much to Learn from Muslim World League Chief’s Vision",
@@ -526,8 +551,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "ec833e7957e315b7",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "ed4a1a86f0010b4c",
@@ -956,6 +981,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "d1b6b7e202ac6d64",
+      "url": "https://www.timesnownews.com/sports/cricket/msk-prasad-exclusive-shreyas-iyer-too-precious-to-be-overlooked-article-156716584",
+      "title_en": "MSK Prasad EXCLUSIVE: Shreyas Iyer Too Precious To Be Overlooked",
+      "title_zh": "MSK Prasad 独家报道：Shreyas Iyer 的珍贵不容忽视",
+      "summary_en": "MSK Prasad, the former India chief selector, spoke to Sports Now after Shreyas Iyer was appointed the captain of the ODI team. He was dropped from the playing XI during the previous series., Cricket, Times Now",
+      "summary_zh": "印度前首席选拔员 MSK Prasad 在 Shreyas Iyer 被任命为 ODI 团队队长后接受《Sports Now》采访。在之前的系列赛中，他被从出场阵容中剔除。, 板球, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156716622,thumbsize-2269110,width-1280,height-720,resizemode-75/156716622.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T19:08:04+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d1b6b7e202ac6d64",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "0b9458fe95169967",
       "url": "https://www.news18.com/viral/woman-impressed-as-bengaluru-auto-driver-reveals-how-he-learnt-russian-they-will-always-mog-you-with-their-skills-ws-lt-10480327.html",
       "title_en": "Woman Impressed As Bengaluru Auto Driver Reveals How He Learnt Russian: ‘They Will Always Mog You With Thei",
@@ -1076,8 +1126,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "acbd6f8e84ec4677",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "77d7839ce331fccb",
@@ -1180,6 +1230,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "3247a050c304583e",
+      "url": "https://www.timesnownews.com/sports/cricket/dont-want-to-be-seen-as-someone-who-marco-jansen-sets-priority-straight-amid-psl-rumours-article-156716168",
+      "title_en": "Don't Want To Be Seen As Someone Who...: Marco Jansen Sets Priorities Straight Amid PSL Rumours",
+      "title_zh": "不想被视为……的人：Marco Jansen 在 PSL 谣言中明确了优先事项",
+      "summary_en": "Amid rumours that he will take up a big pay cheque from the Pakistan Super League (PSL) after retiring from the Indian Premier League (IPL). However, the South African star has made it clear where his priority lies. , Cricket, Times Now",
+      "summary_zh": "有传言称，他从印度超级联赛（IPL）退役后将从巴基斯坦超级联赛（PSL）获得高额薪水。然而，这位南非球星已经明确表示他的首要任务是什么。 , 板球, 时代现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156716444,thumbsize-1245846,width-1280,height-720,resizemode-75/156716444.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T18:28:29+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3247a050c304583e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "3774e6884cdde2bb",
       "url": "https://www.timesnownews.com/india/11-days-on-asansol-mine-rescue-continues-bent-conveyor-belts-damaged-electrical-systems-hamper-efforts-article-156716268",
       "title_en": "11 Days On, Asansol Mine Rescue Continues: Bent Conveyor Belts, Damaged Electrical Systems Hamper Efforts",
@@ -1230,6 +1305,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "5f0e965e1b34b390",
+      "url": "https://www.timesnownews.com/sports/cricket/kkr-please-dont-cancel-me-aakash-chopra-highlights-ben-stokes-captaincy-struggles-after-appointment-article-156716416",
+      "title_en": "KKR, Please Don't Cancel Me: Aakash Chopra Highlights Stokes' Captaincy Struggles After Appointment",
+      "title_zh": "KKR，请不要取消我：阿卡什·乔普拉强调斯托克斯在任命后的队长职位挣扎",
+      "summary_en": "Aakash Chopra highlighted Ben Stokes' struggles on the captaincy front after KKR appointed him their captain for IPL 2027. Stokes joined them for Rs 14 crore in the IPL 2027 mini-auction., Cricket, Times Now",
+      "summary_zh": "阿卡什·乔普拉 (Aakash Chopra) 强调了本·斯托克斯 (Ben Stokes) 在 KKR 任命他为 2027 年 IPL 队长后在队长方面的挣扎。斯托克斯在 IPL 2027 小型拍卖中以 1.4 亿卢比的价格加入了他们。, 板球, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156716430,thumbsize-1985901,width-1280,height-720,resizemode-75/156716430.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T18:23:09+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0cd308eb3b6278c9",
+      "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
       "id": "5680cbf75d065de1",
       "url": "https://www.republicworld.com/india/pm-modi-unveils-chaudhary-charan-singh-s-statue-in-hapur-kicks-off-year-long-celebrations-on-former-pm-s-125th-birth-anniversary-2026-12-23-143974",
       "title_en": "PM Modi Unveils Chaudhary Charan Singh's Statue In Hapur, Kicks Off Year-Long Celebrations On Former PM's 125th Birth Anniversary",
@@ -1251,6 +1351,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5680cbf75d065de1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b7424904dd38bd65",
+      "url": "https://www.timesnownews.com/india/nda-bolsters-attack-with-mohd-shami-after-chahal-dinda-jadeja-enough-to-bowl-out-oppn-article-156716201",
+      "title_en": "NDA Bolsters Attack With Mohd Shami After Chahal, Dinda, Jadeja: Enough To Bowl Out Oppn?",
+      "title_zh": "NDA 在 Chahal、Dinda、Jadeja 之后加强 Mohd Shami 的攻击：足以击败 Oppn？",
+      "summary_en": "The BJP is enhancing its connections with cricket as the 2027 Uttar Pradesh Assembly elections approach, highlighted by Indian bowler Mohammed Shami's participation in a recent rally with Prime Minister Modi., India News, Times Now",
+      "summary_zh": "随着 2027 年北方邦议会选举的临近，印度人民党正在加强与板球的联系，印度投球手穆罕默德·沙米最近参加了与莫迪总理的集会凸显了这一点。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156716350,thumbsize-1076726,width-1280,height-720,resizemode-75/156716350.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T18:05:45+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b7424904dd38bd65",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1325,8 +1450,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "acbd6f8e84ec4677",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "530702d04015e8eb",
@@ -1504,6 +1629,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "4bf8ffa8a96037d3",
+      "url": "https://www.timesnownews.com/india/priyanka-gandhi-flags-shortage-of-essential-supplies-in-lakshadweep-seeks-centres-intervention-article-156715823",
+      "title_en": "Priyanka Gandhi Flags Shortage Of Essential Supplies In Lakshadweep, Seeks Centre's Intervention",
+      "title_zh": "朴雅卡·甘地 (Priyanka Gandhi) 指出拉克沙群岛基本物资短缺，寻求中心干预",
+      "summary_en": "Priyanka Gandhi flags a two-week disruption in Lakshadweep cargo services, alleging shortages of food, construction materials and other essentials., India News, Times Now",
+      "summary_zh": "朴雅卡·甘地 (Priyanka Gandhi) 指出拉克沙群岛货运服务中断两周，称食品、建筑材料和其他必需品短缺。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156715834,thumbsize-905372,width-1280,height-720,resizemode-75/156715834.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T16:57:08+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4bf8ffa8a96037d3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "426c98ae07fb9aad",
       "url": "https://www.republicworld.com/global-news/countering-radicalisation-is-as-much-about-winning-minds-as-defending-borders-former-cds-anil-chauhan-2026-12-23-143969",
       "title_en": "'Countering Radicalisation Is As Much About Winning Minds As Defending Borders': Former CDS Anil Chauhan",
@@ -1654,6 +1804,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "b1f89a6c9cfc2d35",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/did-sandeep-reddy-vanga-call-naseeruddin-shah-attention-seeking-actor-after-his-dhurandhar-remark-article-156715651",
+      "title_en": "Did Sandeep Reddy Vanga Call Naseeruddin Shah ‘Attention Seeking Actor’ After His Dhurandhar Remark?",
+      "title_zh": "桑迪普·雷迪·万加 (Sandeep Reddy Vanga) 在杜兰达尔 (Dhurandhar) 言论后是否称纳西鲁丁·沙阿 (Naseeruddin Shah) 为“寻求关注的演员”？",
+      "summary_en": "Sandeep Reddy Vanga shared a cryptic note on his X handle, in which he indirectly took a dig at Naseeruddin Shah after the veteran actor's remark on Dhurandhar. Read full story to know more., Bollywood, Times Now",
+      "summary_zh": "桑迪普·雷迪·万加 (Sandeep Reddy Vanga) 在他的 X 账号上分享了一条神秘的注释，在纳西鲁丁·沙 (Naseeruddin Shah) 对杜兰达尔 (Dhurandhar) 发表评论后，他间接地挖苦了这位资深演员。阅读全文以了解更多信息。，宝莱坞，Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156715697,thumbsize-398292,width-1280,height-720,resizemode-75/156715697.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T16:22:25+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b1f89a6c9cfc2d35",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "29a7fb383c464a65",
       "url": "https://www.hindustantimes.com/trending/idaho-man-stuffs-3-kg-of-mistletoe-into-his-beard-earns-guinness-world-record-with-latest-peculiar-feat-101798012262385.html",
       "title_en": "Idaho man stuffs 3 kg of mistletoe into his beard, earns Guinness World Record with latest peculiar feat",
@@ -1699,6 +1874,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6dca36dddbb0f49e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "657b7e8e25103289",
+      "url": "https://www.timesnownews.com/sports/cricket/give-us-money-as-well-haris-rauf-message-to-psl-franchise-owners-amid-direct-signing-spree-article-156715598",
+      "title_en": "Give Us Money As Well: Haris Rauf Message To PSL Franchise Owners Amid Direct Signing Spree",
+      "title_zh": "也给我们钱：Haris Rauf 在直接签约热潮中向 PSL 特许经营权所有者致辞",
+      "summary_en": "Haris Rauf has sent a message to PSL franchise owners amid a direct signing spree. The PSL franchises are shelling out huge sum of money to sign overseas players., Cricket, Times Now",
+      "summary_zh": "哈里斯·拉乌夫 (Haris Rauf) 在直接签约热潮中向 PSL 特许经营权所有者发出了一条信息。 PSL 球队正在斥巨资签下海外球员。, 板球, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156715607,thumbsize-967815,width-1280,height-720,resizemode-75/156715607.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T16:15:49+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "657b7e8e25103289",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1749,6 +1949,32 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "937faa90f3b588cb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "045e7960b0261cfe",
+      "url": "https://www.timesnownews.com/sports/football/maradona-can-rest-in-peace-daughter-dalma-reacts-as-medical-staff-handed-jail-term-article-156715159",
+      "title_en": "'Maradona Can Rest In Peace': Daughter Dalma Reacts As Medical Staff Handed Jail-Term",
+      "title_zh": "“马拉多纳可以安息了”：女儿达尔玛对医务人员入狱的反应",
+      "summary_en": "The court found Maradona's medical team guilty of negligence and sentenced them to multiple years in prison., Football, Times Now",
+      "summary_zh": "法院认定马拉多纳的医疗团队犯有过失罪，并判处他们多年监禁。, 足球, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156715451,thumbsize-547794,width-1280,height-720,resizemode-75/156715451.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T15:45:32+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律",
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "045e7960b0261cfe",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2376,6 +2602,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "dd1fc41297e052b4",
+      "url": "https://www.timesnownews.com/india/udhayanidhi-stalin-repeats-sanatanam-remark-calls-vijay-sanghi-article-156714558",
+      "title_en": "'Today's Ruler Is A Sanghi': Udhayanidhi Takes Fresh Dig At Vijay",
+      "title_zh": "“今天的统治者是桑吉”：乌达亚尼迪对维杰进行新的挖掘",
+      "summary_en": "tamil nadu lop udhayanidhi stalin has reiterated his call to eradicate sanatanam, refusing to apologise for his controversial 2023 remarks. at a christmas event in chennai, he also called chief minister vijay a \"sanghi\"., India News, Times Now",
+      "summary_zh": "斯大林重申了消除萨纳塔南的呼吁，并拒绝为他在 2023 年发表的有争议的言论道歉。在金奈的一次圣诞节活动中，他还称首席部长维贾伊为“桑吉”。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156714603,thumbsize-57697,width-1280,height-720,resizemode-75/156714603.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T13:14:43+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "dd1fc41297e052b4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "ceba376208ba945f",
       "url": "https://www.news18.com/viral/mumbai-creator-tracks-down-delhi-rapido-rider-after-his-phone-falls-into-pothole-gifts-him-a-new-smartphone-ws-lt-10479633.html",
       "title_en": "Mumbai Creator Tracks Down Delhi Rapido Rider After His Phone Falls Into Pothole, Gifts Him A New Smartphon",
@@ -2895,6 +3146,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "daa532bfb57c91fc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "42bcbc892d635664",
+      "url": "https://www.timesnownews.com/health/i-got-stage-4-lung-cancer-at-35-doctors-suspect-delhis-air-pollution-may-be-to-blame-former-niti-aayog-director-article-156712158",
+      "title_en": "‘I Got Stage 4 Lung Cancer At 35, Doctors Suspect Delhi’s Air Pollution May Be To Blame’: Former NITI Aayog Di",
+      "title_zh": "“我 35 岁时得了第四期肺癌，医生怀疑德里的空气污染可能是罪魁祸首”：前 NITI Aayog Di",
+      "summary_en": "Diagnosed with stage 4 lung cancer at 35 despite never having smoked and leading a healthy lifestyle, Urvashi Prasad talks about the possible role of Delhi’s toxic air in her diagnosis and why India must treat air pollution as a public health emergency., Health, Times Now",
+      "summary_zh": "乌尔瓦希·普拉萨德 (Urvashi Prasad) 在 35 岁时被诊断出患有 4 期肺癌，尽管她从未吸烟并且过着健康的生活方式，她谈到了德里有毒空气在她的诊断中可能发挥的作用，以及为什么印度必须将空气污染视为公共卫生紧急事件。, 健康, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156713023,thumbsize-131103,width-1280,height-720,resizemode-75/156713023.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-23T08:30:00+08:00",
+      "fetched_at": "2026-12-25T10:57:41+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "42bcbc892d635664",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
