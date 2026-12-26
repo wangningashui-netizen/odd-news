@@ -1,7 +1,7 @@
 {
   "date": "2026-12-24",
   "timezone": "Asia/Shanghai",
-  "count": 97,
+  "count": 105,
   "items": [
     {
       "id": "4479da0c6223cd8f",
@@ -51,6 +51,31 @@
       "source_region": "印度",
       "cluster_id": "8661e35b19661d0e",
       "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "d2cbdbb69720cc31",
+      "url": "https://www.timesnownews.com/india/thought-of-killing-myself-retiring-delhi-hc-judge-justice-kathpalia-slams-opaque-collegium-system-article-156722065",
+      "title_en": "'Thought Of Killing Myself': Retiring Delhi HC Judge Justice Kathpalia Slams 'Opaque' Collegium System",
+      "title_zh": "“想过自杀”：即将退休的德里高等法院法官卡斯帕利亚大法官抨击“不透明”的合议制度",
+      "summary_en": "Justice Girish Kathpalia, a retiring Delhi High Court judge, criticised the Collegium system for its lack of transparency and fairness in judicial appointments. , India News, Times Now",
+      "summary_zh": "即将退休的德里高等法院法官吉里什·卡特帕利亚 (Girish Kathpalia) 批评合议制制度在司法任命方面缺乏透明度和公平性。 ，印度新闻，时报现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156722111,thumbsize-454849,width-1280,height-720,resizemode-75/156722111.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T23:36:45+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d2cbdbb69720cc31",
+      "cluster_item_count": 1,
       "cluster_source_count": 1
     },
     {
@@ -176,6 +201,31 @@
       "source_region": "印度",
       "cluster_id": "482f341fa7168772",
       "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "698172c65b240c03",
+      "url": "https://www.timesnownews.com/india/circumstances-are-the-greatest-villain-akhilesh-yadavs-cryptic-response-to-rahul-gandhis-gaddar-remark-article-156721446",
+      "title_en": "'Circumstances Are The Greatest Villain': Akhilesh Yadav's Cryptic Response To Rahul Gandhi's 'Gaddar' Remark",
+      "title_zh": "“环境是最大的恶棍”：阿克希勒什·亚达夫对拉胡尔·甘地“加达尔”言论的神秘回应",
+      "summary_en": "Akhilesh Yadav called circumstances the greatest villain amid the 'Gaddar' row, as Rahul Gandhi defended his remark against opposition leaders who backed the delimitation bill., India News, Times Now",
+      "summary_zh": "阿基莱什·亚达夫称环境是“加达尔”争端中最大的恶棍，拉胡尔·甘地为支持划界法案的反对派领导人的言论进行了辩护。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156721558,thumbsize-249296,width-1280,height-720,resizemode-75/156721558.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T22:14:53+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "698172c65b240c03",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -447,6 +497,57 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "656a264060b733b5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "6b7ad2154a2b8eb8",
+      "url": "https://www.timesnownews.com/india/my-way-or-highway-approach-wont-work-pm-modi-amit-shah-take-aim-at-rahul-gandhi-over-gaddars-remark-article-156720863",
+      "title_en": "'My Way Or Highway' Approach Won't Work: PM Modi, Amit Shah Take Aim At Rahul Gandhi Over 'Gaddar' Remark",
+      "title_zh": "“我的方式或高速公路”的方法行不通：莫迪总理和阿米特·沙阿针对拉胡尔·甘地的“加达尔”言论",
+      "summary_en": "PM Modi and Amit Shah targeted Rahul Gandhi over his 'gaddar' remark against INDIA allies who backed women's reservation, warning that his approach could isolate him politically., India News, Times Now",
+      "summary_zh": "莫迪总理和阿米特·沙阿针对拉胡尔·甘地针对支持妇女保留的印度盟友的“卡达”言论，警告说他的做法可能会在政治上孤立他。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156720855,thumbsize-50168,width-1280,height-720,resizemode-75/156720855.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T20:26:39+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6b7ad2154a2b8eb8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b87ae7e141b63ba5",
+      "url": "https://www.timesnownews.com/viral/horse-gets-spooked-gujarat-minister-jitu-vaghani-nearly-takes-a-tumble-at-rajkot-event-article-156720842",
+      "title_en": "Horse Gets Spooked, Gujarat Minister Jitu Vaghani Nearly Takes A Tumble At Rajkot Event",
+      "title_zh": "马受惊，古吉拉特邦部长吉图·瓦加尼 (Jitu Vaghani) 在拉杰果德活动中差点摔倒",
+      "summary_en": "Gujarat Minister Jitu Vaghani narrowly escaped a fall after his horse got spooked at the Ashwa Show-2026 in Rajkot. Police personnel and fellow riders quickly intervened., Viral, Times Now",
+      "summary_zh": "古吉拉特邦部长吉图·瓦加尼 (Jitu Vaghani) 在拉杰果德举行的 2026 年阿什瓦展 (Ashwa Show-2026) 上，他的马受到惊吓，险些摔倒。警察和其他乘客迅速介入。, 病毒式传播, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156720823,thumbsize-83643,width-1280,height-720,resizemode-75/156720823.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T20:23:06+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b87ae7e141b63ba5",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -799,6 +900,56 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "153ceb3f14785e5f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "14628fc6803a8deb",
+      "url": "https://www.timesnownews.com/business-economy/companies/air-india-to-expand-international-operations-from-mumbai-revive-city-as-major-global-hub-article-156719991",
+      "title_en": "Air India To Expand International Operations From Mumbai, Revive City As Major Global Hub",
+      "title_zh": "印度航空将从孟买拓展国际业务，重振孟买作为全球主要枢纽的地位",
+      "summary_en": "Air India plans to expand its international operations from Mumbai, aiming to re-establish the city as a major global hub and strengthen international connectivity for passengers., Companies, Times Now",
+      "summary_zh": "印度航空计划从孟买扩大其国际业务，旨在将孟买重新打造为主要的全球枢纽，并加强乘客的国际联系。, 公司, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156720003,thumbsize-1318807,width-1280,height-720,resizemode-75/156720003.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T17:56:49+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "14628fc6803a8deb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "79d691dc64e83867",
+      "url": "https://www.timesnownews.com/world/asia/5-1-magnitude-earthquake-in-bangladesh-tremors-felt-in-assam-meghalaya-article-156719697",
+      "title_en": "5.1 Magnitude Earthquake In Bangladesh; Tremors Felt In Assam, Meghalaya",
+      "title_zh": "5.1 孟加拉国发生震级地震；阿萨姆邦、梅加拉亚邦有震感",
+      "summary_en": "English News: Read here all the latest news from India and around the world on Times Now Website.",
+      "summary_zh": "英文新闻：在 Times Now 网站上阅读来自印度和世界各地的所有最新新闻。",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156719912,thumbsize-49730,width-1280,height-720,resizemode-75/156719912.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T17:37:09+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "79d691dc64e83867",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1601,8 +1752,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "be9989a1ac25aecc",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "889891bf64bc0980",
@@ -2350,6 +2501,56 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d88557b8c273aee0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "85589c36b5879cf9",
+      "url": "https://www.timesnownews.com/entertainment-news/web-series/koffee-with-karan-9-karan-johar-warns-carryminati-of-legal-action-if-roast-video-repeats-says-i-will-take-him-back-to-court-article-156718042",
+      "title_en": "KWK 9: Karan Johar Warns CarryMinati Of Legal Action If Roast Video Repeats, Says 'I Will Take Him Back To Cou",
+      "title_zh": "KWK 9：卡兰·乔哈尔警告凯利米纳蒂，如果烘焙视频重复出现，他将采取法律行动，并表示“我将带他回国”",
+      "summary_en": "Filmmaker Karan Johar has opened up about his legal battle with YouTuber CarryMinati, whose real name is Ajey Nagar, over a roast video that sparked controversy. During the latest episode of Koffee With Karan Season 9, comedian Samay Raina asked Karan about his decision to file a defamation case against the content creator. Explaining his objection, the filmmaker clarified that he does not mind being the subject of insult comedy but takes issue with jokes targeting his effeminate side., OTT, Times Now",
+      "summary_zh": "电影制作人卡兰·乔哈尔 (Karan Johar) 公开了他与 YouTube 用户 CarryMinati（真名是 Ajey Nagar）因一段引发争议的讽刺视频而发生的法律纠纷。在《Koffee With Karan》第 9 季的最新一集中，喜剧演员 Samay Raina 向 Karan 询问他对内容创作者提起诽谤诉讼的决定。在解释他的反对意见时，这位电影制片人澄清说，他不介意成为侮辱喜剧的对象，但对针对他的女性的笑话表示异议",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156718057,thumbsize-204728,width-1280,height-720,resizemode-75/156718057.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T03:46:06+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "85589c36b5879cf9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "474340d5ee2e68e7",
+      "url": "https://www.timesnownews.com/entertainment-news/hollywood/avengers-doomsday-box-office-collection-day-7-india-biggest-first-week-english-record-article-156718027",
+      "title_en": "Avengers Doomsday India Box Office Day 7: Marvel Film Nears Rs 500 Gross; Becomes BIGGEST English First Week P",
+      "title_zh": "《复仇者联盟末日》印度票房第 7 天：漫威电影总票房接近 500 卢比；成为最大的英语第一周 P",
+      "summary_en": "Avengers: Doomsday earns Rs 19.25 crore on Day 7, taking India net collections to Rs 418.95 crore. Check its English box office records and Day 8 advance bookings., Hollywood, Times Now",
+      "summary_zh": "《复仇者联盟：世界末日》第 7 天的票房收入为 192.5 亿卢比，使印度净收入达到 418.95 千万卢比。查看其英文票房记录和第 8 天提前预订。, 好莱坞, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156718043,thumbsize-519847,width-1280,height-720,resizemode-75/156718043.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-24T03:39:00+08:00",
+      "fetched_at": "2026-12-26T10:51:09+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "474340d5ee2e68e7",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

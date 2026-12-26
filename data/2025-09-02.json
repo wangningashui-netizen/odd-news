@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9ddf1b35317d7c85",
+      "url": "https://www.news18.com/viral/waking-up-at-430-no-social-media-indian-origin-ceo-explains-how-he-became-a-millionaire-9543184.html",
+      "title_en": "Waking Up At 4:30, No Social Media: Indian Origin CEO Explains How He Became A Millionaire",
+      "title_zh": "4:30 起床，没有社交媒体：印度裔首席执行官解释他如何成为百万富翁",
+      "summary_en": "An Indian origin man whose family immigrated to the US explained how he achieved great career heights by relentlessly following high-performance habits.",
+      "summary_zh": "一位全家移民到美国的印度裔男子讲述了他如何通过坚持不懈地遵循高绩效习惯来实现职业生涯的巅峰。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/03/Untitled-design-2025-03-24T100327.729-2025-03-b0c524b577ab46d68c83e09ef9bd0bba-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-02T14:09:13+08:00",
+      "fetched_at": "2026-12-26T10:51:04+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9ddf1b35317d7c85",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-28",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "d9745023aa16fdd5",
+      "url": "https://www.news18.com/viral/this-is-my-power-glass-woman-claims-man-wearing-meta-glasses-took-photos-inside-tamil-nadu-temple-divides-internet-ws-l-10238549.html",
+      "title_en": "‘This Is My Power Glass’: Woman Claims Man Wearing Meta Glasses Took Photos Inside Tamil Nadu Temple; Divid",
+      "title_zh": "“这是我的能量玻璃”：女人声称戴元眼镜的男人在泰米尔纳德邦寺庙内拍照；划分",
+      "summary_en": "The woman confronted the man whom she believed was wearing smart glasses inside Tamil Nadu’s Thiruporur Murugan Temple, where photography and videography are prohibited.",
+      "summary_zh": "这名女子在泰米尔纳德邦的 Thiruporur Murugan 寺庙内与一名她对峙的男子对峙，她认为该男子戴着智能眼镜，那里禁止拍照和录像。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/News18-7-2026-07-b1aaba4e82722a4f72dc2b6aec740c0c-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-28T21:32:13+08:00",
+      "fetched_at": "2026-12-26T10:51:04+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d9745023aa16fdd5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

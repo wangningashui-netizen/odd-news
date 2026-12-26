@@ -1,6 +1,6 @@
 {
   "month": "2025-09",
-  "count": 8,
+  "count": 10,
   "items": [
     {
       "id": "7a7bff7912bff74f",
@@ -65,6 +65,28 @@
       "url": "https://www.news18.com/viral/man-buys-womans-soul-for-rs-33-crore-now-unsure-what-to-do-next-ws-dkl-9578482.html",
       "translation_status": "fallback",
       "cluster_id": "a9572d98aa2e6e9c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "18edac024cc5898b",
+      "date": "2025-09-16",
+      "published_at": "2025-09-16T15:04:01+08:00",
+      "title_zh": "双子座纳米香蕉纱丽趋势如何让影响者变得“令人毛骨悚然”|视频警告“人工智能正在存储数据”",
+      "title_en": "How Gemini Nano Banana Saree Trend Turned ‘Creepy’ For Influencer | Video Warns ‘AI Is Storing Data’",
+      "summary_zh": "谷歌的 Gemini Nano AI 可以让女性将她们的普通照片变成复古纱丽肖像。",
+      "summary_en": "Google’s Gemini Nano AI is letting women turn their regular photos into vintage saree portraits.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/09/Created-in-1931-this-choker-featured-platinum-rubies-diamonds-and-elegant-pearls-2025-09-16T123052.527-2025-09-ab35866f353f65eaf3bf4c839c3bda91-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/how-gemini-nano-banana-saree-trend-turned-creepy-video-warns-ai-is-storing-data-aa-ws-l-9575287.html",
+      "translation_status": "fallback",
+      "cluster_id": "18edac024cc5898b",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -175,6 +197,28 @@
       "url": "https://www.news18.com/viral/billionaire-vs-being-a-dad-elon-musk-carrying-son-on-his-shoulders-has-internets-attention-video-9558621.html",
       "translation_status": "fallback",
       "cluster_id": "c570dec2900ddc2f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9ddf1b35317d7c85",
+      "date": "2025-09-02",
+      "published_at": "2025-09-02T14:09:13+08:00",
+      "title_zh": "4:30 起床，没有社交媒体：印度裔首席执行官解释他如何成为百万富翁",
+      "title_en": "Waking Up At 4:30, No Social Media: Indian Origin CEO Explains How He Became A Millionaire",
+      "summary_zh": "一位全家移民到美国的印度裔男子讲述了他如何通过坚持不懈地遵循高绩效习惯来实现职业生涯的巅峰。",
+      "summary_en": "An Indian origin man whose family immigrated to the US explained how he achieved great career heights by relentlessly following high-performance habits.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/03/Untitled-design-2025-03-24T100327.729-2025-03-b0c524b577ab46d68c83e09ef9bd0bba-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/waking-up-at-430-no-social-media-indian-origin-ceo-explains-how-he-became-a-millionaire-9543184.html",
+      "translation_status": "fallback",
+      "cluster_id": "9ddf1b35317d7c85",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

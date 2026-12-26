@@ -1,0 +1,32 @@
+{
+  "date": "2024-06-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "d4b4851aff6e59f3",
+      "url": "https://www.news18.com/viral/in-this-dominican-republic-village-genetic-disorder-causes-little-girls-to-transition-into-boys-at-puberty-8929959.html",
+      "title_en": "In This Dominican Republic Village, Genetic Disorder Causes Little Girls To Transition Into Boys At Puberty",
+      "title_zh": "在这个多米尼加共和国的村庄，遗传性疾病导致小女孩在青春期转变为男孩",
+      "summary_en": "The Guevedoces don’t have male genitalia in the beginning because they are deficient in an enzyme called 5-alpha-reductase which normally converts testosterone into dihydro-testosterone.",
+      "summary_zh": "格韦多塞人一开始并没有男性生殖器，因为他们缺乏一种叫做 5-α-还原酶的酶，这种酶通常将睾酮转化为二氢睾酮。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/06/untitled-design-94-2024-06-3d4614e1f0df9ff19f5e8ed9b8c2881b-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-06-12T13:48:50+08:00",
+      "fetched_at": "2026-12-26T10:51:04+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d4b4851aff6e59f3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

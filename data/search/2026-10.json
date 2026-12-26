@@ -1,6 +1,6 @@
 {
   "month": "2026-10",
-  "count": 112,
+  "count": 113,
   "items": [
     {
       "id": "443b27a8eddc7635",
@@ -2403,6 +2403,28 @@
       "url": "https://indianexpress.com/article/trending/trending-globally/martin-ott-productivity-lesson-mark-zuckerberg-work-life-balance-10902612/",
       "translation_status": "fallback",
       "cluster_id": "291c079ba58356c9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d86abf922130be0b",
+      "date": "2026-10-01",
+      "published_at": "2026-10-01T17:47:13+08:00",
+      "title_zh": "印度皇宫拥有自己的高尔夫球场、体育场和 170 多间客房 |视频",
+      "title_en": "The Royal Palace In India That Has Its Own Golf Course, Stadium And 170+ Rooms | Video",
+      "summary_zh": "巴罗达的拉克西米维拉斯宫 (Laxmi Vilas Palace) 是 Gaekwad 王室的住所，占地广阔，拥有豪华客房、高尔夫球场、体育场和历史空间。",
+      "summary_en": "Laxmi Vilas Palace in Vadodara, home to the Gaekwad royal family, is spread across a vast estate with grand rooms, a golf course, stadium and historic spaces.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/10/Untitled-design-2026-10-01T145740.360-2026-10-71fc8959e058f60940bf054e03755a54-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "历史考古"
+      ],
+      "url": "https://www.news18.com/viral/the-royal-palace-in-india-that-has-its-own-golf-course-stadium-and-170-rooms-video-10362738.html",
+      "translation_status": "fallback",
+      "cluster_id": "d86abf922130be0b",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

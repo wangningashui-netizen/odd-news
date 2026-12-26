@@ -1,0 +1,32 @@
+{
+  "date": "2026-05-31",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "abb4070cbbec903c",
+      "url": "https://www.news18.com/viral/donald-trumps-daughter-tiffany-visits-akshardham-temple-taj-mahal-with-husband-viral-posts-draw-mixed-reactions-online-ws-l-10122153.html",
+      "title_en": "Donald Trump's Daughter Tiffany Visits Akshardham Temple, Taj Mahal With Husband; Viral Posts Draw Mixed Re",
+      "title_zh": "唐纳德·特朗普的女儿蒂芙尼与丈夫参观阿克萨达姆神庙、泰姬陵；病毒帖子绘制混合 Re",
+      "summary_en": "Tiffany Trump’s visit to Delhi’s Akshardham Temple and Agra’s Taj Mahal has sparked widespread online discussion, drawing both praise and criticism from social media users",
+      "summary_zh": "蒂芙尼·特朗普参观德里阿克萨达姆神庙和阿格拉泰姬陵引发网上广泛讨论，社交媒体用户赞誉有加，批评也不少",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/Untitled-design-1-2026-05-7cca16a8267088dc0e04387ea950c983-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-05-31T13:12:21+08:00",
+      "fetched_at": "2026-12-26T10:51:04+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "abb4070cbbec903c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

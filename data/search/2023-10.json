@@ -1,6 +1,6 @@
 {
   "month": "2023-10",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "390e9f8e67856d42",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/construction-resumes-at-jeddah-tower-the-worlds-next-tallest-building-8639896.html",
       "translation_status": "fallback",
       "cluster_id": "390e9f8e67856d42",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c2a8ec8113ed95f0",
+      "date": "2023-10-26",
+      "published_at": "2023-10-26T13:16:27+08:00",
+      "title_zh": "“女性进行无保护性行为”：有关避孕药的病毒帖子遭到强烈反对",
+      "title_en": "'Women Engage in Unprotected Sex': Viral Post on Contraceptive Pills Gets Backlash",
+      "summary_zh": "“X”用户关于女性进行“无保护性行为”和“不必要”服用避孕药的帖子在互联网上遭到了大量反对。",
+      "summary_en": "'X' user's post on women engaging in 'unprotected sex' and taking contraceptive pills 'unnecessarily' gets massive thumbs down on the internet.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/10/untitled-2023-10-26t104234.963-2023-10-27fbe9e61602ef17aac53d5f2f57a6d8-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/women-engage-in-unprotected-sex-viral-post-on-contraceptive-pills-gets-backlash-8634067.html",
+      "translation_status": "fallback",
+      "cluster_id": "c2a8ec8113ed95f0",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

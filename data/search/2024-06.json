@@ -1,6 +1,6 @@
 {
   "month": "2024-06",
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "9180aa3617b57bd4",
@@ -42,6 +42,28 @@
       "url": "https://www.news18.com/viral/watch-bihar-hospital-uses-cardboard-to-plaster-fractured-leg-of-a-man-8933187.html",
       "translation_status": "fallback",
       "cluster_id": "acb6b2a72bbf70e8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d4b4851aff6e59f3",
+      "date": "2024-06-12",
+      "published_at": "2024-06-12T13:48:50+08:00",
+      "title_zh": "在这个多米尼加共和国的村庄，遗传性疾病导致小女孩在青春期转变为男孩",
+      "title_en": "In This Dominican Republic Village, Genetic Disorder Causes Little Girls To Transition Into Boys At Puberty",
+      "summary_zh": "格韦多塞人一开始并没有男性生殖器，因为他们缺乏一种叫做 5-α-还原酶的酶，这种酶通常将睾酮转化为二氢睾酮。",
+      "summary_en": "The Guevedoces don’t have male genitalia in the beginning because they are deficient in an enzyme called 5-alpha-reductase which normally converts testosterone into dihydro-testosterone.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/06/untitled-design-94-2024-06-3d4614e1f0df9ff19f5e8ed9b8c2881b-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/in-this-dominican-republic-village-genetic-disorder-causes-little-girls-to-transition-into-boys-at-puberty-8929959.html",
+      "translation_status": "fallback",
+      "cluster_id": "d4b4851aff6e59f3",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

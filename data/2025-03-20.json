@@ -1,0 +1,32 @@
+{
+  "date": "2025-03-20",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "de22430b638334d5",
+      "url": "https://www.news18.com/viral/viral-reddit-post-noida-vs-bengaluru-for-job-corporate-professional-says-regrets-moving-to-bengaluru-from-noida-for-salary-hike-9267823.html",
+      "title_en": "'Moved To Bengaluru From Noida, Regret It': Corporate Worker's Post After 30k Hike Is Viral",
+      "title_zh": "“从诺伊达搬到班加罗尔，后悔了”：公司工人在徒步 3 万公里后发帖疯传",
+      "summary_en": "A corporate worker’s viral Reddit post detailed his regret over moving from Noida to Bengaluru for a hike. The professional cited bad roads, traffic, poor infrastructure, and \"north vs south\" divide.",
+      "summary_zh": "一名公司员工在 Reddit 上疯传的帖子详细描述了他对从诺伊达搬到班加罗尔徒步旅行的遗憾。这位专业人士提到了糟糕的道路、交通、基础设施差以及“南北”分歧。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/03/MixCollage-20-Mar-2025-11-52-AM-8462-2025-03-a53f58f53c8b899d44204b8c5af400e4-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-03-20T14:25:08+08:00",
+      "fetched_at": "2026-12-26T10:51:04+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "de22430b638334d5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
