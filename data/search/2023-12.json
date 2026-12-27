@@ -1,6 +1,6 @@
 {
   "month": "2023-12",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "ba608df969465cb1",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/this-siberian-lake-deepest-in-the-world-is-said-to-have-originated-millions-of-years-ago-8703365.html",
       "translation_status": "fallback",
       "cluster_id": "8586a64314caa12d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "12c1adaea72ab3af",
+      "date": "2023-12-12",
+      "published_at": "2023-12-12T14:11:27+08:00",
+      "title_zh": "这个只有 38 名公民的美国微型国家有着奇怪的独裁统治",
+      "title_en": "This US Micronation, With Only 38 Citizens, Has Bizarre Dictatorial Rules",
+      "summary_zh": "莫洛西亚于 1977 年 5 月 26 日成立，当时名为戈尔茨坦大共和国。",
+      "summary_en": "Molossia was founded on May 26, 1977, as the Grand Republic of Goldstein.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/12/untitled-design-2023-12-12t113954.112-2023-12-d406305507aa3cff5fca211227aa6f04-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/this-us-micronation-with-only-38-citizens-has-bizarre-dictatorial-rules-8700320.html",
+      "translation_status": "fallback",
+      "cluster_id": "12c1adaea72ab3af",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

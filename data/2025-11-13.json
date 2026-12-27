@@ -1,0 +1,32 @@
+{
+  "date": "2025-11-13",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9987cfb5039b9674",
+      "url": "https://www.news18.com/viral/hidden-airport-code-chalk-marks-on-your-luggage-customs-officers-clearance-9703414.html",
+      "title_en": "Ever Spotted Chalk Marks On Your Airport Luggage? Here’s What Customs Officers Don’t Tell You",
+      "title_zh": "您在机场行李上发现过粉笔痕迹吗？以下是海关官员不会告诉您的事情",
+      "summary_en": "This system of marking bags is followed in a few countries, including India, but it is not used everywhere.",
+      "summary_zh": "包括印度在内的一些国家采用了这种标记袋子的系统，但并非所有地方都使用。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/11/news18-3-2025-11-a818cba83ae1e291e2d75c0d0fed760f-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-11-13T11:59:27+08:00",
+      "fetched_at": "2026-12-27T10:23:58+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9987cfb5039b9674",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

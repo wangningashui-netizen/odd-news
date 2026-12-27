@@ -1,8 +1,33 @@
 {
   "date": "2026-07-01",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "a91267685b394aad",
+      "url": "https://www.news18.com/viral/peak-desi-mindset-viral-videos-show-people-stopping-e-rickshaws-using-this-app-on-phone-10185258.html",
+      "title_en": "‘Peak Desi Mindset’: Viral Videos Show People Stopping E-Rickshaws Using This App On Phone",
+      "title_zh": "“巅峰德西心态”：病毒视频显示人们停止在手机上使用此应用程序的电动人力车",
+      "summary_en": "Videos showing e-rickshaws allegedly being switched off remotely using a smartphone app have gone viral on social media.",
+      "summary_zh": "据称使用智能手机应用程序远程关闭电动人力车的视频在社交媒体上疯传。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/Mira-Rajput-1-2026-07-241ee0139f83a02833c6f004fcd6b93a-1200x675.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-01T23:02:34+08:00",
+      "fetched_at": "2026-12-27T10:23:58+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a91267685b394aad",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "eca37a90bb13d78a",
       "url": "https://www.news18.com/viral/it-is-my-duty-to-tell-you-woman-quits-job-shares-corporate-survival-tips-to-avoid-burnout-ws-l-10184815.html",

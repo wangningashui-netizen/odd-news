@@ -1,6 +1,6 @@
 {
   "month": "2023-02",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "8efde09121578e40",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/buzz/watch-this-dress-made-of-sacks-costs-a-bomb-and-internet-is-stunned-7103389.html",
       "translation_status": "fallback",
       "cluster_id": "4c75f4a331614636",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "ab467dce40948631",
+      "date": "2023-02-11",
+      "published_at": "2023-02-11T14:39:49+08:00",
+      "title_zh": "Mettupalayam Ooty Nilgiri 客运列车是印度最慢的机车；了解更多",
+      "title_en": "Mettupalayam Ooty Nilgiri Passenger Train Is India’s Slowest Locomotive; Know More",
+      "summary_zh": "Mettupalayam Ooty Nilgiri 客运列车的运行速度仅为每小时 10 公里。",
+      "summary_en": "The Mettupalayam Ooty Nilgiri passenger train runs at a speed of just 10 kilometres per hour.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/02/untitled-1-254-167609744516x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/buzz/mettupalayam-ooty-nilgiri-passenger-train-is-indias-slowest-locomotive-know-more-7054723.html",
+      "translation_status": "fallback",
+      "cluster_id": "ab467dce40948631",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

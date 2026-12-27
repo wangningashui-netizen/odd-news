@@ -1,6 +1,6 @@
 {
   "month": "2025-12",
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "id": "a34f4928775dc68f",
@@ -241,6 +241,28 @@
       "url": "https://www.news18.com/viral/pune-man-seven-creepy-dolls-car-rear-dashboard-annabelle-tatya-vinchu-video-aa-ws-l-9761136.html",
       "translation_status": "fallback",
       "cluster_id": "362fd7b8d3a519f3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "8476726efe68dfdb",
+      "date": "2025-12-02",
+      "published_at": "2025-12-02T15:08:09+08:00",
+      "title_zh": "比哈尔邦 MLA Vibha Devi，价值 31,00,00,000 卢比的资产所有者和“巴霍巴利”的妻子，努力阅读誓言 |维",
+      "title_en": "Bihar MLA Vibha Devi, Owner Of Assets Worth ₹31,00,00,000 & Wife Of ‘Bahubali’, Struggles To Read Oath | Vi",
+      "summary_zh": "比哈尔邦 MLA Vibha Devi 甚至一度向坐在她旁边的 MLA Manorama Devi 寻求帮助：“Chhutki Padh Na，Bata”。",
+      "summary_en": "Bihar MLA Vibha Devi, at one point, even turned to the MLA seated beside her, Manorama Devi, for assistance: 'Chhutki Padh Na, Bata'.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/12/news18-6-2025-12-c62b8434e3d954169b61ace3eefe3872-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/bihar-assembly-jdu-mla-vibha-devi-struggles-to-read-oath-in-hindi-video-aa-9744030.html",
+      "translation_status": "fallback",
+      "cluster_id": "8476726efe68dfdb",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

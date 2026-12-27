@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "timezone": "Asia/Shanghai",
-  "count": 73,
+  "count": 82,
   "items": [
     {
       "id": "a29a893ac377e244",
@@ -49,8 +49,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "3c1548cb0e9e05eb",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "f18fda5e98bd8dc2",
@@ -173,8 +173,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "2016f098d8e0b3bf",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "4004d80f7c2effb2",
@@ -198,8 +198,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4004d80f7c2effb2",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "d046e125dc488982",
@@ -325,6 +325,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "94ff303df225d278",
+      "url": "https://www.news18.com/viral/watch-taxi-driver-saves-man-from-robbers-in-chase-sequence-straight-out-of-an-action-film-8449069.html?openLoanPopup=",
+      "title_en": "Watch: Taxi Driver Saves Man From Robbers In Chase Sequence Straight Out Of An Action Film",
+      "title_zh": "观看：出租车司机在动作片中的追逐场景中从劫匪手中救出一名男子",
+      "summary_en": "The taxi driver starts following the distressed man and honks, signalling him to come closer to the car.",
+      "summary_zh": "出租车司机开始跟踪这名痛苦的男子，并按喇叭，示意他靠近汽车。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/watch-taxi-driver-saves-man-from-robbers-in-chase-sequence-straight-out-of-an-action-film-169054480916x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T19:55:57+08:00",
+      "fetched_at": "2026-12-27T10:23:58+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "94ff303df225d278",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "538c3be37a677dfc",
       "url": "https://www.timesnownews.com/india/keep-dreaming-of-reservation-free-india-rahul-gandhi-lashes-out-at-bjp-leaders-remove-quota-next-remark-article-156725201",
       "title_en": "'Keep Dreaming Of Reservation-Free India': Rahul Gandhi Lashes Out At BJP Leader's 'Remove Quota Next' Remark",
@@ -347,6 +372,31 @@
       "source_region": "印度",
       "cluster_id": "22ff374c50641c9c",
       "cluster_item_count": 2,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "11a2030110451a62",
+      "url": "https://www.timesnownews.com/opinion/india/the-alarm-on-ai-is-right-now-let-us-build-the-checks-article-156725091",
+      "title_en": "The Alarm On AI Is Right. Now Let Us Build The Checks",
+      "title_zh": "人工智能的警报是正确的。现在让我们建立检查",
+      "summary_en": "Recent calls for a new government agency to regulate advanced AI systems emphasize the need for early checks on AI technology. Advocating for a responsible AI framework, the author highlights the importance of assessing AI usage based on purpose, inclusivity, privacy, and execution., Opinion - India, Times Now",
+      "summary_zh": "最近要求成立新政府机构来监管先进人工智能系统的呼吁强调了对人工智能技术进行早期检查的必要性。作者倡导负责任的人工智能框架，强调了根据目的、包容性、隐私和执行来评估人工智能使用的重要性。, 观点 - 印度，Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156725160,thumbsize-1702733,width-1280,height-720,resizemode-75/156725160.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T19:32:30+08:00",
+      "fetched_at": "2026-12-27T10:24:01+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "11a2030110451a62",
+      "cluster_item_count": 1,
       "cluster_source_count": 1
     },
     {
@@ -396,8 +446,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6e217a218a183896",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "46ab98c8bd6ae5d6",
@@ -421,6 +471,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "46ab98c8bd6ae5d6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "34b9f1028a0b392d",
+      "url": "https://www.timesnownews.com/business-economy/economy/banking-glitches-cyberattacks-2026-puts-indias-digital-banking-infrastructure-to-test-article-156725096",
+      "title_en": "Banking Glitches, Cyberattacks: 2026 Puts India's Digital Banking Infrastructure To Test",
+      "title_zh": "银行故障、网络攻击：2026 年印度数字银行基础设施面临考验",
+      "summary_en": "These incidents highlighted vulnerabilities in the digital infrastructure, raising alarms about the reliability of online banking amid increasing user dependence., Economy, Times Now",
+      "summary_zh": "这些事件凸显了数字基础设施中的漏洞，在用户依赖日益增加的情况下，引发了人们对网上银行可靠性的担忧。, 经济，时代现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156725122,thumbsize-282073,width-1280,height-720,resizemode-75/156725122.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T19:14:55+08:00",
+      "fetched_at": "2026-12-27T10:24:01+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "34b9f1028a0b392d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1046,6 +1121,58 @@
       "cluster_source_count": 1
     },
     {
+      "id": "e28e5caefe0e291a",
+      "url": "https://www.timesnownews.com/india/jail-cell-ready-airlift-plan-drawn-up-how-bangladesh-is-preparing-for-sheikh-hasina-article-156724148",
+      "title_en": "Jail Cell Ready, Airlift Plan Drawn Up: How Bangladesh Is Preparing For Sheikh Hasina",
+      "title_zh": "监狱牢房准备就绪，空运计划已制定：孟加拉国如何为谢赫·哈西娜做准备",
+      "summary_en": "Bangladesh has reportedly prepared a special jail facility, airlift arrangements and border security measures amid former Prime Minister Sheikh Hasina's possible return from India via Kolkata., India News, Times Now",
+      "summary_zh": "据报道，在前总理谢赫·哈西娜可能从印度经加尔各答返回之际，孟加拉国准备了特殊的监狱设施、空运安排和边境安全措施。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156724154,thumbsize-38158,width-1280,height-720,resizemode-75/156724154.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T14:52:03+08:00",
+      "fetched_at": "2026-12-27T10:24:01+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0c5dd85db4e68d98",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "d123f2c3091ff3fb",
+      "url": "https://www.timesnownews.com/technology-science/openai-reveals-first-pictures-of-ai-agents-virtual-wedding-avatars-dress-up-and-celebrate-article-156724095",
+      "title_en": "OpenAI Reveals First Pictures Of AI Agents' Virtual Wedding, Avatars Dress Up And Celebrate",
+      "title_zh": "OpenAI 公布首张 AI 特工虚拟婚礼照片，化身盛装庆祝",
+      "summary_en": "OpenAI's 17 experimental AI agents surprised researchers by organising their own virtual wedding, composing music and building a 3D game in five hours. But an unexpected security lapse forced the company to pause the experiment., Technology & Science, Times Now",
+      "summary_zh": "OpenAI 的 17 个实验性人工智能代理让研究人员感到惊讶，他们在 5 小时内组织了自己的虚拟婚礼、创作音乐并构建了 3D 游戏。但意外的安全漏洞迫使该公司暂停了实验。，技术与科学，Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156724106,thumbsize-1426903,width-1280,height-720,resizemode-75/156724106.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T14:35:12+08:00",
+      "fetched_at": "2026-12-27T10:24:01+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科学发现",
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1fb24507788aa29c",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "124e848216fbb812",
       "url": "https://www.timesnownews.com/technology-science/whatsapp-users-may-soon-be-able-to-message-arattai-what-government-wants-to-change-article-156724070",
       "title_en": "WhatsApp Users May Soon Be Able To Message Arattai: What Government Wants To Change",
@@ -1091,6 +1218,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "0f14e3f7516e3d32",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ef34e67bf3bf965c",
+      "url": "https://www.news18.com/viral/parents-bought-noida-flat-for-rs-6-lakh-in-2000-son-says-same-property-now-costs-rs-1-crore-6x-my-annual-income-ws-lt-10482859.html",
+      "title_en": "Parents Bought Noida Flat for Rs 6 Lakh In 2000, Son Says Same Property Now Costs Rs 1 Crore: ‘6x My Annual",
+      "title_zh": "父母在 2000 年以 60 万卢比的价格购买了诺伊达公寓，儿子说同一处房产现在的价格为 1 千万卢比：“是我年收入的 6 倍”",
+      "summary_en": "The man shared that his parents purchased a 1,000-square-foot apartment in Noida for Rs 6 lakh in 2000, but buying a similar-sized property today would require at least Rs 1 crore",
+      "summary_zh": "该男子透露，他的父母在 2000 年以 60 万卢比的价格在诺伊达购买了一套 1,000 平方英尺的公寓，但现在购买一套类似大小的房产至少需要 1 千万卢比。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/News18-2026-12-3e17b284eb22f09c21526167bb73f1d9-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T14:15:11+08:00",
+      "fetched_at": "2026-12-27T10:23:58+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ef34e67bf3bf965c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1170,6 +1322,56 @@
       "cluster_source_count": 1
     },
     {
+      "id": "4633b3ef16d5e850",
+      "url": "https://www.timesnownews.com/india/cbi-brings-back-mahadev-betting-app-key-accused-anil-agrawal-from-dubai-article-156723961",
+      "title_en": "Mahadev Betting App Key Accused And Head Anil Agrawal Extradited From Dubai",
+      "title_zh": "Mahadev 博彩应用关键被告和负责人 Anil Agrawal 从迪拜引渡",
+      "summary_en": "The CBI has successfully repatriated Anil Agrawal from Dubai, where he fled in August 2022, in connection with a Rs 6000 crore illegal betting case involving the Mahadev app., India News, Times Now",
+      "summary_zh": "印度中央调查局 (CBI) 已成功将阿尼尔·阿格拉瓦尔 (Anil Agrawal) 从迪拜遣返，他于 2022 年 8 月逃离迪拜，原因是涉及 Mahadev 应用程序的 600 亿卢比非法博彩案。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156723962,thumbsize-44584,width-1280,height-720,resizemode-75/156723962.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T13:47:45+08:00",
+      "fetched_at": "2026-12-27T10:24:01+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4633b3ef16d5e850",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "f6f89108a2753e87",
+      "url": "https://www.timesnownews.com/business-economy/economy/rbi-mandates-rs-100-per-day-compensation-for-delayed-reversal-of-failed-digital-payments-article-156723935",
+      "title_en": "RBI Mandates Rs 100 Per Day Compensation For Delayed Reversal Of Failed Digital Payments",
+      "title_zh": "印度储备银行 (RBI) 规定对失败的数字支付延迟逆转每天赔偿 100 卢比",
+      "summary_en": "The move aims to ensure timely resolution of failed digital payment transactions and make payment service providers more accountable., Economy, Times Now",
+      "summary_zh": "此举旨在确保及时解决失败的数字支付交易，并使支付服务提供商承担更多责任。, 经济, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156723933,thumbsize-65254,width-1280,height-720,resizemode-75/156723933.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T13:39:19+08:00",
+      "fetched_at": "2026-12-27T10:24:01+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f6f89108a2753e87",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "bb647bc4e3a057df",
       "url": "https://www.ndtv.com/offbeat/railway-crorepati-bhusaval-ticket-checker-collects-over-rs-1-crore-in-fines-12510983",
       "title_en": "No Lottery, No Jackpot: How A Railway Ticket Checker Collected Rs 1 Crore In Fines",
@@ -1217,6 +1419,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "9e8f515114b78a5b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "1a15fa305d3788ac",
+      "url": "https://www.news18.com/viral/marriage-is-a-national-duty-indian-man-questions-family-pressure-to-get-children-married-x-reacts-ws-lt-10482664.html",
+      "title_en": "'Marriage Is A National Duty': Indian Man Questions Family Pressure To Get Children Married, X Reacts",
+      "title_zh": "“婚姻是一项国家义务”：印度男子质疑家庭让孩子结婚的压力，X 做出反应",
+      "summary_en": "A viral post by an X user named Mohit sparked a debate on Indian family pressures surrounding marriage, contrasting generational expectations with personal freedom.",
+      "summary_zh": "一位名叫 Mohit 的 X 用户发布的一篇病毒式帖子引发了一场关于印度家庭围绕婚姻的压力的辩论，将代际期望与个人自由形成鲜明对比。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/12/Untitled-design-2026-12-25T100928.572-2026-12-16109d3e8a6bec3150b141c345a8e64e-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T12:42:00+08:00",
+      "fetched_at": "2026-12-27T10:23:58+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1a15fa305d3788ac",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1569,8 +1796,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "0c5dd85db4e68d98",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "c4534c9092b4443f",

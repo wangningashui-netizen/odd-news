@@ -1,0 +1,32 @@
+{
+  "date": "2023-02-11",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "ab467dce40948631",
+      "url": "https://www.news18.com/buzz/mettupalayam-ooty-nilgiri-passenger-train-is-indias-slowest-locomotive-know-more-7054723.html",
+      "title_en": "Mettupalayam Ooty Nilgiri Passenger Train Is India’s Slowest Locomotive; Know More",
+      "title_zh": "Mettupalayam Ooty Nilgiri 客运列车是印度最慢的机车；了解更多",
+      "summary_en": "The Mettupalayam Ooty Nilgiri passenger train runs at a speed of just 10 kilometres per hour.",
+      "summary_zh": "Mettupalayam Ooty Nilgiri 客运列车的运行速度仅为每小时 10 公里。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/02/untitled-1-254-167609744516x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-02-11T14:39:49+08:00",
+      "fetched_at": "2026-12-27T10:23:58+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ab467dce40948631",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

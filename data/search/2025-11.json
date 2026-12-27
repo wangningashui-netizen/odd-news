@@ -1,6 +1,6 @@
 {
   "month": "2025-11",
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "id": "098e8dd2a8a9a399",
@@ -151,6 +151,28 @@
       "url": "https://www.news18.com/viral/mumbai-wankhede-stadium-kolkata-man-keeps-cricket-fans-bag-safe-eden-gardens-video-9715373.html",
       "translation_status": "fallback",
       "cluster_id": "b537f42213081286",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9987cfb5039b9674",
+      "date": "2025-11-13",
+      "published_at": "2025-11-13T11:59:27+08:00",
+      "title_zh": "您在机场行李上发现过粉笔痕迹吗？以下是海关官员不会告诉您的事情",
+      "title_en": "Ever Spotted Chalk Marks On Your Airport Luggage? Here’s What Customs Officers Don’t Tell You",
+      "summary_zh": "包括印度在内的一些国家采用了这种标记袋子的系统，但并非所有地方都使用。",
+      "summary_en": "This system of marking bags is followed in a few countries, including India, but it is not used everywhere.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/11/news18-3-2025-11-a818cba83ae1e291e2d75c0d0fed760f-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "航空出行"
+      ],
+      "url": "https://www.news18.com/viral/hidden-airport-code-chalk-marks-on-your-luggage-customs-officers-clearance-9703414.html",
+      "translation_status": "fallback",
+      "cluster_id": "9987cfb5039b9674",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

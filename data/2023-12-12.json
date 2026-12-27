@@ -1,0 +1,32 @@
+{
+  "date": "2023-12-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "12c1adaea72ab3af",
+      "url": "https://www.news18.com/viral/this-us-micronation-with-only-38-citizens-has-bizarre-dictatorial-rules-8700320.html",
+      "title_en": "This US Micronation, With Only 38 Citizens, Has Bizarre Dictatorial Rules",
+      "title_zh": "这个只有 38 名公民的美国微型国家有着奇怪的独裁统治",
+      "summary_en": "Molossia was founded on May 26, 1977, as the Grand Republic of Goldstein.",
+      "summary_zh": "莫洛西亚于 1977 年 5 月 26 日成立，当时名为戈尔茨坦大共和国。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/12/untitled-design-2023-12-12t113954.112-2023-12-d406305507aa3cff5fca211227aa6f04-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-12-12T14:11:27+08:00",
+      "fetched_at": "2026-12-27T10:23:58+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "12c1adaea72ab3af",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
