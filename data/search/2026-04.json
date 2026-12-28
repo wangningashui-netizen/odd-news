@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 17,
+  "count": 18,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -108,6 +108,28 @@
       "url": "https://www.news18.com/viral/man-says-he-automated-romantic-messages-to-wife-using-ai-internet-divided-dont-think-he-really-loves-her-ws-l-10063841.html",
       "translation_status": "fallback",
       "cluster_id": "5553d41580a759ad",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1a3d3cace2224929",
+      "date": "2026-04-27",
+      "published_at": "2026-04-27T19:15:19+08:00",
+      "title_zh": "“追踪他的父母并惩罚他们”：病毒帖子显示六个小孩在班加罗尔骑着一辆踏板车，斯帕克",
+      "title_en": "'Track His Parents And Punish Them': Viral Post Shows Six Young Kids Riding One Scooter In Bengaluru, Spark",
+      "summary_zh": "目击者在 X 上分享的照片显示，一名小男孩摇摇欲坠地操纵着这辆踏板车——没有头盔，没有成人监督，只是在繁忙的城市道路上鲁莽行事。",
+      "summary_en": "Photos shared by eyewitness on X, show one small boy precariously handling the scooter- no helmets, no adult supervision, just pure recklessness on a busy city road.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/Kids-driving-2026-04-0c7af8f3ae48a37281d92c1e264acc88-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车"
+      ],
+      "url": "https://www.news18.com/viral/track-his-parents-and-punish-them-six-young-kids-riding-one-scooter-in-bengaluru-goes-viral-sparks-massive-outrage-online-ws-l-10059970.html",
+      "translation_status": "fallback",
+      "cluster_id": "1a3d3cace2224929",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

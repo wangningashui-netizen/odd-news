@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "timezone": "Asia/Shanghai",
-  "count": 106,
+  "count": 107,
   "items": [
     {
       "id": "24001f9b7096bd49",
@@ -1222,6 +1222,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f0b9cd0ae4de7c2f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "e19a9fddb19f4ffa",
+      "url": "https://indianexpress.com/article/trending/trending-globally/did-cristiano-ronaldo-body-shame-a-steward-ahead-of-his-991st-goal-heres-what-happened-11011236/",
+      "title_en": "Did Cristiano Ronaldo body-shame a steward ahead of his 991st goal? Here’s what happened",
+      "title_zh": "Cristiano Ronaldo 在他的第 991 个进球之前是否用身体羞辱了一名管家？这是发生的事情",
+      "summary_en": "_Viral footage of Cristiano Ronaldo laughing with his entourage moments after shaking hands with stadium steward Muhannad has sparked heated debate online. (X_ActuSPL)",
+      "summary_zh": "克里斯蒂亚诺·罗纳尔多在与球场管理员穆汉纳德握手后与随行人员大笑的视频在网上疯传，引发了激烈的争论。 (X_ActuSPL)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Viral-footage-of-Cristiano-Ronaldo-laughing-with-his-entourage-moments-after-shaking-hands-with-stadium-steward-Muhannad-has-sparked-heated-debate-online.-X_ActuSPL.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-18T15:59:26+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e19a9fddb19f4ffa",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

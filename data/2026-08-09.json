@@ -1,7 +1,7 @@
 {
   "date": "2026-08-09",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "6cf80b0a06d1e849",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "6cf80b0a06d1e849",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "94ab2f4cfc0e4751",
+      "url": "https://www.news18.com/viral/5-years-at-meta-5-interview-rounds-0-offers-laid-off-techie-asks-reddit-what-am-i-doing-wrong-ws-l-10261623.html",
+      "title_en": "'5 Years At Meta, 5 Interview Rounds, 0 Offers': Laid-Off Techie Asks Reddit, ‘What Am I Doing Wrong?’",
+      "title_zh": "“在 Meta 工作 5 年，5 轮面试，0 份录用通知”：被解雇的技术人员问 Reddit，“我做错了什么？”",
+      "summary_en": "A former Meta software engineer says he has faced repeated rejections despite clearing five interview rounds, prompting Reddit users to question his job-search strategy",
+      "summary_zh": "一位前 Meta 软件工程师表示，尽管通过了五轮面试，他还是多次遭到拒绝，这促使 Reddit 用户质疑他的求职策略",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-17-2026-08-82307ba8092d53206910169958e1097e-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-09T10:06:02+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "94ab2f4cfc0e4751",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

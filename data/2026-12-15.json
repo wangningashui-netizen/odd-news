@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "timezone": "Asia/Shanghai",
-  "count": 106,
+  "count": 108,
   "items": [
     {
       "id": "5286895ae2bda9e8",
@@ -718,9 +718,9 @@
       ],
       "tag_source": "rules",
       "source_region": "印度",
-      "cluster_id": "2531ae768f6b7d4d",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_id": "e9f9e36f125e556c",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "a329285ede3d231e",
@@ -1419,6 +1419,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "e9f9e36f125e556c",
+      "url": "https://indianexpress.com/article/trending/trending-globally/artificial-knees-no-bar-as-92-year-old-taiwanese-woman-deadlifts-50-kg-11006418/",
+      "title_en": "Artificial knees no bar as 92-year-old Taiwanese woman deadlifts 50 kg",
+      "title_zh": "92岁台湾老太硬拉50公斤 人工膝无杠",
+      "summary_en": "The 92-year-old becomes the oldest contestant at the senior fitness competition, showcasing her strength with a 50 kg deadlift. (Instagram_scmp news)",
+      "summary_zh": "92岁的她以50公斤硬拉展现实力，成为老年健美比赛中年龄最大的选手。 （Instagram_scmp 新闻）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/The-92-year-old-becomes-the-oldest-contestant-at-the-senior-fitness-competition-showcasing-her-strength-with-a-50-kg-deadlift.-Instagram_scmp-news.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-15T15:54:41+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e9f9e36f125e556c",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "7b96a77529bcf293",
       "url": "https://www.timesnownews.com/india/amit-shah-to-chair-meeting-with-odisha-cm-mohan-charan-majhi-chhattisgarh-cm-vishnu-deo-sai-over-mahanadi-water-dispute-article-156676842",
       "title_en": "HM Shah To Chair Meeting With Odisha, Chhattisgarh CMs Over Mahanadi Water Dispute On Dec 16",
@@ -1744,6 +1768,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "9c5f709348146a91",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "1a8b94f9fd20ae2c",
+      "url": "https://indianexpress.com/article/trending/trending-globally/gibraltar-cm-fabian-picardo-does-love-actually-dance-for-charity-watch-11006181/",
+      "title_en": "Gibraltar CM Fabian Picardo does ‘Love Actually’ dance for charity. Watch",
+      "title_zh": "直布罗陀首席部长法比安·皮卡多为慈善事业跳“真爱至上”舞蹈。手表",
+      "summary_en": "Fabian Picardo channels Hugh Grant's memorable dance moves from the 2003 film Love Actually. (X_YouTube)",
+      "summary_zh": "法比安·皮卡多 (Fabian Picardo) 模仿了休·格兰特 (Hugh Grant) 2003 年电影《真爱至上》中令人难忘的舞蹈动作。 (X_YouTube)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Fabian-Picardo-channels-Hugh-Grants-memorable-dance-moves-from-the-2003-film-Love-Actually.-X_YouTube.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-15T14:14:35+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1a8b94f9fd20ae2c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

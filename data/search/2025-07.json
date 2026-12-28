@@ -1,6 +1,6 @@
 {
   "month": "2025-07",
-  "count": 13,
+  "count": 14,
   "items": [
     {
       "id": "49b855011a8ebf7e",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/did-the-simpsons-predict-andy-byrons-cheating-scandal-heres-the-truth-9450098.html",
       "translation_status": "fallback",
       "cluster_id": "fe4ff03c0b9a143e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "bf39ba4e43eff7b1",
+      "date": "2025-07-19",
+      "published_at": "2025-07-19T12:26:20+08:00",
+      "title_zh": "在罕见的一妻多夫公开庆祝活动中，两个喜马偕尔兄弟娶了同一个女人：“为传统感到自豪”",
+      "title_en": "In Rare Open Celebration Of Polyandry, 2 Himachal Brothers Marry Same Woman: 'Proud Of Tradition'",
+      "summary_zh": "随着普拉迪普和卡皮尔·内吉与苏尼塔·乔汉结婚，喜马偕尔邦的哈蒂一妻多夫制传统受到关注，公开庆祝文化遗产。",
+      "summary_en": "Hatti Polyandry tradition in Himachal Pradesh gains attention as Pradeep and Kapil Negi marry Sunita Chauhan, celebrating cultural legacy openly.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/07/Created-in-1931-this-choker-featured-platinum-rubies-diamonds-and-elegant-pearls-2025-07-19T101540.176-2025-07-ca3a80abad70afa9f80270a970d04f93-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/in-rare-open-celebration-of-polyandry-2-himachal-brothers-marry-same-woman-proud-of-tradition-ws-l-aa-9449980.html",
+      "translation_status": "fallback",
+      "cluster_id": "bf39ba4e43eff7b1",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

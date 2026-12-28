@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "timezone": "Asia/Shanghai",
-  "count": 82,
+  "count": 86,
   "items": [
     {
       "id": "a29a893ac377e244",
@@ -524,6 +524,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "16b727514fdeb53a",
+      "url": "https://indianexpress.com/article/trending/top-10-listing/worlds-best-cakes-2026-odishas-chhena-poda-makes-the-cut-here-are-the-top-10-11020761/",
+      "title_en": "World’s Best Cakes 2026: Odisha’s Chhena Poda makes the cut; here are the top 10",
+      "title_zh": "2026 年世界最佳蛋糕：奥里萨邦的 Chhena Poda 入围；这是前 10 名",
+      "summary_en": "A crustless Basque cheesecake and Odisha’s Chhena Poda, two standouts from the 2026–27 global cake rankings. (wikimedia commons)",
+      "summary_zh": "无皮巴斯克芝士蛋糕和奥里萨邦的 Chhena Poda，是 2026-27 年全球蛋糕排名中的两个佼佼者。 （维基共享资源）",
+      "translation_status": "fallback",
+      "image": "https://indianexpress.com/wp-content/uploads/2026/12/Japanese-cheesecake-wikimedia-commons.png?resize=600,338",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-25T18:53:37+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "2318e6977af0aa24",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "21f801fb194bd6fa",
       "url": "https://www.timesnownews.com/india/hundreds-of-high-rises-sanctioned-in-a-year-not-a-single-one-has-a-firefighting-system-the-reality-of-gurugram-article-156724955",
       "title_en": "Hundreds Of High-Rises Sanctioned In A Year, Not A Single One Has A Firefighting System: Gurugram's Reality",
@@ -971,6 +995,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "d4c0609bc639c1a1",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/keralam-headmistress-goes-viral-for-school-bus-drop-safety-debate-erupts-11020746/",
+      "title_en": "Keralam headmistress goes viral for school-bus drop; safety debate erupts",
+      "title_zh": "喀拉拉邦校长因校车掉落而走红；安全争论爆发",
+      "summary_en": "Screengrab from the viral Keralam school-bus drop clip that sparked a safety debate. (X)",
+      "summary_zh": "引发安全争论的喀拉拉邦校车掉落视频的屏幕截图在网上疯传。 （十）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Screengrab-from-the-viral-Keralam-school-bus-drop-clip-that-sparked-a-safety-debate.-X.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-25T16:14:39+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d4c0609bc639c1a1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "e420accd9cd2ed08",
       "url": "https://www.hindustantimes.com/trending/poppy-is-a-big-sister-us-zoo-welcomes-13-pound-male-pygmy-hippo-calf-before-christmas-101798184709225.html",
       "title_en": "Poppy is a big sister: US zoo welcomes 13-pound male pygmy hippo calf before Christmas",
@@ -1145,6 +1193,31 @@
       "cluster_id": "0c5dd85db4e68d98",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "35a2be0bab79b923",
+      "url": "https://indianexpress.com/article/trending/trending-globally/drone-shows-santa-penguins-and-carols-viral-videos-capture-christmas-2026-around-the-world-11020611/",
+      "title_en": "Drone shows, Santa penguins and carols: Viral videos capture Christmas 2026 around the world",
+      "title_zh": "无人机表演、圣诞老人企鹅和颂歌：病毒视频记录了世界各地的 2026 年圣诞节",
+      "summary_en": "Festive lights and gatherings as Christmas 2026 unfolds globally. (X)",
+      "summary_zh": "2026 年圣诞节在全球范围内展开节日灯光和聚会。 （十）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Festive-lights-and-gatherings-as-Christmas-2026-unfolds-globally.-X.png",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-25T14:49:53+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "科技发明",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "35a2be0bab79b923",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "d123f2c3091ff3fb",
@@ -1544,7 +1617,7 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "ab1071cc769baf84",
-      "cluster_item_count": 1,
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -1569,6 +1642,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "b729ef5dd03db380",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f69ce0db9e399473",
+      "url": "https://www.timesnownews.com/business-economy/markets/stock-market-holiday-nse-bse-shut-for-trading-on-christmas-article-156723490",
+      "title_en": "Stock Market Holiday: NSE, BSE Shut For Trading On Christmas",
+      "title_zh": "股市假期：NSE、BSE 圣诞节休市",
+      "summary_en": "The Christmas holiday is part of the annual trading holiday calendar announced by the stock exchanges., Markets, Times Now",
+      "summary_zh": "圣诞节假期是证券交易所公布的年度交易假期日历的一部分。, Markets, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156723492,thumbsize-34208,width-1280,height-720,resizemode-75/156723492.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-25T11:43:33+08:00",
+      "fetched_at": "2026-12-28T10:45:25+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f69ce0db9e399473",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

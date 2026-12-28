@@ -1,6 +1,6 @@
 {
   "month": "2023-07",
-  "count": 7,
+  "count": 9,
   "items": [
     {
       "id": "d364d0bb5ea068af",
@@ -151,6 +151,50 @@
       "url": "https://www.news18.com/viral/employee-catches-manager-watching-lust-stories-2-during-office-video-call-screenshot-goes-viral-8273335.html",
       "translation_status": "fallback",
       "cluster_id": "08d498f69d521eb0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "ba36e1e65d60bed4",
+      "date": "2023-07-04",
+      "published_at": "2023-07-04T12:11:27+08:00",
+      "title_zh": "“Brahmastra”为“Aag Laga Di”：用 Twitter 上的 Meme 模板总结印地语电影情节",
+      "title_en": "'Brahmastra' As 'Aag Laga Di': Hindi Movie Plots Summed Up With Meme Templates on Twitter",
+      "summary_zh": "病毒式推特帖子展示了当印地语电影情节遇到搞笑模因时会发生什么。",
+      "summary_en": "Viral Twitter thread shows what happens when Hindi movie plots meet hilarious memes.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/untitled-10-168844357516x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.news18.com/viral/brahmastra-as-aag-laga-di-hindi-movie-plots-summed-up-with-meme-templates-on-twitter-8242003.html",
+      "translation_status": "fallback",
+      "cluster_id": "ba36e1e65d60bed4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "ac53580a034a2b81",
+      "date": "2023-07-03",
+      "published_at": "2023-07-03T19:33:21+08:00",
+      "title_zh": "VJ Aditya Roy Kapoor 在旧视频中采访卡特里娜·卡芙是完美的时间胶囊",
+      "title_en": "VJ Aditya Roy Kapoor Interviewing Katrina Kaif in Old Video is the Perfect Time Capsule",
+      "summary_zh": "一段重新出现的旧视频显示，演员阿迪亚·罗伊·卡普尔 (Aditya Roy Kapoor) 作为 VJ 采访女演员卡特里娜·卡芙 (Katrina Kaif)。该视频引起了粉丝的怀旧之情。在这里观看。",
+      "summary_en": "An old video which has resurfaced shows actor Aditya Roy Kapoor as a VJ interviewing actress Katrina Kaif. The video has fans in nostalgia. Watch it here.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/aditya-roy-kapoor-168838364316x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.news18.com/viral/vj-aditya-roy-kapoor-interviewing-katrina-kaif-in-old-video-is-the-perfect-time-capsule-8236537.html",
+      "translation_status": "fallback",
+      "cluster_id": "ac53580a034a2b81",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

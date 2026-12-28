@@ -1,6 +1,6 @@
 {
   "month": "2025-06",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "7413eba731dacdb0",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/how-the-power-of-chess-helped-a-kerala-village-break-free-from-addiction-ws-l-aa-9401842.html",
       "translation_status": "fallback",
       "cluster_id": "7413eba731dacdb0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3e07c657f32497eb",
+      "date": "2025-06-19",
+      "published_at": "2025-06-19T01:24:39+08:00",
+      "title_zh": "“真的很抱歉”：美国游客称他们在古尔冈酒店泳池被拍摄后，互联网做出反应",
+      "title_en": "'Really Sorry': Internet Reacts After US Tourists Say They Were Filmed At Gurugram Hotel Pool",
+      "summary_zh": "在视频中，镜头拉近酒店房间的窗户，一名男子似乎举着手机拍摄他们",
+      "summary_en": "In the clip, the camera zooms in on a hotel room window where a man appears to be holding up his phone and filming them",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/06/us-c-2025-06-4821b28302a81fe7f85dbd5b36e8557c-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/really-sorry-internet-reacts-after-us-tourists-say-they-were-filmed-at-gurugram-hotel-pool-ws-kl-9392720.html",
+      "translation_status": "fallback",
+      "cluster_id": "3e07c657f32497eb",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

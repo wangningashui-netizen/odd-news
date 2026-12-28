@@ -1,6 +1,6 @@
 {
   "month": "2023-09",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "id": "a6045cd2475bfffe",
@@ -195,6 +195,28 @@
       "url": "https://www.news18.com/viral/this-poem-by-kaccha-kela-will-make-you-rewind-the-iconic-episode-of-sarabhai-vs-sarabhai-8574612.html",
       "translation_status": "fallback",
       "cluster_id": "0581184b975c1bf7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e5f9f0752180f77a",
+      "date": "2023-09-02",
+      "published_at": "2023-09-02T13:02:34+08:00",
+      "title_zh": "从编程到喜剧：喜剧演员贾斯普雷特·辛格的充满活力的旅程",
+      "title_en": "From Coding to Comedy: The Vibrant Journey Of Comedian Jaspreet Singh",
+      "summary_zh": "贾斯普雷特·辛格 (Jaspreet Singh) 始终忠于自己的根源。他的笑话是生活现实的一面镜子——平等、养育子女、友谊和青春，所有这些都充满幽默感。",
+      "summary_en": "Jaspreet Singh stays true to his roots. His jokes are a mirror to life's realities - equality, parenting, friendship, and youth, all wrapped in humour.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/09/jaspreet-singh-169362399116x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/from-coding-to-comedy-the-vibrant-journey-of-comedian-jaspreet-singh-8560505.html",
+      "translation_status": "fallback",
+      "cluster_id": "e5f9f0752180f77a",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

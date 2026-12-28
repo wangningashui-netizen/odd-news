@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-03",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a928480330f32e0d",
+      "url": "https://www.news18.com/viral/customer-claims-delhivery-lost-his-parcel-and-kept-him-waiting-for-days-internet-demands-boycott-delhivery-campaign-ws-l-10249205.html",
+      "title_en": "Customer Claims Delhivery Lost His Parcel And Kept Him Waiting For Days; Internet Demands 'Boycott Delhiver",
+      "title_zh": "顾客声称 Delhivery 丢了包裹，让他等了好几天；互联网要求“抵制德里佛”",
+      "summary_en": "A viral post alleging Delhivery lost an important parcel and delayed assistance has sparked widespread discussion, with several users sharing similar experiences",
+      "summary_zh": "一篇声称 Delhivery 丢失重要包裹并延迟援助的帖子引发广泛讨论，多名用户分享了类似的经历",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-6-2026-08-447dc51ddc8eded1785f2fe0ca536103-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-03T16:06:50+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a928480330f32e0d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

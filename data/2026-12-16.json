@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "timezone": "Asia/Shanghai",
-  "count": 135,
+  "count": 136,
   "items": [
     {
       "id": "b3ba316baf120e60",
@@ -2166,6 +2166,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a32c6f612786b2b9",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f3e49f75c93fa900",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/viral-catering-reel-sparks-aid-for-one-handed-woman-anant-ambani-steps-in-11007762/",
+      "title_en": "Viral catering reel sparks aid for one-handed woman; Anant Ambani steps in",
+      "title_zh": "病毒式餐饮卷轴为单手女性提供了援助；阿南特·安巴尼介入",
+      "summary_en": "A woman’s video of serving juice to guests at a wedding with one functional hand went viral, prompting Anant Ambani to reportedly offer her a job and accommodation. (instagram)",
+      "summary_zh": "一名女子在婚礼上用一只功能正常的手为客人提供果汁的视频在网上疯传，据报道，阿南特·安巴尼 (Anant Ambani) 为她提供了一份工作和住宿。 （Instagram）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/A-womans-video-of-serving-juice-to-guests-at-a-wedding-with-one-functional-hand-went-viral-prompting-Anant-Ambani-to-reportedly-offer-her-a-job-and-accommodation.-instagram.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-16T14:03:23+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "婚俗宗教",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f3e49f75c93fa900",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

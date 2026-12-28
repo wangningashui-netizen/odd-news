@@ -1,8 +1,33 @@
 {
   "date": "2023-03-03",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "519b176ad61a6e45",
+      "url": "https://www.news18.com/buzz/this-shaka-laka-boom-boom-pen-can-print-anything-know-the-price-7212103.html",
+      "title_en": "This Shaka Laka Boom Boom 'Pen' Can Print Anything, Know The Price",
+      "title_zh": "这款 Shaka Laka Boom Boom“笔”可以打印任何东西，知道价格",
+      "summary_en": "You can search for this pencil by typing \"3D printer pens\" on e-commerce websites, and you can see pens at various prices.",
+      "summary_zh": "你可以在电商网站上输入“3D打印机笔”来搜索这款铅笔，并且可以看到各种价格的笔。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/03/shaka-laka-boom-boom-pen-can-print-anything-167784764016x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-03-03T20:51:23+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "519b176ad61a6e45",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "9f924c68c90c4716",
       "url": "https://www.news18.com/buzz/tata-tea-and-bill-when-bill-gates-met-ratan-tata-7210747.html",

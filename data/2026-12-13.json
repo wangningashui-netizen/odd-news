@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "count": 114,
+  "count": 117,
   "items": [
     {
       "id": "bc250ad3056002a7",
@@ -302,6 +302,30 @@
       "cluster_source_count": 2
     },
     {
+      "id": "23b92ba6302ae218",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/is-throwing-flowers-wrong-viral-yamuna-bridge-clip-sparks-pollution-debate-11003986/",
+      "title_en": "‘Is throwing flowers wrong?’: Viral Yamuna bridge clip sparks pollution debate",
+      "title_zh": "“扔花有错吗？”：病毒式的亚穆纳桥片段引发污染争论",
+      "summary_en": "A video showing a man questioning women for throwing flowers into a river has triggered a debate online, with netizens expressing mixed reactions. (X_Indiangems_) (1)",
+      "summary_zh": "一段视频显示，一名男子质问女子向河里扔花的行为，该视频在网上引发热议，网友们反应不一。 (X_Indiangems_) (1)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/A-video-showing-a-man-questioning-women-for-throwing-flowers-into-a-river-has-triggered-a-debate-online-with-netizens-expressing-mixed-reactions.-X_Indiangems_-1.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-13T21:22:09+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "23b92ba6302ae218",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "5b66f09e6e8c1280",
       "url": "https://www.timesnownews.com/india/tensions-escalate-in-udaipur-shops-torched-market-closed-after-auto-driver-stabbed-in-road-rage-dies-article-156666941",
       "title_en": "Tensions Escalate In Udaipur: Shops Torched, Market Closed After Auto Driver Stabbed In Road Rage Dies",
@@ -573,6 +597,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4d534bdb82f3870f",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "81b62d3d6e377c40",
+      "url": "https://indianexpress.com/article/trending/trending-globally/youtuber-recreates-pixars-up-house-with-609-helium-balloons-in-record-attempt-11003943/",
+      "title_en": "YouTuber recreates Pixar’s ‘Up’ house with 609 helium balloons in record attempt",
+      "title_zh": "YouTuber 用 609 个氦气球重建皮克斯的“飞屋环游屋”，创纪录尝试",
+      "summary_en": "The iconic house from Pixar's Up gets a real-life recreation in a YouTuber's helium balloon experiment. (Instagram_michellekhare)",
+      "summary_zh": "皮克斯《飞屋环游记》中的标志性房屋在 YouTuber 的氦气球实验中得到了真实再现。 （Instagram_米歇尔克雷）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/The-iconic-house-from-Pixars-Up-gets-a-real-life-recreation-in-a-YouTubers-helium-balloon-experiment.-Instagram_michellekhare.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-13T18:59:07+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "科学发现"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b77be0d22e48d459",
       "cluster_item_count": 2,
       "cluster_source_count": 2
     },
@@ -1449,6 +1497,30 @@
       "cluster_id": "c8d2904f8d01e3a2",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "b4c7d2667386bba9",
+      "url": "https://indianexpress.com/article/trending/trending-globally/anthropics-dario-amodei-says-he-talks-to-his-horse-while-making-major-decisions-11003694/",
+      "title_en": "Anthropic’s Dario Amodei says he talks to his horse while making major decisions",
+      "title_zh": "Anthropic 的达里奥·阿莫代 (Dario Amodei) 表示，他在做出重大决定时会与他的马交谈",
+      "summary_en": "Anthropic CEO Dario Amodei reveals his unusual decision-making ritual of talking to his horse before making major decisions. (wikipedia_TIME)",
+      "summary_zh": "Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 透露了他在做出重大决定之前与他的马交谈的不同寻常的决策习惯。 （维基百科_时间）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Anthropic-CEO-Dario-Amodei-reveals-his-unusual-decision-making-ritual-of-talking-to-his-horse-before-making-major-decisions.-wikipedia_TIME.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-13T14:56:00+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b4c7d2667386bba9",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "05fabfce955d82bb",

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "timezone": "Asia/Shanghai",
-  "count": 101,
+  "count": 104,
   "items": [
     {
       "id": "b0fe68fa5cdae92f",
@@ -52,6 +52,30 @@
       "cluster_id": "7e7d2368276b3d78",
       "cluster_item_count": 2,
       "cluster_source_count": 2
+    },
+    {
+      "id": "36cca787965557d3",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/passenger-urges-flyers-to-join-bts-chant-on-singapore-bound-flight-internet-divided-11012906/",
+      "title_en": "Passenger urges flyers to join BTS chant on Singapore-bound flight, internet divided",
+      "title_zh": "乘客敦促乘客在飞往新加坡的航班上加入 BTS 的口号，但网络上存在分歧",
+      "summary_en": "A passenger stands in the cabin of a Bengaluru–Singapore flight, urging fellow flyers to join her in chanting the names of all seven BTS members before takeoff. (instagram_sareesnob)",
+      "summary_zh": "一名乘客站在班加罗尔飞往新加坡的航班机舱内，敦促其他乘客在起飞前和她一起高喊所有七名 BTS 成员的名字。 (instagram_sareesnob)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/A-passenger-stands-in-the-cabin-of-a-Bengaluru–Singapore-flight-urging-fellow-flyers-to-join-her-in-chanting-the-names-of-all-seven-BTS-members-before-takeoff.-instagram_sareesnob.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-19T22:10:23+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "36cca787965557d3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "683a2a391d342c56",
@@ -404,6 +428,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "0332819b03b4b41b",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/is-this-aiammy-virk-surprises-fans-with-concert-on-delhi-metros-yellow-line-11012883/",
+      "title_en": "‘Is this AI?’Ammy Virk surprises fans with concert on Delhi Metro’s Yellow Line",
+      "title_zh": "“这是人工智能吗？”艾米·维克 (Ammy Virk) 在德里地铁黄线举办音乐会，给粉丝带来惊喜",
+      "summary_en": "Punjabi singer Ammy Virk surprises commuters with an impromptu live performance aboard a Delhi Metro Yellow Line train, sparking viral reactions online. (insatgram__nitin_k_10)",
+      "summary_zh": "旁遮普歌手艾米·维克 (Ammy Virk) 在德里地铁黄线列车上进行即兴现场表演，给通勤者带来惊喜，并在网上引发病毒式反应。 (insatgram__nitin_k_10)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Punjabi-singer-Ammy-Virk-surprises-commuters-with-an-impromptu-live-performance-aboard-a-Delhi-Metro-Yellow-Line-train-sparking-viral-reactions-online.-insatgram__nitin_k_10.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-19T20:10:26+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "0332819b03b4b41b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "425290c5ad4a5498",
       "url": "https://www.timesnownews.com/india/blinkit-zepto-under-govt-lens-centre-mulls-bringing-quick-commerce-platforms-under-child-safety-guidelines-article-156698962",
       "title_en": "Blinkit, Zepto Under Govt Lens? Centre Mulls Bringing Quick Commerce Platforms Under Child Safety Guidelines",
@@ -475,6 +523,32 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "1b27c34f31700cae",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "ce40b94a737b32ad",
+      "url": "https://indianexpress.com/article/trending/police-arrest-the-grinch-in-staged-christmas-parade-stunt-that-went-viral-11012781/",
+      "title_en": "Police ‘arrest’ the Grinch in staged Christmas parade stunt that went viral",
+      "title_zh": "警方在圣诞游行特技中“逮捕”了格林奇，这一特技在网上疯传",
+      "summary_en": "Police officers in Orange, Virginia, playfully take a costumed _Grinch_ into custody after he attempted to steal a Christmas tree off a fire truck during the town's annual holiday parade. (X_dom lucre)",
+      "summary_zh": "弗吉尼亚州奥兰治市一年一度的假日游行期间，一名身穿戏服的圣诞怪杰试图从消防车上偷走一棵圣诞树，警察开玩笑地将其拘留。 (X_dom lucre)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Police-officers-in-Orange-Virginia-playfully-take-a-costumed-_Grinch_-into-custody-after-he-attempted-to-steal-a-Christmas-tree-off-a-fire-truck-during-the-towns-annual-holiday-parade.-X_dom-lucre.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-19T19:43:23+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "犯罪法律",
+        "奇人奇事",
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ce40b94a737b32ad",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

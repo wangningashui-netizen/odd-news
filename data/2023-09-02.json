@@ -1,0 +1,32 @@
+{
+  "date": "2023-09-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "e5f9f0752180f77a",
+      "url": "https://www.news18.com/viral/from-coding-to-comedy-the-vibrant-journey-of-comedian-jaspreet-singh-8560505.html",
+      "title_en": "From Coding to Comedy: The Vibrant Journey Of Comedian Jaspreet Singh",
+      "title_zh": "从编程到喜剧：喜剧演员贾斯普雷特·辛格的充满活力的旅程",
+      "summary_en": "Jaspreet Singh stays true to his roots. His jokes are a mirror to life's realities - equality, parenting, friendship, and youth, all wrapped in humour.",
+      "summary_zh": "贾斯普雷特·辛格 (Jaspreet Singh) 始终忠于自己的根源。他的笑话是生活现实的一面镜子——平等、养育子女、友谊和青春，所有这些都充满幽默感。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/09/jaspreet-singh-169362399116x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-02T13:02:34+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e5f9f0752180f77a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

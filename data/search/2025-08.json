@@ -1,6 +1,6 @@
 {
   "month": "2025-08",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "83c97c3a7a2e0ef4",
@@ -86,6 +86,28 @@
       "url": "https://www.news18.com/viral/indian-man-american-wife-go-viral-over-love-vs-arranged-marriage-banter-ws-l-9512234.html",
       "translation_status": "fallback",
       "cluster_id": "4ecae793a5234431",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "cfb12fa71a38b4c6",
+      "date": "2025-08-08",
+      "published_at": "2025-08-08T11:02:21+08:00",
+      "title_zh": "女人像照顾孩子一样照顾卧床不起的丈夫。 6年后，他康复了，与她离婚……",
+      "title_en": "Woman Takes Care Of Bedridden Husband ‘Like A Child’. 6 Yrs Later, He Recovers, Divorces Her And...",
+      "summary_zh": "据报道，努鲁·沙兹瓦尼的前夫在离婚一周后就再婚了。",
+      "summary_en": "Nurul Syazwani’s ex-husband reportedly remarried just a week after his divorce.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/08/image-by-nvnbhanwala-naveen-bhanwala-2025-08-d56156806c9275e57db18fad08ed356d-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/woman-takes-care-of-bedridden-husband-he-divorces-her-remarries-shocking-case-9491218.html",
+      "translation_status": "fallback",
+      "cluster_id": "cfb12fa71a38b4c6",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

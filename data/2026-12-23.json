@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
   "timezone": "Asia/Shanghai",
-  "count": 140,
+  "count": 143,
   "items": [
     {
       "id": "ec031716c2327733",
@@ -729,6 +729,30 @@
       "cluster_id": "9601a649813f1fe4",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "78f48bd9d3935f08",
+      "url": "https://indianexpress.com/article/trending/trending-globally/code-santa-duolingos-ceo-announces-a-two-week-winter-break-saying-its-worth-the-cost-11017941/",
+      "title_en": "Code SANTA: Duolingo’s CEO announces a two-week winter break, saying it’s ‘worth the cost’",
+      "title_zh": "Code SANTA：Duolingo 首席执行官宣布为期两周的寒假，称其“值得”",
+      "summary_en": "Duolingo co-founder and CEO Luis von Ahn, who defended the company’s annual two-week winter break as worth the financial trade-off.",
+      "summary_zh": "Duolingo 联合创始人兼首席执行官路易斯·冯·安 (Luis von Ahn) 辩称，公司每年为期两周的寒假值得进行财务权衡。",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Duolingo-co-founder-and-CEO-Luis-von-Ahn-who-defended-the-companys-annual-two-week-winter-break-as-worth-the-financial-trade-off.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-23T20:01:47+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "400f6b01087c24d1",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "0fe1655ca9483617",
@@ -1603,6 +1627,30 @@
       "cluster_source_count": 1
     },
     {
+      "id": "2c64ed5edf0d0831",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/delhis-taj-palace-unveils-rs-125-crore-bejewelled-christmas-tree-eyes-world-record-11017923/",
+      "title_en": "Delhi’s Taj Palace Unveils Rs 125-crore bejewelled Christmas tree, eyes world record",
+      "title_zh": "德里泰姬宫揭幕价值 12.5 亿卢比的宝石圣诞树，刷新世界纪录",
+      "summary_en": "Taj Palace’s ₹125-crore bejewelled Christmas tree on display in New Delhi through January 5, 2027. (instagram_tajpalacenewdelhi)",
+      "summary_zh": "泰姬陵宫殿价值 12.5 亿卢比的宝石圣诞树将在新德里展出，直至 2027 年 1 月 5 日。(instagram_tajpalacenewdelhi)",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Taj-Palaces-₹125-crore-bejewelled-Christmas-tree-on-display-in-New-Delhi-through-January-5-2027.-instagram_tajpalacenewdelhi.png",
+      "image_checked": true,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-23T17:00:46+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "337a10c0fb7351b5",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
       "id": "1ce2c2deb1e11280",
       "url": "https://www.news18.com/viral/indian-man-jailed-in-singapore-after-punching-co-passenger-over-reclined-seat-on-scoot-flight-ws-l-10479961.html",
       "title_en": "Indian Man Jailed In Singapore After Punching Co-Passenger Over Reclined Seat On Scoot Flight",
@@ -1924,6 +1972,30 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "8755de2e39a10163",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "a78afce8f554aee6",
+      "url": "https://indianexpress.com/article/trending/trending-globally/viral-storm-footage-from-south-america-leaves-social-media-calling-it-straight-out-of-a-disaster-movie-11017831/",
+      "title_en": "Viral storm footage from South America leaves social media calling it ‘straight out of a disaster movie’",
+      "title_zh": "来自南美的病毒风暴镜头让社交媒体称其为“直接从灾难电影中走出来”",
+      "summary_en": "Visuals of the viral South America storm footage shared on social media. (X)",
+      "summary_zh": "在社交媒体上分享的南美洲风暴视频的视觉效果。 （十）",
+      "translation_status": "fallback",
+      "image": "https://images.indianexpress.com/2026/12/Visuals-of-the-viral-South-America-storm-footage-shared-on-social-media.-X.png",
+      "image_checked": false,
+      "source": "Indian Express Trending",
+      "source_id": "indian-express-trending",
+      "region": "印度",
+      "published_at": "2026-12-23T15:59:52+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a78afce8f554aee6",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2598,8 +2670,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "2318e6977af0aa24",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "dd1fc41297e052b4",
@@ -2723,8 +2795,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "337a10c0fb7351b5",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "a1e0100edcf8998b",

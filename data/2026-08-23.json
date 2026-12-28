@@ -1,7 +1,7 @@
 {
   "date": "2026-08-23",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "daccb8502da62bb5",
@@ -25,6 +25,32 @@
       "tag_source": "rules",
       "source_region": "英国",
       "cluster_id": "daccb8502da62bb5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "9723a9ebc751a380",
+      "url": "https://www.news18.com/viral/zero-civic-sense-blasting-dj-music-products-tumbling-from-shelves-as-shopkeepers-frustration-during-procession-goes-viral-ws-l-10288834.html",
+      "title_en": "‘Zero Civic Sense’: Blasting DJ Music, Products Tumbling From Shelves As Shopkeeper’s Frustration During Pr",
+      "title_zh": "“零公民意识”：DJ 音乐震耳欲聋，产品从货架上滚落，店主在公关期间感到沮丧",
+      "summary_en": "A shopkeeper’s frustration after loud DJ music reportedly caused products to fall inside his store has sparked a debate over noise pollution, civic sense and festival celebrations",
+      "summary_zh": "据报道，吵闹的 DJ 音乐导致店内产品掉落，店主感到沮丧，引发了关于噪音污染、公民意识和节日庆祝活动的争论",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-19-2026-08-4ee04849d1a6cf04255b84482758198c-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-23T16:38:49+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教",
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9723a9ebc751a380",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

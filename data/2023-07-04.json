@@ -1,0 +1,32 @@
+{
+  "date": "2023-07-04",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "ba36e1e65d60bed4",
+      "url": "https://www.news18.com/viral/brahmastra-as-aag-laga-di-hindi-movie-plots-summed-up-with-meme-templates-on-twitter-8242003.html",
+      "title_en": "'Brahmastra' As 'Aag Laga Di': Hindi Movie Plots Summed Up With Meme Templates on Twitter",
+      "title_zh": "“Brahmastra”为“Aag Laga Di”：用 Twitter 上的 Meme 模板总结印地语电影情节",
+      "summary_en": "Viral Twitter thread shows what happens when Hindi movie plots meet hilarious memes.",
+      "summary_zh": "病毒式推特帖子展示了当印地语电影情节遇到搞笑模因时会发生什么。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/untitled-10-168844357516x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-07-04T12:11:27+08:00",
+      "fetched_at": "2026-12-28T10:45:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ba36e1e65d60bed4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
