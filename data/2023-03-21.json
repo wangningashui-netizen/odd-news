@@ -1,0 +1,32 @@
+{
+  "date": "2023-03-21",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "c346652311b60e51",
+      "url": "https://www.news18.com/buzz/man-proposes-to-girlfriend-as-taylor-swift-sings-love-story-live-7345675.html",
+      "title_en": "Man Proposes To Girlfriend As Taylor Swift Sings Love Story Live",
+      "title_zh": "泰勒·斯威夫特现场演唱爱情故事，男子向女友求婚",
+      "summary_en": "Video shows a man making a proposal during Taylor Swift's Era tour. It has stirred a huge debate on social media.",
+      "summary_zh": "视频显示一名男子在泰勒·斯威夫特的 Era 巡演期间求婚。它在社交媒体上引起了巨大的争论。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/03/news18-4-17-167938436116x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-03-21T15:36:22+08:00",
+      "fetched_at": "2026-12-29T12:36:48+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c346652311b60e51",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

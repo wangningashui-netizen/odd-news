@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "timezone": "Asia/Shanghai",
-  "count": 75,
+  "count": 77,
   "items": [
     {
       "id": "599d0815c8d05578",
@@ -225,8 +225,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7f1bcd43433a39f7",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "6e157a1eef181369",
@@ -476,8 +476,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4986fa7281709966",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "d154ada32e13b04e",
@@ -626,8 +626,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "5e6b03ebbaa378bf",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "5a3413dec46b5d66",
@@ -976,6 +976,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "34a20e1014b5f71d",
+      "url": "https://www.timesnownews.com/health/ai-chatbots-know-whats-safe-but-may-still-give-dangerous-medical-advice-study-warns-article-156729359",
+      "title_en": "AI Chatbots Know What's Safe But May Still Give Dangerous Medical Advice, Study Warns",
+      "title_zh": "研究警告称，人工智能聊天机器人知道什么是安全的，但仍可能提供危险的医疗建议",
+      "summary_en": "AI chatbots may initially offer safe medical advice but change their recommendations when challenged. A new study highlights serious safety concerns, particularly when users face medical emergencies., Health, Times Now",
+      "summary_zh": "人工智能聊天机器人最初可能会提供安全的医疗建议，但在受到挑战时会改变建议。一项新的研究强调了严重的安全问题，特别是当用户面临医疗紧急情况时。, 健康, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156729384,thumbsize-643185,width-1280,height-720,resizemode-75/156729384.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-27T14:52:07+08:00",
+      "fetched_at": "2026-12-29T12:36:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "34a20e1014b5f71d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "362612f05c111a2b",
       "url": "https://www.republicworld.com/world-news/sheikh-hasina-return-buzz-ict-chief-prosecutor-visits-benapole-as-bangladesh-deploys-drones-along-india-border-2026-12-27-144195",
       "title_en": "Sheikh Hasina Return Buzz: ICT Chief Prosecutor Visits Benapole As Bangladesh Deploys Drones Along India Border",
@@ -1046,8 +1071,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "501e3bfc3c2f927a",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "ed212fbcc66eba3e",
@@ -1346,8 +1371,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "296fd77608d009d9",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "bc50d41052930759",
@@ -1794,8 +1819,33 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "296fd77608d009d9",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
+    },
+    {
+      "id": "feb22ba2aa212314",
+      "url": "https://www.timesnownews.com/health/how-does-indoor-pollution-put-women-at-risk-of-chronic-respiratory-diseases-experts-on-causes-and-prevention-article-156727678",
+      "title_en": "How Does Indoor Pollution Put Women At Risk Of Chronic Respiratory Diseases? Experts On Causes And Prevention",
+      "title_zh": "室内污染如何使女性面临慢性呼吸道疾病的风险？专家探讨原因和预防",
+      "summary_en": "Indoor air pollution from cooking fumes, cleaning chemicals and poor ventilation may silently damage women's respiratory health, increasing their risk of chronic lung diseases and other complications., Health, Times Now",
+      "summary_zh": "烹饪油烟、清洁化学品和通风不良造成的室内空气污染可能会悄无声息地损害女性的呼吸系统健康，增加她们患慢性肺部疾病和其他并发症的风险。, Health, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156727677,thumbsize-108546,width-1280,height-720,resizemode-75/156727677.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-27T08:30:00+08:00",
+      "fetched_at": "2026-12-29T12:36:50+08:00",
+      "page_fetched": true,
+      "tags": [
+        "街头食物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "feb22ba2aa212314",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
     },
     {
       "id": "f4e6d8848d06bd47",

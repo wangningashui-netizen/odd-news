@@ -1,6 +1,6 @@
 {
   "month": "2023-05",
-  "count": 6,
+  "count": 8,
   "items": [
     {
       "id": "8f63259ea3917fd9",
@@ -47,6 +47,28 @@
       "reddit_comments": null
     },
     {
+      "id": "e7e4fd916cea43a7",
+      "date": "2023-05-23",
+      "published_at": "2023-05-23T18:52:18+08:00",
+      "title_zh": "“Aloo Lelo”：Twitter 列出了无需“播放”按钮的标志性电影对话",
+      "title_en": "'Aloo Lelo': Twitter Lists Iconic Movie Dialogues That Need No 'Play' Button",
+      "summary_zh": "“Aloo lelo”、“Mujhe Ghar Jaana Hai”：Twitter 汇集了无需“播放”按钮即可识别的流行电影场景。",
+      "summary_en": "'Aloo lelo', 'Mujhe Ghar Jaana Hai': Twitter compiles popular movie scenes that need no 'play' button to be recognised.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/05/untitled-2023-05-23t161255.209-168483900516x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.news18.com/viral/aloo-lelo-twitter-lists-iconic-movie-dialogues-that-need-no-play-button-7894135.html",
+      "translation_status": "fallback",
+      "cluster_id": "e7e4fd916cea43a7",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "141966a32f01bef2",
       "date": "2023-05-08",
       "published_at": "2023-05-08T18:19:34+08:00",
@@ -85,6 +107,28 @@
       "url": "https://www.news18.com/viral/man-marries-daughter-in-law-after-sons-death-heres-what-really-happened-7719139.html",
       "translation_status": "fallback",
       "cluster_id": "fc2617ec8c2dbe3a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "5182e5650e5caef1",
+      "date": "2023-05-02",
+      "published_at": "2023-05-02T15:07:17+08:00",
+      "title_zh": "LSG 粉丝用小丑剪纸嘲笑 KL Rahul，但 Twitter 认为恶搞已经“太过分”",
+      "title_en": "LSG Fans Mock KL Rahul With Clown Cutout but Twitter Feels Trolling Has Gone 'Too Far'",
+      "summary_zh": "LSG 球迷试图在 RCB 比赛中带上他的小丑剪影来恶搞 KL Rahul。然而，他们的行为却遭到了社交媒体的批评。",
+      "summary_en": "LSG fans attempted to troll KL Rahul by bringing his clown cutout in RCB match. However, their actions were met with criticism on social media.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/05/untitled-94-168301103916x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/lsg-fans-mock-kl-rahul-with-clown-cutout-but-twitter-feels-trolling-has-gone-too-far-7699147.html",
+      "translation_status": "fallback",
+      "cluster_id": "5182e5650e5caef1",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

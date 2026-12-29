@@ -1,0 +1,32 @@
+{
+  "date": "2024-05-10",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "fdfe01787ae6ec00",
+      "url": "https://www.news18.com/viral/woman-shocks-passengers-after-she-was-spotted-sleeping-in-planes-luggage-compartment-8885090.html",
+      "title_en": "Woman Shocks Passengers After She Was Spotted Sleeping In Plane's Overhead Bin",
+      "title_zh": "一名女子被发现在飞机头顶行李箱中睡觉，令乘客震惊",
+      "summary_en": "A recent video captures a woman sleeping comfortably inside an overhead luggage compartment on a Southwest Airlines flight.",
+      "summary_zh": "最近的一段视频拍摄到一名女子在西南航空航班的头顶行李舱内舒适地睡觉。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/05/untitled-design-2024-05-10t140115.008-2024-05-42779947db21568b254307a50415b50e-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-05-10T16:44:54+08:00",
+      "fetched_at": "2026-12-29T12:36:48+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fdfe01787ae6ec00",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

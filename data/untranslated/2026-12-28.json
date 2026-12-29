@@ -2,6 +2,116 @@
   "date": "2026-12-28",
   "items": [
     {
+      "id": "0af0ad11be70d204",
+      "title_en": "1970s photo makeover: 5 ChatGPT prompts to give your pictures a warm, grainy look",
+      "summary_en": "Here are 5 prompts to transform your pictures into retro portraits.",
+      "title_zh": "1970 年代的照片改造：5 个 ChatGPT 提示让您的照片呈现温暖、颗粒感的外观",
+      "summary_zh": "这里有 5 个提示，可将您的照片变成复古肖像。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/1970s-photo-makeover-5-chatgpt-prompts-to-give-your-pictures-a-warm-grainy-look-101798457569207.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "1633887cf8091a6a",
+      "title_en": "Army personnel brave heavy snowfall to carry pregnant woman to health centre in J&K’s Kupwara: ‘Humanity above all’",
+      "summary_en": "Amid challenging weather conditions in Kupwara, Army personnel helped a pregnant woman reach the nearest health centre.",
+      "title_zh": "陆军人员冒着大雪将孕妇送往强生库普瓦拉卫生中心：“人性高于一切”",
+      "summary_zh": "在库普瓦拉充满挑战的天气条件下，陆军人员帮助一名孕妇到达最近的医疗中心。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/army-personnel-brave-heavy-snowfall-to-carry-pregnant-woman-to-health-centre-in-j-k-s-kupwara-humanity-above-all-101798452145383.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "187c4d26e74f8580",
+      "title_en": "Former Amazon scientist reveals why AI images often get lighting, shadows and perspective wrong",
+      "summary_en": "Danielle Perszyk says AI performs well on tasks with clear answers but struggles to recreate the real world, resulting in noticeable flaws in images and videos.",
+      "title_zh": "前亚马逊科学家揭示了为什么人工智能图像经常出现光照、阴影和透视错误",
+      "summary_zh": "Danielle Perszyk 表示，人工智能在具有明确答案的任务上表现良好，但难以重建现实世界，导致图像和视频中出现明显的缺陷。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/former-amazon-scientist-reveals-why-ai-images-often-get-lighting-shadows-and-perspective-wrong-101798443209338.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "18a8e8d86f17ce59",
+      "title_en": "Bihar woman turns ₹15 lakh investment into ₹3.5 crore business by repurposing electronic waste",
+      "summary_en": "Bihar entrepreneur Ranjana Raj built a business with a ₹3.5 crore turnover by repurposing discarded electronics.",
+      "title_zh": "比哈尔邦妇女通过重新利用电子垃圾将 150 万卢比投资转化为 35 万卢比业务",
+      "summary_zh": "比哈尔邦企业家 Ranjana Raj 通过重新利用废弃电子产品建立了一家营业额达 3.5 亿卢比的企业。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/bihar-woman-turns-15-lakh-investment-into-3-5-crore-business-by-repurposing-electronic-waste-101798425003858.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "24d50c35725c7cac",
+      "title_en": "Two Indians among five residents honoured by Dubai Police for returning lost cash, gold jewellery",
+      "summary_en": "Dubai Police honoured five residents, including two Indians, for handing over lost cash and gold jewellery.",
+      "title_zh": "迪拜警方表彰五名居民中的两名印度人归还丢失的现金和黄金首饰",
+      "summary_zh": "迪拜警方向五名居民致敬，其中包括两名印度人，他们交出了丢失的现金和黄金首饰。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/two-indians-among-five-residents-honoured-by-dubai-police-for-returning-lost-cash-gold-jewellery-101798449745822.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "26dee014151bfc73",
+      "title_en": "San Francisco bakery gives samosa a croissant-like makeover, internet reacts: 'They gentrified my samosa'",
+      "summary_en": "A bakery in San Francisco is selling a samosa for $12, which features finely laminated layers resembling a croissant and a flower as garnish on top of it.",
+      "title_zh": "旧金山面包店给萨摩萨做了羊角面包般的改造，互联网反应：“他们让我的萨摩萨中产阶级化了”",
+      "summary_zh": "旧金山的一家面包店正在以 12 美元的价格出售萨摩萨三角饺，其特点是层压精美，类似于牛角面包，上面还有一朵花作为装饰。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/san-francisco-bakery-gives-samosa-a-croissant-like-makeover-internet-reacts-they-gentrified-my-samosa-101798461487743.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "3171e57cc5270f15",
+      "title_en": "Mathematician Terence Tao warns overreliance on AI could lead to ‘cognitive obesity’",
+      "summary_en": "Terence Tao shared his concerns about the growing dependence on AI for everyday problem-solving.",
+      "title_zh": "数学家陶哲轩警告过度依赖人工智能可能导致“认知肥胖”",
+      "summary_zh": "陶哲轩表达了他对日常问题解决日益依赖人工智能的担忧。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/mathematician-terence-tao-warns-overreliance-on-ai-could-lead-to-cognitive-obesity-101798443099524.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "47f5cfa29e3623bb",
+      "title_en": "Nikita Bier gets $39 tuition refund from University of Virginia after 19 years: 'It’s finally over boys'",
+      "summary_en": "Nikita Bier received a $39 refund from the University of Virginia, 19 years after paying for a summer language programme.",
+      "title_zh": "尼基塔·比尔 (Nikita Bier) 19年后从弗吉尼亚大学获得 39 美元学费退款：“孩子们，一切终于结束了”",
+      "summary_zh": "尼基塔·比尔 (Nikita Bier) 在支付夏季语言课程费用 19 年后，从弗吉尼亚大学收到了 39 美元的退款。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/us/nikita-bier-gets-39-tuition-refund-from-university-of-virginia-after-19-years-it-s-finally-over-boys-101798468987811.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "6d5cc57a0af424ba",
+      "title_en": "Mumbai man discovers Swiggy delivery rider is a BSc student working to fund his exams",
+      "summary_en": "A Swiggy rider in Mumbai is pursuing a BSc in Physics while making deliveries to support his upcoming exams.",
+      "title_zh": "孟买男子发现 Swiggy 送货员是一名理学学士学生，正在为他的考试提供资金",
+      "summary_zh": "孟买的一名 Swiggy 骑手正在攻读物理学学士学位，同时为即将到来的考试提供送货服务。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/mumbai-man-discovers-swiggy-delivery-rider-is-a-bsc-student-working-to-fund-his-exams-101798436306895.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "734154c1fe3f2bbe",
+      "title_en": "'I'm working through the holidays': Chennai VC questions start-up founders going offline during holidays, sparks debate",
+      "summary_en": "The VC shared that he had emailed a founder seeking information but received an out-of-office response stating that the founder was on annual leave.",
+      "title_zh": "“假期期间我都在工作”：钦奈风险投资公司质疑假期期间离线的初创公司创始人引发争论",
+      "summary_zh": "这位风险投资家表示，他曾向一位创始人发送电子邮件寻求信息，但收到了不在办公室的回复，称该创始人正在休年假。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/im-working-through-the-holidays-chennai-vc-questions-start-up-founders-going-offline-during-holidays-sparks-debate-101798452588798.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "92ae07c5f4cd1d3a",
+      "title_en": "IIT Kharagpur student Archisman Nandy, who scored 100 percentile in JEE Main, wins first prize at global maths challenge",
+      "summary_en": "IIT Kharagpur congratulated Archisman Nandy on his outstanding performance at the International Youth Math Challenge 2026.",
+      "title_zh": "IIT Kharagpur 学生 Archisman Nandy 在 JEE Main 中获得 100 分，获得全球数学挑战赛一等奖",
+      "summary_zh": "IIT Kharagpur 祝贺 Archisman Nandy 在 2026 年国际青少年数学挑战赛中的出色表现。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/iit-kharagpur-student-archisman-nandy-who-scored-100-percentile-in-jee-main-wins-first-prize-at-global-maths-challenge-101798428930008.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
       "id": "9c63693cb2a0ded0",
       "title_en": "Indian-origin CEO pleads guilty to $5.6 million H-1B visa fraud, money laundering and Covid loan fraud",
       "summary_en": "The CEO admitted to directing a scheme in which dozens of fraudulent H-1B visa applications were filed through her San Jose-based company between 2011 and 2017.",
@@ -9,6 +119,76 @@
       "summary_zh": "这位首席执行官承认在 2011 年至 2017 年间策划了一项计划，通过她位于圣何塞的公司提交了数十份欺诈性 H-1B 签证申请。",
       "translation_status": "fallback",
       "url": "https://www.hindustantimes.com/trending/us/indianorigin-ceo-pleads-guilty-to-5-6-million-h-1b-visa-fraud-money-laundering-and-covid-loan-fraud-101798388092256.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "a26bf9aacfccce35",
+      "title_en": "Nikhil Kamath predicts shoppers may ditch e-commerce giants for ‘independent brands with personality’",
+      "summary_en": "Nikhil Kamath has predicted that large online marketplaces could soon be replaced by customers ordering directly from small independent brands.",
+      "title_zh": "尼基尔·卡马斯 (Nikhil Kamath) 预测购物者可能会抛弃电子商务巨头，转而选择“有个性的独立品牌”",
+      "summary_zh": "尼基尔·卡马斯 (Nikhil Kamath) 预测，大型在线市场可能很快就会被直接从小型独立品牌订购的客户所取代。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/nikhil-kamath-predicts-shoppers-may-ditch-e-commerce-giants-for-independent-brands-with-personality-101798442879297.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "a270e66ab3649950",
+      "title_en": "Delhi LG Taranjit Singh Sandhu enjoys Benne Dosa, praises city's food culture",
+      "summary_en": "From Benne Dosa to conversations with youngsters, Delhi LG Taranjit Singh Sandhu shared moments from his evening in Greater Kailash-II.",
+      "title_zh": "德里 LG Taranjit Singh Sandhu 喜欢 Benne Dosa，赞扬城市的饮食文化",
+      "summary_zh": "从 Benne Dosa 到与年轻人的对话，德里 LG Taranjit Singh Sandhu 分享了他在大冈仁波齐二号当晚的精彩瞬间。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/delhi-lg-taranjit-singh-sandhu-enjoys-benne-dosa-praises-citys-food-culture-101798440105066.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "a3ceed2b8f4ecc04",
+      "title_en": "Kiran Mazumdar-Shaw remembers Ratan Tata on his 89th birth anniversary, reflects on late industrialist's business philosophy",
+      "summary_en": "Kiran Mazumdar-Shaw paid tribute to Ratan Tata, sharing his message that true business success lies in the lives one touches.",
+      "title_zh": "基兰·马宗达·肖 (Kiran Mazumdar-Shaw) 纪念拉坦·塔塔 (Ratan Tata) 89 岁生日，反思已故实业家的经营理念",
+      "summary_zh": "基兰·马宗达·肖 (Kiran Mazumdar-Shaw) 向拉坦·塔塔 (Ratan Tata) 致敬，并分享了他的信息：真正的商业成功在于触手可及的生活。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/kiran-mazumdar-shaw-remembers-ratan-tata-on-his-89th-birth-anniversary-reflects-on-late-industrialists-business-philosophy-101798458008096.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "c372aa79180afd72",
+      "title_en": "‘She would buy gold, put money in FDs’: Ankur Warikoo says wife Ruchi's investments helped them through tough times",
+      "summary_en": "In a LinkedIn post, Ankur Warikoo shared how Ruchi's investments came to their rescue when he had wealth on paper but little cash at hand.",
+      "title_zh": "“她会购买黄金，把钱存入 FD”：Ankur Warikoo 表示，妻子 Ruchi 的投资帮助他们度过了艰难时期",
+      "summary_zh": "Ankur Warikoo 在 LinkedIn 的一篇帖子中分享了当 Ruchi 拥有纸面财富但手头现金很少时，他的投资如何拯救了他们。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/she-would-buy-gold-put-money-in-fds-ankur-warikoo-says-wife-ruchis-investments-helped-them-through-tough-times-101798462832958.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "d120b0a824ad8701",
+      "title_en": "Pope Leo XIV gets a new companion in the Vatican, a Chow Chow puppy named Max: report",
+      "summary_en": "Pope Leo XIV has a new companion in the Vatican — a puppy named Max.",
+      "title_zh": "教皇利奥十四世在梵蒂冈有了一位新伴侣，一只名叫马克斯的松狮犬：报告",
+      "summary_zh": "教皇利奥十四世在梵蒂冈有了一位新伴侣——一只名叫马克斯的小狗。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/pope-leo-xiv-gets-a-new-companion-in-the-vatican-a-chow-chow-puppy-named-max-report-101798427672443.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "d8892fd30e1e1c67",
+      "title_en": "Kashmir tour operator shows Sonamarg hotel amid heavy snowfall: ‘All routes out are blocked’",
+      "summary_en": "A video from Sonamarg shows snow covering a hotel’s ground floor and blocking its exits.",
+      "title_zh": "克什米尔旅行社在大雪中展示索纳玛格酒店：“所有出去的路线都被封锁了”",
+      "summary_zh": "Sonamarg 的一段视频显示，积雪覆盖了一家酒店的底层并堵塞了出口。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/kashmir-tour-operator-shows-sonamarg-hotel-amid-heavy-snowfall-all-routes-out-are-blocked-101798450392006.html",
+      "source": "Hindustan Times Trending"
+    },
+    {
+      "id": "dbc5100f3ff0b397",
+      "title_en": "NYC influencer starts eating eggs, seafood again after 10 years, PETA criticises veganism U-turn",
+      "summary_en": "After a decade of eating vegan, New York-based food creator Jeeca Uy says she has begun eating eggs, dairy and seafood.",
+      "title_zh": "纽约网红时隔十年再次开始吃鸡蛋海鲜，善待动物组织批评素食主义大转变",
+      "summary_zh": "纽约食品创造者杰卡·黄 (Jeeca Uy) 吃纯素十年后，她说她已经开始吃鸡蛋、奶制品和海鲜。",
+      "translation_status": "fallback",
+      "url": "https://www.hindustantimes.com/trending/nyc-influencer-starts-eating-eggs-seafood-again-after-10-years-peta-criticises-veganism-uturn-101798449359769.html",
       "source": "Hindustan Times Trending"
     },
     {
@@ -22,6 +202,346 @@
       "source": "Hindustan Times Trending"
     },
     {
+      "id": "02804eba51c3916f",
+      "title_en": "Kashmir tour operator shows hotel ground floor blocked by snow in Sonamarg",
+      "summary_en": "Continuous snowfall and avalanches have buried roads, vehicles and hotel exits across Kashmir's Sonamarg. A video of the landscape has garnered over 14 million views.",
+      "title_zh": "克什米尔旅行社显示索纳玛格酒店底层被雪封锁",
+      "summary_zh": "持续的降雪和雪崩掩埋了克什米尔索纳玛格地区的道路、车辆和酒店出口。一段风景视频的观看次数已超过 1400 万次。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/kashmir-tour-operator-shows-hotel-ground-floor-swallowed-by-snow-in-sonamarg-3069946-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "0804521f44c0d080",
+      "title_en": "Woman claims Rapido driver locked doors, tried to take wrong route. Company reacts",
+      "summary_en": "A ride home in Noida left a woman shaken after her Rapido driver locked the vehicle's doors and drove away from the main road. The company has responded to the LinkedIn post.",
+      "title_zh": "女子声称 Rapido 司机锁了车门，试图走错路线。公司反应",
+      "summary_zh": "一名妇女在诺伊达回家时，她的Rapido司机锁上车门并驶离主干道，她感到很震惊。该公司已对 LinkedIn 帖子做出回应。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/noida-woman-claims-rapido-driver-locked-doors-tried-to-take-wrong-route-company-reacts-3070088-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "4f4e998b481e21af",
+      "title_en": "Slaps fly, collars grabbed as parents fight at sports day in Delhi. Video goes viral",
+      "summary_en": "A video of parents slapping and grabbing collars during a school sports day at Delhi's Jawaharlal Nehru Stadium has gone viral on social media.",
+      "title_zh": "在德里的运动会上，父母打架，掌声四起，衣领被抓住。视频疯传",
+      "summary_zh": "在德里贾瓦哈拉尔尼赫鲁体育场举行的学校运动会上，一段家长拍打掌声和抓住衣领的视频在社交媒体上疯传。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/slaps-fly-collars-grabbed-as-parents-fight-at-sports-day-in-delhi-video-goes-viral-3070268-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "6ad1bc7f22e192dd",
+      "title_en": "Bengaluru man spots cat being 'chauffeured' in RC truck, shares adorable video",
+      "summary_en": "Shubham Pandey filmed a cat riding in an RC truck at Cubbon Park. The viral clip revealed the feline is already a familiar sight among visitors.",
+      "title_zh": "班加罗尔男子发现猫被遥控卡车“驾驶”，并分享了可爱的视频",
+      "summary_zh": "Shubham Pandey 在 Cubbon 公园拍摄了一只猫乘坐遥控卡车的镜头。这段病毒视频显示，这只猫科动物已经成为游客们熟悉的景象。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/bengaluru-man-spots-cat-being-chauffeured-in-rc-truck-at-cubbon-park-shares-adorable-video-3069848-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "73c5822309fe1b48",
+      "title_en": "Rajasthan boy saves 5 children from drowning but loses sister, gets bravery award",
+      "summary_en": "President Droupadi Murmu honoured Saurabh Kushwaha for rescuing five children from the Parvati River. The recognition follows a tragedy in which three children, including his sister, died.",
+      "title_zh": "拉贾斯坦邦男孩救了5名溺水儿童，但失去了妹妹，获得勇敢奖",
+      "summary_zh": "德鲁帕迪·穆尔穆总统对 Saurabh Kushwaha 从帕尔瓦蒂河中救出五名儿童表示敬意。这一认可是在一场悲剧发生后发生的，其中包括他的妹妹在内的三个孩子死亡。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/rajasthan-boy-saves-5-children-from-drowning-but-loses-sister-gets-bravery-award-president-droupadi-murmu-3069825-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "7ffed0bd183f6e0d",
+      "title_en": "Kashmir bride walks in snow as women dance to traditional songs, groom follows",
+      "summary_en": "A Kashmiri couple braved two to three feet of snow to celebrate their wedding in Pahalgam, with videos of the festivities going viral.",
+      "title_zh": "克什米尔新娘在雪中行走，妇女们随着传统歌曲起舞，新郎紧随其后",
+      "summary_zh": "一对克什米尔夫妇冒着两到三英尺的积雪在帕哈加姆庆祝他们的婚礼，庆祝活动的视频在网上疯传。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/kashmir-bride-braves-knee-deep-snow-as-women-dance-to-traditional-songs-groom-follows-3070363-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "874568c7b4556e96",
+      "title_en": "Woman claims she found chicken in veg thali on Delhi-Katra train, Railways reacts",
+      "summary_en": "A woman alleged that her vegetarian meal aboard the Shri Shakti Express contained chicken pieces. Northern Railway's Jammu Division asked IRCTC to investigate after her video went viral.",
+      "title_zh": "女子声称在德里-卡特拉火车上的蔬菜塔利中发现鸡肉，铁路部门做出反应",
+      "summary_zh": "一名妇女声称，她在 Shri Shakti Express 上的素食餐中含有鸡肉块。在她的视频疯传后，北方铁路查谟分局要求 IRCTC 进行调查。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/woman-claims-she-found-chicken-in-veg-thali-on-delhi-katra-train-vaishno-devi-railways-reacts-3070118-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "c5a92e2b41689297",
+      "title_en": "Anand Mahindra shares inspiring story of woman who learnt to drive a Thar at 67",
+      "summary_en": "Anand Mahindra shared the story of a 67-year-old woman who learnt to drive a Mahindra Thar despite being mocked, praising her determination to pursue her passion.",
+      "title_zh": "Anand Mahindra 分享了一位 67 岁女性学会驾驶 Thar 的励志故事",
+      "summary_zh": "阿南德·马恒达 (Anand Mahindra) 分享了一位 67 岁女性的故事，她在受到嘲笑的情况下学会了驾驶马恒达塔尔 (Mahindra Thar)，并赞扬了她追求自己的激情的决心。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/anand-mahindra-shares-inspiring-story-of-woman-who-learnt-to-drive-a-thar-at-67-3070125-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "e8a26733138c69bd",
+      "title_en": "Gujarat man tries to scare resting lion with stick, forest officials investigate",
+      "summary_en": "A man was filmed approaching a resting Asiatic lion with a stick in Gujarat's Amreli district. The viral footage sparked outrage and prompted the Jafrabad Forest Department to investigate.",
+      "title_zh": "古吉拉特邦男子试图用棍子吓唬休息的狮子，森林官员正在调查",
+      "summary_zh": "在古吉拉特邦的阿姆雷利区，一名男子被拍到拿着棍子接近一头休息的亚洲狮。这段疯传的视频引发了愤怒，并促使贾夫拉巴德林业部门展开调查。",
+      "translation_status": "fallback",
+      "url": "https://www.indiatoday.in/trending-news/story/gujarat-man-tries-to-scare-resting-lion-with-stick-forest-officials-investigate-3069802-2026-12-28",
+      "source": "India Today Trending"
+    },
+    {
+      "id": "2a108105a5ce6d10",
+      "title_en": "From Rs 15 Lakh To Rs 3.5 Crore: Bihar Woman's Startup Success Story Wins PM Modi's Praise",
+      "summary_en": "She noted that her company's initiative is to reduce e-waste through refurbishing, not through recycling.",
+      "title_zh": "从 150 万卢比到 3.5 亿卢比：比哈尔邦女性的创业成功故事赢得莫迪总理的赞扬",
+      "summary_zh": "她指出，她的公司的举措是通过翻新而不是回收来减少电子垃圾。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/from-rs-15-lakh-to-rs-3-5-crore-bihar-womans-startup-success-story-wins-pm-modis-praise-12520669",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "2ecafa7230c51aaf",
+      "title_en": "Swiggy Rider Balances Physics Degree With Deliveries, Earns Praise Online",
+      "summary_en": "The delivery rider revealed that he plans to head back to his village after next month's exams.",
+      "title_zh": "Swiggy Rider 平衡物理学位与交付，在网上赢得赞誉",
+      "summary_zh": "送货骑手透露，他计划在下个月的考试后返回家乡。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/swiggy-rider-balances-physics-degree-with-deliveries-earns-praise-online-12520899",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "551f7cb16ddd907c",
+      "title_en": "Woman Surprises Father With Unexpected Visit, His Reaction Melts Hearts Online",
+      "summary_en": "He is taken by surprise on seeing her, as he was not expecting her visit.",
+      "title_zh": "女子意外造访，父亲大吃一惊，父亲反应暖心网友",
+      "summary_zh": "看到她，他感到很惊讶，因为他没想到她会来。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/woman-surprises-father-with-unexpected-visit-his-reaction-melts-hearts-online-12522489",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "7767fb46b54c3923",
+      "title_en": "Bengaluru Couple Spends Rs 8 Lakh On Finland Trip, Reveals Where Every Rupee Went",
+      "summary_en": "The couple revealed that they went in February, which is peak winter, so prices were higher than usual.",
+      "title_zh": "班加罗尔夫妇在芬兰旅行花费 80 万卢比，揭示了每一卢比都去了哪里",
+      "summary_zh": "夫妇俩透露，他们去的时候是2月份，正值冬季高峰，所以价格比平时要高。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/bengaluru-couple-spends-rs-8-lakh-on-finland-trip-reveals-where-every-rupee-went-12521156",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "c4942c7f9927255f",
+      "title_en": "Punches, Shoves And Perfect Music Sync: Parents' Fight At Delhi School Sports Day Goes Viral",
+      "summary_en": "The background music playing during the event appears to sync perfectly with the punches and shoves, making the clip even more dramatic and amusing.",
+      "title_zh": "拳击、推搡和完美的音乐同步：德里学校运动会家长们的打斗场面火爆",
+      "summary_zh": "活动期间播放的背景音乐似乎与拳打脚踢完美同步，使剪辑更加戏剧化和有趣。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/viral-video-punches-shoves-and-perfect-music-sync-parents-fight-at-delhi-school-sports-day-event-12521055",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "ce73a756904ad00c",
+      "title_en": "Indian Man In Norway Shares His 'Funniest' Parenting Culture Shock, Sparks Debate",
+      "summary_en": "The user joked about how schools there handle cold weather compared to what most Indian parents are used to.",
+      "title_zh": "挪威的印度男子分享他“最有趣”的育儿文化冲击，引发争论",
+      "summary_zh": "该用户开玩笑说，与大多数印度家长所习惯的相比，那里的学校如何应对寒冷的天气。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/indian-man-in-norway-shares-his-funniest-parenting-culture-shock-sparks-debate-12520420",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "d17b40dd92f9e35a",
+      "title_en": "Anand Mahindra Praises Woman Who Learnt To Drive At 67, Defying Age Stereotypes",
+      "summary_en": "Anand Mahindra mentioned that he was delighted by her choice of vehicle, referring to the Mahindra Thar she was driving.",
+      "title_zh": "阿南德·马辛德拉 (Anand Mahindra) 赞扬 67 岁学会开车的女性，打破了年龄成见",
+      "summary_zh": "阿南德·马恒达 (Anand Mahindra) 提到他对她选择的车辆感到很高兴，指的是她驾驶的马恒达塔尔 (Mahindra Thar)。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/anand-mahindra-praises-woman-who-learnt-to-drive-at-67-defying-age-stereotypes-12522339",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "dd8241c43a82c032",
+      "title_en": "Zerodha Founder Nithin Kamath Says He May Never Visit Phuket Again, Explains Why",
+      "summary_en": "Kamath also admitted that he was aware of the contradiction in his views, as he too was part of the same problem he was discussing.",
+      "title_zh": "Zerodha 创始人 Nithin Kamath 表示他可能再也不会访问普吉岛并解释原因",
+      "summary_zh": "卡马斯还承认，他意识到自己的观点存在矛盾，因为他也是他正在讨论的同一问题的一部分。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/zerodha-founder-nithin-kamath-says-he-may-never-visit-phuket-again-explains-why-12522720",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "e6ff6c41f3bc7ae2",
+      "title_en": "CISF Finds Bag With Rs 1.3 Lakh Cash At Delhi Metro Station, Returns It To Owner",
+      "summary_en": "The CISF personnel showed alertness and ensured that the unattended bag was safely kept before taking steps to identify its owner.",
+      "title_zh": "CISF 在德里地铁站发现装有 13 万卢比现金的袋子，并将其归还失主",
+      "summary_zh": "CISF工作人员表现出警惕性，确保无人看管的行李被安全保管，然后才采取措施识别其主人。",
+      "translation_status": "fallback",
+      "url": "https://www.ndtv.com/offbeat/cisf-finds-bag-with-rs-1-3-lakh-cash-at-delhi-metro-station-returns-it-to-owner-12523085",
+      "source": "NDTV Offbeat"
+    },
+    {
+      "id": "0145c1aca956d525",
+      "title_en": "'Best Christmas Gift Ever': Missing Dog Found 80 Km Away Reunites With Family After 9 Months",
+      "summary_en": "Beaux, a missing dog from Louisiana, reunited with his family on Christmas Eve after nine months, thanks to a microchip scanned by the Companion Animal Alliance",
+      "title_zh": "“有史以来最好的圣诞礼物”：80 公里外失踪的狗在 9 个月后与家人团聚",
+      "summary_zh": "路易斯安那州失踪的小狗 Beaux 在伴侣动物联盟扫描的微芯片的帮助下，在九个月后的圣诞节前夕与家人团聚。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/best-christmas-gift-ever-missing-dog-found-80-km-away-reunites-with-family-after-9-months-ws-lt-10485559.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "3b2c26139a3129a3",
+      "title_en": "Small Shop Owner Buys One Acre Of Farmland For ₹20 Lakh, Internet Compares It With Costly City Flats",
+      "summary_en": "An electrical repair shop owner bought an acre of farmland for 20 lakh rupees without a loan, sparking social media discussions on contrasting urban flat prices.",
+      "title_zh": "小商店老板花 200 万卢比购买一英亩农田，互联网将其与昂贵的城市公寓进行比较",
+      "summary_zh": "一位电器维修店老板在没有贷款的情况下以 200 万卢比的价格购买了一英亩农田，引发了社交媒体对城市公寓价格对比的讨论。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/small-shop-owner-buys-one-acre-of-farmland-for-20-lakh-internet-compares-it-with-costly-city-flats-ws-l-10485769.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "41ada6290c980ac0",
+      "title_en": "‘Scared To Death’: Noida Woman Questions Safety After Rapido Driver Locked Doors, Tried To Divert Ride; Com",
+      "summary_en": "The woman shared that her ordeal began when two men on a scooty started circling the vehicle she was on and exchanged rather unsettling smiles with the driver on their way",
+      "title_zh": "“吓死了”：诺伊达女子在 Rapido 司机锁上车门并试图转移乘车后质疑安全；康姆",
+      "summary_zh": "这名女子表示，当两名骑着滑板车的男子开始围着她乘坐的车辆转圈，并在途中与司机交换了相当令人不安的微笑时，她的痛苦就开始了。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/scared-to-death-noida-woman-questions-safety-after-rapido-driver-locked-doors-tried-to-divert-ride-company-responds-ws-l-10485656.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "48da771b7ab888d6",
+      "title_en": "Olive Ridley Turtle Travels Over 7,000 Km Across Bay Of Bengal, Returns To Odisha Coast; IAS Officer Shares",
+      "summary_en": "Satellite tracking revealed an Olive Ridley sea turtle travelled over 7,000 km across the Bay of Bengal before returning to the Odisha coast, aiding marine conservation research.",
+      "title_zh": "橄榄蠵龟穿越孟加拉湾 7000 多公里返回奥里萨邦海岸； IAS 高级职员股份",
+      "summary_zh": "卫星追踪显示，一只橄榄蠵龟穿越孟加拉湾，航行了 7,000 多公里，然后返回奥里萨邦海岸，协助海洋保护研究。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/olive-ridley-turtle-travels-over-7000-km-across-bay-of-bengal-returns-to-odisha-coast-ias-officer-shares-details-ws-lt-10485505.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "5567ba26dfcbfbbe",
+      "title_en": "Pope Leo XIV Gets A New Companion At Vatican; Meet Max, The Fluffy Chow Chow Puppy: Report",
+      "summary_en": "Pope Leo XIV reportedly has a new furry companion at the Vatican. Meet Max, a white Chow Chow gifted by Catholics in Peru, who has already won hearts there",
+      "title_zh": "教皇利奥十四世在梵蒂冈有了一位新同伴；来认识一下毛茸茸的松狮犬麦克斯：报告",
+      "summary_zh": "据报道，教皇利奥十四世在梵蒂冈有了一个新的毛茸茸的同伴。认识一下麦克斯，一只秘鲁天主教徒赠送的白色松狮犬，它已经赢得了当地民众的喜爱",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/pope-leo-xiv-welcomes-a-new-companion-at-vatican-a-chow-chow-puppy-meet-max-report-ws-l-10485847.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "5e4557dd3150d930",
+      "title_en": "Woman Slams Bengaluru’s Airport Connectivity, Says Her Cab Took Longer Than Flight From Mumbai",
+      "summary_en": "The woman shared that she got to know that her destination from the Bengaluru airport was around 36 km and she decided to take a cab, which was for Rs 1,900",
+      "title_zh": "一名女子猛烈抨击班加罗尔机场的连通性，称她的出租车比从孟买起飞的航班花费的时间还要长",
+      "summary_zh": "该女士表示，她得知目的地距班加罗尔机场约 36 公里，因此决定乘坐出租车，费用为 1,900 卢比",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/woman-slams-bengalurus-airport-connectivity-says-her-cab-took-longer-than-flight-from-mumbai-ws-lt-10486520.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "69dda6bc9307a864",
+      "title_en": "VC Criticises Startup Founder For Going Offline During Holidays; Leaves Internet Divided: ‘Taking A Break I",
+      "summary_en": "The VC shared that he had emailed a founder seeking information but received an automated response stating that the founder was on annual leave from December 23 to January 4",
+      "title_zh": "风险投资公司批评初创公司创始人在假期期间离线；互联网分裂：“休息一下吧”",
+      "summary_zh": "这位风险投资家表示，他曾向一位创始人发送电子邮件寻求信息，但收到自动回复，称该创始人从 12 月 23 日到 1 月 4 日休年假",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/vc-criticises-startup-founder-for-going-offline-during-holidays-leaves-internet-divided-taking-a-break-is-important-ws-lt-10485741.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "74433bfd2127bcac",
+      "title_en": "Woman Blames Virat Kohli For Kabini Safari Chaos, Internet Hits Back: ‘Celebrities Are Not Public Zoo Exhib",
+      "summary_en": "While one social media user argued that Kohli should have been more understanding towards fans, others pointed out that celebrities and their families are entitled to privacy",
+      "title_zh": "女子将卡比尼野生动物园的混乱归咎于维拉特·科利，互联网反击：“名人不是公共动物园”",
+      "summary_zh": "虽然一位社交媒体用户认为科利应该更加理解粉丝，但其他人则指出名人及其家人有权享有隐私",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/woman-blames-virat-kohli-for-kabini-safari-chaos-internet-hits-back-celebrities-are-not-public-zoo-exhibits-ws-l-10485905.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "84b2f678390f474f",
+      "title_en": "Man Calls Out Group For Singing With Mic On Vande Bharat, Says ‘Who Gave You The Right To Turn A Train Into",
+      "summary_en": "The man shared that a passenger was using a microphone and speaker while singing song with a group and disturbing fellow travellers and ruining the peace inside the coach",
+      "title_zh": "男子喊话乐队在 Vande Bharat 上用麦克风唱歌，说“谁给了你把火车变成火车的权利”",
+      "summary_zh": "该男子表示，一名乘客在与一群人一起唱歌时使用麦克风和扬声器，打扰了其他旅客，破坏了车厢内的安宁。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/man-calls-out-group-for-singing-with-mic-on-vande-bharat-says-who-gave-you-the-right-to-turn-a-train-into-a-party-ws-lt-10486545.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "8e78b4ec078b9aa3",
+      "title_en": "Heavy Snowfall Leaves Sonamarg Hotel Surrounded By Walls Of Snow, Cuts Off Access To Road | Watch | Viral News",
+      "summary_en": "A tour operator showed around the property, whose ground floor was entirely covered by snow, and captured the huge mounds of snow that had engulfed the pathways",
+      "title_zh": "大雪使索纳玛格酒店被雪墙包围，道路交通中断观看 |病毒式新闻",
+      "summary_zh": "一名旅游经营者参观了该建筑，其底层完全被雪覆盖，并捕捉到了吞没小路的巨大雪堆。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/heavy-snowfall-leaves-sonamarg-hotel-surrounded-by-walls-of-snow-cuts-off-access-to-road-watch-ws-lt-10486514.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "8e79d506a35261c5",
+      "title_en": "Woman Breaks Down After TTE Slaps Her On Moving Train; Video Sparks Backlash: ‘His Way Is Totally Intolerab",
+      "summary_en": "She was seen speaking to the railway official while appearing to hold some garbage and after a few seconds, he struck her with full force across the face, which left her teary-eyed",
+      "title_zh": "女子在行驶的火车上被 TTE 掌掴后精神崩溃；视频引发强烈反对：“他的方式完全无法容忍”",
+      "summary_zh": "有人看到她拿着一些垃圾与铁路官员交谈，几秒钟后，铁路官员用力打了她的脸，导致她泪流满面。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/woman-breaks-down-after-tte-slaps-her-on-moving-train-video-sparks-backlash-his-way-is-totally-intolerable-ws-lt-10486036.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "95958846657a62b2",
+      "title_en": "BHU Flower Exhibition Turns Chaotic As Visitors Break Barriers, Take Away Flowers; Spark Outrage: ‘So Embar",
+      "summary_en": "As soon as the three-day event concluded, a large group of people rushed towards the floral installations, with some seen plucking flowers and snatching them from one another",
+      "title_zh": "BHU花卉展变得混乱，游客打破障碍，拿走鲜花；引发愤怒：“所以禁止”",
+      "summary_zh": "为期三天的活动一结束，一大群人就冲向花卉装置，有人摘花并互相抢夺。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/bhu-flower-exhibition-turns-chaotic-as-visitors-break-barriers-take-away-flowers-spark-outrage-so-embarrassing-ws-lt-10486180.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "a9d43d02988a162d",
+      "title_en": "Nikhil Kamath Questions Product Authenticity On E-Commerce Sites, Says ‘Time To Bet On Local Again’; Divide",
+      "summary_en": "He argued that platforms offering products across multiple categories but lacking a distinct identity could find it increasingly difficult to retain consumers in the near future",
+      "title_zh": "尼基尔·卡马斯 (Nikhil Kamath) 对电子商务网站上的产品真实性提出质疑，表示“是时候再次押注本地产品了”；划分",
+      "summary_zh": "他认为，提供跨类别产品但缺乏独特身份的平台可能会发现在不久的将来越来越难以留住消费者",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/nikhil-kamath-questions-product-authenticity-on-e-commerce-sites-says-time-to-bet-on-local-again-divides-internet-ws-l-10486360.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "d4d103cdf5169482",
+      "title_en": "Viral Video: Cab Driver Records 3 Cars Blocking Entire Dwarka Expressway Tunnel, Delhi Police Responds",
+      "summary_en": "Delhi Traffic Police took note after a viral video showed three cars blocking all lanes inside the Airport Tunnel on the Dwarka Expressway for dangerous stunts.",
+      "title_zh": "病毒视频：出租车司机记录 3 辆车堵塞整个 Dwarka 高速公路隧道，德里警方回应",
+      "summary_zh": "一段广为流传的视频显示，三辆汽车堵塞了德瓦卡高速公路机场隧道内的所有车道，进行危险的特技表演，德里交警注意到了这一点。",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/viral-video-cab-driver-records-3-cars-blocking-entire-dwarka-expressway-tunnel-delhi-police-responds-ws-lt-10485504.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "e2492c1cc035e658",
+      "title_en": "Engineering Graduate, Who’s Jobless Since 2023, Seeks Help, Says Family Duties Derailed Career: ‘I’ve Hit R",
+      "summary_en": "The engineering graduate shared that she has struggled to make a career in tech sector since she graduated in 2023 and took up a non-tech role only to lose that job",
+      "title_zh": "自 2023 年以来一直失业的工程专业毕业生寻求帮助，称家庭责任使职业脱轨：“我已经陷入困境”",
+      "summary_zh": "这位工程专业毕业生表示，自 2023 年毕业以来，她一直在努力在科技行业谋求职业生涯，并担任了非技术职位，结果丢掉了那份工作",
+      "translation_status": "fallback",
+      "url": "https://www.news18.com/viral/engineering-graduate-whos-jobless-since-2023-seeks-help-says-family-duties-derailed-career-ive-hit-rock-bottom-ws-lt-10485661.html",
+      "source": "News18 Viral"
+    },
+    {
+      "id": "317c3d53ae696625",
+      "title_en": "Bangladesh Border Tensions: 5 Explosions Reported Near Benapole Checkpost In 10 Minutes; BSF Tightens Security",
+      "summary_en": "According to reports, the explosions occurred near a checkpoint close to the India-Bangladesh border in Benapole, Bangladesh, within a span of just 10 minutes. The blasts took place between 6:10 am and 6:20 am Indian Standard Time (IST) on Monday.",
+      "title_zh": "孟加拉国边境紧张局势：贝纳波勒检查站附近10分钟内发生5起爆炸； BSF 加强安全",
+      "summary_zh": "据报道，爆炸发生在孟加拉国贝纳波勒靠近印孟边境的一个检查站附近，爆炸发生时间仅有10分钟。爆炸发生在印度标准时间 (IST) 周一上午 6:10 至 6:20 之间。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/global-news/bangladesh-border-tensions-5-explosions-rock-benapole-in-10-minutes-bsf-tightens-security-at-petrapole-2026-12-28-144235",
+      "source": "Republic World Viral"
+    },
+    {
       "id": "334f6a797ffb7833",
       "title_en": "Co-Pilot Attacked Him Mid-Air, He Saved 172 Lives: Gujarat Honours Captain Smit Machhar With ₹25 Lakh",
       "summary_en": "Gujarat has honoured Captain Smit Machhar with the Vishisht Gujarat Garima Samman and a ₹25 lakh cash award for his extraordinary bravery in foiling a hijack attempt and saving passengers after being attacked by his co-pilot during a Dubai-Tel Aviv flight.",
@@ -29,6 +549,36 @@
       "summary_zh": "古吉拉特邦向 Smit Machhar 机长授予 Vishisht Gujarat Garima Samman 勋章和 250 万卢比现金奖励，以表彰他在迪拜-特拉维夫航班上遭到副驾驶袭击后，挫败劫机企图并拯救乘客的非凡勇气。",
       "translation_status": "fallback",
       "url": "https://www.republicworld.com/global-news/co-pilot-attacked-him-mid-air-he-saved-172-lives-gujarat-honours-captain-smit-machhar-with-25-lakh-2026-12-27-144217",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "357484b54da4d579",
+      "title_en": "Ahead of the Curve: How Indian Defence Entrepreneurs Are Building Bridges with Europe",
+      "summary_en": "Prime Minister Narendra Modi’s Czech Republic engagement highlights opportunities for India’s defence manufacturing sector, private investment and international industrial partnerships as the country advances its Atmanirbhar Bharat and Viksit Bharat 2047 vision.",
+      "title_zh": "引领潮流：印度国防企业家如何与欧洲架起桥梁",
+      "summary_zh": "随着印度推进 Atmanirbhar Bharat 和 Viksit Bharat 2047 愿景，总理纳伦德拉·莫迪与捷克共和国的接触凸显了印度国防制造业、私人投资和国际工业伙伴关系的机遇。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/info/ahead-of-the-curve-how-indian-defence-entrepreneurs-are-building-bridges-with-europe-2026-12-28-144266",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "4d520096fa178049",
+      "title_en": "Bulldozer Action Against Awami League Office After Hasina's Failed Bangladesh Return; What Happened?",
+      "summary_en": "An NCP activist-led group demolished the Awami League&#39;s central office in Dhaka as Sheikh Hasina returned to India after her failed Bangladesh entry bid, with a Tarique Rahman aide warning she would never return.",
+      "title_zh": "哈西娜未能重返孟加拉国后，人民联盟办公室遭到推土机行动；发生了什么？",
+      "summary_zh": "谢赫·哈西娜在孟加拉国竞选失败后返回印度，由NCP活动人士领导的团体拆除了人民联盟在达卡的中央办公室，塔里克·拉赫曼的助手警告她永远不会回来。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/global-news/bulldozer-action-against-awami-league-office-after-hasina-s-failed-bangladesh-return-what-happened-2026-12-28-144268",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "5352ac336e5c52b7",
+      "title_en": "'Deeply Concerning': India Reacts To Trump's Military Strike On Cuba, Urges Return To Diplomacy",
+      "summary_en": "India has expressed concern over the US military strike on Havana port in Cuba, urging restraint and dialogue as Trump claims the operation destroyed Cuba&#39;s weapons programme.",
+      "title_zh": "“深切关注”：印度对特朗普对古巴的军事打击做出反应，敦促回归外交",
+      "summary_zh": "印度对美国对古巴哈瓦那港的军事打击表示担忧，敦促印度保持克制和对话，因为特朗普声称这次行动摧毁了古巴的武器计划。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/global-news/deeply-concerning-india-reacts-to-trump-s-military-strike-on-cuba-urges-return-to-diplomacy-2026-12-28-144269",
       "source": "Republic World Viral"
     },
     {
@@ -42,6 +592,116 @@
       "source": "Republic World Viral"
     },
     {
+      "id": "6004c76ea4279005",
+      "title_en": "How Changing Food Preferences Are Reshaping India’s Retail and FMCG Landscape",
+      "summary_en": "FIFI&#39;s Amit Lohani explains how changing food habits, premium products, imported brands and FTAs are reshaping India&#39;s food import industry.",
+      "title_zh": "不断变化的食品偏好如何重塑印度的零售和快速消费品格局",
+      "summary_zh": "FIFI 的 Amit Lohani 解释了不断变化的饮食习惯、优质产品、进口品牌和自由贸易协定如何重塑印度食品进口行业。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/info/how-changing-food-preferences-are-reshaping-indias-retail-and-fmcg-landscape-2026-12-28-144265",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "7e081e238963e469",
+      "title_en": "India Strongly Condemns Chad Terror Attack That Killed Over 250, Stands In Solidarity With N'Djamena",
+      "summary_en": "India has condemned the deadly terrorist attack in Chad that reportedly killed over 250 people, including 56 government soldiers, during clashes involving Boko Haram militants.",
+      "title_zh": "印度强烈谴责乍得造成250多人死亡的恐怖袭击，声援恩贾梅纳",
+      "summary_zh": "印度谴责乍得发生的致命恐怖袭击，据报道，在博科圣地武装分子的冲突中，该袭击造成 250 多人死亡，其中包括 56 名政府士兵。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/global-news/india-strongly-condemns-chad-terror-attack-that-killed-over-250-stands-in-solidarity-with-n-djamena-2026-12-28-144273",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "8d9cb05cbc08d30b",
+      "title_en": "Sabyasachi Chakraborty Is ‘Absolutely Fine,’ Sons Rubbish Illness Rumours And Slam Leaked Call",
+      "summary_en": "Sabyasachi Chakraborty&#39;s sons Gaurav and Arjun shared a joint statement on Instagram clarifying that their father is fine and is merely down with a common cold.",
+      "title_zh": "萨比亚萨奇·查克拉博蒂“绝对没问题”，儿子生病谣言和大满贯泄露电话",
+      "summary_zh": "Sabyasachi Chakraborty 的儿子 Gaurav 和 Arjun 在 Instagram 上分享了一份联合声明，澄清他们的父亲很好，只是患了普通感冒。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/entertainment/celebrities/sabyasachi-chakraborty-is-absolutely-fine-sons-rubbish-illness-rumours-and-slam-leaked-call-2026-12-28-144254",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "ea21d11c205d209f",
+      "title_en": "'They Cannot Stop Me': Sheikh Hasina's Failed Return Bid Sparks Fresh India-Bangladesh Tensions",
+      "summary_en": "Sheikh Hasina&#39;s attempted return to Bangladesh sparks a war of words between Dhaka and New Delhi, as the former PM alleges violence at the border and questions the death sentence against her.",
+      "title_zh": "“他们无法阻止我”：谢赫哈西娜的回归失败引发印度和孟加拉国新的紧张局势",
+      "summary_zh": "谢赫·哈西娜试图返回孟加拉国，引发了达卡和新德里之间的口水战，这位前总理声称边境发生暴力事件，并质疑对她的死刑判决。",
+      "translation_status": "fallback",
+      "url": "https://www.republicworld.com/global-news/they-cannot-stop-me-sheikh-hasina-s-failed-return-bid-sparks-fresh-india-bangladesh-tensions-2026-12-28-144267",
+      "source": "Republic World Viral"
+    },
+    {
+      "id": "0657a2eefb8629f2",
+      "title_en": "No Way Out! Sonamarg Hotel's Ground Floor And Exit Routes Blocked By Massive Snowfall",
+      "summary_en": "A viral video from Kashmir's Sonamarg shows hotels surrounded by massive snowdrifts, with ground floors and exit routes buried under heavy snowfall, leaving tourists stranded., Viral, Times Now",
+      "title_zh": "无路可走！索纳玛格酒店底层和出口路线被大雪封锁",
+      "summary_zh": "来自克什米尔索纳玛格的一段病毒视频显示，酒店被大雪堆包围，底层和出口路线被大雪掩埋，导致游客滞留。, 病毒式传播, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/viral/no-way-out-sonamarg-hotels-ground-floor-exit-routes-buried-under-massive-snowfall-article-156733192",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "0de4ef61eec5b16d",
+      "title_en": "Instagram Travel Recap Timeline Trend 2026: Follow Simple Steps To Create One For Yourself",
+      "summary_en": "Discover the Instagram Travel Recap Timeline trend 2026. Learn how to create an animated travel map video using Google Maps Timeline and AI tools to showcase your yearly journeys., Technology & Science, Times Now",
+      "title_zh": "Instagram 旅行回顾时间表趋势 2026：按照简单的步骤为自己创建一个",
+      "summary_zh": "了解 2026 年 Instagram 旅行回顾时间线趋势。了解如何使用 Google 地图时间线和 AI 工具创建动画旅行地图视频来展示您的年度旅程。, 技术与科学, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/instagram-travel-recap-timeline-trend-2026-follow-simple-steps-to-create-one-for-yourself-article-156734001",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "149efb8581db499c",
+      "title_en": "FY27 GDP Growth Seen At 7.5%, Inflation To Average 5.3%: FICCI Survey",
+      "summary_en": "FICCI's latest survey projects India's GDP growth at 7.5% in FY27, while retail inflation is expected to average 5.3%., Economy, Times Now",
+      "title_zh": "FICCI 调查显示，2027 财年 GDP 增长率预计为 7.5%，通胀率平均为 5.3%",
+      "summary_zh": "FICCI 最新调查预测 27 财年印度 GDP 增长率为 7.5%，而零售通胀预计平均为 5.3%。, 经济, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/business-economy/economy/fy27-gdp-growth-seen-at-7-5-inflation-to-average-5-3-ficci-survey-article-156733515",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "1852204598383a03",
+      "title_en": "‘SOS’: Over 50 Tourists Stuck In Sonamarg Request Rescue: ‘No Fuel, No Power, No Wi-Fi’",
+      "summary_en": "Several social media posts allegedly shared by tourists stranded in Sonamarg and requesting rescue are circulating online, with claims that “over 50 tourists” are stuck with “no diesel, power supply or Wi-Fi., Viral, Times Now",
+      "title_zh": "“SOS”：超过 50 名游客被困 Sonamarg 请求救援：“没有燃料、没有电力、没有 Wi-Fi”",
+      "summary_zh": "据称，滞留在 Sonamarg 的游客分享并请求救援的几条社交媒体帖子在网上流传，声称“超过 50 名游客”“没有柴油、电源或 Wi-Fi”。，病毒式传播，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/viral/sonamarg-sos-over-50-tourists-stuck-in-jammu-and-kashmir-request-rescue-no-fuel-no-power-no-wi-fi-article-156732849",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "1c1d003012b0fc55",
+      "title_en": "2027: The Year AI Begins to Replace Entry-level Jobs",
+      "summary_en": "The first job was never easy to land. As AI takes on beginners' work, is 2027 the year the door closes on graduates, or just gets heavier?, India News, Times Now",
+      "title_zh": "2027 年：人工智能开始取代初级工作的一年",
+      "summary_zh": "第一份工作从来都不是那么容易找到的。随着人工智能承担初学者的工作，2027 年是毕业生大门关闭的一年，还是变得更加沉重？，印度新闻，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/2027-the-year-ai-begins-to-replace-entry-level-jobs-article-156733710",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "21b03e37564c4634",
+      "title_en": "BRS Seeks ED Probe into Medicover Deal, Flags Business Links to Revanth Reddy’s Family",
+      "summary_en": "BRS has requested an ED investigation into potential money laundering and financial irregularities surrounding the sale of Sahrudaya Health Care Private Limited, which operates Medicover Hospitals., India News, Times Now",
+      "title_zh": "BRS 寻求 ED 调查医疗保险交易，并指出与 Revanth Reddy 家族的业务联系",
+      "summary_zh": "BRS 已要求 ED 对出售经营医疗保险医院的 Sahrudaya Health Care Private Limited 的潜在洗钱和财务违规行为进行调查。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/brs-seeks-ed-probe-into-medicover-deal-flags-business-links-to-revanth-reddys-family-article-156734282",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "28185e38626926bd",
+      "title_en": "'The Game Has Gotten Faster': Jack Sock Opens Up On Pickleball's Rapid Evolution",
+      "summary_en": "Former tennis star Jack Sock opens up on pickleball's rapid evolution, the impact of faster paddle technology and why keeping pace with a new generation of players has become his biggest challenge., Pickleball, Times Now",
+      "title_zh": "“游戏变得更快了”：杰克·索克畅谈匹克球的快速演变",
+      "summary_zh": "前网球明星杰克·索克 (Jack Sock) 讲述了匹克球的快速发展、更快的球拍技术的影响，以及为什么跟上新一代球员的步伐已成为他面临的最大挑战。, Pickleball, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/sports/pickleball/the-game-has-gotten-faster-jack-sock-opens-up-on-pickleballs-rapid-evolution-article-156733671",
+      "source": "Times Now Viral"
+    },
+    {
       "id": "2b5f72cd5f6aac45",
       "title_en": "WATCH: Teen’s Speeding Honda Crashes Into Porta Cabin in Delhi; Security Guard Hospitalised",
       "summary_en": "The accident reportedly took place at around 5 PM on Sunday, December 27, in M Block, GK-1, Delhi. A 50-year-old security guard, who was outside the porta cabin, sustained injuries. , Delhi News, Times Now",
@@ -52,6 +712,36 @@
       "source": "Times Now Viral"
     },
     {
+      "id": "2c1d8345839688ab",
+      "title_en": "'Scared To Death': Noida Woman Alleges Rapido Driver Locked Doors, Took Her Towards Isolated Stretch",
+      "summary_en": "A Noida woman has alleged that a Rapido driver locked the vehicle's doors, diverted from the main road and threatened her during a ride home on December 22. Sharing her ordeal on LinkedIn, she raised concerns over women's safety, emergency response and accountability, prompting Rapido to apologise and promise an investigation., Viral, Times Now",
+      "title_zh": "“吓死了”：诺伊达女子声称 Rapido 司机锁了车门，将她带到孤立的伸展处",
+      "summary_zh": "一名诺伊达妇女声称，12 月 22 日，在她回家的路上，一名 Rapido 司机锁上了车门，从主干道转向，并威胁她。她在 LinkedIn 上分享了自己的遭遇，对女性的安全、紧急响应和责任提出了担忧，促使 Rapido 道歉并承诺进行调查。, 病毒式传播, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/viral/noida-woman-alleges-rapido-driver-locked-doors-took-her-towards-isolated-stretch-article-156734503",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "389c492210f6faaa",
+      "title_en": "Army Personnel Rescue Pregnant Woman Stranded In Snowbound Kashmir, Carry Her On Shoulders | VIDEO",
+      "summary_en": "Indian Army personnel carried a pregnant woman through deep snow in Kupwara and rescued a 70-year-old patient, while J&K Police evacuated 22 stranded travellers in Udhampur. , Viral, Times Now",
+      "title_zh": "陆军人员将她扛在肩上救援被困在克什米尔的孕妇视频",
+      "summary_zh": "印度陆军人员在库普瓦拉 (Kupwara) 的深雪中抬着一名孕妇，救出了一名 70 岁的病人，而强生警方则在乌德汉普尔 (Udhampur) 疏散了 22 名滞留旅客。 , 病毒式传播, 时代现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/viral/army-personnel-rescue-pregnant-woman-stranded-in-snowbound-kashmir-carry-her-on-shoulders-video-article-156733402",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "38e1072b64cfa614",
+      "title_en": "Liquid Cooling Emerges As Key To Building Sustainable AI Infrastructure In India",
+      "summary_en": "The Ministry of Electronics and Information Technology noted that data-centre capacity is projected to increase from 375 MW in 2020 to 1,500 MW by 2025. , Industry, Times Now",
+      "title_zh": "液体冷却成为印度建设可持续人工智能基础设施的关键",
+      "summary_zh": "电子和信息技术部指出，数据中心容量预计将从 2020 年的 375 兆瓦增加到 2025 年的 1,500 兆瓦。, Industry, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/business-economy/industry/liquid-cooling-emerges-as-key-to-building-sustainable-ai-infrastructure-in-india-article-156733889",
+      "source": "Times Now Viral"
+    },
+    {
       "id": "3b775ee01a460598",
       "title_en": "It Will Ruin IPL: Parth Jindal Warns Against Direct Player Signings Like PSL",
       "summary_en": "Parth Jindal, the co-owner of IPL franchise Delhi Capitals, is against the introduction of direct signings in the Indian league. The Pakistan Super League has poached players from IPL via the direct signing route., Cricket, Times Now",
@@ -59,6 +749,56 @@
       "summary_zh": "IPL 球队德里首都队的共同所有者帕斯·金达尔反对在印度联赛中引入直接签约。巴超通过直签约途径从IPL挖走球员。, Cricket, Times Now",
       "translation_status": "fallback",
       "url": "https://www.timesnownews.com/sports/cricket/it-will-ruin-ipl-parth-jindal-warns-against-direct-player-signings-like-psl-article-156731149",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "4411f4c52dd5812e",
+      "title_en": "Gautam Gambhir's Reaction To Virat Kohli Chants Outside Dressing Room Goes Viral - WATCH",
+      "summary_en": "The third T20I match between India and Sri Lanka led to tensions between fans and head coach Gautam Gambhir after India won by 17 runs. Supporters gathered outside Gambhir's dressing room, chanting Kohli-Kohli., Cricket, Times Now",
+      "title_zh": "高塔姆·甘比尔 (Gautam Gambhir) 对更衣室外维拉特·科利 (Virat Kohli) 口号的反应迅速走红 - 观看",
+      "summary_zh": "印度和斯里兰卡之间的第三场T20I比赛在印度以17分获胜后导致球迷和主教练高塔姆·甘比尔之间的紧张关系。支持者聚集在甘比尔的更衣室外，高呼“Kohli-Kohli”。, 板球, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/sports/cricket/gautam-gambhirs-reaction-to-virat-kohli-chants-outside-dressing-room-goes-viral-watch-article-156731777",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "5173a74bac7f7129",
+      "title_en": "AI's Golden Age Or Humanity's Darkest Hour? Satya Nadella Questions Tech Boom",
+      "summary_en": "Microsoft CEO Satya Nadella questions whether the AI boom is truly improving people's lives. He shares five lessons from the Renaissance to ensure AI benefits humanity, keeps humans in control and shapes a better future., Technology & Science, Times Now",
+      "title_zh": "人工智能的黄金时代还是人类的至暗时刻？萨蒂亚·纳德拉 (Satya Nadella) 对科技繁荣提出质疑",
+      "summary_zh": "微软首席执行官萨蒂亚·纳德拉质疑人工智能的繁荣是否真正改善了人们的生活。他分享了文艺复兴时期的五个教训，以确保人工智能造福人类、让人类掌控并塑造更美好的未来。, 技术与科学, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/ais-golden-age-or-humanitys-darkest-hour-microsoft-ceo-satya-nadella-questions-tech-boom-article-156732457",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "54896ad62d778edf",
+      "title_en": "Gujarat Man Tries To Scare Asiatic Lion With Stick, Ends Up Triggering Outrage | VIDEO",
+      "summary_en": "A video showing a man attempting to scare a resting Asiatic lion with a stick in Gujarat's Amreli district has triggered outrage among wildlife enthusiasts. The Jafrabad Forest Department has launched an investigation to identify the man and establish the exact location of the incident., Viral, Times Now",
+      "title_zh": "古吉拉特邦男子试图用棍子吓唬亚洲狮，最终引发愤怒视频",
+      "summary_zh": "一段视频显示，古吉拉特邦阿姆雷利区一名男子试图用棍子吓唬一头正在休息的亚洲狮，此举引发了野生动物爱好者的愤怒。贾夫拉巴德森林部门已展开调查，以查明该男子的身份并确定事件发生的确切地点。, 病毒式传播，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/viral/gujarat-man-tries-to-scare-asiatic-lion-with-stick-ends-up-triggering-outrage-video-article-156732892",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "6100055c8a1b5897",
+      "title_en": "Why Save the Red Just for Christmas? Janhvi Kapoor's All-Sequin Moment is Made for Your NYE Soiree",
+      "summary_en": "If red on red singularly reminds you of Christmas, the amount of glam in Janhvi Kapoor's latest look might just convince you to carry the signature combo right into the New Year., Fashion, Times Now",
+      "title_zh": "为什么只在圣诞节保留红色？ Janhvi Kapoor 的全亮片时刻专为您的除夕晚会打造",
+      "summary_zh": "如果红色对红色特别让你想起圣诞节，那么 Janhvi Kapoor 最新造型中的魅力可能会说服你将这一标志性组合带入新年。, 时尚, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/lifestyle/fashion/why-save-the-red-just-for-christmas-janhvi-kapoors-all-sequin-moment-is-made-for-your-nye-soiree-article-156733892",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "6d54b1b0fd5f5e5e",
+      "title_en": "'Godfather of AI' Geoffrey Hinton Warns Machines Could Take Over Once They Become Smarter Than Humans",
+      "summary_en": "Would a machine smarter than you let you stay in charge? Geoffrey Hinton, the godfather of AI, has an uneasy answer and one hopeful idea., People, Times Now",
+      "title_zh": "“人工智能教父”杰弗里·辛顿警告说，一旦机器变得比人类更聪明，它们就会接管一切",
+      "summary_zh": "一台比你聪明的机器会让你继续掌控一切吗？人工智能教父杰弗里·辛顿 (Geoffrey Hinton) 有一个令人不安的答案和一个充满希望的想法。, People, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/lifestyle/people/godfather-of-ai-geoffrey-hinton-warns-machines-could-take-over-once-they-become-smarter-than-humans-article-156732648",
       "source": "Times Now Viral"
     },
     {
@@ -82,6 +822,16 @@
       "source": "Times Now Viral"
     },
     {
+      "id": "86b26a0479b67af3",
+      "title_en": "Tata's Boardroom Battle, Ambani's IPO, Adani's Revival: India Inc's Key Turning Points Of 2026",
+      "summary_en": "In 2026, India's corporate landscape underwent notable changes, with major firms dealing with ownership disputes and leadership transitions. , Economy, Times Now",
+      "title_zh": "塔塔董事会之争、安巴尼IPO、阿达尼复兴：印度公司2026年的关键转折点",
+      "summary_zh": "2026年，印度的企业格局发生了显着变化，主要企业面临所有权纠纷和领导层换届。 , 经济, 时代现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/business-economy/economy/tatas-boardroom-battle-ambanis-ipo-adanis-revival-india-incs-key-turning-points-of-2026-article-156733070",
+      "source": "Times Now Viral"
+    },
+    {
       "id": "8b81e97e7627a52e",
       "title_en": "Jailed MP Amritpal Singh Won't Attend Parliament As HC Quashes Parole Order",
       "summary_en": "Amritpal Singh, the Khadoor Sahib MP, will miss the upcoming Winter Session of Parliament after the Punjab and Haryana High Court overturned an Amritsar court's decision granting him custody parole., India News, Times Now",
@@ -89,6 +839,86 @@
       "summary_zh": "在旁遮普邦和哈里亚纳邦高等法院推翻了阿姆利则法院准予假释监护权的决定后，卡杜尔·萨希卜议员阿姆里特帕尔·辛格将缺席即将举行的议会冬季会议。, 印度新闻, Times Now",
       "translation_status": "fallback",
       "url": "https://www.timesnownews.com/india/jailed-mp-amritpal-singh-will-not-attend-parliament-as-high-court-quashes-parole-order-article-156731753",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "8f4d8bd3eb077e06",
+      "title_en": "Centre Receives Suggestions For Rationalisation Of Capital Gains Tax, STT",
+      "summary_en": "Centre did not specify any timeline for changes to the existing tax structure or provide details of proposed tax relief for equity investors., Economy, Times Now",
+      "title_zh": "中心收到关于资本利得税、STT合理化的建议",
+      "summary_zh": "中心没有具体说明改变现有税收结构的任何时间表，也没有提供针对股权投资者的拟议税收减免的详细信息。, 经济, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/business-economy/economy/centre-receives-suggestions-for-rationalisation-of-capital-gains-tax-stt-article-156734205",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "9135ad8f986d9e6e",
+      "title_en": "Cyberattack Calls Jump 3,000 Pct As AI Gives Hackers New Ways To Break In",
+      "summary_en": "Cloudflare reported a staggering 3,000 per cent increase in response calls since early December, with attackers now shifting focus to lesser-secured websites. , Technology & Science, Times Now",
+      "title_zh": "AI 为黑客提供新的入侵方式，网络攻击电话猛增 3,000%",
+      "summary_zh": "Cloudflare 报告称，自 12 月初以来，响应呼叫数量惊人地增加了 3,000%，攻击者现在将注意力转向安全性较低的网站。 、技术与科学、时代现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/cyberattack-calls-jump-3000-pct-as-ai-gives-hackers-new-ways-to-break-in-article-156732513",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "9270fa288f311368",
+      "title_en": "OpenAI, Meta Reportedly Turn To Astrologers And Witches To Get Ahead In AI Race: Report",
+      "summary_en": "While Silicon Valley races to build powerful AI systems, some technology professionals are reportedly turning to astrologers, psychics and witches for workplace guidance and an unconventional edge., Technology & Science, Times Now",
+      "title_zh": "据报道，OpenAI、Meta 向占星家和女巫寻求帮助，以在人工智能竞赛中取得领先：报告",
+      "summary_zh": "尽管硅谷竞相构建强大的人工智能系统，但据报道，一些技术专业人士正在向占星家、通灵者和女巫寻求工作指导和非传统优势。, 技术与科学，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/openai-meta-reportedly-turn-to-astrologers-and-witches-to-get-ahead-in-ai-race-report-article-156733716",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "97bdc13a8485c6ae",
+      "title_en": "Viral Video Shows TTE Slapping Woman Passenger Aboard Sampark Kranti Express",
+      "summary_en": "A video allegedly showing a TTE slapping a female passenger aboard the Yeshwanthpur–Hazrat Nizamuddin Sampark Kranti Express has gone viral, triggering widespread outrage., Viral, Times Now",
+      "title_zh": "病毒视频显示 TTE 在 Sampark Kranti Express 上扇了女乘客耳光",
+      "summary_zh": "一段据称显示一名 TTE 在 Yeshwanthpur–Hazrat Nizamuddin Sampark Kranti Express 上扇打一名女性乘客的视频在网上疯传，引发了广泛的愤怒。, 病毒式传播, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/viral/viral-video-shows-tte-slapping-woman-passenger-aboard-sampark-kranti-express-article-156734808",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "9be20f64ece2f19f",
+      "title_en": "RBI's SACHET Portal Receives 8,936 Complaints Against Digital Lending Apps Between April-November: Sitharaman",
+      "summary_en": "Finance Minister Nirmala Sitharaman said the RBI's SACHET portal received 8,936 complaints against digital lending apps between April and November, highlighting concerns over the digital lending ecosystem., Economy, Times Now",
+      "title_zh": "印度储备银行 (RBI) 的 SACHET 门户网站在 4 月至 11 月期间收到 8,936 起针对数字借贷应用程序的投诉：Sitharaman",
+      "summary_zh": "财政部长尼尔马拉·西塔拉曼 (Nirmala Sitharaman) 表示，印度储备银行 (RBI) 的 SACHET 门户网站在 4 月至 11 月期间收到了 8,936 起针对数字借贷应用程序的投诉，凸显了人们对数字借贷生态系统的担忧。, 经济, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/business-economy/economy/rbis-sachet-portal-receives-8936-complaints-against-digital-lending-apps-between-april-november-sitharaman-article-156732846",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "a1ea3f6eb30d50e5",
+      "title_en": "'It’s No Longer A Vacation': Heavy Snowfall Turns Sonamarg Trips Into Survival Tasks",
+      "summary_en": "As much of Jammu and Kashmir grapples with a snow crisis amid heavy snowfall and rain, videos of tourists struggling through feets-deep snow in Sonamarg are going viral., Viral, Times Now",
+      "title_zh": "“这不再是假期”：大雪将Sonamarg旅行变成了生存任务",
+      "summary_zh": "当查谟和克什米尔的大部分地区在大雪和降雨中努力应对雪危机时，游客在索纳马尔格一英尺深的积雪中挣扎的视频正在疯传。, 病毒式传播, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/viral/heavy-snowfall-turns-sonamarg-trips-into-survival-tasks-in-jammu-and-kashmir-viral-video-watch-article-156730238",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "a97473e90044b0be",
+      "title_en": "Google Puts Brakes On Gemini Neon And Carbon Models Amid AI Attack Risks",
+      "summary_en": "Google has introduced new safeguards for its Gemini Neon and Carbon AI models to prevent hackers from exploiting them to break widely used encryption systems, amid growing concerns over AI-powered cyberattacks., Technology & Science, Times Now",
+      "title_zh": "由于人工智能攻击风险，谷歌对 Gemini Neon 和 Carbon 模型进行了刹车",
+      "summary_zh": "随着人们对人工智能驱动的网络攻击的日益担忧，谷歌为其 Gemini Neon 和 Carbon AI 模型引入了新的保护措施，以防止黑客利用它们来破坏广泛使用的加密系统。, 技术与科学，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/google-puts-brakes-on-gemini-neon-and-carbon-models-amid-ai-attack-risks-article-156732112",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "aa530b770e6f1618",
+      "title_en": "Cyberattack Wave Grips India: From Axis Bank To SBI Life, Full List Of Organisations Affected",
+      "summary_en": "December's cyberattack wave is getting bigger, with several banks and major companies reporting security incidents. From Axis Bank to Vodafone, who has been hit, what happened, and should customers be worried?, Technology & Science, Times Now",
+      "title_zh": "网络攻击浪潮席卷印度：从 Axis Bank 到 SBI Life，受影响组织的完整列表",
+      "summary_zh": "12 月的网络攻击浪潮愈演愈烈，多家银行和大公司报告了安全事件。从 Axis 银行到沃达丰，谁受到了打击，发生了什么，客户应该担心吗？，技术与科学，Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/cyberattack-wave-grips-india-from-axis-bank-to-sbi-life-list-of-organisations-hit-article-156733013",
       "source": "Times Now Viral"
     },
     {
@@ -112,6 +942,26 @@
       "source": "Times Now Viral"
     },
     {
+      "id": "bc91c84dacdfcb6e",
+      "title_en": "Axis Bank Reports Cybersecurity Incident: Is Your Money Safe?",
+      "summary_en": "Axis Bank has detected a cyber security incident and initiated remedial measures. Here is what the bank said about its operations, digital banking and payment services., Technology & Science, Times Now",
+      "title_zh": "Axis 银行报告网络安全事件：您的资金安全吗？",
+      "summary_zh": "Axis Bank 已检测到网络安全事件并启动了补救措施。以下是该银行对其运营、数字银行和支付服务的评价。, 技术与科学, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/axis-bank-reports-cybersecurity-incident-is-your-money-safe-article-156731880",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "c0f2be4ca5e9d432",
+      "title_en": "Odisha SI Recruitment Exam Paper Surfaces Online Hours After Test, OUSSSC Orders Probe",
+      "summary_en": "Odisha SI recruitment exam faces controversy after question papers surface online. OUSSSC denies a pre-exam leak, files a complaint and orders an investigation., Education, Times Now",
+      "title_zh": "奥里萨邦 SI 招聘试卷在考试后几小时在线发布，OUSSSC 下令调查",
+      "summary_zh": "奥里萨邦 SI 招聘考试试卷在网上曝光后面临争议。 OUSSSC 否认考前泄密，提出投诉并下令调查。, Education, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/education/odisha-si-recruitment-exam-paper-surfaces-online-hours-after-test-ousssc-orders-probe-article-156732092",
+      "source": "Times Now Viral"
+    },
+    {
       "id": "c76cb5b949a4f1b2",
       "title_en": "J&K Death Toll Reaches 11 Amid Snow Crisis; Region Receives Record Snowfall In 10 Years",
       "summary_en": "The death toll in Jammu and Kashmir due to heavy snowfall and rain reached 11 on Monday, December 28. Reportedly, the region has received record snowfall in the last 10 years., India News, Times Now",
@@ -119,6 +969,86 @@
       "summary_zh": "12月28日星期一，查谟和克什米尔因大雪和降雨造成的死亡人数达到11人。据报道，该地区降雪量创近10年来新高。, 印度新闻, Times Now",
       "translation_status": "fallback",
       "url": "https://www.timesnownews.com/india/jammu-and-kashmir-death-toll-reaches-11-amid-snow-crisis-region-receives-record-snowfall-in-10-years-article-156731787",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "c7cb42c05dfdff33",
+      "title_en": "26 Years Without Water: Maharashtra Village That Put Itself Up For Sale Finally Gets Relief",
+      "summary_en": "After waiting nearly 26 years for access to drinking water, residents of Maharashtra's Tulshi village declared their village up for sale, prompting a Rs 3.5 crore allocation for a pipeline project. , India News, Times Now",
+      "title_zh": "26年断水：出售自己的马哈拉施特拉邦村庄终于得到救济",
+      "summary_zh": "在等待了近 26 年才获得饮用水后，马哈拉施特拉邦 Tulshi 村的居民宣布出售他们的村庄，从而拨出 3.5 亿卢比用于管道项目。 ，印度新闻，时报现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/26-years-without-water-maharashtra-village-that-put-itself-up-for-sale-finally-gets-relief-article-156734033",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "cb3d585a3f13281f",
+      "title_en": "King Durga Puja Scene Row: Shah Rukh Khan, Siddharth Anand Get Five Days To Remove Viral Clips",
+      "summary_en": "Trouble for Shah Rukh Khan, Siddharth Anand and the makers of King has not ended even after removing the controversial festival fight scene from the film., Bollywood, Times Now",
+      "title_zh": "杜尔迦国王普迦场景行：沙鲁克·汗、悉达多·阿南德五天内删除病毒剪辑",
+      "summary_zh": "即使从电影中删除了有争议的节日打斗场景，沙鲁克·汗、悉达多·阿南德和《国王》制作者的麻烦也没有结束。，宝莱坞，时代现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/king-durga-puja-scene-row-shah-rukh-khan-siddharth-anand-get-five-days-to-remove-viral-clips-article-156731728",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "cce648e6bce201de",
+      "title_en": "Vivo Y32 5G Launched In India At Rs 28,999: Check , Specs And Availability",
+      "summary_en": "Vivo Y32 5G has launched in India with an 8,000mAh battery, 44W FlashCharge and Snapdragon 4 Gen 2 processor. Check its price, specifications, colour options and availability., Technology & Science, Times Now",
+      "title_zh": "Vivo Y32 5G 在印度推出，售价 28,999 卢比：检查、规格和供货情况",
+      "summary_zh": "Vivo Y32 5G 已在印度推出，配备 8,000mAh 电池、44W FlashCharge 和 Snapdragon 4 Gen 2 处理器。检查其价格、规格、颜色选项和可用性。, 技术与科学, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/vivo-y32-5g-launched-in-india-at-rs-28999-check-specs-and-availability-article-156733934",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "ce63940de96e9a6a",
+      "title_en": "Domestic Demand Fuels Hospitality Sector; Industry Optimistic On 2027 Growth",
+      "summary_en": "India's hospitality sector is banking on resilient domestic demand to offset global economic headwinds, with industry players expecting growth momentum to continue into 2027., Industry, Times Now",
+      "title_zh": "国内需求推动酒店业发展；行业对 2027 年增长持乐观态度",
+      "summary_zh": "印度酒店业依靠强劲的国内需求来抵消全球经济逆风，业内人士预计增长势头将持续到 2027 年。, Industry, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/business-economy/industry/domestic-demand-fuels-hospitality-sector-industry-optimistic-on-2027-growth-article-156733655",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "d163f1dcf12c46fe",
+      "title_en": "Shabbir Ali Questions Legitimacy of Suspension, Says He Was Denied Chance to Defend Himself",
+      "summary_en": "Legendary Indian footballer Shabbir Ali breaks his silence on the TFA's one-year suspension, alleging denial of due process and questioning the allegations over his coaching credentials., Football, Times Now",
+      "title_zh": "沙比尔·阿里质疑停职的合法性，称他被剥夺了为自己辩护的机会",
+      "summary_zh": "印度传奇足球运动员沙比尔·阿里 (Shabbir Ali) 在 TFA 一年禁赛一事上打破沉默，指控其拒绝正当程序并质疑对其教练资历的指控。, 足球, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/sports/football/shabbir-ali-questions-legitimacy-of-suspension-says-he-was-denied-chance-to-defend-himself-article-156734833",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "d212a223e8b7e5c5",
+      "title_en": "54 Lakh Posts Restricted In 6 Months: MeitY Meets Meta Over Arbitrary FB, Instagram Takedowns",
+      "summary_en": "MeitY flagged mass content takedowns on Facebook and Instagram and asked Meta to fix its automated systems. , India News, Times Now",
+      "title_zh": "6 个月内限制 540 万条帖子：MeitY 与 Meta 讨论任意 FB、Instagram 下架问题",
+      "summary_zh": "MeitY 标记了 Facebook 和 Instagram 上的大量内容被删除，并要求 Meta 修复其自动化系统。 ，印度新闻，时报现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/54-lakh-posts-restricted-in-6-months-meity-meets-meta-over-arbitrary-fb-instagram-takedowns-article-156734403",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "d3c90d086ea26897",
+      "title_en": "Axis Bank Informs Stock Exchanges Of Cybersecurity Incident; Says Banking Services Unaffected",
+      "summary_en": "Axis Bank has detected a cybersecurity incident but said its banking services and operations remain unaffected., Companies, Times Now",
+      "title_zh": "Axis 银行向证券交易所通报网络安全事件；称银行服务不受影响",
+      "summary_zh": "Axis 银行检测到网络安全事件，但表示其银行服务和运营并未受到影响。, Companies, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/business-economy/companies/axis-bank-informs-stock-exchanges-of-cybersecurity-incident-says-banking-services-unaffected-article-156731858",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "de7441c514ae2a25",
+      "title_en": "How To Create A 2026 Year-End Recap Reel For Instagram: Step-By-Step Guide",
+      "summary_en": "Want to create a 2026 recap reel for Instagram? Follow this step-by-step guide to combine your favourite photos, videos, music and transitions using editing apps., Technology & Science, Times Now",
+      "title_zh": "如何为 Instagram 创建 2026 年年终回顾卷轴：分步指南",
+      "summary_zh": "想为 Instagram 创建 2026 年回顾卷吗？按照此分步指南，使用编辑应用程序组合您喜爱的照片、视频、音乐和转场效果。, 技术与科学, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/technology-science/how-to-create-a-2026-year-end-recap-reel-for-instagram-step-by-step-guide-article-156734075",
       "source": "Times Now Viral"
     },
     {
@@ -132,6 +1062,16 @@
       "source": "Times Now Viral"
     },
     {
+      "id": "ecc6ddbe6244a7cb",
+      "title_en": "Virat Kohli-Anushka Sharma To Janhvi Kapoor, Celebs Mobbed By Fans - Fandom Or Breach Of Privacy?",
+      "summary_en": "Virat Kohli issued a statement, condemning a recent incident where he and his family were mobbed while travelling to and fro from the airport to Kabini National Park., Bollywood, Times Now",
+      "title_zh": "维拉·科利-安努舒卡·莎玛 (Virat Kohli-Anushka Sharma) 到詹赫维·卡普尔 (Janhvi Kapoor)，名人被粉丝团团围住 - 粉丝圈还是侵犯隐私？",
+      "summary_zh": "维拉特·科利 (Virat Kohli) 发表声明，谴责最近发生的他和家人在往返机场和卡比尼国家公园时遭到围攻的事件。, 宝莱坞, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/virat-kohli-anushka-sharma-to-janhvi-kapoor-celebs-mobbed-by-fans-fandom-or-breach-of-privacy-article-156731962",
+      "source": "Times Now Viral"
+    },
+    {
       "id": "f13c88f27dbe6325",
       "title_en": "SpiceJet Denies Fund Diversion Allegations, Says Ajay Singh Has No Plans To Leave India | Exclusive",
       "summary_en": "SpiceJet has refuted claims of financial misconduct and misuse of funds after 423 employees wrote to the government, urging to restrict international travel for Chairman Ajay Singh and top executives. , India News, Times Now",
@@ -139,6 +1079,36 @@
       "summary_zh": "在 423 名员工写信给政府，敦促限制董事长阿贾伊·辛格 (Ajay Singh) 和高管的国际旅行后，香料航空驳斥了财务不当行为和滥用资金的指控。 ，印度新闻，时报现在",
       "translation_status": "fallback",
       "url": "https://www.timesnownews.com/india/spicejet-denies-fund-diversion-allegations-says-ajay-singh-has-no-plans-to-leave-india-exclusive-article-156731224",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "f7bcbed1477abc56",
+      "title_en": "Lessons in Love from the Classics: CS Lewis on Why a Heart Must Necessarily Risk Breaking to Truly Love",
+      "summary_en": "Dear modern love - do better. Revisiting classics to understand what romance is actually supposed to feel like., Relationships, Times Now",
+      "title_zh": "经典中的爱情教训：CS刘易斯谈为什么一颗心必须冒着破碎的风险才能获得真爱",
+      "summary_zh": "亲爱的现代爱情——做得更好。重温经典，了解浪漫到底应该是什么样的感觉。, 关系, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/lifestyle/relationships/lessons-in-love-from-the-classics-cs-lewis-on-why-a-heart-must-necessarily-risk-breaking-to-truly-love-article-156734135",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "fd54c19391b85943",
+      "title_en": "Main Accused in RTI Activist's Murder Shot in Police Encounter in Delhi's Dwarka, Three Arrested",
+      "summary_en": "In a recent incident in Dwarka, the main suspect in the murder of RTI activist Shambhu Jha was injured during a police encounter after he attempted to escape., India News, Times Now",
+      "title_zh": "RTI 活动人士在德里德瓦卡与警察相遇时被枪杀的主要被告，三人被捕",
+      "summary_zh": "在德瓦卡最近发生的一起事件中，谋杀 RTI 活动人士 Shambhu Jha 的主要嫌疑人在试图逃跑后与警察相遇时受伤。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/india/main-accused-in-rti-activist-murder-shot-in-police-encounter-in-delhis-dwarka-three-arrested-article-156731945",
+      "source": "Times Now Viral"
+    },
+    {
+      "id": "ff57c933a0732f82",
+      "title_en": "Harsha Bhogle Breaks Silence On Gautam Gambhir 'Never Held A Bat' Dig - 'We Shared A Good Relation For 20 Year",
+      "summary_en": "Indian cricket commentator Harsha Bhogle broke his silence over Gautam Gambhir's brutal dig at him earlier this month. The veteran media personality revealed he has had a close relationship with the Indian head coach for the last 20 years. , Cricket, Times Now",
+      "title_zh": "哈莎·博格尔 (Harsha Bhogle) 打破沉默，挖苦高塔姆·甘比尔 (Gautam Gambhir) “从未拿过球棒”——“我们 20 年来一直保持着良好关系”",
+      "summary_zh": "印度板球评论员哈沙·博格尔本月早些时候打破了沉默，因为高塔姆·甘比尔对他进行了残酷的挖苦。这位资深媒体人士透露，过去20年来他与印度主教练关系密切。 , 板球, 时代现在",
+      "translation_status": "fallback",
+      "url": "https://www.timesnownews.com/sports/cricket/harsha-bhogle-breaks-silence-on-gautam-gambhir-never-held-a-bat-dig-we-share-a-good-relation-for-20-years-article-156734355",
       "source": "Times Now Viral"
     }
   ]

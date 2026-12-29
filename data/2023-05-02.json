@@ -1,8 +1,33 @@
 {
   "date": "2023-05-02",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "5182e5650e5caef1",
+      "url": "https://www.news18.com/viral/lsg-fans-mock-kl-rahul-with-clown-cutout-but-twitter-feels-trolling-has-gone-too-far-7699147.html",
+      "title_en": "LSG Fans Mock KL Rahul With Clown Cutout but Twitter Feels Trolling Has Gone 'Too Far'",
+      "title_zh": "LSG 粉丝用小丑剪纸嘲笑 KL Rahul，但 Twitter 认为恶搞已经“太过分”",
+      "summary_en": "LSG fans attempted to troll KL Rahul by bringing his clown cutout in RCB match. However, their actions were met with criticism on social media.",
+      "summary_zh": "LSG 球迷试图在 RCB 比赛中带上他的小丑剪影来恶搞 KL Rahul。然而，他们的行为却遭到了社交媒体的批评。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/05/untitled-94-168301103916x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-05-02T15:07:17+08:00",
+      "fetched_at": "2026-12-29T12:36:48+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "5182e5650e5caef1",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "553da3b7b9099f6d",
       "url": "https://www.news18.com/buzz/worlds-oldest-tree-able-to-reveal-planets-secrets-7696507.html",

@@ -1,6 +1,6 @@
 {
   "month": "2023-03",
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "id": "b449d17ca86fe160",
@@ -107,6 +107,28 @@
       "url": "https://www.news18.com/buzz/womans-take-on-19th-century-qawwali-praising-kanhaiya-is-bahut-khoob-7394293.html",
       "translation_status": "fallback",
       "cluster_id": "2897fa32b2dd35cb",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c346652311b60e51",
+      "date": "2023-03-21",
+      "published_at": "2023-03-21T15:36:22+08:00",
+      "title_zh": "泰勒·斯威夫特现场演唱爱情故事，男子向女友求婚",
+      "title_en": "Man Proposes To Girlfriend As Taylor Swift Sings Love Story Live",
+      "summary_zh": "视频显示一名男子在泰勒·斯威夫特的 Era 巡演期间求婚。它在社交媒体上引起了巨大的争论。",
+      "summary_en": "Video shows a man making a proposal during Taylor Swift's Era tour. It has stirred a huge debate on social media.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/03/news18-4-17-167938436116x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/man-proposes-to-girlfriend-as-taylor-swift-sings-love-story-live-7345675.html",
+      "translation_status": "fallback",
+      "cluster_id": "c346652311b60e51",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

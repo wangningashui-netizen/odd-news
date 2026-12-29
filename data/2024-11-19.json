@@ -1,0 +1,32 @@
+{
+  "date": "2024-11-19",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "4c5f6cd46dba2a51",
+      "url": "https://www.news18.com/viral/mp-female-officer-slaps-boy-enraged-crowd-hits-her-back-9125094.html",
+      "title_en": "MP Female Officer Slaps Boy, Enraged Crowd Hits Her Back",
+      "title_zh": "女议员掌掴男孩，愤怒的人群打她的背",
+      "summary_en": "An officer named Anumeha Gupta went to clear a roadblock in Tikamgarh.",
+      "summary_zh": "一位名叫阿努梅哈·古普塔（Anumeha Gupta）的警官前往蒂卡姆加尔清理路障。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/11/img-2-2024-11-19t115409.479-2024-11-517273a9fa42985ed8e5bd45de90fadc-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-11-19T14:26:26+08:00",
+      "fetched_at": "2026-12-29T12:36:48+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4c5f6cd46dba2a51",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
