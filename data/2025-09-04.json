@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-04",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "d9709aa1c4653c6f",
+      "url": "https://www.news18.com/viral/research-confirms-husbands-who-accept-wives-influence-lead-happier-successful-lives-aa-ws-l-9547262.html",
+      "title_en": "Study Claims Husbands Who Listen To Wives Lead Happier, Successful Lives. Now, Desis Need 'The Sources'",
+      "title_zh": "研究表明，倾听妻子意见的丈夫会过上更幸福、更成功的生活。现在，Desis 需要“来源”",
+      "summary_en": "A viral post highlighting a study based on happy relationships and marriage traits amused women on the internet, who reminded their husbands to listen to their advice.",
+      "summary_zh": "一篇病毒式传播的帖子强调了一项基于幸福关系和婚姻特征的研究，逗乐了互联网上的女性，她们提醒丈夫听取她们的建议。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/09/Untitled-design-2025-09-03T182012.616-2025-09-edf6e576886e51f48446a611cc332916-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-04T09:02:19+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d9709aa1c4653c6f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

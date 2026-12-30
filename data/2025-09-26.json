@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-26",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "7bae2a1359cbb9df",
+      "url": "https://www.news18.com/viral/body-of-4-month-old-girl-found-in-ac-cabinet-when-women-uphold-patriarchy-aa-ws-l-9596590.html",
+      "title_en": "Body Of 4-Month-Old Found In AC Cabinet. She Was Killed By... | ‘When Women Uphold Patriarchy’",
+      "title_zh": "在空调柜中发现 4 个月大婴儿的尸体。她被……杀死了《当女性坚持父权制时》",
+      "summary_en": "Four-month-old Mahi was found dead in an AC cabinet in Jaipur after her mother allegedly planned the murder due to a preference for a boy.",
+      "summary_zh": "四个月大的 Mahi 被发现死在斋浦尔的空调柜内，据称她的母亲因偏爱男孩而策划了这起谋杀案。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/09/Created-in-1931-this-choker-featured-platinum-rubies-diamonds-and-elegant-pearls-2025-09-10T185939.509-2025-09-d041dde9a378e284fd79847f24324491-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-26T10:32:43+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7bae2a1359cbb9df",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2025-11-05",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a5f3e5f9e937d7da",
+      "url": "https://www.news18.com/viral/rajasthan-man-who-borrowed-rs-1000-to-buy-lottery-ticket-wins-rs-11-crore-jackpot-will-help-my-friends-daughters-aa-ws-l-9681128.html",
+      "title_en": "Rajasthan Man, Who Borrowed Rs 1,000 To Buy Lottery Ticket, Wins Rs 11 Crore Jackpot: ‘Will Help My Friend’",
+      "title_zh": "拉贾斯坦邦男子借了 1000 卢比买彩票，赢得了 1.1 亿卢比大奖：“会帮助我的朋友”",
+      "summary_en": "Coming from a village in the Jaipur district, Amit Sehara didn't even have the money to buy the lottery ticket but ended up winning Rs 11 crore.",
+      "summary_zh": "来自斋浦尔地区的一个村庄的阿米特·塞哈拉 (Amit Sehara) 连买彩票的钱都没有，但最终却赢得了 1.1 亿卢比。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/11/lottery-ticket-2025-11-7f561d952a87ed57a214a656f2e889d3-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-11-05T12:25:22+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a5f3e5f9e937d7da",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

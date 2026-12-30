@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "count": 16,
+  "count": 18,
   "items": [
     {
       "id": "8cadb489b5bd6482",
@@ -159,6 +159,28 @@
       "reddit_comments": null
     },
     {
+      "id": "ae479bc7cd16ad0a",
+      "date": "2026-08-21",
+      "published_at": "2026-08-21T12:58:16+08:00",
+      "title_zh": "人形机器人在“机器人奥运会”训练期间高速撞车后断成两半：“绝对是希拉里奥”",
+      "title_en": "Humanoid Robot Breaks In Half After High-Speed Crash During ‘Robot Olympics’ Training: ‘Absolutely Hilariou",
+      "summary_zh": "在世界人形机器人运动会的一次训练中，一个人形机器人全速撞到了有衬垫的墙壁上，摔倒了，火花从其框架中飞溅出来。",
+      "summary_en": "A humanoid robot crashed into a padded wall at full speed during a training run for the World Humanoid Robot Games, tumbling over as sparks flew from its frame.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-2026-08-21T101510.835-2026-08-5b2a1e26582d65fde7980f1f032a38f0-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "科技发明"
+      ],
+      "url": "https://www.news18.com/viral/humanoid-robot-breaks-in-half-after-high-speed-crash-during-robot-olympics-training-absolutely-hilarious-ws-l-10285444.html",
+      "translation_status": "fallback",
+      "cluster_id": "ae479bc7cd16ad0a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "49021ae7414a4a7a",
       "date": "2026-08-20",
       "published_at": "2026-08-20T17:08:56+08:00",
@@ -264,6 +286,28 @@
       "url": "https://www.news18.com/viral/26-lpa-salary-4-5-years-experience-still-no-calls-laid-off-techie-says-job-applications-are-going-straight-into-a-black-hole-ws-l-10266212.html",
       "translation_status": "fallback",
       "cluster_id": "3f7e3fccceced186",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "53b218422a5baa4c",
+      "date": "2026-08-10",
+      "published_at": "2026-08-10T11:01:06+08:00",
+      "title_zh": "20 卢比的理发、库马尔·萨努和“卡托拉剪发”：病毒网站重振了每个印度人听到的“Banger”音乐",
+      "title_en": "₹20 Haircuts, Kumar Sanu And ‘Katora Cuts’: Viral Website Revives The ‘Banger’ Music Every Indian Heard At",
+      "summary_zh": "印度一家理发店音乐网站因重现 20 卢比理发的怀旧声音、Kumar Sanu 歌曲和儿时沙龙记忆而走红",
+      "summary_en": "An Indian barbershop music website has gone viral for reviving the nostalgic sounds of ₹20 haircuts, Kumar Sanu songs and childhood salon memories",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-6-2026-08-22aa0c1dc0498ad8abace43398708f58-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/20-haircuts-kumar-sanu-and-katora-cuts-viral-website-featuring-banger-indian-barbershop-hits-takes-internet-down-memory-lane-ws-l-10262872.html",
+      "translation_status": "fallback",
+      "cluster_id": "53b218422a5baa4c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

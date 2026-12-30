@@ -1,0 +1,32 @@
+{
+  "date": "2026-01-30",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "d9e57a8ba4431726",
+      "url": "https://www.news18.com/viral/iit-bombay-delhi-bride-groom-flaunts-tags-on-wedding-card-aa-ws-l-9866568.html",
+      "title_en": "IIT Bombay-Delhi ‘Power’ Couple’s Wedding Card Ignites Debate: Status Flex Or Smart Matchmaking?",
+      "title_zh": "印度理工学院孟买-德里“权力”夫妇的结婚卡引发争论：地位弹性还是智能匹配？",
+      "summary_en": "While the wedding card is believed to be from 2023, some found it awkward, others supported it and said that an IIT background often helps in arranged marriages.",
+      "summary_zh": "虽然结婚卡据信是 2023 年制作的，但有些人觉得很尴尬，另一些人则支持它，并表示 IIT 背景通常有助于包办婚姻。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-30T112801.332-2026-01-365e46b68c6f79cc1222021b853476f0-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-01-30T14:00:56+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d9e57a8ba4431726",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

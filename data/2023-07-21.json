@@ -1,0 +1,32 @@
+{
+  "date": "2023-07-21",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "e2354975ab4b82b8",
+      "url": "https://www.news18.com/viral/can-trees-move-on-their-own-viral-video-sparks-debate-8393791.html",
+      "title_en": "Can Trees Move On Their Own? Viral Video Sparks Debate",
+      "title_zh": "树木可以自行移动吗？病毒视频引发争论",
+      "summary_en": "The majority of paleobiologists support the idea that trees exhibit movement.",
+      "summary_zh": "大多数古生物学家支持树木表现出运动的观点。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/untitled-design-2023-07-21t170932.147-168993957716x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-07-21T19:43:25+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e2354975ab4b82b8",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

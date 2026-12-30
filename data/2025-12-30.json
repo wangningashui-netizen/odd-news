@@ -1,7 +1,7 @@
 {
   "date": "2025-12-30",
   "timezone": "Asia/Shanghai",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "a34f4928775dc68f",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a34f4928775dc68f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "bd55d50861893bcd",
+      "url": "https://www.news18.com/viral/can-drinking-without-wifes-consent-send-you-to-jail-know-the-law-sbhp-ws-el-9799958.html",
+      "title_en": "Can Drinking Without Wife’s Consent Send You to Jail? Know The Law",
+      "title_zh": "未经妻子同意喝酒会送你进监狱吗？了解法律",
+      "summary_en": "Ahead of the New Year 2026, a video is going viral on social media that claims jail for husbands drinking without their wives’ consent.",
+      "summary_zh": "2026 年新年之前，一段视频在社交媒体上疯传，该视频声称丈夫未经妻子同意饮酒将被判入狱。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/12/image-2025-12-6ab0af431ce8c2e9d5b790e07e5a3f60-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-12-30T16:19:49+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "bd55d50861893bcd",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-21",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "ae479bc7cd16ad0a",
+      "url": "https://www.news18.com/viral/humanoid-robot-breaks-in-half-after-high-speed-crash-during-robot-olympics-training-absolutely-hilarious-ws-l-10285444.html",
+      "title_en": "Humanoid Robot Breaks In Half After High-Speed Crash During ‘Robot Olympics’ Training: ‘Absolutely Hilariou",
+      "title_zh": "人形机器人在“机器人奥运会”训练期间高速撞车后断成两半：“绝对是希拉里奥”",
+      "summary_en": "A humanoid robot crashed into a padded wall at full speed during a training run for the World Humanoid Robot Games, tumbling over as sparks flew from its frame.",
+      "summary_zh": "在世界人形机器人运动会的一次训练中，一个人形机器人全速撞到了有衬垫的墙壁上，摔倒了，火花从其框架中飞溅出来。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-2026-08-21T101510.835-2026-08-5b2a1e26582d65fde7980f1f032a38f0-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-21T12:58:16+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ae479bc7cd16ad0a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

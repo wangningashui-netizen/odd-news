@@ -1,0 +1,33 @@
+{
+  "date": "2025-08-12",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "c01f6bae99f46976",
+      "url": "https://www.news18.com/viral/man-slammed-as-son-urinates-on-delhi-metro-tracks-most-uncivilised-people-9501281.html",
+      "title_en": "Man Slammed As Son Urinates On Delhi Metro Tracks: ‘Most Uncivilised People’",
+      "title_zh": "儿子在德里地铁轨道上小便，男子被猛烈抨击：“最不文明的人”",
+      "summary_en": "The viral video shows the boy urinating on the tracks while his father stands nearby.",
+      "summary_zh": "这段疯传的视频显示，男孩在铁轨上小便，而他的父亲则站在附近。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/08/image-by-nvnbhanwala-naveen-bhanwala-2025-08-ad18598e448b142081c9137bd61f9574-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-08-12T20:17:24+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车",
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c01f6bae99f46976",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

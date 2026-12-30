@@ -1,6 +1,6 @@
 {
   "month": "2023-07",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "d364d0bb5ea068af",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/irctc-down-twitter-does-tatkal-booking-with-memes-as-railways-website-comes-to-halt-8418769.html",
       "translation_status": "fallback",
       "cluster_id": "6840dbdfbc41534e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e2354975ab4b82b8",
+      "date": "2023-07-21",
+      "published_at": "2023-07-21T19:43:25+08:00",
+      "title_zh": "树木可以自行移动吗？病毒视频引发争论",
+      "title_en": "Can Trees Move On Their Own? Viral Video Sparks Debate",
+      "summary_zh": "大多数古生物学家支持树木表现出运动的观点。",
+      "summary_en": "The majority of paleobiologists support the idea that trees exhibit movement.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/untitled-design-2023-07-21t170932.147-168993957716x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/can-trees-move-on-their-own-viral-video-sparks-debate-8393791.html",
+      "translation_status": "fallback",
+      "cluster_id": "e2354975ab4b82b8",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

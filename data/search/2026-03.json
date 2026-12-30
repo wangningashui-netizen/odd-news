@@ -1,6 +1,6 @@
 {
   "month": "2026-03",
-  "count": 9,
+  "count": 11,
   "items": [
     {
       "id": "c9ff7cc33296e996",
@@ -197,6 +197,50 @@
       "url": "https://www.news18.com/viral/mumbai-local-train-woman-jugaad-seat-hack-gets-internets-approval-video-aa-ws-l-9947853.html",
       "translation_status": "fallback",
       "cluster_id": "db4e5b568ceb5d8e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "4ff7d0d849ba28aa",
+      "date": "2026-03-04",
+      "published_at": "2026-03-04T17:33:49+08:00",
+      "title_zh": "“它像地狱一样燃烧”：奥地利游客在温达文的洒红节体验以恐怖结束；震撼视频",
+      "title_en": "'It Burned Like Hell': Austrian Tourist's Holi Experience In Vrindavan Ends In Horror; Shocking Video",
+      "summary_zh": "一位奥地利游客在 Instagram 上发布的一条病毒视频再次引发了关于印度胡里节庆祝活动安全和同意的争论",
+      "summary_en": "A viral Instagram reel by an Austrian traveller has reignited debate over safety and consent during Holi celebrations in India",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/03/Untitled-design-20-2026-03-15d546e9c66f19805e55a00bbb276fef-1200x675.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/viral/it-burned-like-hell-austrian-womans-holi-experience-in-vrindavan-goes-viral-see-shocking-video-9942075.html",
+      "translation_status": "fallback",
+      "cluster_id": "4ff7d0d849ba28aa",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "49b5889ed326561b",
+      "date": "2026-03-02",
+      "published_at": "2026-03-02T11:28:18+08:00",
+      "title_zh": "在 Karan Aujla 的德里音乐会上，粉丝批评 100 卢比的水瓶价格：“Loot Macha Rakhi Hai”",
+      "title_en": "At Karan Aujla’s Delhi Concert, Fan Criticises Steep Rs 100 Water Bottle Price: ‘Loot Macha Rakhi Hai’",
+      "summary_zh": "超过 75,000 名歌迷来到贾瓦哈拉尔尼赫鲁体育场观看卡兰·奥吉拉 (Karan Aujla) 的演唱会，这使其成为印度仅次于酷玩乐队 (Coldplay) 的第二高单日演唱会。",
+      "summary_en": "Over 75,000 fans arrived at Jawaharlal Nehru Stadium for Karan Aujla’s concert, which made it India’s second-highest-attended single-day concert after Coldplay.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/03/Untitled-design-2026-03-02T085604.459-2026-03-2fd072e7d0f487fbc54b317fabe11226-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/delhi-karan-aujla-concert-man-calls-out-rs-100-water-bottle-price-video-aa-9937292.html",
+      "translation_status": "fallback",
+      "cluster_id": "49b5889ed326561b",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

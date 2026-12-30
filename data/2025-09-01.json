@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-01",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "e2489d356525c3ce",
+      "url": "https://www.news18.com/viral/name-tommy-jaiswal-age-15-this-paw-dhaar-card-is-going-viral-fun-or-failure-ws-dkl-9540889.html",
+      "title_en": "Name: Tommy Jaiswal. Age: 15. This 'Paw-Dhaar' Card Is Going Viral. Fun Or Failure?",
+      "title_zh": "姓名：汤米·杰斯瓦尔。年龄：15 岁。这张“Paw-Dhaar”卡片正在走红。乐趣还是失败？",
+      "summary_en": "Identified as Tommy Jaiswal, the 'Aadhaar card' showed his father as Kailash Jaiswal, birth date as Dec 25, 2010, and address as Ward No. 1, Simaria Tal, Nagar Palika",
+      "summary_zh": "“Aadhaar 卡”显示他的父亲为 Kailash Jaiswal，出生日期为 2010 年 12 月 25 日，地址为 Ward No. 1, Simaria Tal, Nagar Palika",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/09/aadhaar-card-2025-09-35a3cb8b36d1cf8ae5f60030e5155491-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-01T15:12:59+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e2489d356525c3ce",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "month": "2026-05",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "abb4070cbbec903c",
@@ -174,6 +174,28 @@
       "url": "https://www.news18.com/viral/she-is-dead-to-me-husband-performs-pind-daan-for-living-wife-over-instagram-reels-watch-video-10083824.html",
       "translation_status": "fallback",
       "cluster_id": "e910f7f721e8b42d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "462186a4ab1a4483",
+      "date": "2026-05-05",
+      "published_at": "2026-05-05T01:22:26+08:00",
+      "title_zh": "印度的下一个天际线标志： 10 座即将建成的摩天大楼将在 2030 年之前重新定义城市",
+      "title_en": "India’s Next Skyline Icons: 10 Upcoming Skyscrapers Set To Redefine Cities By 2030",
+      "summary_zh": "印度各地正在建设数十座高层塔楼，其中孟买和海得拉巴在建造更高天际线的竞赛中处于领先地位。预计有几个项目将跨越 300 米。",
+      "summary_en": "Dozens of high-rise towers are under construction across India, with Mumbai and Hyderabad leading the race for taller skylines. Several projects are expected to cross 300 metres.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/TV_5835978_upcomingskyscrapers_1-1200x675.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/indias-next-skyline-icons-10-upcoming-skyscrapers-set-to-redefine-cities-by-2030-ws-l-10074111.html",
+      "translation_status": "fallback",
+      "cluster_id": "462186a4ab1a4483",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

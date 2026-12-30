@@ -1,0 +1,32 @@
+{
+  "date": "2026-06-14",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "cffdab47beba2096",
+      "url": "https://www.news18.com/viral/play-school-principal-in-jharkhands-japla-slaps-young-students-internet-demands-immediate-suspension-ws-l-10148509.html",
+      "title_en": "Play School Principal In Jharkhand's Japla Slaps Young Students; Internet Demands 'Immediate Suspension'",
+      "title_zh": "贾坎德邦贾普拉的学校校长掌掴年轻学生；互联网要求“立即暂停”",
+      "summary_en": "A video was recorded secretly from behind the classroom’s door captured the principal of Laxmi Shishu Vatika Play School in Japla, Jharkhand, slapping kids one after the other",
+      "summary_zh": "一段从教室门后偷偷录制的视频显示，贾坎德邦贾普拉的 Laxmi Shishu Vatika 游戏学校的校长接连扇了孩子们一巴掌。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/06/News18-2026-06-7aab32261542eaa7c9c15ee9f3975c94-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-06-14T13:06:00+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "cffdab47beba2096",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

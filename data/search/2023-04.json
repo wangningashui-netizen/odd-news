@@ -1,6 +1,6 @@
 {
   "month": "2023-04",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "1cde4a777ca79372",
@@ -129,6 +129,28 @@
       "url": "https://www.news18.com/viral/ai-generated-pics-of-work-in-progress-taj-mahal-will-leave-you-awestruck-7518361.html",
       "translation_status": "fallback",
       "cluster_id": "20fb9d1e36738f79",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3380d659639d0f23",
+      "date": "2023-04-07",
+      "published_at": "2023-04-07T16:25:05+08:00",
+      "title_zh": "“这合法吗？”带有三个车牌号的班加罗尔电动车照片在推特上疯传",
+      "title_en": "'Is it Legal?' Pic of Bengaluru Autorickshaw With Three Registration Numbers Goes Viral on Twitter",
+      "summary_zh": "推特上的一名男子分享了另一起“班加罗尔峰”事件，他发布了一张适用于 Ola 和 Rapido 且有多个车牌号的汽车的图片。",
+      "summary_en": "A man on Twitter shared another 'Peak Bengaluru' incident, where he posted an image of an auto that works for both Ola and Rapido and has multiple registration numbers.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/auto-168085576216x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/is-it-legal-pic-of-bengaluru-autorickshaw-with-three-registration-numbers-goes-viral-on-twitter-7488085.html",
+      "translation_status": "fallback",
+      "cluster_id": "3380d659639d0f23",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

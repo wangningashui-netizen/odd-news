@@ -1,0 +1,32 @@
+{
+  "date": "2024-09-19",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "a1d2ea4788f50c3d",
+      "url": "https://www.news18.com/viral/govt-investigates-death-of-26-year-old-ey-pune-employee-after-mother-alleged-work-stress-9056188.html",
+      "title_en": "Govt Investigates Death of 26-year-old EY Pune Employee After Mother Alleged 'Work Stress'",
+      "title_zh": "26 岁安永浦那员工因母亲称“工作压力”而死亡，政府对此展开调查",
+      "summary_en": "Anna Sebastian Perayil, who was working at EY Pune, reportedly succumbed to work stress just four months after her joining. The 26-year-old's mother has since written to the company's India boss and accused the firm of 'glorifying overwork'.",
+      "summary_zh": "据报道，在安永浦那工作的安娜·塞巴斯蒂安·佩拉伊尔 (Anna Sebastian Perayil) 在加入安永会计师事务所仅四个月后就屈服于工作压力。这位 26 岁的母亲此后写信给该公司的印度老板，指责该公司“美化过度工作”。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/09/ey-pune-employee-death-centre-probe-india-1-2024-09-51c1d7c40b9085a39ba3cdd8a7847bf3-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-09-19T16:13:53+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a1d2ea4788f50c3d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

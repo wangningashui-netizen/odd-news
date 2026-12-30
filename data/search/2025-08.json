@@ -1,6 +1,6 @@
 {
   "month": "2025-08",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "83c97c3a7a2e0ef4",
@@ -86,6 +86,29 @@
       "url": "https://www.news18.com/viral/indian-man-american-wife-go-viral-over-love-vs-arranged-marriage-banter-ws-l-9512234.html",
       "translation_status": "fallback",
       "cluster_id": "4ecae793a5234431",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c01f6bae99f46976",
+      "date": "2025-08-12",
+      "published_at": "2025-08-12T20:17:24+08:00",
+      "title_zh": "儿子在德里地铁轨道上小便，男子被猛烈抨击：“最不文明的人”",
+      "title_en": "Man Slammed As Son Urinates On Delhi Metro Tracks: ‘Most Uncivilised People’",
+      "summary_zh": "这段疯传的视频显示，男孩在铁轨上小便，而他的父亲则站在附近。",
+      "summary_en": "The viral video shows the boy urinating on the tracks while his father stands nearby.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/08/image-by-nvnbhanwala-naveen-bhanwala-2025-08-ad18598e448b142081c9137bd61f9574-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "交通火车",
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/man-slammed-as-son-urinates-on-delhi-metro-tracks-most-uncivilised-people-9501281.html",
+      "translation_status": "fallback",
+      "cluster_id": "c01f6bae99f46976",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

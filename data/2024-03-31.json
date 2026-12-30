@@ -1,0 +1,32 @@
+{
+  "date": "2024-03-31",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "3faf9fda027db833",
+      "url": "https://www.news18.com/viral/here-is-the-truth-about-antarcticas-mysterious-pyramid-8834057.html",
+      "title_en": "Here Is The Truth About Antarctica’s Mysterious ‘Pyramid’",
+      "title_zh": "这是南极洲神秘“金字塔”的真相",
+      "summary_en": "The ‘pyramid’ shaped mountain was first discovered by American aviator Lincoln Ellsworth during a flight on November 23, 1935.",
+      "summary_zh": "这座“金字塔”形的山脉是美国飞行员林肯·埃尔斯沃斯 (Lincoln Ellsworth) 于 1935 年 11 月 23 日在一次飞行中首次发现的。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/03/news18-bl-zb-2024-03-9a2452da473b259f07ffca1f40c6c118-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2024-03-31T19:32:41+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3faf9fda027db833",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

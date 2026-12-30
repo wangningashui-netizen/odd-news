@@ -1,0 +1,32 @@
+{
+  "date": "2025-10-03",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "64ed7a71c50d3c3f",
+      "url": "https://www.news18.com/viral/how-to-make-rs-500-crore-man-learns-business-secrets-from-suniel-shetty-but-theres-a-catch-aa-ws-l-9611115.html",
+      "title_en": "‘How To Make Rs 500 Crore?’ Man Learns Business Secrets From Suniel Shetty, But There’s A Catch",
+      "title_zh": "“如何赚取 50 亿卢比？”男子从 Suniel Shetty 那里学习商业秘密，但有一个陷阱",
+      "summary_en": "Reacting to the hilarious video, a social media user said, “This is insane. Very motivational story to become a billionaire. His advice should reach everyone.”",
+      "summary_zh": "一位社交媒体用户对这段搞笑视频表示：“这太疯狂了。成为亿万富翁的非常励志的故事。他的建议应该传达给每个人。”",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/10/Untitled-design-2025-10-03T094418.808-2025-10-5e49a0b95efe016e965b2b6348d778b6-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-10-03T12:17:13+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "商业套路"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "64ed7a71c50d3c3f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

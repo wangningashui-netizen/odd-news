@@ -1,0 +1,32 @@
+{
+  "date": "2026-01-29",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9cc1c31b40a0c7de",
+      "url": "https://www.news18.com/viral/going-doolally-british-phrase-for-losing-your-mind-has-an-indian-connection-aa-ws-l-9863825.html",
+      "title_en": "Ever Wonder Why Britishers Say ‘Going Doolally’? Believe It Or Not, The Word Originates From Maharashtra",
+      "title_zh": "有没有想过为什么英国人说“Going Doolally”？不管你信不信，这个词起源于马哈拉施特拉邦",
+      "summary_en": "The phrase actually has its origins in colonial India linked to a place near Maharashtra and a very specific chapter of history.",
+      "summary_zh": "这个短语实际上起源于印度殖民时期，与马哈拉施特拉邦附近的一个地方和一个非常具体的历史章节有关。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-29T151006.181-2026-01-7a805a3bf25483af33583a6ec932c4b0-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-01-29T17:42:59+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9cc1c31b40a0c7de",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

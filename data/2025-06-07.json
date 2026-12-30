@@ -1,0 +1,32 @@
+{
+  "date": "2025-06-07",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "92d2793b8e7a0db0",
+      "url": "https://www.news18.com/viral/who-is-shubhankar-mishra-and-why-has-he-kicked-up-a-social-media-storm-over-rcb-video-9373436.html",
+      "title_en": "Who Is Shubhankar Mishra And How He Has Kicked Up A Social Media Storm With RCB Video",
+      "title_zh": "Shubhankar Mishra 是谁以及他如何通过 RCB 视频引发社交媒体风暴",
+      "summary_en": "Why is Shubhankar Mishra trending after his video on Bengaluru stampede tragedy?",
+      "summary_zh": "为什么 Shubhankar Mishra 在拍摄有关班加罗尔踩踏悲剧的视频后成为热门话题？",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/06/Shubhankar-Mishra-rcb-outrage-2025-06-a7aca5106932deb12270693f37e7ce75.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-06-07T18:50:16+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "92d2793b8e7a0db0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

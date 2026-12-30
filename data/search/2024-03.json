@@ -1,7 +1,29 @@
 {
   "month": "2024-03",
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "id": "3faf9fda027db833",
+      "date": "2024-03-31",
+      "published_at": "2024-03-31T19:32:41+08:00",
+      "title_zh": "这是南极洲神秘“金字塔”的真相",
+      "title_en": "Here Is The Truth About Antarctica’s Mysterious ‘Pyramid’",
+      "summary_zh": "这座“金字塔”形的山脉是美国飞行员林肯·埃尔斯沃斯 (Lincoln Ellsworth) 于 1935 年 11 月 23 日在一次飞行中首次发现的。",
+      "summary_en": "The ‘pyramid’ shaped mountain was first discovered by American aviator Lincoln Ellsworth during a flight on November 23, 1935.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/03/news18-bl-zb-2024-03-9a2452da473b259f07ffca1f40c6c118-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "航空出行"
+      ],
+      "url": "https://www.news18.com/viral/here-is-the-truth-about-antarcticas-mysterious-pyramid-8834057.html",
+      "translation_status": "fallback",
+      "cluster_id": "3faf9fda027db833",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "997cf096dc9f8854",
       "date": "2024-03-12",

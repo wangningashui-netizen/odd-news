@@ -1,6 +1,6 @@
 {
   "month": "2026-07",
-  "count": 17,
+  "count": 18,
   "items": [
     {
       "id": "d9745023aa16fdd5",
@@ -19,6 +19,28 @@
       "url": "https://www.news18.com/viral/this-is-my-power-glass-woman-claims-man-wearing-meta-glasses-took-photos-inside-tamil-nadu-temple-divides-internet-ws-l-10238549.html",
       "translation_status": "fallback",
       "cluster_id": "d9745023aa16fdd5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "5e1b0254f5a7c6d4",
+      "date": "2026-07-27",
+      "published_at": "2026-07-27T16:51:20+08:00",
+      "title_zh": "“别认真对待你的工作”：HR不小心在职位描述中发布了内部招聘说明；互联网研究",
+      "title_en": "‘Don’t Take Your Job Seriously’: HR Accidentally Posts Internal Hiring Note In Job Description; Internet Re",
+      "summary_zh": "一名人力资源主管不小心发布了机密的内部招聘笔记而不是职位描述，导致一份职位列表在网上疯传，引发了广泛的反响",
+      "summary_en": "A job listing went viral after an HR executive accidentally published confidential internal hiring notes instead of only the job description, prompting widespread reactions online",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/Hyderabad-Telangana-India-On-site-2026-07-a26124710d84d5f081b29c67ccfeb5fe-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/dont-take-your-job-seriously-hr-accidentally-posts-internal-hiring-note-in-job-description-internet-reacts-ws-l-10235737.html",
+      "translation_status": "fallback",
+      "cluster_id": "5e1b0254f5a7c6d4",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

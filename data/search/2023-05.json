@@ -1,6 +1,6 @@
 {
   "month": "2023-05",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "8f63259ea3917fd9",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/ms-dhoni-wears-black-kurta-pajama-during-csk-team-dinner-and-fans-cant-stop-gushing-about-it-7752469.html",
       "translation_status": "fallback",
       "cluster_id": "141966a32f01bef2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a1233506b5f156b3",
+      "date": "2023-05-05",
+      "published_at": "2023-05-05T13:17:04+08:00",
+      "title_zh": "IPL 粉丝与多尼船海报合影要求 Twitter 编辑她的照片，这些都是搞笑的回应",
+      "title_en": "IPL Fan Posing With Dhoni Poster Asks Twitter to Edit Her Pic and These are the Hilarious Responses",
+      "summary_zh": "推特用户要求人们编辑她的照片并从背景中删除一个男人，人们的反应很搞笑。",
+      "summary_en": "Twitter user asked people to edit her picture and remove a guy from the background and the responses are hilarious.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/05/dhoni-168326369916x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/ipl-fan-posing-with-dhoni-poster-asks-twitter-to-edit-her-pic-and-these-are-the-hilarious-responses-7726759.html",
+      "translation_status": "fallback",
+      "cluster_id": "a1233506b5f156b3",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

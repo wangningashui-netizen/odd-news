@@ -1,6 +1,6 @@
 {
   "month": "2025-05",
-  "count": 4,
+  "count": 5,
   "items": [
     {
       "id": "ad5f364a66f92302",
@@ -86,6 +86,28 @@
       "url": "https://www.news18.com/viral/married-in-20s-two-kids-before-30-and-now-fabulous-in-40s-couple-stuns-with-transformation-ws-adkl-9334918.html",
       "translation_status": "fallback",
       "cluster_id": "2350cc1a271a3126",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "afbcbee5e605daa1",
+      "date": "2025-05-06",
+      "published_at": "2025-05-06T14:32:56+08:00",
+      "title_zh": "1 个加油站、210 块土地：价值 1.5 亿卢比的新郎“结婚礼物”走红",
+      "title_en": "1 Petrol Pump, 210 Bighas of Land: 'Wedding Gifts' To Groom Worth Rs 15 Crore Go Viral",
+      "summary_zh": "一名男子通过麦克风宣布向新郎赠送结婚礼物，其中包括 3 公斤白银、一个汽油泵和 210 块土地，总价值高达 156.5 亿卢比",
+      "summary_en": "A man announces wedding gifts to the groom via mic which included 3kg silver, a petrol pump, and 210 bighas of land, altogether worth a staggering Rs 15.65 crore",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/05/wedding-gifts-2025-05-ee299a267b6a5459155a81891f99d564-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/viral/1-petrol-pump-210-bighas-of-land-wedding-gifts-to-groom-worth-rs-15-crore-go-viral-ws-dkl-9325348.html",
+      "translation_status": "fallback",
+      "cluster_id": "afbcbee5e605daa1",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

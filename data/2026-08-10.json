@@ -1,0 +1,32 @@
+{
+  "date": "2026-08-10",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "53b218422a5baa4c",
+      "url": "https://www.news18.com/viral/20-haircuts-kumar-sanu-and-katora-cuts-viral-website-featuring-banger-indian-barbershop-hits-takes-internet-down-memory-lane-ws-l-10262872.html",
+      "title_en": "₹20 Haircuts, Kumar Sanu And ‘Katora Cuts’: Viral Website Revives The ‘Banger’ Music Every Indian Heard At",
+      "title_zh": "20 卢比的理发、库马尔·萨努和“卡托拉剪发”：病毒网站重振了每个印度人听到的“Banger”音乐",
+      "summary_en": "An Indian barbershop music website has gone viral for reviving the nostalgic sounds of ₹20 haircuts, Kumar Sanu songs and childhood salon memories",
+      "summary_zh": "印度一家理发店音乐网站因重现 20 卢比理发的怀旧声音、Kumar Sanu 歌曲和儿时沙龙记忆而走红",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/08/Untitled-design-6-2026-08-22aa0c1dc0498ad8abace43398708f58-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-08-10T11:01:06+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "53b218422a5baa4c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

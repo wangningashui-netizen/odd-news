@@ -1,7 +1,7 @@
 {
   "date": "2026-10-07",
   "timezone": "Asia/Shanghai",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "661fa7c4e2eefd82",
@@ -72,6 +72,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "8c1a9c231f2d6b0c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "439010b44373beaf",
+      "url": "https://www.news18.com/viral/techie-gets-mandatory-townhall-invite-with-27-random-employees-fears-layoff-am-i-fked-ws-l-10371238.html",
+      "title_en": "Techie Gets ‘Mandatory Townhall’ Invite With 27 Random Employees, Fears Layoff: 'Am I F**ked?’",
+      "title_zh": "技术人员收到 27 名随机员工的“强制性市政厅”邀请，担心被解雇：“我完蛋了吗？”",
+      "summary_en": "A techie’s anxiety spiked after he received a “Mandatory townhall” invite with 27 employees from unrelated teams, with none from his own team",
+      "summary_zh": "一名技术人员收到“强制性市政厅”邀请后，他的焦虑感急剧上升，邀请对象中有 27 名来自不相关团队的员工，其中没有来自自己团队的员工",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/10/Untitled-design-7-2026-10-7a8baceff5cdb9ac1382f3f675c45a3b-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-07T17:55:21+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "439010b44373beaf",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

@@ -1,6 +1,6 @@
 {
   "month": "2024-11",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "7d6b77fd9867d236",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/mp-female-officer-slaps-boy-enraged-crowd-hits-her-back-9125094.html",
       "translation_status": "fallback",
       "cluster_id": "4c5f6cd46dba2a51",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "1ee993a4f4602f0b",
+      "date": "2024-11-13",
+      "published_at": "2024-11-13T17:46:28+08:00",
+      "title_zh": "“德里是如此肮脏和危险”：尽管城市“名声不佳”，外国视频博主的充满活力的经历",
+      "title_en": "'Delhi Is So Dirty And Dangerous': Foreign Vlogger's Vibrant Experience Despite City's 'Bad Rep'",
+      "summary_zh": "一位外国视频博主通过 Instagram Reel 分享了他在德里的充满活力的经历。该视频已疯传。",
+      "summary_en": "A foreign vlogger shared his vibrant experience in Delhi through an Instagram Reel. The video has gone viral.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/11/delhi-is-so-dirty-and-dangerous-but-i-love-it-here-foreign-vlogger-shares-his-experience-in-viral-reel-2024-11-5031f803b7b8b4d8930daff471ae6cf2-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/delhi-is-so-dirty-and-dangerous-but-i-love-it-here-foreign-vlogger-shares-his-experience-in-viral-reel-9119002.html",
+      "translation_status": "fallback",
+      "cluster_id": "1ee993a4f4602f0b",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,6 +1,6 @@
 {
   "month": "2026-06",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "0be638800a1b4406",
@@ -129,6 +129,28 @@
       "url": "https://www.news18.com/viral/beauty-creator-leisha-patidars-fifa-makeup-looks-go-viral-internet-says-girl-you-just-ate-10160585.html",
       "translation_status": "fallback",
       "cluster_id": "41d8891aa9b6c48c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "cffdab47beba2096",
+      "date": "2026-06-14",
+      "published_at": "2026-06-14T13:06:00+08:00",
+      "title_zh": "贾坎德邦贾普拉的学校校长掌掴年轻学生；互联网要求“立即暂停”",
+      "title_en": "Play School Principal In Jharkhand's Japla Slaps Young Students; Internet Demands 'Immediate Suspension'",
+      "summary_zh": "一段从教室门后偷偷录制的视频显示，贾坎德邦贾普拉的 Laxmi Shishu Vatika 游戏学校的校长接连扇了孩子们一巴掌。",
+      "summary_en": "A video was recorded secretly from behind the classroom’s door captured the principal of Laxmi Shishu Vatika Play School in Japla, Jharkhand, slapping kids one after the other",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/06/News18-2026-06-7aab32261542eaa7c9c15ee9f3975c94-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/play-school-principal-in-jharkhands-japla-slaps-young-students-internet-demands-immediate-suspension-ws-l-10148509.html",
+      "translation_status": "fallback",
+      "cluster_id": "cffdab47beba2096",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

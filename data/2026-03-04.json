@@ -1,0 +1,32 @@
+{
+  "date": "2026-03-04",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "4ff7d0d849ba28aa",
+      "url": "https://www.news18.com/viral/it-burned-like-hell-austrian-womans-holi-experience-in-vrindavan-goes-viral-see-shocking-video-9942075.html",
+      "title_en": "'It Burned Like Hell': Austrian Tourist's Holi Experience In Vrindavan Ends In Horror; Shocking Video",
+      "title_zh": "“它像地狱一样燃烧”：奥地利游客在温达文的洒红节体验以恐怖结束；震撼视频",
+      "summary_en": "A viral Instagram reel by an Austrian traveller has reignited debate over safety and consent during Holi celebrations in India",
+      "summary_zh": "一位奥地利游客在 Instagram 上发布的一条病毒视频再次引发了关于印度胡里节庆祝活动安全和同意的争论",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/03/Untitled-design-20-2026-03-15d546e9c66f19805e55a00bbb276fef-1200x675.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-03-04T17:33:49+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "婚俗宗教"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4ff7d0d849ba28aa",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

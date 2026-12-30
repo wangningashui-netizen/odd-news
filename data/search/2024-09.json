@@ -1,6 +1,6 @@
 {
   "month": "2024-09",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "a8f07e5a72d4a673",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/viral/watch-haryana-woman-in-ghoonghat-dancing-to-traditional-tunes-leaves-internet-stunned-9058412.html",
       "translation_status": "fallback",
       "cluster_id": "7156a77b84314908",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a1d2ea4788f50c3d",
+      "date": "2024-09-19",
+      "published_at": "2024-09-19T16:13:53+08:00",
+      "title_zh": "26 岁安永浦那员工因母亲称“工作压力”而死亡，政府对此展开调查",
+      "title_en": "Govt Investigates Death of 26-year-old EY Pune Employee After Mother Alleged 'Work Stress'",
+      "summary_zh": "据报道，在安永浦那工作的安娜·塞巴斯蒂安·佩拉伊尔 (Anna Sebastian Perayil) 在加入安永会计师事务所仅四个月后就屈服于工作压力。这位 26 岁的母亲此后写信给该公司的印度老板，指责该公司“美化过度工作”。",
+      "summary_en": "Anna Sebastian Perayil, who was working at EY Pune, reportedly succumbed to work stress just four months after her joining. The 26-year-old's mother has since written to the company's India boss and accused the firm of 'glorifying overwork'.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/09/ey-pune-employee-death-centre-probe-india-1-2024-09-51c1d7c40b9085a39ba3cdd8a7847bf3-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "犯罪法律"
+      ],
+      "url": "https://www.news18.com/viral/govt-investigates-death-of-26-year-old-ey-pune-employee-after-mother-alleged-work-stress-9056188.html",
+      "translation_status": "fallback",
+      "cluster_id": "a1d2ea4788f50c3d",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

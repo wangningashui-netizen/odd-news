@@ -1,7 +1,51 @@
 {
   "month": "2026-01",
-  "count": 8,
+  "count": 10,
   "items": [
+    {
+      "id": "d9e57a8ba4431726",
+      "date": "2026-01-30",
+      "published_at": "2026-01-30T14:00:56+08:00",
+      "title_zh": "印度理工学院孟买-德里“权力”夫妇的结婚卡引发争论：地位弹性还是智能匹配？",
+      "title_en": "IIT Bombay-Delhi ‘Power’ Couple’s Wedding Card Ignites Debate: Status Flex Or Smart Matchmaking?",
+      "summary_zh": "虽然结婚卡据信是 2023 年制作的，但有些人觉得很尴尬，另一些人则支持它，并表示 IIT 背景通常有助于包办婚姻。",
+      "summary_en": "While the wedding card is believed to be from 2023, some found it awkward, others supported it and said that an IIT background often helps in arranged marriages.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-30T112801.332-2026-01-365e46b68c6f79cc1222021b853476f0-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/viral/iit-bombay-delhi-bride-groom-flaunts-tags-on-wedding-card-aa-ws-l-9866568.html",
+      "translation_status": "fallback",
+      "cluster_id": "d9e57a8ba4431726",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9cc1c31b40a0c7de",
+      "date": "2026-01-29",
+      "published_at": "2026-01-29T17:42:59+08:00",
+      "title_zh": "有没有想过为什么英国人说“Going Doolally”？不管你信不信，这个词起源于马哈拉施特拉邦",
+      "title_en": "Ever Wonder Why Britishers Say ‘Going Doolally’? Believe It Or Not, The Word Originates From Maharashtra",
+      "summary_zh": "这个短语实际上起源于印度殖民时期，与马哈拉施特拉邦附近的一个地方和一个非常具体的历史章节有关。",
+      "summary_en": "The phrase actually has its origins in colonial India linked to a place near Maharashtra and a very specific chapter of history.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-29T151006.181-2026-01-7a805a3bf25483af33583a6ec932c4b0-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/going-doolally-british-phrase-for-losing-your-mind-has-an-indian-connection-aa-ws-l-9863825.html",
+      "translation_status": "fallback",
+      "cluster_id": "9cc1c31b40a0c7de",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "85fdcb67b8a78c16",
       "date": "2026-01-28",

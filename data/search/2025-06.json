@@ -1,6 +1,6 @@
 {
   "month": "2025-06",
-  "count": 5,
+  "count": 6,
   "items": [
     {
       "id": "7413eba731dacdb0",
@@ -108,6 +108,28 @@
       "url": "https://www.news18.com/viral/what-is-coffee-rave-latest-trend-seen-in-bengaluru-mumbai-explained-ws-l-9373685.html",
       "translation_status": "fallback",
       "cluster_id": "df51d96457f8ee94",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "92d2793b8e7a0db0",
+      "date": "2025-06-07",
+      "published_at": "2025-06-07T18:50:16+08:00",
+      "title_zh": "Shubhankar Mishra 是谁以及他如何通过 RCB 视频引发社交媒体风暴",
+      "title_en": "Who Is Shubhankar Mishra And How He Has Kicked Up A Social Media Storm With RCB Video",
+      "summary_zh": "为什么 Shubhankar Mishra 在拍摄有关班加罗尔踩踏悲剧的视频后成为热门话题？",
+      "summary_en": "Why is Shubhankar Mishra trending after his video on Bengaluru stampede tragedy?",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/06/Shubhankar-Mishra-rcb-outrage-2025-06-a7aca5106932deb12270693f37e7ce75.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/who-is-shubhankar-mishra-and-why-has-he-kicked-up-a-social-media-storm-over-rcb-video-9373436.html",
+      "translation_status": "fallback",
+      "cluster_id": "92d2793b8e7a0db0",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

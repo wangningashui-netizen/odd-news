@@ -1,0 +1,32 @@
+{
+  "date": "2026-03-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "49b5889ed326561b",
+      "url": "https://www.news18.com/viral/delhi-karan-aujla-concert-man-calls-out-rs-100-water-bottle-price-video-aa-9937292.html",
+      "title_en": "At Karan Aujla’s Delhi Concert, Fan Criticises Steep Rs 100 Water Bottle Price: ‘Loot Macha Rakhi Hai’",
+      "title_zh": "在 Karan Aujla 的德里音乐会上，粉丝批评 100 卢比的水瓶价格：“Loot Macha Rakhi Hai”",
+      "summary_en": "Over 75,000 fans arrived at Jawaharlal Nehru Stadium for Karan Aujla’s concert, which made it India’s second-highest-attended single-day concert after Coldplay.",
+      "summary_zh": "超过 75,000 名歌迷来到贾瓦哈拉尔尼赫鲁体育场观看卡兰·奥吉拉 (Karan Aujla) 的演唱会，这使其成为印度仅次于酷玩乐队 (Coldplay) 的第二高单日演唱会。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/03/Untitled-design-2026-03-02T085604.459-2026-03-2fd072e7d0f487fbc54b317fabe11226-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-03-02T11:28:18+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "49b5889ed326561b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

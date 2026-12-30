@@ -1,0 +1,32 @@
+{
+  "date": "2023-09-07",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "1dd9460dd87ad11a",
+      "url": "https://www.news18.com/viral/meet-aakash-gupta-the-first-comedian-who-topped-the-youtube-trend-8564996.html",
+      "title_en": "Meet Aakash Gupta, The Desi Comedian Who 'Topped' The YouTube Trend",
+      "title_zh": "来认识一下引领 YouTube 潮流的德西喜剧演员阿卡什·古普塔 (Aakash Gupta)",
+      "summary_en": "Aakash Gupta's style of comedy strikes a chord with the masses and for a good reason.",
+      "summary_zh": "阿卡什·古普塔的喜剧风格引起了大众的共鸣，这是有充分理由的。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/09/aakash-gupta-169399801716x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-07T11:45:51+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "1dd9460dd87ad11a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

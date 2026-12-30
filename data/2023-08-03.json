@@ -1,0 +1,32 @@
+{
+  "date": "2023-08-03",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "830ad1c0cd4461df",
+      "url": "https://www.news18.com/viral/mans-hyper-realistic-3d-drawings-will-leave-you-rubbing-your-eyes-in-disbelief-8498227.html",
+      "title_en": "Man's Hyper-Realistic 3D Drawings Will Leave You Rubbing Your Eyes In Disbelief",
+      "title_zh": "人类超现实的 3D 绘画会让你难以置信",
+      "summary_en": "From lifelike sketches of various subjects to his drawing of Indian banknotes, his work has left people in awe.",
+      "summary_zh": "从栩栩如生的各种主题草图到他对印度钞票的描绘，他的作品让人们惊叹不已。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/08/news18-bl-zb-33-169107071916x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-08-03T21:55:29+08:00",
+      "fetched_at": "2026-12-30T11:23:13+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "830ad1c0cd4461df",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
