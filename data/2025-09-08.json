@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-08",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "590233c2d4d39a47",
+      "url": "https://www.news18.com/viral/kerala-shows-exemplary-civic-sense-as-ambulance-glides-through-traffic-9556052.html",
+      "title_en": "Kerala Displays Civic Sense As Ambulance Glides Through Traffic: ‘Common Sense, That’s The Real Difference’",
+      "title_zh": "当救护车在车流中滑行时，喀拉拉邦展现公民意识：“常识，这才是真正的区别”",
+      "summary_en": "Reacting to the video, a social media user said, \"This is what good education teaches us.\"",
+      "summary_zh": "一位社交媒体用户对这段视频表示：“这就是良好的教育教给我们的。”",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/09/news18-1-2025-09-f1130c785c5c591fea6a713b8292dd61-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-08T10:53:37+08:00",
+      "fetched_at": "2026-12-31T11:32:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "590233c2d4d39a47",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

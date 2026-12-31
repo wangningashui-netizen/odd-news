@@ -1,6 +1,6 @@
 {
   "month": "2026-05",
-  "count": 10,
+  "count": 12,
   "items": [
     {
       "id": "abb4070cbbec903c",
@@ -135,6 +135,28 @@
       "reddit_comments": null
     },
     {
+      "id": "f3cff30248259439",
+      "date": "2026-05-14",
+      "published_at": "2026-05-14T15:17:40+08:00",
+      "title_zh": "醉酒女子睡在路边，无助婴儿在她身边哭泣，病毒视频引发愤怒",
+      "title_en": "Drunk Woman Sleeps on Roadside While Helpless Baby Cries Beside Her, Viral Video Sparks Outrage",
+      "summary_zh": "一段令人震惊的病毒视频显示，一名醉酒妇女躺在路边不省人事，而她的孩子在她身边无助地哭泣，引发了愤怒和对儿童安全的紧急呼吁",
+      "summary_en": "A shocking viral video shows a drunk woman lying unconscious on a roadside while her baby cries helplessly beside her, sparking outrage and urgent calls for child safety",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/drunk-women-2026-05-fd0ceb1e3c9ab78cf2f70cb56329b773-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/drunk-woman-sleeps-on-roadside-while-helpless-baby-cries-beside-her-viral-video-sparks-outrage-ws-l-10090836.html",
+      "translation_status": "fallback",
+      "cluster_id": "f3cff30248259439",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "28da1d379847a7c1",
       "date": "2026-05-13",
       "published_at": "2026-05-13T15:35:28+08:00",
@@ -196,6 +218,28 @@
       "url": "https://www.news18.com/viral/indias-next-skyline-icons-10-upcoming-skyscrapers-set-to-redefine-cities-by-2030-ws-l-10074111.html",
       "translation_status": "fallback",
       "cluster_id": "462186a4ab1a4483",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "48d936b8900690b4",
+      "date": "2026-05-02",
+      "published_at": "2026-05-02T02:02:12+08:00",
+      "title_zh": "这个人两次卖掉埃菲尔铁塔——人们都为之倾倒",
+      "title_en": "This Man Sold the Eiffel Tower Twice — And People Fell for It",
+      "summary_zh": "奥地利诈骗犯维克多·勒斯蒂格（Victor Lustig）让废金属经销商相信埃菲尔铁塔正在秘密出售，之后成为历史上最臭名昭著的骗子之一。",
+      "summary_en": "Austrian fraudster Victor Lustig became one of history’s most notorious con artists after convincing scrap metal dealers that the Eiffel Tower was secretly for sale.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/TV_5834899_eiffeltower_1-1200x675.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/this-man-sold-the-eiffel-tower-twice-and-people-fell-for-it-ws-l-10068579.html",
+      "translation_status": "fallback",
+      "cluster_id": "48d936b8900690b4",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

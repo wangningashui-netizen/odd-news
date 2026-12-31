@@ -1,0 +1,32 @@
+{
+  "date": "2026-07-31",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "6416a4a05cccaa4b",
+      "url": "https://www.news18.com/viral/is-skilled-labour-no-longer-valued-legal-researcher-says-she-was-offered-rs-50-for-500-word-article-ws-l-10244732.html",
+      "title_en": "‘Is Skilled Labour No Longer Valued?’: Legal Researcher Says She Was Offered Rs 50 For 500-Word Article",
+      "title_zh": "“熟练劳动力不再受重视了吗？”：法律研究员称，有人向她提供 50 卢比的报酬，让她写 500 字的文章",
+      "summary_en": "A legal researcher said she was offered just Rs 50 for writing a 500-word legal article, raising questions about how years of education and expertise are valued in India",
+      "summary_zh": "一名法律研究员表示，她因撰写一篇 500 字的法律文章而仅获得 50 卢比的报酬，这引发了人们对印度如何重视多年教育和专业知识的疑问",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/07/Untitled-design-35-2026-07-52a96ad05536f193dd99ef1252fd2b11-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-07-31T17:00:23+08:00",
+      "fetched_at": "2026-12-31T11:32:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "6416a4a05cccaa4b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

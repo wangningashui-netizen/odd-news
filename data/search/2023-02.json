@@ -1,6 +1,6 @@
 {
   "month": "2023-02",
-  "count": 5,
+  "count": 7,
   "items": [
     {
       "id": "8efde09121578e40",
@@ -47,6 +47,28 @@
       "reddit_comments": null
     },
     {
+      "id": "2a394810c967e61b",
+      "date": "2023-02-14",
+      "published_at": "2023-02-14T13:21:46+08:00",
+      "title_zh": "“Rabri”如何帮助这个西孟加拉邦村庄过上“甜蜜”的生活",
+      "title_en": "How ‘Rabri’ Helps This West Bengal Village Make a ‘Sweet’ Living",
+      "summary_zh": "胡格利区的 Rabri Gram 因糖果制作业务在该州非常受欢迎而得名。这使得超过一半的居民从事拉布里的制作和销售。",
+      "summary_en": "Rabri Gram in Hooghly District got its name after the sweet-making business became immensely popular in the state. This made more than half of its inhabitants engage in Rabri-making and selling.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/02/untitled-2023-02-14t104641.873-167635182316x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/how-rabri-helps-this-west-bengal-village-make-a-sweet-living-7076509.html",
+      "translation_status": "fallback",
+      "cluster_id": "2a394810c967e61b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "ab467dce40948631",
       "date": "2023-02-11",
       "published_at": "2023-02-11T14:39:49+08:00",
@@ -85,6 +107,28 @@
       "url": "https://www.news18.com/buzz/ravichandran-ashwins-response-to-boys-only-need-one-thing-trend-has-twitter-talking-7011955.html",
       "translation_status": "fallback",
       "cluster_id": "c98d0f96b3475f98",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "7999275fffb7b795",
+      "date": "2023-02-01",
+      "published_at": "2023-02-01T15:26:45+08:00",
+      "title_zh": "视错觉：你能在这张图片中认出北极熊中间有一只狗吗？你有 9 秒的时间",
+      "title_en": "Optical Illusion: Can You Spot A Dog Amid Polar Bears In This Image? You Have 9 Seconds",
+      "summary_zh": "这种视错觉挑战你找到一只隐藏在北极熊中间的狗。",
+      "summary_en": "This optical illusion challenges you to find a dog hidden amid polar bears.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/02/optical-illusion-167523607516x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/buzz/optical-illusion-can-you-spot-a-dog-amid-polar-bears-in-this-image-you-have-9-seconds-6966229.html",
+      "translation_status": "fallback",
+      "cluster_id": "7999275fffb7b795",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "timezone": "Asia/Shanghai",
-  "count": 107,
+  "count": 127,
   "items": [
     {
       "id": "fefe0d29734136fe",
@@ -503,8 +503,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c3031cc83cdd220a",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "a005746e6267c140",
@@ -756,6 +756,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "096a3223fe1cacab",
+      "url": "https://www.timesnownews.com/india/census-2027-34-lakh-personnel-deployed-population-enumeration-in-four-states-to-conclude-by-january-9-article-156737288",
+      "title_en": "Census 2027: 34 Lakh Personnel Deployed; Population Enumeration In Four States To Conclude By January 9",
+      "title_zh": "2027 年人口普查：部署了 340 万名人员；四个州的人口普查将于 1 月 9 日结束",
+      "summary_en": "The MHA has deployed 34 lakh enumerators and supervisors for the Census 2027, with ongoing operations in Punjab, Uttar Pradesh, Goa, and Uttarakhand., India News, Times Now",
+      "summary_zh": "MHA 已为 2027 年人口普查部署了 340 万名普查员和监督员，并在旁遮普邦、北方邦、果阿邦和北阿坎德邦持续开展工作。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156737236,thumbsize-2457170,width-1280,height-720,resizemode-75/156737236.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T19:17:22+08:00",
+      "fetched_at": "2026-12-31T11:32:19+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "096a3223fe1cacab",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "c3031cc83cdd220a",
       "url": "https://www.indiatoday.in/trending-news/story/sanitary-pad-machine-outside-delhi-airport-washroom-sparks-debate-over-convenience-3070817-2026-12-29",
       "title_en": "Sanitary pad machine outside Delhi airport washroom sparks debate over convenience",
@@ -777,8 +802,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c3031cc83cdd220a",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "a7e1c9f0b0f73d78",
@@ -802,8 +827,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a7e1c9f0b0f73d78",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "29d9c9ef1564e1da",
@@ -930,6 +955,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "3286c1282c165c82",
+      "url": "https://www.timesnownews.com/india/those-making-statements-dont-want-alliance-to-happen-akhilesh-yadav-amid-sp-congress-seat-sharing-buzz-article-156737225",
+      "title_en": "'Those Making Statements Don't Want Alliance To Happen': Akhilesh Yadav Amid SP-Congress Seat-Sharing Buzz",
+      "title_zh": "“那些发表声明的人不希望联盟发生”：Akhilesh Yadav 在 SP 国会席位共享讨论中",
+      "summary_en": "Akhilesh Yadav has dismissed speculation over differences in the SP-Congress alliance, saying those repeatedly making statements about the tie-up do not want it to happen., India News, Times Now",
+      "summary_zh": "阿克希莱什·亚达夫驳斥了有关社会党与国大党联盟存在分歧的猜测，称那些多次就合作发表声明的人不希望这种情况发生。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156737240,thumbsize-27256,width-1280,height-720,resizemode-75/156737240.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T18:30:20+08:00",
+      "fetched_at": "2026-12-31T11:32:19+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3286c1282c165c82",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "615f12965be93237",
       "url": "https://www.ndtv.com/offbeat/were-doing-it-by-choice-razorpay-ceo-warns-ai-could-replace-human-jobs-12525881",
       "title_en": "\"We're Doing It By Choice\": Razorpay CEO Warns AI Could Replace Human Jobs",
@@ -976,6 +1026,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "e194cf940ce20efd",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "3268179a1859cedd",
+      "url": "https://www.timesnownews.com/business-economy/markets/sensex-crashes-900-points-from-days-high-global-jitters-trigger-sell-off-article-156737151",
+      "title_en": "Sensex Crashes 900 Points From Day's High, Global Jitters Trigger Sell-Off",
+      "title_zh": "Sensex 从当日高点暴跌 900 点，全球恐慌引发抛售",
+      "summary_en": "Despite strong buying from foreign institutions, the market remained volatile, as concerns over domestic growth were heightened by disappointing industrial production data., Markets, Times Now",
+      "summary_zh": "尽管外国机构买盘强劲，但市场仍然波动，因为令人失望的工业生产数据加剧了对国内增长的担忧。, Markets, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156737132,thumbsize-1296879,width-1280,height-720,resizemode-75/156737132.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T18:14:54+08:00",
+      "fetched_at": "2026-12-31T11:32:19+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3268179a1859cedd",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -1099,8 +1174,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c2ccd7ca38c42a23",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "e79d6325f78ed417",
@@ -1329,6 +1404,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "90725b03348710b2",
+      "url": "https://www.republicworld.com/india/safe-digital-space-must-respect-privacy-freedom-ashwini-vaishnaw-on-india-s-proposed-online-safety-framework-2026-12-29-144334",
+      "title_en": "'Safe Digital Space Must Respect Privacy, Freedom': Ashwini Vaishnaw On India's Proposed Online Safety Framework",
+      "title_zh": "“安全的数字空间必须尊重隐私和自由”：Ashwini Vaishnaw 谈印度拟议的在线安全框架",
+      "summary_en": "Union Minister Ashwini Vaishnaw says online safety must protect citizens&#39; privacy and freedom as the Centre seeks public feedback on its proposed digital safety framework by January 31, 2027.",
+      "summary_zh": "联邦部长 Ashwini Vaishnaw 表示，在线安全必须保护公民的隐私和自由，该中心将在 2027 年 1 月 31 日之前就其拟议的数字安全框架征求公众反馈。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/ashwini-vaishnaw-1798118441297-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T16:55:37+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "90725b03348710b2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "8f1d6639f300178a",
       "url": "https://www.news18.com/viral/razorpay-ceo-reacts-to-bengaluru-waiters-viral-5-camera-setup-were-supplying-cheap-data-to-ai-labs-ws-l-10487584.html",
       "title_en": "Razorpay CEO Reacts To Bengaluru Waiter's Viral 5-Camera Setup: 'We're Supplying Cheap Data To AI Labs'",
@@ -1376,8 +1476,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "ebb53d4d577f3ca6",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "66870dcd40ebe98d",
@@ -1731,6 +1831,31 @@
       "cluster_source_count": 2
     },
     {
+      "id": "4fef7e7871469d84",
+      "url": "https://www.republicworld.com/india/bjp-already-in-full-swing-imran-masood-urges-early-alliance-call-flags-plan-b-amid-sp-friction-ahead-of-assembly-polls-2026-12-29-144331",
+      "title_en": "'BJP Already in Full Swing': Imran Masood Urges Early Alliance Call, Flags 'Plan B' Amid SP Friction Ahead of Assembly Polls",
+      "title_zh": "“印度人民党已经全面展开”：伊姆兰·马苏德敦促尽早结盟，在议会投票前因社会党摩擦而提出“B计划”",
+      "summary_en": "&quot;The top leadership is in discussions, so it would be improper for me to speak. We have won 43 seats in the past; even with Rahul Gandhi by our side, we secured 43 MPs. If we are learning about the developments through the press, it just goes to show how serious this matter really is,&quot; he said.",
+      "summary_zh": "“最高领导层正在讨论，所以我发言是不合适的。我们过去已经赢得了43个席位；即使有拉胡尔·甘地在我们身边，我们也获得了43个国会议员。如果我们通过媒体了解事态发展，就足以表明这件事到底有多么严重，”他说。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/bjp-already-in-full-swing-imran-masood-urges-early-alliance-call-flags-plan-b-amid-sp-friction-ahead-of-assembly-polls-1798529695100-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T15:35:02+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "4fef7e7871469d84",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "a408dc9cc3c33965",
       "url": "https://www.timesnownews.com/viral/from-behind-screen-to-behind-bars-luxury-convoy-instagram-reel-lands-youths-in-trouble-in-gujarat-surat-arrested-article-156736496",
       "title_en": "From Behind Screen To Behind Bars: ‘Luxury Convoy’ Insta Reel Lands Youths In Trouble, Arrested",
@@ -1753,6 +1878,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "a408dc9cc3c33965",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "21cc6dadcdd8fa08",
+      "url": "https://www.republicworld.com/india/cold-winds-fresh-snow-sweep-across-manali-indigo-issues-travel-advisory-for-dharamshala-leh-2026-12-29-144327",
+      "title_en": "Cold Winds, Fresh Snow Sweep Across Manali; Indigo Issues Travel Advisory for Dharamshala, Leh",
+      "title_zh": "冷风和新雪席卷马纳里；英迪格 (Indigo) 发布达兰萨拉 (Dharamshala) 和列城 (Leh) 旅行警告",
+      "summary_en": "The airline stated that it was monitoring conditions closely and would restore normal schedules as weather allowed, adding that affected passengers were being notified via their booking contact details.",
+      "summary_zh": "该航空公司表示正在密切监测情况，并将在天气允许的情况下恢复正常航班时刻，并补充说，正在通过预订联系方式通知受影响的乘客。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/cold-winds-fresh-snow-sweep-across-manali-indigo-issues-travel-advisory-for-dharamshala-leh-1798528876490-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T15:21:24+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "21cc6dadcdd8fa08",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2134,6 +2284,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "fe18cd6f69837b80",
+      "url": "https://www.republicworld.com/india/bjp-mp-nishikant-dubey-targets-congress-over-sonia-gandhis-1997-political-entry-2026-12-29-144322",
+      "title_en": "BJP MP Nishikant Dubey Targets Congress Over Sonia Gandhi’s 1997 Political Entry",
+      "title_zh": "印度人民党议员 Nishikant Dubey 因索尼娅·甘地 1997 年参政而攻击国会",
+      "summary_en": "In a post on X, titled &quot;Congress’s Dark Chapter, Chapter 288&quot;, Dubey shared archival material, including a newspaper article on Sonia Gandhi&#39;s entry into active politics in 1997 and excerpts from a biography of Allan Octavian Hume, one of the principal organisers of the Indian National Congress.&quot;",
+      "summary_zh": "在 X 上题为“国会的黑暗章节，第 288 章”的帖子中，杜贝分享了档案材料，包括一篇关于索尼娅·甘地 1997 年积极参政的报纸文章，以及印度国大党主要组织者之一艾伦·奥克塔维安·休谟 (Allan Octavian Hume) 传记的摘录。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/bjp-mp-nishikant-dubey-1745822172712-16_9.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T13:38:24+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fe18cd6f69837b80",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "d2e0680bed583ab0",
       "url": "https://www.news18.com/viral/chilling-video-scorpio-tumbles-down-snow-covered-hill-2-feared-dead-as-netizens-urge-caution-on-mountain-roads-ws-t-10487170.html",
       "title_en": "Chilling Video: Scorpio Tumbles Down Snow-Covered Hill; 2 Feared Dead As Netizens Urge Caution On Mountain",
@@ -2155,6 +2330,57 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d2e0680bed583ab0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "7fc33b25826a7d4d",
+      "url": "https://www.republicworld.com/travel/kashmir-rejoices-over-fresh-snowfall-but-fog-ice-on-dal-lake-and-slippery-roads-challenge-tourists-in-srinagar-2026-12-29-144318",
+      "title_en": "Kashmir Rejoices Over Fresh Snowfall, But Fog, Ice On Dal Lake And Slippery Roads Challenge Tourists In Srinagar",
+      "title_zh": "克什米尔迎来新降雪，但雾、达尔湖结冰和湿滑的道路给斯利那加的游客带来挑战",
+      "summary_en": "The snowfall has brought a much-awaited winter spell to the Valley, with locals welcoming the fresh snow even as they urge commuters and visitors to exercise caution.",
+      "summary_zh": "这次降雪给山谷带来了期待已久的冬季，当地人欢迎新雪，尽管他们敦促通勤者和游客保持谨慎。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/snowfall-blankets-kashmir-1798522045733-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T13:27:32+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7fc33b25826a7d4d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "3e4cb916faf6b04d",
+      "url": "https://www.republicworld.com/travel/tourist-rush-peaks-in-jaisalmer-ahead-of-new-year-as-hotels-hit-full-capacity-police-step-up-traffic-and-security-checks-2026-12-29-144316",
+      "title_en": "Tourist Rush Peaks In Jaisalmer Ahead Of New Year As Hotels Hit Full Capacity; Police Step Up Traffic And Security Checks",
+      "title_zh": "斋沙默尔的酒店在新年前达到满负荷，游客高峰达到顶峰；警方加强交通和安全检查",
+      "summary_en": "According to an estimate based on tourism-sector feedback, more than five to six lakh tourists have arrived in Jaisalmer since December 20. A large number of foreign visitors have also travelled to the city after Christmas to celebrate the New Year.",
+      "summary_zh": "据旅游部门反馈估计，自12月20日以来，已有超过5至60万名游客抵达斋沙默尔。圣诞节后也有大量外国游客前往该市庆祝新年。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/jaisalmer-sees-unprecedented-new-year-eve-rush-1798521864131-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T13:24:30+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "交通火车",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3e4cb916faf6b04d",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2207,6 +2433,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d0813f93c038a5a3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "8c8928976391ce48",
+      "url": "https://www.timesnownews.com/health/azithromycin-is-not-a-biscuit-warns-paediatrician-dr-sivaranjani-santosh-article-156735977",
+      "title_en": "Azithromycin Is Not A Biscuit, Warns Paediatrician Dr Sivaranjani Santosh",
+      "title_zh": "儿科医生 Sivaranjani Santosh 博士警告说，阿奇霉素不是饼干",
+      "summary_en": "Paediatrician Dr Sivaranjani Santosh cautions that taking azithromycin for everyday coughs and colds can fuel antibiotic resistance, leaving this precious medicine ineffective when you or your family might actually need it. , Health, Times Now",
+      "summary_zh": "儿科医生 Sivaranjani Santosh 博士警告说，每天服用阿奇霉素治疗咳嗽和感冒可能会加剧抗生素耐药性，使这种珍贵的药物在您或您的家人可能真正需要时失效。 , 健康, 时代现在",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156736004,thumbsize-103284,width-1280,height-720,resizemode-75/156736004.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T13:04:16+08:00",
+      "fetched_at": "2026-12-31T11:32:19+08:00",
+      "page_fetched": true,
+      "tags": [
+        "健康医疗"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8c8928976391ce48",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2486,6 +2737,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "7924a43dbf1c0b79",
+      "url": "https://www.republicworld.com/india/lok-sabha-to-take-up-anti-doping-railways-and-tobacco-board-amendment-bills-for-consideration-and-passage-2026-12-29-144311",
+      "title_en": "Lok Sabha to Take Up Anti-Doping, Railways and Tobacco Board Amendment Bills for Consideration and Passage",
+      "title_zh": "人民院将审议并通过反兴奋剂、铁路和烟草委员会修正案",
+      "summary_en": "Union Minister Ashwini Vaishnaw will move the Railways (Amendment) Bill, 2026, which seeks to amend the Railways Act, 1989, and the National Investigation Agency Act, 2008. The Bill has already been passed by the Rajya Sabha.",
+      "summary_zh": "联邦部长 Ashwini Vaishnaw 将提出《2026 年铁路（修正案）法案》，旨在修订《1989 年铁路法》和《2008 年国家调查机构法》。该法案已获得联邦院通过。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/11/union-minister-arjun-ram-meghwal-introduces-the-132nd-amendment-bill-in-the-lok-sabha-1796020610910-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T11:37:15+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7924a43dbf1c0b79",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "756b9a006c98ef21",
       "url": "https://www.timesnownews.com/technology-science/former-openai-anthropic-researchers-reveal-how-ai-safety-rules-were-allegedly-weakened-article-156735700",
       "title_en": "Former OpenAI, Anthropic Researchers Reveal How AI Safety Rules Were Allegedly Weakened",
@@ -2532,6 +2808,56 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "fa3c2a263c7c3047",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "8cbdea9c39910240",
+      "url": "https://www.republicworld.com/sports/world-leaders-please-stop-the-wars-cristiano-ronaldo-calls-for-global-peace-2026-12-29-144308",
+      "title_en": "'World Leaders, Please Stop the Wars': Cristiano Ronaldo Calls for Global Peace",
+      "title_zh": "“世界领导人，请停止战争”：克里斯蒂亚诺·罗纳尔多呼吁全球和平",
+      "summary_en": "Ronaldo said that peace remained his foremost wish. “This is what I wish for, to be honest. Above everything else, peace is the most important thing to me,” the legendary footballer said.",
+      "summary_zh": "罗纳尔多表示，和平仍然是他的首要愿望。 “说实话，这就是我的愿望。对我来说，最重要的是和平，”这位传奇足球运动员说道。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/05/cristiano-ronaldo-with-saudi-pro-league-trophy-1779441075013-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T10:28:35+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "8cbdea9c39910240",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "df16456f4731a01c",
+      "url": "https://www.republicworld.com/business/dfs-secretary-urges-public-sector-banks-to-step-up-cybersecurity-measures-amid-rising-threats-2026-12-29-144307",
+      "title_en": "DFS Secretary Urges Public Sector Banks To Step Up Cybersecurity Measures Amid Rising Threats",
+      "title_zh": "DFS 部长敦促公共部门银行在威胁不断上升的情况下加强网络安全措施",
+      "summary_en": "The directions were issued during a meeting with the heads of public sector banks to assess cybersecurity preparedness, liquidity in the banking system, export credit and settlement of claims under credit guarantee schemes, the Finance Ministry said in a release.",
+      "summary_zh": "财政部在一份新闻稿中表示，这些指示是在与公共部门银行负责人举行的一次会议上发布的，旨在评估网络安全准备情况、银行系统的流动性、出口信贷以及信用担保计划下的索赔结算。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/11/cybersecurity-1793879452336-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T10:23:58+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "df16456f4731a01c",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },
@@ -2585,6 +2911,81 @@
       "cluster_source_count": 1
     },
     {
+      "id": "ac85cee03f5e6754",
+      "url": "https://www.republicworld.com/entertainment/hollywood/marlin-boots-southerland-yellowstone-actor-dies-at-80-2026-12-29-144303",
+      "title_en": "Marlin 'Boots' Southerland, Yellowstone Actor, Dies At 80",
+      "title_zh": "黄石公园演员马林“靴子”萨瑟兰去世，享年 80 岁",
+      "summary_en": "Marlin “Boots” Southerland&#39;s daughter, Tara, confirmed the news of his passing on social media. No cause of death or location was given.",
+      "summary_zh": "马林“靴子”萨瑟兰的女儿塔拉在社交媒体上证实了他去世的消息。没有给出死亡原因或地点。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/marlin-boots-southerland-yellowstone-actor-dies-at-80-1798509735202-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T10:02:20+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ac85cee03f5e6754",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "bdd974edaa9ca210",
+      "url": "https://www.republicworld.com/india/congress-kept-these-communities-deprived-for-60-years-kiren-rijiju-on-tribal-issues-discussion-in-lok-sabha-2026-12-29-144300",
+      "title_en": "Congress Kept These Communities Deprived for 60 Years: Kiren Rijiju on Tribal Issues Discussion in Lok Sabha",
+      "title_zh": "国会让这些社区被剥夺了 60 年：Kiren Rijiju 在人民院讨论部落问题",
+      "summary_en": "Rijiju claimed that the discussion highlighted the welfare measures undertaken for tribal communities under the leadership of Prime Minister Narendra Modi, while also revealing what he described as the Congress&#39;s failure to address their concerns over 60 years.",
+      "summary_zh": "Rijiju声称，讨论强调了纳伦德拉·莫迪总理领导下为部落社区采取的福利措施，同时也揭示了他所说的国大党60年来未能解决他们所关心的问题。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/kiren-rijiju-corners-rahul-gandhi-in-lok-sabha-over-tribal-land-claims-say-dont-talk-into-thin-air-1798462529913-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T09:55:59+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "军事政治"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e277ab38818539c6",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
+    },
+    {
+      "id": "90100440c1eca60f",
+      "url": "https://www.republicworld.com/travel/tourists-enjoy-shimla-winter-carnival-amid-chilly-weather-tourism-stakeholders-hope-for-snowfall-before-new-year-2026-12-29-144293",
+      "title_en": "Shimla Winter Carnival: Tourists From Across India Enjoy Festive Vibes Despite Biting Cold",
+      "title_zh": "西姆拉冬季狂欢节：来自印度各地的游客尽管寒冷刺骨，仍能享受节日气氛",
+      "summary_en": "Shimla Winter Carnival: The Ridge and Mall Road are abuzz with a festive atmosphere as visitors enjoy cultural activities, local food, shopping and sightseeing.",
+      "summary_zh": "西姆拉冬季嘉年华：山脊路和商场路充满节日气氛，游客可以享受文化活动、当地美食、购物和观光。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/shimla-winter-carnival-1798507714850-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T09:28:40+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "90100440c1eca60f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "81da7ad8745fa7bf",
       "url": "https://www.timesnownews.com/world/us/us-news/us-bomb-cyclone-latest-updates-deaths-flights-cancelled-northeast-article-156735489",
       "title_en": "US Bomb Cyclone Kills 4, More Than 1,000 Flights Cancelled As Storm Batters Northeast",
@@ -2610,6 +3011,56 @@
       "cluster_source_count": 1
     },
     {
+      "id": "290754970b8ee562",
+      "url": "https://www.republicworld.com/initiatives/design-elements-that-can-elevate-your-home-from-standard-to-luxurious-2026-12-29-144288",
+      "title_en": "Design Elements That Can Elevate Your Home From Standard to Luxurious",
+      "title_zh": "可以将您的家从标准提升到豪华的设计元素",
+      "summary_en": "The shift from standard to luxurious interiors is less about adding more and more about making each element intentional. From architectural detailing and statement surfaces to understated finishes and considered glazing, here are a few ways to elevate your home.",
+      "summary_zh": "从标准内饰到豪华内饰的转变不再是添加更多元素，而是让每个元素都变得有意为之。从建筑细节和个性化表面到低调的饰面和经过深思熟虑的玻璃，这里有一些提升您的家的方法。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/design-elements-that-can-elevate-your-home-from-standard-to-luxurious-1798503951523-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T08:25:57+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "290754970b8ee562",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "a7378791dee74c64",
+      "url": "https://www.republicworld.com/initiatives/unloxs-worktech-model-helps-students-experience-work-while-still-on-campus-2026-12-29-144286",
+      "title_en": "UNLOX’s WorkTech Model Helps Students Experience Work While Still on Campus",
+      "title_zh": "UNLOX 的 WorkTech 模式帮助学生在校园内体验工作",
+      "summary_en": "Project-based learning, industry mentorship and university partnerships connect students with professional responsibilities, practical experience and opportunities to demonstrate their capabilities.",
+      "summary_zh": "基于项目的学习、行业指导和大学合作伙伴关系将学生与专业责任、实践经验和展示能力的机会联系起来。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/unloxs-worktech-model-helps-students-experience-work-while-still-on-campus-1798503245495-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T08:14:11+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a7378791dee74c64",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "d305c57335f33617",
       "url": "https://www.republicworld.com/initiatives/goa-tourism-perception-crisis-or-ground-reality-2026-12-29-144285",
       "title_en": "Goa Tourism: Perception Crisis or Ground Reality?",
@@ -2631,6 +3082,56 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "d305c57335f33617",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "20d205f83fd1222a",
+      "url": "https://www.republicworld.com/initiatives/full-colour-3d-printing-new-possibilities-for-indias-creators-and-small-businesses-2026-12-28-144284",
+      "title_en": "Full-Colour 3D Printing: New Possibilities for India’s Creators and Small Businesses",
+      "title_zh": "全彩 3D 打印：印度创作者和小型企业的新机遇",
+      "summary_en": "Protomont Technologies’ co-founders Harsh Juthani and Monik Shah discuss full-colour 3D printing in India, personalised keepsakes and opportunities for creative entrepreneurship.",
+      "summary_zh": "Protomont Technologies 的联合创始人 Harsh Juthani 和 Monik Shah 讨论了印度的全彩 3D 打印、个性化纪念品和创意创业机会。",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/full-colour-3d-printing-new-possibilities-for-indias-creators-and-small-businesses-1798502488856-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T08:01:35+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "20d205f83fd1222a",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f394da2942fcc321",
+      "url": "https://www.republicworld.com/initiatives/galgotias-university-earns-overall-5-stars-in-qs-stars-rating-with-five-stars-in-teaching-employability-and-global-engagement-2026-12-28-144281",
+      "title_en": "Galgotias University Earns Overall 5 Stars in QS Stars Rating, with Five Stars in Teaching, Employability and Global Engagement",
+      "title_zh": "加尔戈蒂亚斯大学在 QS 星级评级中总体获得 5 颗星，在教学、就业能力和全球参与度方面获得五颗星",
+      "summary_en": "The University earns five stars in eight categories, among them Innovation, Facilities and Good Governance",
+      "summary_zh": "该大学在创新、设施和良好治理等八个类别中获得五颗星",
+      "translation_status": "fallback",
+      "image": "https://img.republicworld.com/all_images/2026/12/galgotias-university-earns-overall-5-stars-in-qs-stars-rating-with-five-stars-in-teaching-employability-and-global-engagement-1798500822524-1280x720.webp",
+      "image_checked": true,
+      "source": "Republic World Viral",
+      "source_id": "republic-viral",
+      "region": "印度",
+      "published_at": "2026-12-29T07:33:49+08:00",
+      "fetched_at": "2026-12-31T11:32:23+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f394da2942fcc321",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

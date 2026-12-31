@@ -1,0 +1,32 @@
+{
+  "date": "2025-09-23",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "78179f967a16bae3",
+      "url": "https://www.news18.com/viral/zomato-swiggy-order-costlier-after-gst-2-0-woman-desi-hack-trending-9591053.html",
+      "title_en": "Woman Shares Clever Trick To Cut Swiggy And Zomato Fees, Internet Calls It ‘Cheapest Premium Plan’",
+      "title_zh": "女子分享削减 Swiggy 和 Zomato 费用的巧妙技巧，互联网称之为“最便宜的保费计划”",
+      "summary_en": "Instead of ordering through Swiggy or Zomato, the woman simply calls her favourite restaurants and gets the food delivered via Rapido.",
+      "summary_zh": "这位女士没有通过 Swiggy 或 Zomato 订购，而是直接致电她最喜欢的餐厅，然后通过 Rapido 获取食物。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/06/Untitled-design-2025-06-12T141337.992-2025-06-3962ed0d50c34acba8a7a12a8c117db7.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2025-09-23T16:06:34+08:00",
+      "fetched_at": "2026-12-31T11:32:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "78179f967a16bae3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

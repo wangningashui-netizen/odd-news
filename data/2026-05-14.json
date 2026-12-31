@@ -1,7 +1,7 @@
 {
   "date": "2026-05-14",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "9a931515b0761442",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "9a931515b0761442",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "f3cff30248259439",
+      "url": "https://www.news18.com/viral/drunk-woman-sleeps-on-roadside-while-helpless-baby-cries-beside-her-viral-video-sparks-outrage-ws-l-10090836.html",
+      "title_en": "Drunk Woman Sleeps on Roadside While Helpless Baby Cries Beside Her, Viral Video Sparks Outrage",
+      "title_zh": "醉酒女子睡在路边，无助婴儿在她身边哭泣，病毒视频引发愤怒",
+      "summary_en": "A shocking viral video shows a drunk woman lying unconscious on a roadside while her baby cries helplessly beside her, sparking outrage and urgent calls for child safety",
+      "summary_zh": "一段令人震惊的病毒视频显示，一名醉酒妇女躺在路边不省人事，而她的孩子在她身边无助地哭泣，引发了愤怒和对儿童安全的紧急呼吁",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/drunk-women-2026-05-fd0ceb1e3c9ab78cf2f70cb56329b773-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-05-14T15:17:40+08:00",
+      "fetched_at": "2026-12-31T11:32:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f3cff30248259439",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

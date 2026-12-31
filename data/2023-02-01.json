@@ -1,8 +1,33 @@
 {
   "date": "2023-02-01",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "7999275fffb7b795",
+      "url": "https://www.news18.com/buzz/optical-illusion-can-you-spot-a-dog-amid-polar-bears-in-this-image-you-have-9-seconds-6966229.html",
+      "title_en": "Optical Illusion: Can You Spot A Dog Amid Polar Bears In This Image? You Have 9 Seconds",
+      "title_zh": "视错觉：你能在这张图片中认出北极熊中间有一只狗吗？你有 9 秒的时间",
+      "summary_en": "This optical illusion challenges you to find a dog hidden amid polar bears.",
+      "summary_zh": "这种视错觉挑战你找到一只隐藏在北极熊中间的狗。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/02/optical-illusion-167523607516x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-02-01T15:26:45+08:00",
+      "fetched_at": "2026-12-31T11:32:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "动物"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7999275fffb7b795",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "0bb73c8d4b2574b2",
       "url": "https://www.news18.com/buzz/why-an-indian-american-surgeon-is-demanding-rs-62-lakh-refund-from-a-wedding-photographer-6963373.html",

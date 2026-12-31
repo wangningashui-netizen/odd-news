@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "timezone": "Asia/Shanghai",
-  "count": 117,
+  "count": 118,
   "items": [
     {
       "id": "7ffed0bd183f6e0d",
@@ -471,8 +471,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7f1bcd43433a39f7",
-      "cluster_item_count": 2,
-      "cluster_source_count": 2
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "ff57c933a0732f82",
@@ -1393,6 +1393,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "c4942c7f9927255f",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "29816e2c88a63fa2",
+      "url": "https://www.timesnownews.com/entertainment-news/bollywood/the-impossible-weight-of-being-king-khan-why-i-loved-shah-rukh-khan-in-suhana-khan-film-article-156733127",
+      "title_en": "The Impossible Weight Of Being King Khan: Why I Loved Shah Rukh Khan In Suhana Khan's Film",
+      "title_zh": "成为可汗之王的不可思议的重量：为什么我喜欢苏哈娜·汗电影中的沙鲁克·汗",
+      "summary_en": "Shah Rukh Khan King Movie: Despite controversies surrounding King, Shah Rukh Khan’s portrayal of Vijay stands out as a deeply personal performance, reflecting a 60-year-old superstar embracing vulnerability, legacy and fatherhood alongside daughter Suhana., Bollywood, Times Now",
+      "summary_zh": "沙鲁克·汗 (Shah Rukh Khan) 电影《国王》：尽管围绕《国王》存在争议，但沙鲁克·汗 (Shah Rukh Khan) 对维杰 (Vijay) 的刻画因其深刻的个人表演而脱颖而出，反映了一位 60 岁的超级巨星与女儿苏哈娜 (Suhana) 一起拥抱脆弱、遗产和父亲身份。, 宝莱坞, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156733277,thumbsize-2329131,width-1280,height-720,resizemode-75/156733277.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-28T17:08:24+08:00",
+      "fetched_at": "2026-12-31T11:32:19+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "29816e2c88a63fa2",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

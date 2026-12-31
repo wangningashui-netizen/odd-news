@@ -1,0 +1,32 @@
+{
+  "date": "2026-05-02",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "48d936b8900690b4",
+      "url": "https://www.news18.com/viral/this-man-sold-the-eiffel-tower-twice-and-people-fell-for-it-ws-l-10068579.html",
+      "title_en": "This Man Sold the Eiffel Tower Twice — And People Fell for It",
+      "title_zh": "这个人两次卖掉埃菲尔铁塔——人们都为之倾倒",
+      "summary_en": "Austrian fraudster Victor Lustig became one of history’s most notorious con artists after convincing scrap metal dealers that the Eiffel Tower was secretly for sale.",
+      "summary_zh": "奥地利诈骗犯维克多·勒斯蒂格（Victor Lustig）让废金属经销商相信埃菲尔铁塔正在秘密出售，之后成为历史上最臭名昭著的骗子之一。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/TV_5834899_eiffeltower_1-1200x675.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-05-02T02:02:12+08:00",
+      "fetched_at": "2026-12-31T11:32:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "48d936b8900690b4",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

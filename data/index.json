@@ -1,21 +1,26 @@
 {
   "site": "奇闻日报",
   "timezone": "Asia/Shanghai",
-  "updated_at": "2026-12-30T12:19:30+08:00",
+  "updated_at": "2026-12-31T12:29:48+08:00",
   "dates": [
     {
+      "date": "2026-12-31",
+      "count": 26,
+      "file": "data/2026-12-31.json"
+    },
+    {
       "date": "2026-12-30",
-      "count": 16,
+      "count": 101,
       "file": "data/2026-12-30.json"
     },
     {
       "date": "2026-12-29",
-      "count": 107,
+      "count": 127,
       "file": "data/2026-12-29.json"
     },
     {
       "date": "2026-12-28",
-      "count": 117,
+      "count": 118,
       "file": "data/2026-12-28.json"
     },
     {
@@ -624,6 +629,11 @@
       "file": "data/2026-08-02.json"
     },
     {
+      "date": "2026-07-31",
+      "count": 1,
+      "file": "data/2026-07-31.json"
+    },
+    {
       "date": "2026-07-28",
       "count": 1,
       "file": "data/2026-07-28.json"
@@ -755,7 +765,7 @@
     },
     {
       "date": "2026-05-14",
-      "count": 1,
+      "count": 2,
       "file": "data/2026-05-14.json"
     },
     {
@@ -772,6 +782,11 @@
       "date": "2026-05-05",
       "count": 1,
       "file": "data/2026-05-05.json"
+    },
+    {
+      "date": "2026-05-02",
+      "count": 1,
+      "file": "data/2026-05-02.json"
     },
     {
       "date": "2026-05-01",
@@ -965,7 +980,7 @@
     },
     {
       "date": "2026-01-16",
-      "count": 1,
+      "count": 2,
       "file": "data/2026-01-16.json"
     },
     {
@@ -1149,6 +1164,11 @@
       "file": "data/2025-09-26.json"
     },
     {
+      "date": "2025-09-23",
+      "count": 1,
+      "file": "data/2025-09-23.json"
+    },
+    {
       "date": "2025-09-18",
       "count": 1,
       "file": "data/2025-09-18.json"
@@ -1182,6 +1202,11 @@
       "date": "2025-09-09",
       "count": 1,
       "file": "data/2025-09-09.json"
+    },
+    {
+      "date": "2025-09-08",
+      "count": 1,
+      "file": "data/2025-09-08.json"
     },
     {
       "date": "2025-09-04",
@@ -2004,6 +2029,11 @@
       "file": "data/2023-04-26.json"
     },
     {
+      "date": "2023-04-25",
+      "count": 1,
+      "file": "data/2023-04-25.json"
+    },
+    {
       "date": "2023-04-19",
       "count": 1,
       "file": "data/2023-04-19.json"
@@ -2084,6 +2114,11 @@
       "file": "data/2023-02-17.json"
     },
     {
+      "date": "2023-02-14",
+      "count": 1,
+      "file": "data/2023-02-14.json"
+    },
+    {
       "date": "2023-02-11",
       "count": 1,
       "file": "data/2023-02-11.json"
@@ -2095,7 +2130,7 @@
     },
     {
       "date": "2023-02-01",
-      "count": 1,
+      "count": 2,
       "file": "data/2023-02-01.json"
     },
     {

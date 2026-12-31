@@ -1,8 +1,33 @@
 {
   "date": "2026-01-16",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "d65097806fd57e17",
+      "url": "https://www.news18.com/viral/air-india-passenger-rages-over-cramped-seat-despite-extra-payment-viral-photo-aa-ws-l-9836579.html",
+      "title_en": "Air India Passenger Slams Airline For ‘Narrow Seat’ With No Window Or Elbow Room: ‘And I Paid Extra’",
+      "title_zh": "印度航空乘客抨击航空公司“座位窄”，没有窗户或肘部空间：“而且我支付了额外费用”",
+      "summary_en": "In his post, the man mentioned that he had selected the best available seat, a front-row XL window seat, during ticket booking.",
+      "summary_zh": "该男子在帖子中提到，他在订票时选择了最好的座位，即前排XL靠窗的座位。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-16T134454.883-2026-01-a574061d4bbf70dc069b19fcb2e258cc-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-01-16T16:17:46+08:00",
+      "fetched_at": "2026-12-31T11:32:16+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "d65097806fd57e17",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "2db122b84c94f62a",
       "url": "https://www.news18.com/viral/5-easy-ways-to-find-hidden-cameras-in-hotel-rooms-ws-akl-9832893.html",

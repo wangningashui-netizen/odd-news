@@ -1,6 +1,6 @@
 {
   "month": "2026-01",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "id": "d9e57a8ba4431726",
@@ -129,6 +129,28 @@
       "url": "https://www.news18.com/viral/veg-non-veg-microwaves-in-office-gets-funny-tag-photo-fails-to-impress-internet-aa-ws-l-9847492.html",
       "translation_status": "fallback",
       "cluster_id": "91a3e4e6dc61a254",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "d65097806fd57e17",
+      "date": "2026-01-16",
+      "published_at": "2026-01-16T16:17:46+08:00",
+      "title_zh": "印度航空乘客抨击航空公司“座位窄”，没有窗户或肘部空间：“而且我支付了额外费用”",
+      "title_en": "Air India Passenger Slams Airline For ‘Narrow Seat’ With No Window Or Elbow Room: ‘And I Paid Extra’",
+      "summary_zh": "该男子在帖子中提到，他在订票时选择了最好的座位，即前排XL靠窗的座位。",
+      "summary_en": "In his post, the man mentioned that he had selected the best available seat, a front-row XL window seat, during ticket booking.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-16T134454.883-2026-01-a574061d4bbf70dc069b19fcb2e258cc-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "航空出行"
+      ],
+      "url": "https://www.news18.com/viral/air-india-passenger-rages-over-cramped-seat-despite-extra-payment-viral-photo-aa-ws-l-9836579.html",
+      "translation_status": "fallback",
+      "cluster_id": "d65097806fd57e17",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

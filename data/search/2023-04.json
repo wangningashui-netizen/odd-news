@@ -1,6 +1,6 @@
 {
   "month": "2023-04",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "1cde4a777ca79372",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/timothee-chalamets-gen-z-style-period-to-martin-scorsese-has-twitter-relating-hard-7642465.html",
       "translation_status": "fallback",
       "cluster_id": "32164c683c350102",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "88ae7faeac916f5d",
+      "date": "2023-04-25",
+      "published_at": "2023-04-25T17:22:06+08:00",
+      "title_zh": "小女孩的“非凡才华和创造力”给莫迪总理留下了深刻的印象",
+      "title_en": "Little Girl's 'Exceptional Talent And Creativity' Impresses PM Narendra Modi",
+      "summary_zh": "“这个视频可以给每个人带来微笑。非凡的才华和创造力。祝愿 Shalmalee！”纳伦德拉·莫迪总理。",
+      "summary_en": "“This video can bring a smile on everyone’s face. Exceptional talent and creativity. Best wishes to Shalmalee!” PM Narendra Modi.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/shalmalee-168241433516x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "军事政治"
+      ],
+      "url": "https://www.news18.com/viral/little-girls-exceptional-talent-and-creativity-impresses-pm-narendra-modi-7634407.html",
+      "translation_status": "fallback",
+      "cluster_id": "88ae7faeac916f5d",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
