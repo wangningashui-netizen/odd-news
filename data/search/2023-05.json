@@ -1,7 +1,29 @@
 {
   "month": "2023-05",
-  "count": 9,
+  "count": 11,
   "items": [
+    {
+      "id": "0eb4e902c18153b0",
+      "date": "2023-05-31",
+      "published_at": "2023-05-31T15:09:24+08:00",
+      "title_zh": "观看：猫头鹰攻击巢穴入侵者的“令人难忘的惊人”镜头",
+      "title_en": "Watch: 'Hauntingly Amazing' Footage Of Owls Attacking Nest Invader",
+      "summary_zh": "这场争斗持续了一段时间，直到这只入侵的鸟被猫头鹰击败。",
+      "summary_en": "The tussle goes on for a while before the invading bird was humbled by the owls.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/05/news18-3-168551661416x9.jpeg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "动物"
+      ],
+      "url": "https://www.news18.com/viral/watch-hauntingly-amazing-footage-of-owls-attacking-nest-invader-7963333.html",
+      "translation_status": "fallback",
+      "cluster_id": "0eb4e902c18153b0",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
     {
       "id": "8f63259ea3917fd9",
       "date": "2023-05-26",
@@ -85,6 +107,29 @@
       "url": "https://www.news18.com/viral/ms-dhoni-wears-black-kurta-pajama-during-csk-team-dinner-and-fans-cant-stop-gushing-about-it-7752469.html",
       "translation_status": "fallback",
       "cluster_id": "141966a32f01bef2",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "16bb0107025bf19f",
+      "date": "2023-05-05",
+      "published_at": "2023-05-05T14:26:24+08:00",
+      "title_zh": "在这座拉贾斯坦邦寺庙，当地人相信祈祷可以治愈癌症和伤寒",
+      "title_en": "At This Rajasthan Temple, Locals Believe Prayers Can Cure Cancer And Typhoid",
+      "summary_zh": "拉贾斯坦邦纳高尔的 Devnarayan Ji Temple 寺庙声称其治愈能力比任何药物都强。",
+      "summary_en": "Devnarayan Ji Temple temple in Nagaur, Rajasthan claims to have healing powers better than any medicine.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/05/wp-image-206-168326778316x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教",
+        "健康医疗"
+      ],
+      "url": "https://www.news18.com/viral/at-this-rajasthan-temple-locals-believe-prayers-can-cure-cancer-and-typhoid-7727509.html",
+      "translation_status": "fallback",
+      "cluster_id": "16bb0107025bf19f",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

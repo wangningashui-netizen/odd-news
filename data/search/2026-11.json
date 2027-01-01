@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "count": 3658,
+  "count": 3659,
   "items": [
     {
       "id": "4382a9d4fd418ca1",
@@ -49911,9 +49911,9 @@
       ],
       "url": "https://www.timesnownews.com/viral/assam-cm-himanta-biswa-sarma-joins-ongoing-james-bond-robert-pattinson-007-madness-viral-video-article-156529909",
       "translation_status": "fallback",
-      "cluster_id": "1ad70f65e10940e0",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1,
+      "cluster_id": "e3e50d94d8b5796d",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -50350,6 +50350,28 @@
       "cluster_id": "9e5f0f519abc9219",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e3e50d94d8b5796d",
+      "date": "2026-11-18",
+      "published_at": "2026-11-18T14:54:13+08:00",
+      "title_zh": "希曼塔·比斯瓦·萨尔玛 (Himanta Biswa Sarma) 挖苦詹姆斯·邦德电影，称阿萨姆邦的《007》更好：“他们不拍 25 部电影”",
+      "title_en": "Himanta Biswa Sarma Takes Dig At James Bond Films, Says Assam's '007s' Are Better: 'They Don't Take 25 Film",
+      "summary_zh": "阿萨姆邦 CM Himanta Biswa Sarma 称赞罗伯特·帕丁森是下一个詹姆斯·邦德，但声称该邦自己的“007”更好，引发了网上的好奇心",
+      "summary_en": "Assam CM Himanta Biswa Sarma praised Robert Pattinson as the next James Bond but claimed the state's own '007s' were better, sparking online curiosity",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/11/Untitled-design-3-2026-11-6210fd00a6c191e70b572a3a3d589791-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "影视神剧"
+      ],
+      "url": "https://www.news18.com/viral/himanta-biswa-sarma-takes-dig-at-james-bond-films-says-assams-007s-are-better-they-dont-take-25-films-to-finish-a-mission-ws-l-10430415.html",
+      "translation_status": "fallback",
+      "cluster_id": "e3e50d94d8b5796d",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },

@@ -1,6 +1,6 @@
 {
   "month": "2026-04",
-  "count": 18,
+  "count": 20,
   "items": [
     {
       "id": "87109170b40a0308",
@@ -175,6 +175,28 @@
       "url": "https://www.news18.com/viral/vaishno-devi-500-crore-silver-scam-5-simple-tests-to-check-if-your-silver-is-real-before-you-spend-a-rupee-ws-e-10056988.html",
       "translation_status": "fallback",
       "cluster_id": "1188751e57161940",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "add8a34ed55e4c89",
+      "date": "2026-04-24",
+      "published_at": "2026-04-24T01:03:33+08:00",
+      "title_zh": "单个闪电比太阳表面还热",
+      "title_en": "A Single Lightning Bolt Is Hotter Than The Sun’s Surface",
+      "summary_zh": "每个闪电的温度可达 30,000°C 左右，闪电每天击中地球数百万次",
+      "summary_en": "Each bolt can reach temperatures of around 30,000°C, and lightning strikes the Earth millions of times every day",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/image-2026-04-46231620320925833eebae71892fd4bf-1200x675.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/a-single-lightning-bolt-is-hotter-than-the-suns-surface-ws-el-10053093.html",
+      "translation_status": "fallback",
+      "cluster_id": "add8a34ed55e4c89",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -373,6 +395,28 @@
       "url": "https://www.republicworld.com/aqi/bengaluru-aqi-report-today?station_name=",
       "translation_status": "fallback",
       "cluster_id": "f5243505aaf8b716",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "19d568a51a0502d8",
+      "date": "2026-04-05",
+      "published_at": "2026-04-05T13:29:55+08:00",
+      "title_zh": "“这在喜马偕尔邦合法吗？”：游客拔出“手枪”威胁当地人，引发新的愤怒",
+      "title_en": "'Is This Legal In Himachal Pradesh?': Tourist Pulls Out ‘Pistol’ To Threaten Locals, Sparks Fresh Outrage O",
+      "summary_zh": "喜马偕尔邦马蒂亚纳的分歧升级为涉嫌袭击和公共威胁，凸显了山区各州游客和当地人之间日益紧张的关系",
+      "summary_en": "A disagreement in Himachal’s Matiana escalated into an alleged assault and public threat, highlighting growing tensions between tourists and locals in hill states",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/image-2026-04-37b7d1026b2ea78ec75e495fdbef4b4f-1200x675.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/is-this-legal-in-himachal-pradesh-tourist-pulls-out-pistol-to-threaten-locals-sparks-fresh-outrage-over-hill-tourism-ws-el-10015086.html",
+      "translation_status": "fallback",
+      "cluster_id": "19d568a51a0502d8",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

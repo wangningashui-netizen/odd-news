@@ -1,0 +1,32 @@
+{
+  "date": "2023-04-24",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "9c5d4e8765510d50",
+      "url": "https://www.news18.com/viral/indias-highest-football-stadium-in-ladakh-on-anand-mahindras-bucket-list-7623295.html",
+      "title_en": "India's Highest Football Stadium In Ladakh On Anand Mahindra's Bucket List",
+      "title_zh": "印度最高的拉达克足球场位于 Anand Mahindra 的愿望清单上",
+      "summary_en": "The first football, track and field stadium in Ladakh has been reportedly built at a cost of Rs 10.68 crore.",
+      "summary_zh": "据报道，拉达克第一个足球、田径体育场耗资 106.8 千万卢比建成。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/news18-8-14-168231894416x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-04-24T14:51:47+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "9c5d4e8765510d50",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

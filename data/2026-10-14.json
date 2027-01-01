@@ -1,7 +1,7 @@
 {
   "date": "2026-10-14",
   "timezone": "Asia/Shanghai",
-  "count": 7,
+  "count": 8,
   "items": [
     {
       "id": "a410062287004663",
@@ -73,6 +73,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "3262e6360edb7f9b",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "b2cf3ded87ada698",
+      "url": "https://www.news18.com/viral/korean-mom-visits-7-indian-cities-but-this-place-stole-her-heart-natural-beauty-was-truly-unforgettable-ws-l-10381181.html",
+      "title_en": "Korean Mom Visits 7 Indian Cities, But This Place Stole Her Heart: ‘Natural Beauty Was Truly Unforgettable’",
+      "title_zh": "韩国妈妈游览印度7座城市，这个地方俘获了她的心：“自然之美真是令人难忘”",
+      "summary_en": "She shared that the Andaman Islands are one of the most beautiful places she has ever visited because of its crystal-clear waters, vibrant marine life, and welcoming locals",
+      "summary_zh": "她分享说，安达曼群岛是她去过的最美丽的地方之一，因为这里清澈的海水、充满活力的海洋生物和热情的当地人",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/10/News18-2-2026-10-b744730d0758de99ea65861898955dfe-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-14T14:42:56+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "b2cf3ded87ada698",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

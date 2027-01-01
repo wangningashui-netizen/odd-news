@@ -1,8 +1,33 @@
 {
   "date": "2026-09-10",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
+    {
+      "id": "a8acf1d06884d36c",
+      "url": "https://www.news18.com/viral/isb-graduate-turns-17-lpa-job-offer-into-23-lpa-with-one-smart-negotiation-ws-l-10321600.html",
+      "title_en": "ISB Graduate Turns ₹17 LPA Job Offer Into ₹23 LPA With One Smart Negotiation",
+      "title_zh": "ISB 毕业生通过一次智能谈判将 17 卢比的 LPA 工作机会变成 23 卢比的 LPA",
+      "summary_en": "An ISB graduate has shared how he negotiated his first post-MBA job offer, raising the salary from Rs 17 lakh to Rs 23 lakh despite having no other offer in hand at the time.",
+      "summary_zh": "一位 ISB 毕业生分享了他如何谈判获得 MBA 后的第一份工作邀请，尽管当时手头没有其他工作邀请，但他将薪水从 170 万卢比提高到 230 万卢比。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/09/Untitled-design-2026-09-10T172636.439-2026-09-e32a4841cacd90829adcdcd3be410da9-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-09-10T20:11:20+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "a8acf1d06884d36c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "ccea605c3e742d01",
       "url": "https://www.news18.com/viral/is-that-an-iphone-1937-painting-leaves-internet-puzzled-over-mans-mysterious-object-ws-l-10321417.html",

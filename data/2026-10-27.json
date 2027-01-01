@@ -1,7 +1,7 @@
 {
   "date": "2026-10-27",
   "timezone": "Asia/Shanghai",
-  "count": 2,
+  "count": 3,
   "items": [
     {
       "id": "67878266af379ebe",
@@ -24,6 +24,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "67878266af379ebe",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "537dad0a7cf68b69",
+      "url": "https://www.news18.com/viral/air-india-passenger-spots-number-puzzle-on-cutlery-wrapper-one-number-leaves-internet-confused-ws-l-10399930.html",
+      "title_en": "Air India Passenger Spots Number Puzzle On Cutlery Wrapper; One Number Leaves Internet Confused",
+      "title_zh": "印度航空乘客发现餐具包装上有数字谜题；一个数字让互联网陷入混乱",
+      "summary_en": "An Air India passenger spotted a number puzzle printed on a cutlery wrapper and challenged people online to crack the code, with one part of the sequence leaving users puzzled.",
+      "summary_zh": "一名印度航空乘客发现餐具包装上印着一个数字谜题，并在网上挑战人们破解密码，其中一部分序列让用户感到困惑。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/10/Untitled-Design-2026-10-27T163930.084-2026-10-ac8376399d25408dcd67a9ac26344821-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-10-27T19:17:23+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "537dad0a7cf68b69",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     },

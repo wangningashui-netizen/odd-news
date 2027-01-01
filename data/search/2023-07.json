@@ -1,6 +1,6 @@
 {
   "month": "2023-07",
-  "count": 10,
+  "count": 11,
   "items": [
     {
       "id": "d364d0bb5ea068af",
@@ -107,6 +107,28 @@
       "url": "https://www.news18.com/viral/university-allowed-students-to-wear-anything-on-graduation-day-and-they-turned-up-like-this-8354455.html",
       "translation_status": "fallback",
       "cluster_id": "a2b0d01c4a3f77e3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a4604ce9d90e4d95",
+      "date": "2023-07-16",
+      "published_at": "2023-07-16T17:12:39+08:00",
+      "title_zh": "沃伦·巴菲特的妻子在“亿万富翁夏令营”中抱怨价值 300 卢比的咖啡",
+      "title_en": "Warren Buffett's Wife Found Complaining About Coffee Worth Rs 300 at 'Summer Camp For Billionaires'",
+      "summary_zh": "沃伦·巴菲特的妻子阿斯特丽德·巴菲特被发现在一次活动中抱怨价值 300 卢比的咖啡。这就是发生的事情。",
+      "summary_en": "Warren Buffett's wife, Astrid Buffett, was found complaining about a coffee worth Rs 300 at an event. Here is what happened.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/07/astrid-168949850816x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/warren-buffetts-wife-found-complaining-about-coffee-worth-rs-300-at-summer-camp-for-billionaires-8348449.html",
+      "translation_status": "fallback",
+      "cluster_id": "a4604ce9d90e4d95",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

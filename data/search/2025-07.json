@@ -1,6 +1,6 @@
 {
   "month": "2025-07",
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "id": "49b855011a8ebf7e",
@@ -283,6 +283,28 @@
       "url": "https://www.news18.com/viral/shefali-jariwala-pics-with-ex-husband-go-viral-internet-asks-for-privacy-9418513.html",
       "translation_status": "fallback",
       "cluster_id": "f6950ab95da234ba",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "578f6a18b493c5e9",
+      "date": "2025-07-01",
+      "published_at": "2025-07-01T19:10:49+08:00",
+      "title_zh": "乔斯·巴特勒 (Jos Buttler) 可以在 Vaibhav Suryavanshi 中看到迷你版尤拉吉·辛格 (Yuvraj Singh)，但我们甚至看不到",
+      "title_en": "Jos Buttler Can See A Mini Yuvraj Singh In Vaibhav Suryavanshi And We Can't Even",
+      "summary_zh": "这位英格兰和古吉拉特邦泰坦队的中坚力量在 2025 年 IPL 期间为拉贾斯坦皇家队做出了轰动的事迹后，对这位印度冉冉升起的年轻左手球员表示赞赏。",
+      "summary_en": "The England and Gujarat Titans stalwart lauded India's rising young left-hander after his sensational exploits for the Rajasthan Royals during IPL 2025.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/07/Untitled-design-2025-07-01T163508.302-2025-07-462630464594ed48a8ff316c109dba05-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/jos-buttler-can-see-a-mini-yuvraj-singh-in-vaibhav-suryavanshi-and-we-cant-even-ws-l-aa-aa-aa-9414505.html",
+      "translation_status": "fallback",
+      "cluster_id": "578f6a18b493c5e9",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

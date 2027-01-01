@@ -1,6 +1,6 @@
 {
   "month": "2022-12",
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "96ab02feee382b6a",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/buzz/can-someone-remove-that-guy-in-the-background-womans-request-to-edit-picture-inspires-memes-6663343.html",
       "translation_status": "fallback",
       "cluster_id": "3fff68ada8b8f391",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9cbde1085143536c",
+      "date": "2022-12-12",
+      "published_at": "2022-12-12T14:51:15+08:00",
+      "title_zh": "女子葬礼上的暴露礼服无人问津，互联网称其“不合适”",
+      "title_en": "Woman's Revealing Dress For Funerals Has No Takers, Internet Calls it 'Inappropriate'",
+      "summary_zh": "一位女士分享了一件她称之为“葬礼礼服”的暴露连衣裙，但在互联网上并没有受到好评。",
+      "summary_en": "A woman shared a revealing dress that she branded her “funeral dress”, but it was not well-received by the internet.",
+      "image": "https://images.news18.com/ibnlive/uploads/2022/12/untitled-design-11-14-167082769616x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/buzz/womans-revealing-dress-for-funerals-has-no-takers-internet-calls-it-inappropriate-6597415.html",
+      "translation_status": "fallback",
+      "cluster_id": "9cbde1085143536c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

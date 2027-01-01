@@ -1,8 +1,33 @@
 {
   "date": "2026-01-16",
   "timezone": "Asia/Shanghai",
-  "count": 2,
+  "count": 3,
   "items": [
+    {
+      "id": "c93bba06880829f6",
+      "url": "https://www.news18.com/viral/vadodara-puts-pictures-of-people-littering-roads-on-billboards-aa-ws-l-9837353.html",
+      "title_en": "Dumping Garbage On Vadodara Road Can Land You On City’s Billboards: ‘Isn’t It Unsafe & Breach Of Privacy?’",
+      "title_zh": "在巴罗达路上倾倒垃圾会让你出现在城市的广告牌上：“这不是不安全且侵犯隐私吗？”",
+      "summary_en": "The civic body has aimed to shame those littering waste in the city surroundings in Vadodara.",
+      "summary_zh": "该公民机构的目的是羞辱巴罗达城市周边乱扔垃圾的人。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/punit-canva-2026-01-16T180258.510-2026-01-94509056b4934204f37fe0943788e90e-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-01-16T20:36:09+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "卫生环境"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "c93bba06880829f6",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
     {
       "id": "d65097806fd57e17",
       "url": "https://www.news18.com/viral/air-india-passenger-rages-over-cramped-seat-despite-extra-payment-viral-photo-aa-ws-l-9836579.html",

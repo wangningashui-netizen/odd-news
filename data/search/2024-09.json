@@ -1,6 +1,6 @@
 {
   "month": "2024-09",
-  "count": 8,
+  "count": 9,
   "items": [
     {
       "id": "a8f07e5a72d4a673",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/govt-investigates-death-of-26-year-old-ey-pune-employee-after-mother-alleged-work-stress-9056188.html",
       "translation_status": "fallback",
       "cluster_id": "a1d2ea4788f50c3d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "f3f260d3256358b0",
+      "date": "2024-09-19",
+      "published_at": "2024-09-19T15:35:59+08:00",
+      "title_zh": "Ind vs Ban 第一次测试：Rohit Sharma、Virat Kohli、Shubman Gill 早早摔倒后，迷因充斥互联网",
+      "title_en": "Ind vs Ban 1st Test: Memes Flood Internet After Rohit Sharma, Virat Kohli, Shubman Gill Fall Early",
+      "summary_zh": "印度 vs 禁令第一次测试，第一天：随着印度的溃败，现在的压力落在了中间顺序上，以稳定这艘船。印度队在第一天就失去了四个小门，其中包括午餐后的一个。",
+      "summary_en": "Ind vs Ban 1st Test, Day 1: With India's batting in tatters, the pressure is now on the middle order to steady the ship. India lost four wickets on the first day, including one after lunch.",
+      "image": "https://images.news18.com/ibnlive/uploads/2024/09/ind-vs-ban-test-match-day-1-kohli-rohit-shubman-2024-09-b386dd96ee8b680799492b0439fd1249-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/ind-vs-ban-1st-test-memes-flood-internet-after-rohit-sharma-virat-kohli-shubman-gill-fall-early-9056160.html",
+      "translation_status": "fallback",
+      "cluster_id": "f3f260d3256358b0",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

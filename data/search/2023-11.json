@@ -1,6 +1,6 @@
 {
   "month": "2023-11",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "e71b1067bc9f99ae",
@@ -63,6 +63,28 @@
       "url": "https://www.news18.com/viral/students-fight-brutally-thrash-each-other-at-coaching-institute-over-seating-issue-video-goes-viral-8668032.html",
       "translation_status": "fallback",
       "cluster_id": "2881870be65820a5",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "7afb52d78a8eeec4",
+      "date": "2023-11-17",
+      "published_at": "2023-11-17T05:38:04+08:00",
+      "title_zh": "Aadi Perukku：泰米尔纳德邦节日，他们在信徒的头上打破椰子",
+      "title_en": "Aadi Perukku: The Tamil Nadu Festival Where They Break Coconuts on Devotees' Heads",
+      "summary_zh": "每到季风季节，泰米尔纳德邦都会举办 Aadi Perukku 节来纪念水赋予生命和维持生命的本质。",
+      "summary_en": "Every monsoon, Tamil Nadu commemorates the life-giving and sustaining nature of water with the Aadi Perukku festival.",
+      "image": "https://images.news18.com/ibnlive/uploads/2022/05/untitled-design-181-165398099716x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "婚俗宗教"
+      ],
+      "url": "https://www.news18.com/buzz/aadi-perukku-the-tamil-nadu-festival-where-they-break-coconuts-on-devotees-heads-5281207.html",
+      "translation_status": "fallback",
+      "cluster_id": "7afb52d78a8eeec4",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

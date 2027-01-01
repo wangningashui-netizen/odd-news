@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
   "timezone": "Asia/Shanghai",
-  "count": 101,
+  "count": 105,
   "items": [
     {
       "id": "d29e5d7909598eb1",
@@ -49,8 +49,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "7c1b04f301cc2747",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "00a149f0460dadfb",
@@ -75,6 +75,31 @@
       "source_region": "印度",
       "cluster_id": "00a149f0460dadfb",
       "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "7de63de9f4fedd5f",
+      "url": "https://www.timesnownews.com/entertainment-news/web-series/sukesh-chandrashekhar-netflix-documentary-love-scam-aur-dhokha-case-delhi-high-court-rejects-urgent-removal-plea-article-156741365",
+      "title_en": "Delhi HC Refuses Urgent Relief To Sukesh Chandrashekhar In Plea To Remove Netflix Documentary Love, Scam Aur D",
+      "title_zh": "德里 HC 拒绝向苏克什·钱德拉谢卡尔 (Sukesh Chandrashekhar) 提供紧急救济，请求删除 Netflix 纪录片《爱情骗局》",
+      "summary_en": "The Delhi High Court has refused urgent relief to Sukesh Chandrashekhar in his plea against Netflix documentary Love, Scam aur Dhokha. The matter will be heard on January 4., OTT, Times Now",
+      "summary_zh": "德里高等法院拒绝为苏克什·钱德拉谢卡 (Sukesh Chandrashekhar) 针对 Netflix 纪录片《爱情骗局》的抗辩提供紧急救济。此事将于 1 月 4 日举行听证会。OTT、Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156741717,thumbsize-476738,width-1280,height-720,resizemode-75/156741717.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-30T21:45:42+08:00",
+      "fetched_at": "2027-01-01T11:40:29+08:00",
+      "page_fetched": true,
+      "tags": [
+        "诈骗骗局"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "7dfdd0c8410b2266",
+      "cluster_item_count": 2,
       "cluster_source_count": 1
     },
     {
@@ -403,6 +428,32 @@
       "cluster_source_count": 1
     },
     {
+      "id": "94c787eaabb4f439",
+      "url": "https://www.timesnownews.com/world/middle-east/uae-orders-trial-against-flydubai-omani-co-pilot-for-attempted-hijacking-promoting-terrorism-article-156741223",
+      "title_en": "Smit Machchhar's Bravery In No Doubt, UAE To Trial Omani Co-Pilot On Hijacking Charges",
+      "title_zh": "斯密特·马赫恰尔的勇敢无疑，阿联酋将以劫机罪审判阿曼副驾驶",
+      "summary_en": "The account of events shared by Indian Pilot-in-Command of the Flydubai flight, Smit Machchhar, during the alleged hijacking attempt by the Omani co-pilot now appears to be backed by the UAE, which has initiated legal proceedings against the accused over an alleged suicide attack attempt on Israel’s Ben Gurion Airport in September., Middle East, Times Now",
+      "summary_zh": "Flydubai 航班的印度机长 Smit Macchhar 在阿曼副机长涉嫌劫持企图期间分享的事件描述现在似乎得到了阿联酋的支持，阿联酋已就 9 月份以色列本古里安机场涉嫌自杀式袭击事件对被告提起法律诉讼。, 中东, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156741465,thumbsize-283935,width-1280,height-720,resizemode-75/156741465.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-30T19:39:05+08:00",
+      "fetched_at": "2027-01-01T11:40:29+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行",
+        "犯罪法律"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "94c787eaabb4f439",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "c4eff57f7cbb2a73",
       "url": "https://www.republicworld.com/world-news/maldives-denies-new-curbs-on-contact-with-indian-high-commission-says-no-change-in-diplomatic-protocol-2026-12-30-144404",
       "title_en": "Maldives Denies New Curbs on Contact with Indian High Commission, Says No Change in Diplomatic Protocol",
@@ -705,6 +756,31 @@
       "cluster_source_count": 1
     },
     {
+      "id": "97e235c29a435d19",
+      "url": "https://www.timesnownews.com/india/jaipur-child-abuse-racket-us-couple-used-toys-kites-english-lessons-to-lure-children-probe-reveals-article-156740828",
+      "title_en": "Jaipur Child Abuse Racket: US Couple Used Toys, Kites, English Lessons To Lure Children, Probe Reveals",
+      "title_zh": "斋浦尔虐童案：调查显示，美国夫妇用玩具、风筝、英语课来引诱儿童",
+      "summary_en": "The investigation into the alleged child sexual abuse racket involving an American couple in Jaipur has uncovered some chilling details, including the pictures of gifts shared by the US couple to lure victims., India News, Times Now",
+      "summary_zh": "对斋浦尔一对美国夫妇涉嫌儿童性虐待的调查揭露了一些令人毛骨悚然的细节，包括这对美国夫妇分享礼物以引诱受害者的照片。, 印度新闻, Times Now",
+      "translation_status": "fallback",
+      "image": "https://images.timesnownews.com/thumb/msid-156740896,thumbsize-1187525,width-1280,height-720,resizemode-75/156740896.jpg",
+      "image_checked": true,
+      "source": "Times Now Viral",
+      "source_id": "timesnow-viral",
+      "region": "印度",
+      "published_at": "2026-12-30T18:22:45+08:00",
+      "fetched_at": "2027-01-01T11:40:29+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "97e235c29a435d19",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
       "id": "9b6ae627b9a5f802",
       "url": "https://www.ndtv.com/offbeat/us-man-spends-night-in-emergency-room-after-mix-up-over-30-000-lottery-ticket-12530296",
       "title_en": "US Man Spends Night In Emergency Room After Mix-Up Over $30,000 Lottery Ticket",
@@ -851,8 +927,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "48cc8a9f931d290c",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "21cee5f7f25672e1",
@@ -950,8 +1026,8 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "2f8a14b4ad1bfd2c",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1
+      "cluster_item_count": 2,
+      "cluster_source_count": 2
     },
     {
       "id": "957a5c483b7d6e7e",
@@ -1680,6 +1756,31 @@
       "cluster_id": "801a7ba2db91219f",
       "cluster_item_count": 1,
       "cluster_source_count": 1
+    },
+    {
+      "id": "3f9ba6c6d39a05b9",
+      "url": "https://www.ndtv.com/offbeat/japanese-woman-visits-taj-mahal-in-saree-reveals-how-3-idiots-inspired-her-india-trip-12529051",
+      "title_en": "Japanese Woman Visits Taj Mahal In Saree, Reveals How 3 Idiots Inspired Her India Trip",
+      "title_zh": "日本女人穿着纱丽参观泰姬陵，透露三个白痴如何启发她的印度之旅",
+      "summary_en": "She said watching the Hindi film <i>3 Idiots</i> during her college days made her interested in India, and visiting the country was a long-time dream for her.",
+      "summary_zh": "她说，大学时期观看印地语电影《三个白痴》让她对印度产生了兴趣，访问印度是她长期以来的梦想。",
+      "translation_status": "fallback",
+      "image": "https://c.ndtvimg.com/2026-12/3wzmpxfel_bollywood-magic-cross-border-chinese-woman-visited-india-first-time-after-watching-aamir-khan-movie_625x300_30_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+      "image_checked": true,
+      "source": "NDTV Offbeat",
+      "source_id": "ndtv-offbeat",
+      "region": "印度",
+      "published_at": "2026-12-30T13:19:36+08:00",
+      "fetched_at": "2027-01-01T11:40:21+08:00",
+      "page_fetched": true,
+      "tags": [
+        "影视神剧"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "3f9ba6c6d39a05b9",
+      "cluster_item_count": 3,
+      "cluster_source_count": 3
     },
     {
       "id": "793b919f9792eb86",

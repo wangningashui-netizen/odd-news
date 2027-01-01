@@ -1,6 +1,6 @@
 {
   "month": "2026-05",
-  "count": 12,
+  "count": 13,
   "items": [
     {
       "id": "abb4070cbbec903c",
@@ -196,6 +196,28 @@
       "url": "https://www.news18.com/viral/she-is-dead-to-me-husband-performs-pind-daan-for-living-wife-over-instagram-reels-watch-video-10083824.html",
       "translation_status": "fallback",
       "cluster_id": "e910f7f721e8b42d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "ce2af147b27fc765",
+      "date": "2026-05-08",
+      "published_at": "2026-05-08T22:22:08+08:00",
+      "title_zh": "“这就是平等吗”：阿什迪普·辛格在机场拎着传闻中女友的包在网上引发争论",
+      "title_en": "‘Is This Equality’: Arshdeep Singh Carrying Rumoured Girlfriend’s Bags At Airport Sparks Debate Online",
+      "summary_zh": "板球运动员阿什迪普·辛格 (Arshdeep Singh) 的视频显示，他背着三个沉重的袋子，而绯闻女友萨姆琳·考尔 (Samreen Kaur) 则走在他身边，这在网上引发了一场争论。",
+      "summary_en": "Cricketer Arshdeep Singh sparked an online debate after a video showed him carrying three heavy bags while rumoured girlfriend Samreen Kaur walked beside him.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/TV_5837970_untitleddesign16_1-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "航空出行"
+      ],
+      "url": "https://www.news18.com/viral/is-this-equality-arshdeep-singh-carrying-rumoured-girlfriends-bags-at-airport-sparks-debate-online-ws-l-10081661.html",
+      "translation_status": "fallback",
+      "cluster_id": "ce2af147b27fc765",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

@@ -1,6 +1,6 @@
 {
   "month": "2026-01",
-  "count": 11,
+  "count": 14,
   "items": [
     {
       "id": "d9e57a8ba4431726",
@@ -69,6 +69,28 @@
       "reddit_comments": null
     },
     {
+      "id": "971a40411faffb04",
+      "date": "2026-01-28",
+      "published_at": "2026-01-28T11:03:09+08:00",
+      "title_zh": "阿古·斯坦利·奇多齐是谁？尼日利亚影响者的印地语比大多数印度人说得更好",
+      "title_en": "Who Is Agu Stanley Chiedozie? The Nigerian Influencer Who Speaks Better Hindi Than Most Indians",
+      "summary_zh": "阿古·斯坦利·奇多齐 (Agu Stanley Chiedozie) 能说流利的印地语，理解德式幽默，并以自然的方式应对印度的日常生活，从而赢得了忠实的印度观众。",
+      "summary_en": "Agu Stanley Chiedozie has built a loyal Indian audience by speaking fluent Hindi, understanding desi humour and reacting to everyday Indian life in ways that feel natural.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-27T190742.907-2026-01-375454dbf15a1d20b0d7aa0399b9c0bc-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/nigerian-influencer-agu-stanley-chiedozie-speaks-better-hindi-than-most-indians-aa-ws-l-9859594.html",
+      "translation_status": "fallback",
+      "cluster_id": "971a40411faffb04",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "7e36595f43d20d1a",
       "date": "2026-01-27",
       "published_at": "2026-01-27T11:36:35+08:00",
@@ -129,6 +151,28 @@
       "url": "https://www.news18.com/viral/veg-non-veg-microwaves-in-office-gets-funny-tag-photo-fails-to-impress-internet-aa-ws-l-9847492.html",
       "translation_status": "fallback",
       "cluster_id": "91a3e4e6dc61a254",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "c93bba06880829f6",
+      "date": "2026-01-16",
+      "published_at": "2026-01-16T20:36:09+08:00",
+      "title_zh": "在巴罗达路上倾倒垃圾会让你出现在城市的广告牌上：“这不是不安全且侵犯隐私吗？”",
+      "title_en": "Dumping Garbage On Vadodara Road Can Land You On City’s Billboards: ‘Isn’t It Unsafe & Breach Of Privacy?’",
+      "summary_zh": "该公民机构的目的是羞辱巴罗达城市周边乱扔垃圾的人。",
+      "summary_en": "The civic body has aimed to shame those littering waste in the city surroundings in Vadodara.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/punit-canva-2026-01-16T180258.510-2026-01-94509056b4934204f37fe0943788e90e-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "卫生环境"
+      ],
+      "url": "https://www.news18.com/viral/vadodara-puts-pictures-of-people-littering-roads-on-billboards-aa-ws-l-9837353.html",
+      "translation_status": "fallback",
+      "cluster_id": "c93bba06880829f6",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -240,6 +284,28 @@
       "url": "https://www.news18.com/viral/pandit-question-on-nora-fatehi-at-bride-groom-pheras-had-guests-laughing-video-9806909.html",
       "translation_status": "fallback",
       "cluster_id": "4724edf7253f2240",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "fd8913cbca24f8b2",
+      "date": "2026-01-03",
+      "published_at": "2026-01-03T09:31:34+08:00",
+      "title_zh": "德西爸爸对孩子“ChatGPT 生成的”新年愿望做出了搞笑的反应：“拼写错误卡恩”",
+      "title_en": "Desi Dad Hilariously Reacts To Child’s ‘ChatGPT-Generated’ New Year’s Wish For Him: ‘Spelling Mistakes Karn",
+      "summary_zh": "一对父亲和孩子之间的 WhatsApp 对话显示，父亲发现他的孩子使用 ChatGPT 向他祝新年。",
+      "summary_en": "A WhatsApp conversation between a father and child showed the father catching his child using ChatGPT to wish him on New Year's.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/punit-canva-2026-01-02T183528.174-2026-01-8c706b181bb1cf980be8212155993eb0-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "科技发明"
+      ],
+      "url": "https://www.news18.com/viral/indian-father-hilariously-reacts-to-childs-chatgpt-generated-new-years-wish-aa-ws-l-9806334.html",
+      "translation_status": "fallback",
+      "cluster_id": "fd8913cbca24f8b2",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

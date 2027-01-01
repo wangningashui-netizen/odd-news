@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 57,
+  "count": 58,
   "items": [
     {
       "id": "2b5839571a333b4e",
@@ -1100,6 +1100,28 @@
       "url": "https://www.news18.com/viral/why-scan-our-passports-us-based-couple-questions-delhi-airport-duty-free-practice-authorities-respond-ws-l-10322659.html",
       "translation_status": "fallback",
       "cluster_id": "76c025913fffd068",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "a8acf1d06884d36c",
+      "date": "2026-09-10",
+      "published_at": "2026-09-10T20:11:20+08:00",
+      "title_zh": "ISB 毕业生通过一次智能谈判将 17 卢比的 LPA 工作机会变成 23 卢比的 LPA",
+      "title_en": "ISB Graduate Turns ₹17 LPA Job Offer Into ₹23 LPA With One Smart Negotiation",
+      "summary_zh": "一位 ISB 毕业生分享了他如何谈判获得 MBA 后的第一份工作邀请，尽管当时手头没有其他工作邀请，但他将薪水从 170 万卢比提高到 230 万卢比。",
+      "summary_en": "An ISB graduate has shared how he negotiated his first post-MBA job offer, raising the salary from Rs 17 lakh to Rs 23 lakh despite having no other offer in hand at the time.",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/09/Untitled-design-2026-09-10T172636.439-2026-09-e32a4841cacd90829adcdcd3be410da9-1200x675.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/isb-graduate-turns-17-lpa-job-offer-into-23-lpa-with-one-smart-negotiation-ws-l-10321600.html",
+      "translation_status": "fallback",
+      "cluster_id": "a8acf1d06884d36c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

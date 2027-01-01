@@ -1,6 +1,6 @@
 {
   "month": "2023-04",
-  "count": 9,
+  "count": 10,
   "items": [
     {
       "id": "1cde4a777ca79372",
@@ -85,6 +85,28 @@
       "url": "https://www.news18.com/viral/little-girls-exceptional-talent-and-creativity-impresses-pm-narendra-modi-7634407.html",
       "translation_status": "fallback",
       "cluster_id": "88ae7faeac916f5d",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "9c5d4e8765510d50",
+      "date": "2023-04-24",
+      "published_at": "2023-04-24T14:51:47+08:00",
+      "title_zh": "印度最高的拉达克足球场位于 Anand Mahindra 的愿望清单上",
+      "title_en": "India's Highest Football Stadium In Ladakh On Anand Mahindra's Bucket List",
+      "summary_zh": "据报道，拉达克第一个足球、田径体育场耗资 106.8 千万卢比建成。",
+      "summary_en": "The first football, track and field stadium in Ladakh has been reportedly built at a cost of Rs 10.68 crore.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/04/news18-8-14-168231894416x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/indias-highest-football-stadium-in-ladakh-on-anand-mahindras-bucket-list-7623295.html",
+      "translation_status": "fallback",
+      "cluster_id": "9c5d4e8765510d50",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

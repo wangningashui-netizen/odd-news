@@ -1,7 +1,7 @@
 {
   "date": "2026-01-03",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "4724edf7253f2240",
@@ -26,6 +26,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "4724edf7253f2240",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "fd8913cbca24f8b2",
+      "url": "https://www.news18.com/viral/indian-father-hilariously-reacts-to-childs-chatgpt-generated-new-years-wish-aa-ws-l-9806334.html",
+      "title_en": "Desi Dad Hilariously Reacts To Child’s ‘ChatGPT-Generated’ New Year’s Wish For Him: ‘Spelling Mistakes Karn",
+      "title_zh": "德西爸爸对孩子“ChatGPT 生成的”新年愿望做出了搞笑的反应：“拼写错误卡恩”",
+      "summary_en": "A WhatsApp conversation between a father and child showed the father catching his child using ChatGPT to wish him on New Year's.",
+      "summary_zh": "一对父亲和孩子之间的 WhatsApp 对话显示，父亲发现他的孩子使用 ChatGPT 向他祝新年。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/punit-canva-2026-01-02T183528.174-2026-01-8c706b181bb1cf980be8212155993eb0-16x9.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-01-03T09:31:34+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "科技发明"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "fd8913cbca24f8b2",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

@@ -1,6 +1,6 @@
 {
   "month": "2023-09",
-  "count": 12,
+  "count": 13,
   "items": [
     {
       "id": "a6045cd2475bfffe",
@@ -173,6 +173,28 @@
       "url": "https://www.news18.com/viral/this-jaw-dropping-neck-dance-video-of-asian-girl-looks-straight-out-of-a-horror-film-8585722.html",
       "translation_status": "fallback",
       "cluster_id": "1ac58f8906177efe",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "e9ac8647b1c42313",
+      "date": "2023-09-18",
+      "published_at": "2023-09-18T20:57:34+08:00",
+      "title_zh": "巨型甜甜圈袋创下吉尼斯世界纪录。你能猜出它的重量吗？",
+      "title_en": "Giant Doughnut Bags Set Guinness World Record. Can You Guess Its Weight?",
+      "summary_zh": "这个巨型甜甜圈大约相当于1500个标准尺寸的甜甜圈，重102.5公斤。",
+      "summary_en": "The giant doughnut was equal to approximately 1,500 standard-sized doughnuts and weighed 102.5 kilograms.",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/09/news18-bl-zb-229-169504162516x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "奇人奇事"
+      ],
+      "url": "https://www.news18.com/viral/giant-doughnut-bags-set-guinness-world-record-can-you-guess-its-weight-8582559.html",
+      "translation_status": "fallback",
+      "cluster_id": "e9ac8647b1c42313",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

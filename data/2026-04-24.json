@@ -1,0 +1,32 @@
+{
+  "date": "2026-04-24",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "add8a34ed55e4c89",
+      "url": "https://www.news18.com/viral/a-single-lightning-bolt-is-hotter-than-the-suns-surface-ws-el-10053093.html",
+      "title_en": "A Single Lightning Bolt Is Hotter Than The Sun’s Surface",
+      "title_zh": "单个闪电比太阳表面还热",
+      "summary_en": "Each bolt can reach temperatures of around 30,000°C, and lightning strikes the Earth millions of times every day",
+      "summary_zh": "每个闪电的温度可达 30,000°C 左右，闪电每天击中地球数百万次",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/image-2026-04-46231620320925833eebae71892fd4bf-1200x675.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-04-24T01:03:33+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "add8a34ed55e4c89",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

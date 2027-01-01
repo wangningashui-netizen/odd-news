@@ -1,0 +1,32 @@
+{
+  "date": "2026-06-10",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "f33198acda7de59e",
+      "url": "https://www.news18.com/viral/man-installs-acs-outdoor-unit-inside-room-internet-cant-keep-calm-summer-and-winter-together-at-same-time-ws-l-10141483.html",
+      "title_en": "Viral Image Shows AC’s Outdoor Unit Inside Room, Internet Can’t Keep Calm: ‘Summer And Winter Together At S",
+      "title_zh": "病毒图显示室内空调室外机，互联网无法保持平静：“夏天和冬天一起在S”",
+      "summary_en": "A woman's post about her friend installing the outdoor AC unit inside the same room has left the internet in splits. However Reddit users called out the image to be AI-generated.",
+      "summary_zh": "一位女士关于她的朋友在同一房间内安装室外空调的帖子在互联网上引起了争议。然而 Reddit 用户称该图像是人工智能生成的。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/06/Untitled-design-2026-06-10T163401.241-2026-06-5b23267ece4d1295de7f0d1f6b49aa85-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-06-10T19:30:49+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "f33198acda7de59e",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

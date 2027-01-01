@@ -1,7 +1,7 @@
 {
   "date": "2026-01-28",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "85fdcb67b8a78c16",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "85fdcb67b8a78c16",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "971a40411faffb04",
+      "url": "https://www.news18.com/viral/nigerian-influencer-agu-stanley-chiedozie-speaks-better-hindi-than-most-indians-aa-ws-l-9859594.html",
+      "title_en": "Who Is Agu Stanley Chiedozie? The Nigerian Influencer Who Speaks Better Hindi Than Most Indians",
+      "title_zh": "阿古·斯坦利·奇多齐是谁？尼日利亚影响者的印地语比大多数印度人说得更好",
+      "summary_en": "Agu Stanley Chiedozie has built a loyal Indian audience by speaking fluent Hindi, understanding desi humour and reacting to everyday Indian life in ways that feel natural.",
+      "summary_zh": "阿古·斯坦利·奇多齐 (Agu Stanley Chiedozie) 能说流利的印地语，理解德式幽默，并以自然的方式应对印度的日常生活，从而赢得了忠实的印度观众。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/01/Untitled-design-2026-01-27T190742.907-2026-01-375454dbf15a1d20b0d7aa0399b9c0bc-16x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-01-28T11:03:09+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "971a40411faffb04",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }

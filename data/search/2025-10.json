@@ -1,6 +1,6 @@
 {
   "month": "2025-10",
-  "count": 11,
+  "count": 12,
   "items": [
     {
       "id": "bc0c9a7bcd566441",
@@ -129,6 +129,28 @@
       "url": "https://www.news18.com/viral/kbc-old-ad-predicts-badtameez-kid-rude-behaviour-with-amitabh-bachchan-video-aa-ws-l-9642728.html",
       "translation_status": "fallback",
       "cluster_id": "1219a73c69f92913",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "3b093aafd979b4a8",
+      "date": "2025-10-14",
+      "published_at": "2025-10-14T21:53:26+08:00",
+      "title_zh": "印度与西印度群岛的第二次测试发生戏剧性转变，女子不假思索地“殴打”男友视频",
+      "title_en": "India Vs West Indies 2nd Test Takes Dramatic Turn As Woman ‘Hits’ Boyfriend Without Thinking Twice | Video",
+      "summary_zh": "一段视频显示一名女孩殴打一名男孩，随后掐住他的脖子，该视频在社交媒体上疯传，很快引起了广泛关注。",
+      "summary_en": "A clip featuring a girl striking a boy and later grabbing him by the neck has been making the rounds on social media, quickly gaining widespread attention.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/10/Untitled-design-2025-10-14T192127.685-2025-10-f5e1b1d6e666c5ee6e19379c3da005a4-16x9.jpg",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://www.news18.com/viral/india-vs-west-indies-2nd-test-delhi-woman-hits-boyfriend-shocking-video-from-stadium-aa-ws-l-9636166.html",
+      "translation_status": "fallback",
+      "cluster_id": "3b093aafd979b4a8",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

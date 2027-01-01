@@ -1,0 +1,32 @@
+{
+  "date": "2026-05-08",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "ce2af147b27fc765",
+      "url": "https://www.news18.com/viral/is-this-equality-arshdeep-singh-carrying-rumoured-girlfriends-bags-at-airport-sparks-debate-online-ws-l-10081661.html",
+      "title_en": "‘Is This Equality’: Arshdeep Singh Carrying Rumoured Girlfriend’s Bags At Airport Sparks Debate Online",
+      "title_zh": "“这就是平等吗”：阿什迪普·辛格在机场拎着传闻中女友的包在网上引发争论",
+      "summary_en": "Cricketer Arshdeep Singh sparked an online debate after a video showed him carrying three heavy bags while rumoured girlfriend Samreen Kaur walked beside him.",
+      "summary_zh": "板球运动员阿什迪普·辛格 (Arshdeep Singh) 的视频显示，他背着三个沉重的袋子，而绯闻女友萨姆琳·考尔 (Samreen Kaur) 则走在他身边，这在网上引发了一场争论。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/05/TV_5837970_untitleddesign16_1-1200x675.png",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-05-08T22:22:08+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "航空出行"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "ce2af147b27fc765",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2023-09-18",
+  "timezone": "Asia/Shanghai",
+  "count": 1,
+  "items": [
+    {
+      "id": "e9ac8647b1c42313",
+      "url": "https://www.news18.com/viral/giant-doughnut-bags-set-guinness-world-record-can-you-guess-its-weight-8582559.html",
+      "title_en": "Giant Doughnut Bags Set Guinness World Record. Can You Guess Its Weight?",
+      "title_zh": "巨型甜甜圈袋创下吉尼斯世界纪录。你能猜出它的重量吗？",
+      "summary_en": "The giant doughnut was equal to approximately 1,500 standard-sized doughnuts and weighed 102.5 kilograms.",
+      "summary_zh": "这个巨型甜甜圈大约相当于1500个标准尺寸的甜甜圈，重102.5公斤。",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2023/09/news18-bl-zb-229-169504162516x9.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2023-09-18T20:57:34+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "奇人奇事"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "e9ac8647b1c42313",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "month": "2025-09",
-  "count": 15,
+  "count": 16,
   "items": [
     {
       "id": "7a7bff7912bff74f",
@@ -41,6 +41,28 @@
       "url": "https://www.news18.com/viral/body-of-4-month-old-girl-found-in-ac-cabinet-when-women-uphold-patriarchy-aa-ws-l-9596590.html",
       "translation_status": "fallback",
       "cluster_id": "7bae2a1359cbb9df",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "74ddb87f60ee6f7c",
+      "date": "2025-09-24",
+      "published_at": "2025-09-24T17:51:51+08:00",
+      "title_zh": "价值 400 亿卢比、装饰有金银的宫殿，土地存在争议。它的所有者是...",
+      "title_en": "Palace Worth Rs 4,000 Crore, Adorned With Gold-Silver, Lands In Dispute. It Is Owned By...",
+      "summary_zh": "这座宫殿拥有 400 间客房，并设有皇家厨房、马球场、游泳池、健身房等。",
+      "summary_en": "The palace has 400 rooms and houses a royal kitchen, polo grounds, a swimming pool, a gym and much more.",
+      "image": "https://images.news18.com/ibnlive/uploads/2025/09/news18-21-2025-09-ce236b0d575883284339663c31440673-16x9.png",
+      "source": "News18 Viral",
+      "region": "印度",
+      "tags": [
+        "街头食物"
+      ],
+      "url": "https://www.news18.com/viral/palace-worth-rs-4000-crore-adorned-with-gold-silver-lands-in-dispute-it-is-owned-by-9593741.html",
+      "translation_status": "fallback",
+      "cluster_id": "74ddb87f60ee6f7c",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,

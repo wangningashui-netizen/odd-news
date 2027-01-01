@@ -1,7 +1,7 @@
 {
   "date": "2026-04-05",
   "timezone": "Asia/Shanghai",
-  "count": 1,
+  "count": 2,
   "items": [
     {
       "id": "f5243505aaf8b716",
@@ -25,6 +25,31 @@
       "tag_source": "rules",
       "source_region": "印度",
       "cluster_id": "f5243505aaf8b716",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "19d568a51a0502d8",
+      "url": "https://www.news18.com/viral/is-this-legal-in-himachal-pradesh-tourist-pulls-out-pistol-to-threaten-locals-sparks-fresh-outrage-over-hill-tourism-ws-el-10015086.html",
+      "title_en": "'Is This Legal In Himachal Pradesh?': Tourist Pulls Out ‘Pistol’ To Threaten Locals, Sparks Fresh Outrage O",
+      "title_zh": "“这在喜马偕尔邦合法吗？”：游客拔出“手枪”威胁当地人，引发新的愤怒",
+      "summary_en": "A disagreement in Himachal’s Matiana escalated into an alleged assault and public threat, highlighting growing tensions between tourists and locals in hill states",
+      "summary_zh": "喜马偕尔邦马蒂亚纳的分歧升级为涉嫌袭击和公共威胁，凸显了山区各州游客和当地人之间日益紧张的关系",
+      "translation_status": "fallback",
+      "image": "https://images.news18.com/ibnlive/uploads/2026/04/image-2026-04-37b7d1026b2ea78ec75e495fdbef4b4f-1200x675.jpg",
+      "image_checked": true,
+      "source": "News18 Viral",
+      "source_id": "news18-viral",
+      "region": "印度",
+      "published_at": "2026-04-05T13:29:55+08:00",
+      "fetched_at": "2027-01-01T11:40:24+08:00",
+      "page_fetched": true,
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "19d568a51a0502d8",
       "cluster_item_count": 1,
       "cluster_source_count": 1
     }
