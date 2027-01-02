@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "count": 3707,
+  "count": 3709,
   "items": [
     {
       "id": "3e91c74007655e92",
@@ -2675,8 +2675,8 @@
       "url": "https://www.ndtv.com/offbeat/rs-3-86-lakh-single-order-rs-1-54-lakh-in-tips-and-rs-31-533-on-dhaniya-how-india-shopped-on-blinkit-zepto-in-2026-12532330",
       "translation_status": "fallback",
       "cluster_id": "a05d78d935ed0b99",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1,
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -5653,6 +5653,28 @@
       "reddit_comments": null
     },
     {
+      "id": "00d6fe8e8fbe6ccb",
+      "date": "2026-12-29",
+      "published_at": "2026-12-29T20:28:57+08:00",
+      "title_zh": null,
+      "title_en": "Chennai VC questions start-up founders taking holiday break, sparks debate on work-life balance",
+      "summary_zh": null,
+      "summary_en": "A Chennai-based venture capitalist's post questioning whether start-up founders should go offline during the holiday season has sparked a debate on X.",
+      "image": "https://images.indianexpress.com/2026/12/Cozy-New-Year-Office-Goals.jpg",
+      "source": "Indian Express Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://indianexpress.com/article/trending/trending-in-india/chennai-vc-questions-start-up-founders-taking-holiday-break-sparks-debate-on-work-life-balance-11024213/",
+      "translation_status": "pending",
+      "cluster_id": "734154c1fe3f2bbe",
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
       "id": "bbda96fab0cc238b",
       "date": "2026-12-29",
       "published_at": "2026-12-29T20:03:59+08:00",
@@ -6175,8 +6197,8 @@
       "url": "https://www.republicworld.com/india/delhi-rain-after-cloud-seeding-govt-document-claims-aqi-drops-by-up-to-116-points-imd-cites-western-disturbance-2026-12-29-144337",
       "translation_status": "fallback",
       "cluster_id": "42bcbc892d635664",
-      "cluster_item_count": 3,
-      "cluster_source_count": 2,
+      "cluster_item_count": 4,
+      "cluster_source_count": 3,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -8963,8 +8985,8 @@
       "url": "https://www.hindustantimes.com/trending/im-working-through-the-holidays-chennai-vc-questions-start-up-founders-going-offline-during-holidays-sparks-debate-101798452588798.html",
       "translation_status": "fallback",
       "cluster_id": "734154c1fe3f2bbe",
-      "cluster_item_count": 1,
-      "cluster_source_count": 1,
+      "cluster_item_count": 2,
+      "cluster_source_count": 2,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -9228,6 +9250,28 @@
       "url": "https://www.timesnownews.com/business-economy/economy/tatas-boardroom-battle-ambanis-ipo-adanis-revival-india-incs-key-turning-points-of-2026-article-156733070",
       "translation_status": "fallback",
       "cluster_id": "86b26a0479b67af3",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1,
+      "reddit_score": null,
+      "reddit_comments": null
+    },
+    {
+      "id": "5a1074fb7ca7423a",
+      "date": "2026-12-28",
+      "published_at": "2026-12-28T16:39:38+08:00",
+      "title_zh": null,
+      "title_en": "Swiggy delivery partner works part-time to fund his exams, inspiring video wins hearts online",
+      "summary_zh": null,
+      "summary_en": "An Instagram video featuring a Swiggy delivery partner earning money for his exams has resonated with viewers, highlighting the determination of students balancing work and education.",
+      "image": "https://images.indianexpress.com/2026/12/trending.jpg",
+      "source": "Indian Express Trending",
+      "region": "印度",
+      "tags": [
+        "其他"
+      ],
+      "url": "https://indianexpress.com/article/trending/trending-in-india/swiggy-delivery-partner-works-part-time-to-fund-his-exams-inspiring-video-wins-hearts-online-11023821/",
+      "translation_status": "pending",
+      "cluster_id": "5a1074fb7ca7423a",
       "cluster_item_count": 1,
       "cluster_source_count": 1,
       "reddit_score": null,
@@ -10311,8 +10355,8 @@
       "url": "https://www.timesnownews.com/health/is-your-indoor-air-more-polluted-than-delhis-outdoor-air-article-156730426",
       "translation_status": "fallback",
       "cluster_id": "42bcbc892d635664",
-      "cluster_item_count": 3,
-      "cluster_source_count": 2,
+      "cluster_item_count": 4,
+      "cluster_source_count": 3,
       "reddit_score": null,
       "reddit_comments": null
     },
@@ -21673,8 +21717,8 @@
       "url": "https://www.timesnownews.com/health/i-got-stage-4-lung-cancer-at-35-doctors-suspect-delhis-air-pollution-may-be-to-blame-former-niti-aayog-director-article-156712158",
       "translation_status": "fallback",
       "cluster_id": "42bcbc892d635664",
-      "cluster_item_count": 3,
-      "cluster_source_count": 2,
+      "cluster_item_count": 4,
+      "cluster_source_count": 3,
       "reddit_score": null,
       "reddit_comments": null
     },

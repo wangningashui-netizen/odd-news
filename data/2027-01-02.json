@@ -1,0 +1,79 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Shanghai",
+  "count": 3,
+  "items": [
+    {
+      "id": "343f1330f940dddc",
+      "url": "https://www.hindustantimes.com/trending/sam-altman-welcomes-third-child-with-oliver-mulherin-shares-family-photo-from-christmas-celebrations-101798855643740.html",
+      "title_en": "Sam Altman welcomes third child with Oliver Mulherin, shares family photo from Christmas celebrations",
+      "title_zh": null,
+      "summary_en": "OpenAI CEO Sam Altman announced the arrival of his third child, a baby boy, in a heartwarming Instagram post.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2027/01/02/1600x900/logo/c_vc_vc_v_1798856391144_OnXu_1798856391299_VUAq_95c4943e-be8f-460a-b672-94772019ef29_3wsH.jpeg",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2027-01-02T10:26:33+08:00",
+      "fetched_at": "2027-01-02T11:15:32+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "343f1330f940dddc",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "97f981037092d50c",
+      "url": "https://www.hindustantimes.com/trending/from-yoga-with-his-daughters-to-holidays-with-his-wife-ford-ceo-reveals-his-new-year-s-resolutions-for-2027-101798852203934.html",
+      "title_en": "From yoga with his daughters to holidays with his wife: Ford CEO reveals his New Year’s resolutions for 2027",
+      "title_zh": null,
+      "summary_en": "Ford CEO Jim Farley’s New Year’s resolutions for 2027 include family holidays, yoga, road trips and ambitious business goals.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2027/01/02/1600x900/logo/bsfbddvxdcccccccscvccc_1798852651806_oK0v_1798852657323_LAp5_ec7b92e9-f876-405f-99d0-22a19900285b_DtaR.jpg",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2027-01-02T09:21:58+08:00",
+      "fetched_at": "2027-01-02T11:15:32+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "97f981037092d50c",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    },
+    {
+      "id": "da6d4187b33a8c24",
+      "url": "https://www.hindustantimes.com/trending/elon-musk-s-tesla-showcases-humanoid-robots-playing-football-without-human-intervention-101798817468456.html",
+      "title_en": "Elon Musk’s Tesla showcases humanoid robots playing football without human intervention",
+      "title_zh": null,
+      "summary_en": "Tesla’s latest video shows two Optimus Gen 3 humanoid robots playing football against each other autonomously.",
+      "summary_zh": null,
+      "translation_status": "pending",
+      "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/logo/Screenshot_2027-01-01_211331_1798818235076_XUH7_1798818245878_3OLP_ffead769-4c15-4ab9-a83d-2fe49814a491_0ulB.png",
+      "image_checked": true,
+      "source": "Hindustan Times Trending",
+      "source_id": "ht-trending",
+      "region": "印度",
+      "published_at": "2027-01-02T00:15:04+08:00",
+      "fetched_at": "2027-01-02T11:15:32+08:00",
+      "tags": [
+        "其他"
+      ],
+      "tag_source": "rules",
+      "source_region": "印度",
+      "cluster_id": "da6d4187b33a8c24",
+      "cluster_item_count": 1,
+      "cluster_source_count": 1
+    }
+  ]
+}
